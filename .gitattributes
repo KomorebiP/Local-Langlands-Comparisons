@@ -1,0 +1,6 @@
+# Keep the archived bytes identical across checkouts.
+/publication/** -text
+*.pdf binary
+*.zip binary
+*.yml text eol=lf
+/research/** -text
