@@ -1,0 +1,176 @@
+ℹ [2/21] Built ArithmeticCuts (7.7s)
+info: ArithmeticCuts.lean:377:0: 'Komorebi.ArithmeticCuts.ceilRatio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:378:0: 'Komorebi.ArithmeticCuts.ceilRatio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:379:0: 'Komorebi.ArithmeticCuts.plus_no_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:380:0: 'Komorebi.ArithmeticCuts.minus_no_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:381:0: 'Komorebi.ArithmeticCuts.plus_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:382:0: 'Komorebi.ArithmeticCuts.minus_defect_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:383:0: 'Komorebi.ArithmeticCuts.minus_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:384:0: 'Komorebi.ArithmeticCuts.minus_reverse_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:385:0: 'Komorebi.ArithmeticCuts.shallow_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:386:0: 'Komorebi.ArithmeticCuts.plus_reverse_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:387:0: 'Komorebi.ArithmeticCuts.deep_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:388:0: 'Komorebi.ArithmeticCuts.minus_forward_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:389:0: 'Komorebi.ArithmeticCuts.minus_middle_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:390:0: 'Komorebi.ArithmeticCuts.minus_digit_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:391:0: 'Komorebi.ArithmeticCuts.reciprocal_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:392:0: 'Komorebi.ArithmeticCuts.reciprocal_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:394:0: 'Komorebi.ArithmeticCuts.plus_forward_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:395:0: 'Komorebi.ArithmeticCuts.index_decompositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticCuts.lean:396:0: 'Komorebi.ArithmeticCuts.minus_exact_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/21] Built Reconstruction (7.6s)
+info: Reconstruction.lean:329:0: 'UAI5.both_ends' depends on axioms: [propext, Quot.sound]
+info: Reconstruction.lean:330:0: 'UAI5.quartic' depends on axioms: [propext, Quot.sound]
+info: Reconstruction.lean:331:0: 'UAI5.Probe₂.faithful' depends on axioms: [propext, Quot.sound]
+info: Reconstruction.lean:332:0: 'UAI5.calibrate_two' depends on axioms: [propext, Quot.sound]
+info: Reconstruction.lean:333:0: 'UAI5.read_back' depends on axioms: [propext, Quot.sound]
+info: Reconstruction.lean:334:0: 'UAI5.reconstruct' depends on axioms: [propext, Quot.sound]
+ℹ [4/21] Built Moments (3.1s)
+info: Moments.lean:126:0: 'LocalMoments.orthogonality' depends on axioms: [propext, Quot.sound]
+info: Moments.lean:127:0: 'LocalMoments.product_eval' depends on axioms: [propext]
+info: Moments.lean:128:0: 'LocalMoments.primitive_moment' depends on axioms: [propext, Quot.sound]
+ℹ [5/21] Built Middle (4.8s)
+info: Middle.lean:261:0: 'Komorebi.Middle.prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Middle.lean:262:0: 'Komorebi.Middle.odd_divisor' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:263:0: 'Komorebi.Middle.odd_classes' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:264:0: 'Komorebi.Middle.two_mul' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:265:0: 'Komorebi.Middle.two_signed' depends on axioms: [propext]
+info: Middle.lean:266:0: 'Komorebi.Middle.mul_signed' does not depend on any axioms
+info: Middle.lean:267:0: 'Komorebi.Middle.signed_pow_odd' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:268:0: 'Komorebi.Middle.pow_congr' depends on axioms: [propext]
+info: Middle.lean:269:0: 'Komorebi.Middle.cancel_two_pow' depends on axioms: [propext]
+info: Middle.lean:270:0: 'Komorebi.Middle.signed_congr' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:271:0: 'Komorebi.Middle.half_product' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:272:0: 'Komorebi.Middle.two_pow_mul' depends on axioms: [propext]
+info: Middle.lean:273:0: 'Komorebi.Middle.trace_step' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:274:0: 'Komorebi.Middle.trace_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Middle.lean:275:0: 'Komorebi.Middle.trace_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Middle.lean:276:0: 'Komorebi.Middle.eighth_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Middle.lean:277:0: 'Komorebi.Middle.middle_cancellation' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:278:0: 'Komorebi.Middle.middle_values' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:279:0: 'Komorebi.Middle.middle_quotient' depends on axioms: [propext, Quot.sound]
+info: Middle.lean:280:0: 'Komorebi.Middle.plus_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Middle.lean:281:0: 'Komorebi.Middle.minus_dual_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/21] Built Transfer (4.7s)
+info: Transfer.lean:183:0: 'Komorebi.Transfer.visible_of_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:184:0: 'Komorebi.Transfer.unique_low_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:185:0: 'Komorebi.Transfer.gauss_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:186:0: 'Komorebi.Transfer.profile_strict' depends on axioms: [propext, Quot.sound]
+info: Transfer.lean:187:0: 'Komorebi.Transfer.equal_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:188:0: 'Komorebi.Transfer.closest_min' depends on axioms: [propext, Quot.sound]
+info: Transfer.lean:189:0: 'Komorebi.Transfer.unique_close_root' depends on axioms: [propext, Quot.sound]
+info: Transfer.lean:190:0: 'Komorebi.Transfer.tate_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:351:0: 'Komorebi.Transfer.orbit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:352:0: 'Komorebi.Transfer.rejected_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:353:0: 'Komorebi.Transfer.restrict_tate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:354:0: 'Komorebi.Transfer.tate_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:355:0: 'Komorebi.Transfer.matched_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:356:0: 'Komorebi.Transfer.tate_matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/21] Built Contact (2.8s)
+info: Contact.lean:244:0: 'LocalContact.orbit_eval_repeat' depends on axioms: [propext]
+info: Contact.lean:245:0: 'LocalContact.tame_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Contact.lean:246:0: 'LocalContact.mixed_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Contact.lean:247:0: 'LocalContact.mixed_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Contact.lean:248:0: 'LocalContact.individual_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Contact.lean:249:0: 'LocalContact.high_sign' depends on axioms: [propext]
+info: Contact.lean:250:0: 'LocalContact.endpoint_sign' depends on axioms: [propext, Quot.sound]
+info: Contact.lean:251:0: 'LocalContact.quartic_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/21] Built Scalar (2.3s)
+info: Scalar.lean:62:0: 'LocalScalar.covers' depends on axioms: [propext, Quot.sound]
+info: Scalar.lean:63:0: 'LocalScalar.distinct' does not depend on any axioms
+info: Scalar.lean:64:0: 'LocalScalar.separate' does not depend on any axioms
+info: Scalar.lean:65:0: 'LocalScalar.factors' depends on axioms: [propext]
+✔ [9/21] Built Generation (2.7s)
+ℹ [10/21] Built OrbitLift (2.9s)
+info: OrbitLift.lean:181:0: 'LocalOrbitLift.omitValue_injective' depends on axioms: [propext, Quot.sound]
+info: OrbitLift.lean:182:0: 'LocalOrbitLift.finite_bound' depends on axioms: [propext, Quot.sound]
+info: OrbitLift.lean:183:0: 'LocalOrbitLift.finite_onto' depends on axioms: [propext, Quot.sound]
+info: OrbitLift.lean:184:0: 'LocalOrbitLift.finite_selection' depends on axioms: [propext]
+info: OrbitLift.lean:185:0: 'LocalOrbitLift.fills_orbit' depends on axioms: [propext]
+info: OrbitLift.lean:186:0: 'LocalOrbitLift.stabilizer_iff' does not depend on any axioms
+info: OrbitLift.lean:187:0: 'LocalOrbitLift.reflects_orbits' depends on axioms: [propext]
+info: OrbitLift.lean:188:0: 'LocalOrbitLift.induced_map' depends on axioms: [propext]
+info: OrbitLift.lean:189:0: 'LocalOrbitLift.induced_injective' depends on axioms: [propext]
+info: OrbitLift.lean:190:0: 'LocalOrbitLift.orbit_bijection' depends on axioms: [propext, Quot.sound]
+info: OrbitLift.lean:191:0: 'LocalOrbitLift.lift_surjectivity' depends on axioms: [propext]
+info: OrbitLift.lean:192:0: 'LocalOrbitLift.equivariant_bijection' depends on axioms: [propext, Quot.sound]
+info: OrbitLift.lean:193:0: 'LocalOrbitLift.rank_eight_counts' does not depend on any axioms
+info: OrbitLift.lean:194:0: 'LocalOrbitLift.rank_eight_bijection' depends on axioms: [propext, Quot.sound]
+ℹ [11/21] Built Defect (3.0s)
+info: Defect.lean:56:0: 'LocalDefect.odd_min' depends on axioms: [propext, Quot.sound]
+info: Defect.lean:57:0: 'LocalDefect.missed_first' depends on axioms: [propext, Quot.sound]
+info: Defect.lean:58:0: 'LocalDefect.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Defect.lean:59:0: 'LocalDefect.stationary_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Defect.lean:60:0: 'LocalDefect.stationary_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Defect.lean:61:0: 'LocalDefect.quotient' depends on axioms: [propext, Quot.sound]
+info: Defect.lean:62:0: 'LocalDefect.transfer' does not depend on any axioms
+ℹ [12/21] Built High (4.1s)
+info: High.lean:63:0: 'LocalHigh.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: High.lean:64:0: 'LocalHigh.small_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: High.lean:65:0: 'LocalHigh.expansion' does not depend on any axioms
+info: High.lean:66:0: 'LocalHigh.pick_eval' depends on axioms: [propext]
+info: High.lean:67:0: 'LocalHigh.determine' depends on axioms: [propext]
+ℹ [13/21] Built Digit (2.8s)
+info: Digit.lean:91:0: 'LocalDigit.cross' depends on axioms: [propext]
+info: Digit.lean:92:0: 'LocalDigit.cubic' depends on axioms: [propext]
+info: Digit.lean:93:0: 'LocalDigit.square' does not depend on any axioms
+info: Digit.lean:94:0: 'LocalDigit.positive' does not depend on any axioms
+info: Digit.lean:95:0: 'LocalDigit.detector_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/21] Built Multiplicity (2.6s)
+info: Multiplicity.lean:120:0: 'LocalMultiplicity.interpolation' depends on axioms: [propext, Quot.sound]
+info: Multiplicity.lean:121:0: 'LocalMultiplicity.anchor_extension' depends on axioms: [propext, Quot.sound]
+info: Multiplicity.lean:122:0: 'LocalMultiplicity.matched_product' depends on axioms: [propext, Quot.sound]
+info: Multiplicity.lean:123:0: 'LocalMultiplicity.disjoint' does not depend on any axioms
+info: Multiplicity.lean:124:0: 'LocalMultiplicity.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multiplicity.lean:125:0: 'LocalMultiplicity.separate' does not depend on any axioms
+info: Multiplicity.lean:126:0: 'LocalMultiplicity.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multiplicity.lean:127:0: 'LocalMultiplicity.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Multiplicity.lean:128:0: 'LocalMultiplicity.through_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/21] Built Fifth (4.4s)
+info: Fifth.lean:39:0: 'Fifth.signLaw' depends on axioms: [propext]
+info: Fifth.lean:40:0: 'Fifth.missing' does not depend on any axioms
+info: Fifth.lean:41:0: 'Fifth.cubicWord' does not depend on any axioms
+info: Fifth.lean:42:0: 'Fifth.repair' depends on axioms: [propext]
+ℹ [16/21] Built ReverseSum (3.8s)
+info: ReverseSum.lean:121:0: 'LocalReverse.nonzero' does not depend on any axioms
+info: ReverseSum.lean:122:0: 'LocalReverse.reindex' does not depend on any axioms
+info: ReverseSum.lean:123:0: 'LocalReverse.row' does not depend on any axioms
+info: ReverseSum.lean:124:0: 'LocalReverse.translate' does not depend on any axioms
+info: ReverseSum.lean:125:0: 'LocalReverse.unique' does not depend on any axioms
+info: ReverseSum.lean:126:0: 'LocalReverse.vanishes' does not depend on any axioms
+info: ReverseSum.lean:127:0: 'LocalReverse.phase' does not depend on any axioms
+info: ReverseSum.lean:128:0: 'LocalReverse.single' depends on axioms: [propext]
+info: ReverseSum.lean:129:0: 'LocalReverse.reverse_sum' depends on axioms: [propext, Quot.sound]
+ℹ [17/21] Built Quarter (2.9s)
+info: Quarter.lean:100:0: 'LocalQuarter.evenColumn' does not depend on any axioms
+info: Quarter.lean:101:0: 'LocalQuarter.cancel' does not depend on any axioms
+info: Quarter.lean:102:0: 'LocalQuarter.quarter' depends on axioms: [Quot.sound]
+info: Quarter.lean:103:0: 'LocalQuarter.nozero' does not depend on any axioms
+info: Quarter.lean:104:0: 'LocalQuarter.origin' depends on axioms: [propext]
+info: Quarter.lean:105:0: 'LocalQuarter.reduceLine' depends on axioms: [propext]
+info: Quarter.lean:106:0: 'LocalQuarter.detector_sum' depends on axioms: [propext, Quot.sound]
+info: Quarter.lean:107:0: 'LocalQuarter.other_sum' depends on axioms: [propext, Quot.sound]
+info: Quarter.lean:108:0: 'LocalQuarter.signs' does not depend on any axioms
+info: Quarter.lean:109:0: 'LocalQuarter.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18/21] Built ProbeWords (15s)
+ℹ [19/21] Built LongProbes (3.5s)
+info: LongProbes.lean:244:0: 'LongProbes.fifthDescent' depends on axioms: [propext, Quot.sound]
+info: LongProbes.lean:245:0: 'LongProbes.compare' depends on axioms: [propext, Quot.sound]
+info: LongProbes.lean:247:0: 'LongProbes.extraTwo' depends on axioms: [propext, Quot.sound]
+info: LongProbes.lean:248:0: 'LongProbes.higherTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/21] Built ReciprocalCuts (2.4s)
+info: ReciprocalCuts.lean:21:0: LocalMoments.primitive_moment {G C : Type} [LocalMoments.Scalars C] [One G] [Mul G] [DecidableEq G]
+  (lastLayer : G → Prop) [DecidablePred lastLayer] (prim inflated all : List (G → C)) (q w : Nat)
+  (hsize : all.length = q ^ w) (hq : inflated.length = q ^ (w - 1)) (hperm : all.Perm (prim ++ inflated))
+  (hfull : LocalMoments.DualList all fun g => g = 1) (hsmall : LocalMoments.DualList inflated lastLayer)
+  (hmul : ∀ (f : G → C), f ∈ prim → LocalMoments.multiplicative f) (xs : List G) :
+  LocalMoments.joint prim xs =
+    (if LocalMoments.word xs = 1 then LocalMoments.mass C (q ^ w) else 0) -
+      if lastLayer (LocalMoments.word xs) then LocalMoments.mass C (q ^ (w - 1)) else 0
+info: ReciprocalCuts.lean:22:0: UAI5.reconstruct {C : Type} [Mul C] {h D : Nat} {rows : UAI5.Rows} (S : UAI5.Inputs C h D rows) (hh : 2 ≤ h) (d : Nat) :
+  0 < d → d ≤ D → UAI5.Known rows d
+info: ReciprocalCuts.lean:23:0: Komorebi.ArithmeticCuts.minus_exact_cut {n h s r v c j : Nat} (hh : 2 ≤ h) (hs : 2 ≤ s) (hn : n + 1 = h * s)
+  (hr : 2 * r ≤ n) (hc : h * v = r + c) (hc1 : 0 < c) (hj : 0 < j) (hjr : j ≤ r) :
+  have k := Komorebi.ArithmeticCuts.ceilRatio (j * v) r;
+  2 * (j * s) + s ≤ 2 * (k * n) ∧ (2 * (j * s) + s = 2 * (k * n) ↔ c = 1 ∧ s = 2 * v ∧ 2 * r + 1 = n ∧ j = r)
+Build completed successfully (21 jobs).

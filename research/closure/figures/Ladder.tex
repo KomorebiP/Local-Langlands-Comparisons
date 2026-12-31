@@ -1,0 +1,36 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+ \node[anchor=east,text=guide] at (-.55,0.82) {Common slope};
+ \node[anchor=east,text=ink] at (-.55,0) {Rank of $X$};
+ \node[anchor=east,text=sea] at (-.55,-.98) {Rank of $D$};
+ \foreach \i/\r/\q/\y in {0/8/4/{1/4},1/6/3/{1/3},2/4/2/{1/2},3/2/1/{1}}{
+  \pgfmathsetmacro{\p}{\i*2.74}
+  \draw[guide!48,densely dotted] (\p,.47)--(\p,-1.28);
+  \node at (\p,.82) {$\y$};
+  \foreach \Y/\val/\col in {0/\r/ink,-.98/\q/sea}{
+    \node[fill=white,text=\col,draw=\col,circle,minimum size=16pt] at (\p,\Y) {$\val$};
+  }
+  \ifnum\i<3
+   \draw[->,ink] (\p+.39,0)--node[above,font=\footnotesize] {$-2$} (\p+2.35,0);
+   \draw[->,sea] (\p+.39,-.98)--node[above,font=\footnotesize] {$-1$} (\p+2.35,-.98);
+  \fi
+ }
+ \draw[decorate,decoration={brace,amplitude=4pt},rust] (8.65,.25)--(8.65,-1.23)
+       node[midway,right=6pt] {$X'\!\otimes D'$};
+ \draw[guide!45] (-3.05,-1.56)--(10.24,-1.56);
+ \node[anchor=east,text=guide] at (-.55,-2.04) {Terminal Swan};
+ \node[anchor=east,text=guide] at (-.55,-2.68) {Original $s$};
+ \foreach \q/\z/\x/\tag in {0/6/.02/{tame},1/7/3.6/{Swan one},2/8/7.5/{quadratic orbit}}{
+    \node[text=ink] at (\x,-2.04) {$\q$};
+    \draw[->,rust] (\x+.25,-2.09)--(\x+.63,-2.49);
+    \node[anchor=west,text=rust,font=\footnotesize] at (\x+.65,-2.22) {$+6$};
+    \node at (\x+.79,-2.68) {$\z$};
+    \node[text=guide,font=\footnotesize] at (\x+.79,-3.17) {\tag};
+ }
+\end{tikzpicture}
+\caption{Three Fourier steps preserve the two Swan conductors and
+lower the ranks by two and one. The repeated digit gives the first
+two outcomes after stripping the common line. The quadratic orbit
+gives the third.}\label{fig:ladder}
+\end{figure}

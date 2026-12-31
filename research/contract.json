@@ -1,0 +1,32 @@
+{
+  "claim_id": "UAI3",
+  "mathematics": {
+    "assertion_tested": "Check primitive-character orthogonality for every binary truncated unit through w=9 odd, all leading Euler sums at those lengths, high digit and reciprocal traces in rank hw+1 for h=1..6, and scalar flag quotient via independent Tate sums for Q3 and Q5 at adjacent levels.",
+    "coefficient_domain": "Exact integers, rational numbers and roots of unity as exponent vectors modulo a prime power reduced using its cyclotomic polynomial.",
+    "conventions": "Principal units modulo T^(w+1); psi(x)=exp(2 pi i x/p) for rationals with p-power denominators. Rank one beta,delta use the dual column.",
+    "inputs": [
+      "Binary w=1,3,5,7,9 and h=1..6; all wild principal Q_p character pairs with trivial tame and uniformizer parts for (p,b,y)=(3,1,2),(3,2,3),(5,1,2)."
+    ],
+    "bounds": {
+      "w_max": 9,
+      "h_max": 6
+    },
+    "non_claims": [
+      "No exhaustive local Langlands certification or check of the general type classification or sheaf-theoretic comparison."
+    ]
+  },
+  "execution_artifacts": [
+    "check.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

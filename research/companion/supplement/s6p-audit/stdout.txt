@@ -1,0 +1,42 @@
+{
+  "upper_cubic_checks": 264,
+  "tower_probe_checks": 36,
+  "lower_octic_cubic_pairs": 40,
+  "lower_octic_quadratic_checks": 32,
+  "families": 98,
+  "lifts": 504,
+  "previous_groups": 32,
+  "new_groups": 82,
+  "by_torsion": [
+    {
+      "1": 20,
+      "2": 4
+    },
+    {
+      "1": 52,
+      "3": 6
+    }
+  ],
+  "family_groups": {
+    "1": 72,
+    "2": 4,
+    "3": 6
+  },
+  "centered_groups": {
+    "1": 208,
+    "2": 80,
+    "3": 24,
+    "4": 16
+  },
+  "line_only": 60,
+  "cubic_only": 54,
+  "line_and_cubic": 76,
+  "upper_bounds_by_number_of_probes": [
+    60,
+    76,
+    82
+  ],
+  "D_cubic_line": 82,
+  "sha256": "00e3ff6fb8b1b2270c3d056b02fe12ed23c0eeeea7341c9095704d49b29cf0e0",
+  "target_sha256": "09be98d46f1515b0d978a33e96368da4bb71d161977662346731731067dd4315"
+}

@@ -1,0 +1,210 @@
+\section{A quartic digit with a quadratic residual parameter}\label{sec:four}
+
+\begin{theorem}\label{thm:four}
+Under the same assumptions and in the same ranges of test levels
+as Theorem~\ref{thm:regular}, all $1035$ inertial families of
+rank eight and Swan eight with a leading orbit of length four
+admit partners with the prescribed center and matching pair
+factors against tests through rank four. The assignment is
+injective and commutes with unramified twists.
+\end{theorem}
+
+\subsection{Tame residual parameters}
+Use $M=F_4$, the unramified extension of degree four. Choose a
+regular break-one line $\xi$ over $M$ above a fixed digit.
+For the tame residual quadratics use the construction of
+Section~\ref{sec:mult} with $D=K=M$, full degree $r=4$ and wild
+constituent dimension one. Here are the replacements for the
+uses of the small degree bound. The stabilizer of the digit
+is $W_M$. The degree-four one-copy image has field action
+$\delta_M\xi$, and changing $\xi$ by a tame line over $M$
+changes this action by exactly that line. The images exhaust
+the one-copy class since the prime and residue values exhaust
+the possible extensions. Hence no prescribed partner off the
+orbit through rank four can land in the class. For a common
+orbit, the three one-copy entries of (I) are the regular quartic
+comparisons with coincident digits in
+Theorem~\ref{thm:regular}. For disjoint replacement the same
+theorem gives the needed one-copy comparisons in its stated
+ranges. The normalized finite label is multiplied by the tame
+label itself and the simultaneous character by the tame
+determinant as in Section~\ref{sec:mult}. This proves the
+assertion for $(16^2-16)/2=120$ families per digit orbit.
+
+\subsection{Wild residual quadratics}
+We use the notation of Section~\ref{sec:odd}, with the unramified quartic \(M/F\) in place of the unramified quadratic. Write \(\sigma\) for Frobenius, \(k=k_M=\mathbf F_{16}\), and \(\alpha=t^{-1}a\) with \(\zeta=\bar a\) of orbit length four. Let \(\xi\) have coefficient \(\alpha\) on the first principal units. We write \(\Gamma\) with second argument dualized. Take \(U\) irreducible of rank two, Swan one over \(M\), with lower partner \(\pi\) and tame determinant \(\kappa=\omega_\pi\). Set
+\[
+ I=\xi\pi,\qquad S=\operatorname{Ind}_{M/F}(\xi U),\qquad
+ S_0=\operatorname{Ind}_{M/F}\xi.
+\]
+Let $Z$ be the split detector for $S_0$ with field character
+$\delta_M\xi$. Write $L$ for a test parameter and $Y$ for its
+lower partner. The letter $k$ denotes the residue field of
+$M$ in the rest of this section. The split formulas use the
+local calculations of \cite[Sections 6, 7 and 18]{R}.
+
+\subsection{The two blocks and the sign}
+
+Use the coprime type \(K=M[\beta]\) with \(v(\beta)=-1/2\), normalized by \(v(t)=1\). Write
+\[
+ \begin{gathered} b=\operatorname{Tr}_{K/M}\beta,\quad c=N_{K/M}\beta,\quad
+ v(b)\ge0,\quad v(c)=-1,\\ A=\alpha+\beta,\quad
+ Q(Z)=(Z-\alpha)^2-b(Z-\alpha)+c.\end{gathered}
+\]
+Use \(P=\prod_i (Z-\alpha^{\sigma^i})\), \(P_A=\prod_i Q^{\sigma^i}\) for \(0\le i<4\), \(T=P(A)\), and \(x=t^4 T\). The residue of \(tA\) generates \(k\). The element \(T\) has valuation \(-7/2\), hence \(F[A]=K\) and \(x\) is a prime. The \(P\)-block weights are \(0,-7/2\) with the preceding field weights within each block. Indeed the last coefficient functional on \(1,\alpha,\alpha^2,\alpha^3\) has degree three. The next change is at \(1/2\), since the new symbol has order two in the value group modulo \(\mathbf Z\) and nonzero square. Equivalently the commutator on each nonidentity semilinear component has leading coefficient \(\alpha-\alpha^{\sigma^i}\) of degree \(-1\), and on the centralizer it is the minimal quadratic change by \(\beta\).
+
+Choose the strict continuation from the repeated \(\alpha\)-line with its determinant character \(\xi\). In the actual \(M\)-linear coordinates the perturbation is by \(\beta\). On \(U_K^1\) the restriction is precisely \(\Lambda_I=(\xi\circ N_{K/M})\Lambda_\pi\) by trace transitivity and the strict half rule for \(\pi\). Indeed all positive \(K\)-degrees are already \(>1/4\). This verifies the field intersection of (6.2). To pass to ordinary powers, use the pairs of blocks \(((tA)^j)_{j=0}^3\) and \(x((tA)^j)_{j=0}^3\). Replacing \(tA\) by \(t\alpha\) in them is the identity on the graded pieces, with relative error \(\ge1/2\). \cite{R} p. 37 gives the same strict character after adding the perturbation. Directly the two repeated \(\alpha\)'s are conjugate by this change of basis, with difference of shift at least \(-1/2\), so (6.4) and the linear perturbation by the actual \(A\) give the same answer.
+
+The cutoff \(1/4\) misses the half-integral grid. The only weak quotient is the two opposite slots at \(1/2\) in the three nonidentity semilinear directions. Each slot is
+\[
+        V=\bigoplus_{j=1}^3 k\sigma^j,\qquad |V|=16^3.
+\]
+Use lower maps \(1\to x\) and upper maps \(x\to t\) in the two normalized blocks. As in (D2), for a pure transverse lift \(H\) remove \(\psi(\operatorname{tr}_F(AH))\) from the action of \(1+H\). The resulting operators depend only on the symbol since higher changes are strict and mixed products lie above one. On each slot they are additive. For lower \(u_j\sigma^j\) and upper \(v_l\sigma^l\) the commutator is trivial unless \(l+j=4\). In that case it is
+\[
+ (-1)^{\operatorname{Tr}_{k/\mathbf F_2}
+       ((\zeta-\zeta^{\sigma^j})u_j v_l^{\sigma^j})}.
+\]
+Indeed a nonidentity semilinear composition has zero trace by base change to the four embeddings. For inverse exponents subtract the two traces of the products in opposite orders. The pairing is perfect also in the self-inverse degree \(j=2\). It is the whole upper group that pairs with the whole lower group.
+
+Let \(e\) be the unit upper-fixed vector of the normalized operators. It realizes the Whittaker marking by the strictly upper lifts in the displayed powers basis. For projections \(p_+,p_-\) onto the two fixed lines,
+\[
+        p_+p_-p_+=|V|^{-1}p_+ .
+\]
+This follows by averaging and perfect pairing. Every \(b_0\in K^\times\) implements conjugation on these symbols without an added character, by the lift formula and \(b_0 A=A b_0\). Choose the implementers of residue units fixing \(e\), and \(W_t=1\) and trivial implementers on principal units. Multiplication by \(x\) exchanges the two slots. Choose its implementer \(W_x\) with positive overlap \(1/64\) with \(e\). It commutes with the normalized residue implementers by uniqueness of this phase. Its square fixes \(e\), since \(W_x^2 e\) lies on the original line and the two consecutive overlaps are the same positive number. Thus \(W_x^2=W_{x^2/t}\) by uniqueness. This gives a multiplicative family \(W_{b_0}\). Set
+\[
+          \Lambda_X(b_0)=(-1)^{v_K(b_0)}\Lambda_I(b_0) W_{b_0},
+          \qquad v_K=2v.
+\]
+The conjugation and intersection just checked give the extended maximal type, followed by compact induction. Its center is \(\omega_I|_{F^\times}=\det S\) because the permutation determinant of induction occurs twice.
+
+\subsection{The detector}
+
+For every tame \(\nu\) over \(M\), let \(Z_\nu\) have multiplier \(\delta_M\xi\nu\), including \(\nu=1\) for \(Z\). We get
+\[
+ \Gamma_F(X,Z_\nu)
+     =\prod_{i=0}^3\Gamma_M(I,(\xi\nu)^{\sigma^i}).             \tag{F1}
+\]
+At the ground meeting \(1/2\), \(L'\) is projection onto block zero, evaluating modulo \(P\). Choose the weak rectangle representatives to be the three lower transverse arrows \(v_0\) into the second block. Then \(L'v_0=0\). For a strict remainder \(h\), the correction \(v_0 L'hL'\) in factoring \(1+(v_0+h)L'\) has shift at least \(3/2\), since the positive map \(L'h\) on the integral-weight column has shift at least one. On \(1+hL'\) only the first diagonal block enters the predecessor determinant, cancelling the column determinant. The linear perturbation cancels the remaining graph phase by trace. At \(v_0\) itself the normalized operator is exactly the lower displacement after removing the graph. Thus the reverse average apart from the column reading is \(1/4096\). The initial vectors are still at their final critical cut, with strict projector acting as the identity on them. The forward overlap apart from the field and sign is \(1/64\).
+
+Here \(v_K(T)=-7\) and \(v(P_A(\alpha))=-7\). Hence the two prime signs cancel. With \(a_1\) denoting the subleading coefficient, the ground phase is
+\[
+ \psi\big(8a_1(P)-4a_1(P_A)\big)
+       \Lambda_I(T)^{-1}(\xi\nu)(P_A(\alpha)).
+\]
+Over \(M\) one matched graph at \(1/2\) has no \(1/4\) grade and the other three graphs at one have integral weights. The four strict calculations give the same phase by multiplication of the four row translations and conjugating the four column readings back to \(\xi\nu\). The monic terms agree by trace and the column signs are trivial by even first rank. The shifted conductors are \(28\) over \(F\) and \(1+2+2+2=7\) over \(M\). This proves (F1) as functions. The induction sign on the arithmetic pair is one by the even inducing rank eight. Thus (F1) uses only the lower rank-two by character comparisons over \(M\).
+
+\subsection{All disjoint tests at or below one}
+
+Here is a single formula including lower, scalar and disjoint nonscalar tests. In the split column let \(D\) be the ordinary coefficient for \(Y\), \(R\) its monic polynomial of degree \(r\) with all multiplicities, and \(d_j\) its roots. For level below one put \(z_j=0\). At one put \(z_j=\overline{td_j}\), and require the orbit disjoint from that of \(\zeta\). Set
+\[
+  g=\prod_j(\zeta-z_j)\in k^\times,\qquad
+  h=\sum_j(\zeta-z_j)^{-1}\in k,\qquad C=\overline{tc}.
+\]
+Then on both sides the variation is
+\[
+ \boxed{\displaystyle
+ \frac{\Gamma_F(X,Y)}{\Gamma_F(Z,Y)^2}
+   =\kappa(t)^r\kappa(g)^{-1}\psi_k(-C h)
+   =\frac{\gamma_F(S\otimes L^\vee)}
+          {\gamma_F(S_0\otimes L^\vee)^2}.}                    \tag{F2}
+\]
+Here \(\psi_k\) is induced by \(\psi_M\) and the tame character on \(g\) is read on any unit lift. For level below one this is the \(r\)-th power of the expression at \(g=\zeta,h=1/\zeta\). For the rational digit one replace \(\zeta\) there by \(\zeta-1\). In particular the fourth-power vanishing from the quadratic-digit rank-eight case is unnecessary.
+
+\smallskip\noindent\emph{The split variation with the column held fixed.}
+
+Compare \(A\) with the companion \(N\) of \(P^2\) for the product of two \(Z\)'s. Both meetings are at one over the zero predecessor. All powers weights are integral there, so the weak rectangle and weak groups are strict. The graded relations on each side are coprime across the pair. Use the initial section and propagation of \cite{R} Proposition 18.18(i),(ii), pp. 128–130, as in Section~\ref{sec:split}. The translations \(R(A),R(N)\) have shift \(-r\). In the first type the prime sign is even and the implementer fixes \(e\), hence the forward reading before inversion is \(\Lambda_I(R(A))\). On the product the initial simultaneous field reading is \((\delta_M\xi)(R(\alpha))^2=\xi(R(\alpha))^2\). This step retains the full operator \(R(N)\) until applying Proposition 18.18(ii).
+
+For the reverse value put
+\[
+ G=P_A(D)/P(D)^2=
+ \prod_{i=0}^3\left(1+\frac{b^{\sigma^i}}{\alpha^{\sigma^i}-D}
+                       +\frac{c^{\sigma^i}}{(\alpha^{\sigma^i}-D)^2}\right).
+\]
+Each inverse denominator has shift one on the extended terminal column. Indeed after scaling by \(t\) the reduction of each denominator is invertible, including on repeated polynomial blocks. Thus \(G-1\) has shift at least one. In the reverse graph the two strict Levi actions cancel the graph phase pointwise. The remaining readings on the column differ by the inverse strict character at \(G\), since the translations commute and \(G\) acts directly on the terminal vector. In particular this argument needs no split construction of the restriction of \(Y\) to \(M\). Both forward values are nonzero, so the reverse values are nonzero as well by (7.9). The common sign, volumes and absolute determinants cancel. Dividing the forward by the reverse variation gives
+\[
+ \psi\left(-r(a_1(P_A)-2a_1(P))+\operatorname{tr}_F D(G-1)\right)
+               \frac{\xi(R(\alpha))^2}{\Lambda_I(R(A))}.        \tag{F3}
+\]
+
+Write \(s_j=\alpha-d_j\), \(u_j=s_j^{-1}\) and \(B_j=b u_j+c u_j^2\). The \(u_j\) have valuation one, \(B_j\) valuation at least one. Symmetric sums over the roots lie in \(M\). The monic correction is \(\psi_M(rb)\). The trace of \(D(G-1)\) gives \(\psi_M(\sum_j d_j B_j)\), since products of two increments are invisible and the sum over \(i\) takes the trace from \(M\). These statements use traces with algebraic multiplicities and need no semisimplicity of \(D\).
+
+Put \(V=R(A)/R(\alpha)=\prod_j(1+\beta u_j)\). The field reading of \(\pi\) on \(V\) is one. Indeed \(V-1\) has valuation at least \(1/2>1/4\), so its reading is the strict trace of \(\beta(V-1)\). Terms from degree at least two in \(V\) have positive valuation after multiplication by \(\beta\). The other trace is \((b^2-2c)\sum_j u_j\in\mathfrak p_M\), since characteristic two or \(v(2)\ge1\) makes \(b^2-2c\) integral. Also
+\[
+    N_{K/M}V=\prod_j(1+B_j),\qquad
+    \xi(N_{K/M}V)=\psi_M\left(\alpha\sum_j B_j\right).
+\]
+Thus (F3) becomes
+\[
+  \kappa(R(\alpha))^{-1}
+  \psi_M\left(rb+\sum_j(d_j-\alpha)B_j\right)
+   =\kappa(R(\alpha))^{-1}\psi_M\left(-c\sum_j u_j\right).
+\]
+This is the stated value since \(\overline{t^rR(\alpha)}=g\) and \(\overline{t^{-1}\sum u_j}=h\). Both shifted conductors are \(8r\) after taking the square on the reference side.
+
+\smallskip\noindent\emph{The arithmetic variation.}
+
+Projection in virtual dimension zero gives the factor of
+\((U-2)J\) over \(M\), where \(J=\xi L^\vee|_{W_M}\) is of pure break one. Its geometric digits are the \(\zeta-z_j\), with the same multiplicities. By the endpoint for \(U\),
+\[
+ \frac{\gamma_M(UJ)}{\gamma_M(J)^2}
+      =\frac{\gamma_M(\kappa J)}{\gamma_M(J)}
+            H_{U,1}\left(\prod_j(1-T/(\zeta-z_j))\right).
+\]
+Apply the formula constituent by constituent if \(J\) is reducible. Over \(M\) the character \(H_{U,1}\) factors through degree one. All its linear tests are identified by the lower character comparisons, since for lines the digit is given by the same trace on principal units and tame determinant twists are the same on both sides. Thus \(H_{U,1}=H_{\pi,1}\). Formula \eqref{eq:boundary} evaluates it at \(1-hT\) as \(\psi_k(-Ch)\). Indeed the principal field term is trivial by the same \(\operatorname{Tr}\beta^2\) argument and the logarithmic term is \(tc\) times the power sum \(h\), with either sign in characteristic two.
+
+For the remaining tame variation split each constituent of \(J\) by its digit over the corresponding unramified extension \(M'/M\). It is induced from \(\lambda B\) where \(\lambda\) is a line of digit \(d\ne0\) and \(B\) has rank \(m\) and lower level. By Proposition~\ref{prop:mixed} applied to the tame line \(\kappa'=\kappa\circ N_{M'/M}\),
+\[
+  \frac{\gamma_{M'}(\kappa'\lambda B)}{\gamma_{M'}(\lambda B)}
+    =\left(\frac{\gamma_{M'}(\kappa'\lambda)}{\gamma_{M'}(\lambda)}\right)^m
+    =\left(\kappa'(t)\kappa'(d)^{-1}\right)^m.
+\]
+For the last equality the conductor-two Tate sum with denominator \(t\) is supported on units of residue \(d\), by summing the first principal coefficient. Induction constants cancel. Multiplying the residue norms and prime powers yields \(\kappa(t)^r\kappa(g)^{-1}\). This also covers a regular cubic digit, which need not split over \(M\). It proves (F2).
+
+\subsection{Above one}
+
+For an arbitrary column of level \(z>1\), with rank \(r\), both variations in (F2) now equal \(\kappa(t)^{rz}\). For the split comparison repeat (D9) with the quartic \(P\) and two copies. In the forward polynomial divided by its constant term the change at index \(i\ge1\) costs
+\[
+                 \lceil iz\rceil-(i-1)-1/2\ge3/2>1 .
+\]
+On positive units of \(M\) the two characters are \(\xi^2\). In the reverse quotient the \(j\)-th subleading coefficients differ in valuation at least \(1-j\), by equality of the leading scaled polynomials. After division by the monic term at \(D\) the shifts are at least \(1+j(z-1)\). Only \(j=1\) can remain, and its strict trace cancels the frame change. The ratio of centers on the inverse constant term is \(\kappa(t)^{rz}\), since \(\kappa\) is tame and the ground residue units are trivial.
+
+On the arithmetic side apply the strict cut \(1/2<1<z\) over \(M\) to replace \(U-2\) by \(\kappa-1\). Remove \(\xi\) against \(L^\vee|_{W_M}\) by \cite[Theorem 4.9]{DH}, with gaps \(z,z-1\). The remaining variation on tame characters is multiplicative by the same theorem and invariant under Frobenius. On characters of the residue group of order fifteen a generator acts by squaring or its inverse. Hence every such character has variation one, by multiplicativity and Frobenius invariance. The unramified twist rule gives the stated result. In particular this step needs no new comparison of higher-level rows over \(M\).
+
+\subsection{Exhaustion of tests and injectivity by evaluations}
+
+At level one only the matching digit can remain. Its length is four, so in rank at most four it is a regular line induction with tame change. This is (F1). The disjoint or lower tests use (F2), the higher ones the preceding calculation, using Theorem~\ref{thm:regular} for the comparisons of \(Z\) in those cases. For the leading-orbit input, a repeated orbit at rank at most four is rational or quadratic. A rational one is detected by a scalar twist drop and a repeated quadratic one by the shifted conductor drop against the corresponding regular quadratic test. The needed labels for regular lines are the lower inputs as in Section~\ref{odd:7}. All new pairs have trivial Euler factors. The determinant law and the unramified twist rule restore the other normalizations.
+
+Different leading quartic orbits are separated by the shifted conductor \(28\) against a matching detector and \(32\) against a disjoint one. For a fixed orbit fix the representative and \(\xi\). The variation in (F1) from \(\nu=1\) to tame \(\nu\) is \(\nu(P_A(\alpha))\). In particular on varying residue characters one recovers \(C\) because
+\[
+     \overline{t^7 P_A(\alpha)}=C\prod_{i=1}^3(\zeta-\zeta^{\sigma^i})^2 .
+\]
+To recover the tame restriction of \(\kappa\), take any nonzero \(w\in k\) represented by a polynomial \(g_w\in\mathbf F_2[Z]\) of degree below four evaluated at \(\zeta\). Multiply the disjoint readings (F2) for the irreducible factors of
+\[
+                p_\zeta(Z)+g_w(Z),
+\]
+where \(p_\zeta\) is the monic minimal polynomial of \(\zeta\). Every factor is disjoint. Use regular line tests for nonzero roots, and a tame character for each factor \(Z\). The resulting \(g\) is \(w\), the total degree four. Divide out the known additive sign, then compare with \(w=1\). This recovers \(\kappa(w)^{-1}\) without any choice of unramified lift. All readings used for this recovery have identical total shifted conductor for each \(w\).
+
+By the rank-two Swan-one labeling in Section~\ref{sec:boundary}, \(C\ne0\) and the tame restriction of \(\kappa\) classify the interior inertial rows. There are \(15^2\) choices, and \((16-4)/4=3\) leading orbits. The above readings therefore separate the \(675\) families. Actual unramified twists of a fixed row by a scalar \(z\) on \(t\) are separated modulo \(z^4=1\), by the exponents \(8\) and \(28\). A twist with \(z^4=1\) restricts trivially over \(M\), and is trivial on the ground type as well by the determinant on \(K^\times J^1\) with residue degree four. 
+To see independence of presentation, keep the representative
+digit and $\xi$ fixed. Both presentations give the same
+interior central character $\kappa$. For every test of rank
+$r\le4$ and level $z>1$ the split calculation above gives
+\[
+ \Gamma_F(X,Y)=\Gamma_F(Z,Y)^2\kappa(t)^{rz}
+\]
+in either presentation. Thus the split values agree even in
+the ranges where we have yet to compare $Z$ with its
+arithmetic parameter. By the split tame-change calculation in
+Proposition~\ref{prop:high}, replacing $\xi$ with $\xi\nu$ for
+tame $\nu$ multiplies the detector value by $\nu(t)^{rz}$.
+It also replaces $\kappa$ by $\kappa\nu^{-2}$, so the product remains
+unchanged. We have already compared the factors at levels at
+most one. Since the lower maps are onto and the centers
+agree, local converse \cite{JL} now applies at all conductors.
+
+The wild and tame residual lists are disjoint. The latter
+have unramified stabilizer order eight, while the former
+have order four. The leading orbit can also be read from
+the initial relation at level one. Thus the total number
+is $3(120+225)=1035$. This proves Theorem~\ref{thm:four}.
+\par

@@ -1,0 +1,126 @@
+\section{Assembly with the two remaining calculations}\label{sec:all}
+Here we use the calculations in \cite{Layers}. Corollary~\ref{cor:gain}
+is independent of them. We count families, that is, orbits under
+all unramified twists.
+
+\begin{proposition}[Conditional assembly]\label{pr:all}
+Use the inputs of Theorem~\ref{th:main} and the local calculations
+specified below from \cite{Layers}. Then all $9324$ families
+at rank eight and Swan eight admit one equivariant bijection
+preserving determinants and ordinary factors against all tests
+of ranks one through four.
+\end{proposition}
+
+\input{Counts}
+For the inducing types, their stabilizers and the test evaluations
+we use the occurrence and joint flag formulas of
+\cite[\S\S 5--7, 16, 18 and Proposition 21.5]{R}, the lower
+comparisons including \cite[Theorem I.1]{Q}, and the specific
+weak integrals derived in \cite{Layers}. These local inputs
+have yet to receive a full independent check.
+
+\begin{proof}
+At Swan four, Sections 1--6 of \texttt{Four} give the decomposition
+\[
+ \underbrace{3+6+45}_{54\ \text{of torsion }4}
+ +\underbrace{1+3+9}_{13\ \text{of torsion }2}
+ +\underbrace{6}_{\text{torsion }1}=73.
+\]
+The common quartic with trivial
+stabilizer on the lower side is fixed under extension of
+constants by the argument of Section 3 of that note. The
+equal-level tests are the quadratic of Swan one and the five
+quartics of Swan two, up to unramified twist. The diagonal
+calculations, including the repeated classes and the three
+signs in Section 6.4, give simultaneous readings against these
+probes. Section 1 recovers the other comparisons. The standard
+values and twist actions fix the lifts, giving the required
+bijection. Three of the $54$ classes were already included in
+\cite[Corollary 19.1]{RC}, with the same partners by local
+converse.
+
+\stephead{Seven tests at Swan six}
+The reduction in \texttt{Six} uses the standard
+factor, the break-one line, one cubic of Swan two and the four
+quartics of Swan three. Write
+\[
+ U=H_{X,1}(1+T),\qquad U^2=(-1)^B,\qquad
+ (-1)^C=H_{X,1}(1+T^3).
+\]
+The break-one line gives $U$. Denote the
+normalized quadratic reading by $(-1)^\alpha$ and the two
+cubic readings by $q_\pm$, with $q_+$ the measured one.
+Each quartic conductor determines $C$, which is one precisely
+at full pair Swan $24$. The formulas of \texttt{Six} give
+\[
+       q_+/q_-=(-1)^{\alpha+C},\qquad
+       q_\pm^2=(-1)^{B+C+\alpha(1+C)}.
+\]
+Let $P_{Y_0},P_{Y_1}$ be the pair roots for the two quartics
+with $H_{Y_i,1}(1+T)^2=1$. At $C=1$ the coprime calculation
+gives $P_{Y_1}/P_{Y_0}=(-1)^{B+\alpha}$. We can now recover
+the quadratic and the other cubic in that order,
+\[
+ (-1)^\alpha=(-1)^B
+ \begin{cases}
+   q_+^2 & C=0,\\
+   P_{Y_1}/P_{Y_0} & C=1,
+ \end{cases}
+ \qquad
+ q_-=(-1)^{\alpha+C}q_+.
+\]
+The two generators
+$1+T,1+T^3$ suffice at the upper endpoint, and the quadratic
+determines the lower endpoint. Strict cuts dispose of the rest.
+
+\stephead{Rank-two calculations}
+Corollary~\ref{cor:contact} reduces the four arithmetic
+readings to character twists in rank two. In \texttt{Six} the
+$48$ families with full quartic Swan and the $22$ other
+induced families are evaluated by line sums over $\F_4$.
+For the $28$ families of trivial stabilizer we use
+\texttt{Quadratic}. It constructs the quadratic rows by twisting
+minimal types of Swan $1,3,5$ with the break-three line, giving
+$4,8,16$ rows respectively. In each case writing $k$ for
+the transformed pair Swan, the direct integral is constant and
+the dual coefficient is taken on determinant valuation $-k$.
+The resulting finite sums are over two binary entries per
+grade through grade six. No identification of an octic
+extension on the Weil side is required.
+
+\stephead{Matching the labeled tuples}
+The split formulas are in \texttt{Six} for the $48$ families,
+\texttt{Contact22} for the repeated, exchanged and nonbinary
+cases, and \texttt{Contact12} and \texttt{Contact16} for the
+three odd critical indices. Comparing the entire tuples gives
+$98$ distinct records. The accompanying computations evaluate
+the formulas on the two sides before comparison. In particular
+the records for different probes are kept together.
+
+\input{figures/Contacts}
+\stephead{Lifting each family}
+Figure~\ref{fig:contacts} records the two multiplicities.
+For torsion two, $W^4$ fixes the orbit of four standard phases,
+which are distinct under the centered twists. For torsion one,
+an odd quartic conductor occurs. Its phase distinguishes the
+two lifts over each $W$ because $\nu_{-1}$ changes its sign.
+The first odd phase is compared by its normalized square and
+any further odd phases by their ratios to the first. On each side
+the number of centered rows is therefore
+\[
+ \underbrace{(48+12+6+4)}_{70}\cdot 4
+ +\underbrace{(16+8+4)}_{28}\cdot 8=504.
+\]
+The
+coincident twist laws give the comparison on entire orbits.
+
+\stephead{Returning to Swan eight}
+We twist back by the same scalar line as in
+Corollary~\ref{cor:gain}. The domains are disjoint after
+removing the three overlaps. The result is injective on
+$9156+70+98=9324$ orbits, as in Figure~\ref{fig:counts}.
+Each image is a full orbit,
+so surjectivity follows from the local split count in
+\cite[Corollary 19.3]{RC}.
+\end{proof}
+

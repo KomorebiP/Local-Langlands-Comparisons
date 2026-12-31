@@ -1,0 +1,47 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Certificate.lean matches byte for byte (64 families, 512 centered rows).
+PASS 240 full digits, 30 different irreducibles, 255 tame labels each.
+PASS all 32 jets, 960 full digit and quadratic-probe combinations.
+PASS 256 degree-eight norm permutations and all four auxiliary orbit tests.
+PASS all 7650 CSV rows byte for byte.
+PASS centered inverse from conductor orbit, squared line and two matched phases.
+PASS 675 Wild675 labels, 2700 conjugates, 1350 centered lifts.
+PASS 9450 disjoint signs, 20250 collision phases and all four Frobenius transports.
+PASS all 1350 wild-quadratic.csv rows byte for byte.
+PASS 288 families, 936 centered lifts, 108 induced Frobenius orbits.
+PASS 48 primitive characters separated by four probes, seven disjoint values.
+PASS relative lift recovery, including exponent 22 in 27 families.
+PASS all 936 wild-quartic.csv rows byte for byte.
+PASS 256 multiplication matrices and residue conjugate calculations.
+PASS 131072 polarizations and 512 shifted sums, both fourth-root choices.
+PASS full matrix sums in sizes 1 to 4, both fourth-root choices.
+All complex arithmetic here has integral real and imaginary parts of magnitude below 2^53.
+✔ [2/26] Built BinaryLL.Bounds (3.9s)
+✔ [3/26] Built BinaryLL.Twists (3.8s)
+✔ [4/26] Built BinaryLL.Generation (2.9s)
+✔ [5/26] Built BinaryLL.Fourier (2.9s)
+✔ [6/26] Built BinaryLL.Minimal (2.7s)
+✔ [7/26] Built BinaryLL.Quartic (3.8s)
+✔ [8/26] Built BinaryLL.Decoder (8.6s)
+✔ [9/26] Built BinaryLL.TraceSpan (3.2s)
+✔ [10/26] Built BinaryLL.Jet (7.1s)
+✔ [11/26] Built BinaryLL.Wild675 (4.0s)
+✔ [12/26] Built BinaryLL.WildSign (3.6s)
+✔ [13/26] Built BinaryLL.Gauss (2.6s)
+✔ [14/26] Built BinaryLL.WildQuartic (4.7s)
+✔ [15/26] Built BinaryLL.QuarticGraph (2.7s)
+✔ [16/26] Built BinaryLL.SwanThree (2.9s)
+✔ [17/26] Built BinaryLL.Optimal (3.1s)
+✔ [18/26] Built BinaryLL.Octics (5.6s)
+✔ [19/26] Built BinaryLL.Certificate (10s)
+✔ [20/26] Built BinaryLL.Descent (3.3s)
+✔ [21/26] Built BinaryLL.WildLift (3.6s)
+✔ [22/26] Built BinaryLL.QuarticBridge (5.1s)
+✔ [23/26] Built BinaryLL.Application (2.9s)
+✔ [24/26] Built BinaryLL.WildMatch (3.2s)
+✔ [25/26] Built BinaryLL (2.5s)
+Build completed successfully (26 jobs).
+350 public theorems checked across 23 modules.
+40 public theorems use no axioms.
+Axioms found ['Classical.choice', 'Quot.sound', 'propext'].
+Python regenerated both Swan-seven tables in Lean source and checked all three Swan-eight CSV files and the boundary sums.

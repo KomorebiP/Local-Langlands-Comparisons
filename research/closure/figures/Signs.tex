@@ -1,0 +1,41 @@
+\begin{figure}[htbp]
+\centering
+\input{figures/Entries}
+\begin{tikzpicture}[plate,x=16pt,y=16pt]
+ \foreach \pos in {0,13}{
+  \begin{scope}[shift={(\pos,0)}]
+   \ifnum\pos=0
+      \node[text=ink] at (3.5,2.28) {$\sqrt{8}\,T$};
+      \let\values\signentries
+   \else
+      \node[text=ink] at (3.5,2.28) {$T^2=-B$};
+      \let\values\shiftentries
+   \fi
+   \foreach \j/\l in {0/f_0,1/f_1,2/f_2,3/f_3,4/{\bar f_0},5/{\bar f_1},6/{\bar f_2},7/{\bar f_3}}{
+      \node[font=\footnotesize] at (\j,1.10) {$\l$};
+      \node[font=\footnotesize] at (-1.18,-\j) {$\l$};
+      \draw[guide!33,line width=.32pt] (\j-.5,.5)--(\j-.5,-7.5) (-.5,.5-\j)--(7.5,.5-\j);
+   }
+   \draw[guide!50,line width=.4pt] (-.5,.5) rectangle (7.5,-7.5);
+   \draw[guide!55] (3.5,.5)--(3.5,-7.5) (-.5,-3.5)--(7.5,-3.5);
+   \foreach \i/\j/\v in \values{
+     \ifnum\v=1 \def\col{sea}\def\sig{+}\else\def\col{rust}\def\sig{-}\fi
+     \fill[\col!10] (\i-.435,-\j-.435) rectangle (\i+.435,-\j+.435);
+     \node[inner sep=0pt,text=\col] at (\i,-\j) {$\sig$};
+   }
+   \ifnum\pos=0
+      \draw[ink,line width=.9pt] (-.5,.5) rectangle (.5,-7.5) (-.5,-.5) rectangle (7.5,-1.5);
+   \else
+      \draw[ink,line width=.9pt] (-.5,-.5) rectangle (.5,-1.5);
+   \fi
+  \end{scope}
+ }
+ \draw[->,ink] (8.1,-3.4)--node[above,font=\footnotesize] {square}
+     node[below,font=\footnotesize] {$\div\,8$} (11.05,-3.4);
+\end{tikzpicture}
+\caption{The odd strings in the order $f_j$, then
+$\bar f_j=f_j+(1,1,1,1)$. Columns are inputs and blanks are zeros.
+The marked row and column on the left have dot product eight.
+After normalization this gives the marked $+1$ on the right,
+so $T^2|f_0\rangle=|f_1\rangle$.}\label{fig:signs}
+\end{figure}

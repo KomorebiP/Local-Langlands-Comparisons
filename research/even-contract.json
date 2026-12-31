@@ -1,0 +1,36 @@
+{
+  "claim_id": "UAI4-6",
+  "mathematics": {
+    "assertion_tested": "Exact sums on the binary middle layer, Euler ratios, reciprocal reconstruction and rank inequalities. Fail at the first discrepancy.",
+    "coefficient_domain": "Integers, binary polynomials and exact cyclotomic exponent counts.",
+    "conventions": "T(v)^-1 for positive Fourier. Degree d polynomials with low bit as constant term. The w=2 half-level Euler quotient is only a finite identity.",
+    "inputs": [
+      "Odd cycles 3,5,7,9. All primitive binary characters at w=2,4,6,8,10 and all lower primitive characters at half these w. All binary irreducibles of degrees 2..16. Reverse row with h=2..12, s=2..23, all ranks up to half and all interior deeper Swans."
+    ],
+    "bounds": {
+      "cycle_max": 9,
+      "w_max": 10,
+      "degree_max": 16,
+      "h_max": 12,
+      "s_max": 23
+    },
+    "non_claims": [
+      "These checks do not prove the representation-theoretic or sheaf-theoretic comparisons."
+    ]
+  },
+  "execution_artifacts": [
+    "check.py",
+    "even_check.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

@@ -1,0 +1,796 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=552pt,paperheight=365pt,top=22pt,bottom=18pt,left=32pt,right=32pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{ink}{RGB}{26,66,101}
+\newcommand{\Sw}{\operatorname{Sw}}
+% visual:start style
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning,decorations.pathreplacing}
+\definecolor{sea}{RGB}{0,110,107}
+\definecolor{rust}{RGB}{166,68,31}
+\definecolor{guide}{RGB}{84,94,104}
+\tikzset{plate/.style={font=\small,line cap=round,line join=round,>=Stealth,
+    every node/.style={inner sep=2pt},line width=.65pt}}
+% visual:end style
+
+\usepackage{hyperref,bookmark}
+\hypersetup{pdftitle={Local Langlands in 21 figures},pdfauthor={Komorebi P.},pdfdisplaydoctitle=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\hypertarget{p1}{}%
+\bookmark[level=1,dest=p1]{Reciprocal cuts}
+\bookmark[level=2,dest=p1]{1. When is the cut strict?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 1\enspace $\cdot$ \enspace p.\ 3\hfill Komorebi P.\quad 1\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}When is the cut strict?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=52pt,y=32pt]
+\fill[sea!14] (1,0)--(1,1)--(2,1)--(2,2)--(3,2)--(3,3)--(4,3)--(4,0)--cycle;
+\fill[ink!9] (0,0)--(1,.5)--(1,0)--cycle;
+\foreach \i in {1,...,4}{
+ \draw[guide!30,thin] (\i,0)--(\i,\i)--(0,\i);
+ \node[below] at (\i,-.02) {$\i$};
+ \node[left] at (0,\i) {$\i$};
+}
+\draw[guide,line width=.8pt] (0,0)--(4,4) node[pos=.41,above left] {$v=u$};
+\draw[sea,line width=1.05pt] (1,0)--(1,1)--(2,1)--(2,2)--(3,2)--(3,3)--(4,3);
+\draw[ink,densely dashed,line width=.9pt] (0,0)--(4,2);
+\draw[->] (0,0)--(4.25,0) node[right] {$u$};
+\draw[->] (0,0)--(0,4.33) node[above] {$v$};
+\node[below left] at (0,0) {$0$};
+\draw[rust,thin] (2.5,0)--(2.5,2);
+\fill[ink] (2.5,1.6) circle (2.3pt) node[left=3pt] {$A$};
+\draw[rust,fill=white,line width=1.1pt] (2.5,2) circle (2.5pt) node[above=3pt] {$B$};
+\begin{scope}[shift={(4.8,0)},x=1pt,y=1pt]
+\node[anchor=west,text=ink] at (0,121) {$b=2/5\quad (n=5,\ w=2)$};
+\draw[guide!55] (0,109)--(145,109);
+\fill[ink] (5,92) circle (2.3pt);
+\node[right] at (15,92) {$A\quad y=5/8$};
+\node[right] at (15,74) {$8/5<2<5/2$};
+\draw[rust,fill=white,line width=1.1pt] (5,50) circle (2.5pt);
+\node[right] at (15,50) {$B\quad y=1/2$};
+\node[right] at (15,32) {$2=v<5/2$};
+\draw[ink,densely dashed,line width=.9pt] (0,6)--(17,6);
+\node[right] at (21,6) {$v=u/2$};
+\end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Take $u=1/b$ and $v=1/y$ for two positive levels $b<y$. An integer strictly between $v$ and $u$ gives a reciprocal cut. Below the dashed line $2b<y$ also suffices. Point $A$ admits the cut at $2$. At $B$ the integer $2$ is an endpoint, where the joint moment calculation takes over.\end{minipage}\par
+\clearpage
+\hypertarget{p2}{}%
+\bookmark[level=2,dest=p2]{2. How far do the valuations agree?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 2\enspace $\cdot$ \enspace p.\ 13\hfill Komorebi P.\quad 2\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How far do the valuations agree?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=55pt,y=14pt]
+\fill[sea!9] (0,2) rectangle (1,4);
+\foreach \y in {2,4,6,8,10}{
+ \draw[guide!30,thin] (0,\y)--(4.6,\y);
+ \node[left] at (0,\y) {$\y$};}
+\foreach \x in {1,2,3,4}{
+ \draw[guide!30,thin] (\x,1.4)--(\x,10);
+ \node[below] at (\x,1.4) {$\x$};}
+\draw[->] (0,1.4)--(4.8,1.4) node[right] {$v$};
+\draw[->] (0,1.4)--(0,10.65) node[right] {Gauss valuation};
+\draw[guide,dashed] (0,4)--(4.6,4);
+\draw[ink,line width=1.35pt] (0,2)--(2,6);
+\draw[ink,fill=white] (0,2) circle (1.9pt);
+\draw[rust,line width=1.2pt] (2,6)--(4.6,8.6)
+ node[right] {mixed, $4+v$};
+\draw[sea,line width=1.2pt,dash pattern=on 4pt off 2pt] (2,6)--(3,8)--(4.6,9.6)
+ node[right] {equal, $5+v$};
+\fill[ink] (1,4) circle (2.5pt);
+\fill[ink] (2,6) circle (1.7pt);
+\fill[sea] (3,8) circle (1.7pt);
+\node[right] at (4.6,4) {cutoff $2e$};
+\node[anchor=south east,text=ink] at (1.67,5.61) {$2+2v$};
+\draw[guide,thin] (1.08,3.91)--(1.4,3.04)--(1.7,3.04);
+\node[right] at (1.7,3.04) {$\Psi(1)=1$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright For $u^2=2$ and $t_0=u_0^2+u_0^5$, compare the quadratic weight $2+2v$ with the linear weights $4+v$ and $5+v$. Both minima reach the cutoff $2e=4$ at $v=1$. They separate only after $v=2$. The proof needs agreement up to and including the cutoff.\end{minipage}\par
+\clearpage
+\hypertarget{p3}{}%
+\bookmark[level=2,dest=p3]{3. Why do only two columns survive?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 3\enspace $\cdot$ \enspace p.\ 18\hfill Komorebi P.\quad 3\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Why do only two columns survive?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=39pt,y=22pt]
+\fill[sea!9] (-.46,-3.48) rectangle (.46,.48);
+\fill[rust!9] (.54,-3.48) rectangle (1.46,.48);
+\foreach \a/\t in {0/1,1/D,2/P,3/PD,4/P^2,5/P^2D,6/P^3,7/P^3D}
+  \node[text=ink] at (\a,1) {$\t$};
+\draw[guide,thin] (-1.91,1.46)--(-.64,.57);
+\node at (-1.58,.79) {$H(P)$};
+\node at (-.8,1.27) {$g$};
+\foreach \j/\r in {0/1,1/i,2/{-1},3/{-i}}{
+ \node at (-1.28,-\j) {$\r$};
+ \foreach \m in {0,...,3}{
+  \foreach \d in {0,1}{
+    \pgfmathtruncatemacro{\ang}{mod(90*\j*\m+180*\d,360)}
+    \begin{scope}[shift={({2*\m+\d},-\j)}]
+      \draw[thin,guide!28] (0,0) circle[radius=7.7pt];
+      \draw[ink,line width=1.05pt,-{Stealth[length=4pt,width=4.5pt]}] (\ang:-5.5pt)--(\ang:6.5pt);
+    \end{scope}
+  }
+ }
+}
+\foreach \j in {1.5,3.5,5.5} \draw[guide!32] (\j,1.4)--(\j,-3.5);
+\foreach \y in {.53,-3.53} \draw[guide!65] (-1.95,\y)--(7.51,\y);
+\node at (-1.28,-4.11) {Sum};
+\node[sea] at (0,-4.11) {$4$};
+\node[rust] at (1,-4.11) {$-4$};
+\foreach \j in {2,...,7}\node at (\j,-4.11) {$0$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright In binary principal units modulo $T^4$, put $P=1+T$ and $D=1+T^3$. The four primitive characters all send $D$ to $-1$. Each arrow is a value of $H(g)$, with right representing $1$ and up representing $i$. Adding down each column gives $4,-4$ and six zeros.\end{minipage}\par
+\clearpage
+\hypertarget{p4}{}%
+\bookmark[level=2,dest=p4]{4. How does a trace become a count of words?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 4\enspace $\cdot$ \enspace p.\ 29\hfill Komorebi P.\quad 4\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How does a trace become a count of words?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\foreach \j in {0,...,8}{
+ \pgfmathtruncatemacro{\k}{mod(4*\j,9)}
+ \node[draw=ink,fill=ink!5,circle,minimum size=16pt,inner sep=0pt] (s\j) at ({54*cos(90-40*\j)},{54*sin(90-40*\j)}) {$\k$};
+}
+\foreach \j in {0,...,8}{
+ \pgfmathtruncatemacro{\k}{mod(\j+1,9)}
+ \draw[ink,-{Stealth[length=4pt]}] (s\j) to[bend left=10] (s\k);}
+\node[ink] at (0,5) {$S$};
+\node[guide] at (0,-10) {one cycle};
+\draw[guide!48] (94,-56)--(94,56);
+\node[ink] at (176,53) {$S^3$};
+\node[ink] at (277,53) {even words};
+\foreach \j/\tone in {0/sea,1/rust,2/ink}{
+  \pgfmathsetmacro{\level}{29-33*\j}
+  \foreach \k in {0,1,2}{
+    \pgfmathtruncatemacro{\idx}{\j+3*\k}
+    \node[circle,draw=\tone,fill=\tone!7,minimum size=16pt,inner sep=0pt] (c\j\k) at ({138+38*\k},\level) {$\idx$};}
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j1) -- (c\j2);
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j0) -- (c\j1);
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j2.south) to[out=-136,in=-44] (c\j0.south);
+}
+\foreach \j/\bits in {0/000,1/011,2/101,3/110}{
+ \node at (277,{28-23*\j}) {$\bits\,\bits\,\bits$};}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright At $n=9$ the coordinate rule $(Sz)_i=z_{i+4}$ visits every index. Its third power visits each of the three residue classes modulo three separately. A fixed word repeats a three-bit pattern three times. Even weight leaves four words, giving $|\operatorname{tr}U^3|^2=4$.\end{minipage}\par
+\clearpage
+\hypertarget{p5}{}%
+\bookmark[level=2,dest=p5]{5. Where does the extra factor enter?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 5\enspace $\cdot$ \enspace p.\ 32\hfill Komorebi P.\quad 5\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Where does the extra factor enter?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=28pt,y=21pt]
+\fill[sea!12] (0,0)--(11,{11/3})--(11,5.5)--cycle;
+\foreach \r in {1,...,11}{
+ \draw[guide!22,thin] (\r,0)--(\r,6);
+ \node[below] at (\r,-.03) {$\r$};}
+\foreach \v in {1,...,6}{
+ \draw[guide!22,thin] (0,\v)--(11,\v);
+ \node[left] at (0,\v) {$\v$};}
+\draw[->] (0,0)--(11.65,0) node[right] {$r$};
+\draw[->] (0,0)--(0,6.52) node[above] {$v$};
+\draw[sea] (0,0)--(11,5.5) node[right=5pt] {$r/2$};
+\draw[sea] (0,0)--(11,{11/3}) node[below right=4pt] {$r/3$};
+\foreach \i in {1,...,5}\draw[sea,fill=white] ({2*\i},\i) circle (2.35pt);
+\foreach \i in {1,...,3}\draw[sea,fill=white] ({3*\i},\i) circle (2.35pt);
+\foreach \r/\v in {5/2,7/3,8/3,9/4,10/4,11/5}
+ \fill[ink] (\r,\v) circle (2.6pt);
+\draw[rust,fill=rust] (11,4) ++(0,4pt)--++(4pt,-4pt)--++(-4pt,-4pt)--++(-4pt,4pt)--cycle;
+\node[right=5pt,text=rust] at (11,4.16) {$(11,4)$};
+\node[anchor=west,text=ink] at (.55,5.42) {$c=3v-r$};
+\draw[guide!50] (.6,5.03)--(4.43,5.03);
+\fill[ink] (.78,4.39) circle (2.6pt);
+\node[right] at (1.12,4.39) {$K_Y(A)$};
+\node[rust] at (.78,3.48) {$\blacklozenge$};
+\node[right] at (1.12,3.48) {$K_Y(A)\,K_X(1+T^4/A)^{-1}$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright At $h=3$ and Swan conductor $s=8$, the row has rank $23$. A test of rank $r$ and Swan conductor $v$ lies in the shaded strip when $r/3<v<r/2$. The diamond alone attains $2v=8c$ for $c=3v-r$. The open circles require the endpoint calculations.\end{minipage}\par
+\clearpage
+\hypertarget{p6}{}%
+\bookmark[level=2,dest=p6]{6. Which pairs escape the strict sum bound?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 6\enspace $\cdot$ \enspace p.\ 36\hfill Komorebi P.\quad 6\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Which pairs escape the strict sum bound?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \fill[sea!11] (0,0)--(100,0)--(0,100)--cycle;
+  \fill[rust!9] (0,100)--(100,100)--(100,0)--cycle;
+  \draw[guide,densely dashed] (0,100)--(100,100)--(100,0);
+  \draw[ink,->] (0,0)--(115,0) node[right] {$a$};
+  \draw[ink,->] (0,0)--(0,115) node[above] {$\beta$};
+  \draw[ink,line width=.8pt] (0,100)--(100,0);
+  \node[sea] at (30,21) {$a+\beta<1$};
+  \node[rust] at (71,81) {$a+\beta>1$};
+  \draw[guide,densely dotted] (0,50)--(100,50);
+  \node[below left] at (0,0) {$0$};
+  \node[left] at (0,100) {$1$};
+  \node[left] at (0,50) {$1/2$};
+  \node[below] at (100,0) {$1$};
+  \fill[sea] (25,50) circle (2.6);
+  \fill[ink] (47.5,47.5) rectangle ++(5,5);
+  \fill[rust] (75,53.6)--(78.6,50)--(75,46.4)--(71.4,50)--cycle;
+  \draw[guide,->] (107,50)--(140,50);
+  \begin{scope}[shift={(162,0)}]
+    \node[ink] at (100,112) {Quartic $U$ against quadratic $B$ at $\beta=1/2$};
+    \foreach \i in {1,2,3} {
+      \draw[guide!55,densely dotted] (50*\i,13)--(50*\i,85);
+      \node at (50*\i,93) {$\i$};
+    }
+    \node[anchor=east] at (-10,93) {$\Sw U$};
+    \node at (0,93) {$0$};
+    \draw[sea,line width=1.3pt] (0,66)--(100,66);
+    \fill[sea] (0,66) circle (2);
+    \draw[sea,fill=white,line width=1pt] (100,66) circle (2.6);
+    \node[above,sea,fill=white] at (50,67) {Strict sum};
+    \draw[ink,line width=1.3pt] (0,37)--(200,37);
+    \fill[ink] (0,37) circle (2);
+    \draw[ink,fill=white,line width=1pt] (200,37) circle (2.6);
+    \node[above,ink,fill=white] at (100,38) {Endpoint law};
+    \fill[sea] (50,13) circle (2.6);
+    \fill[ink] (97.5,10.5) rectangle ++(5,5);
+    \fill[rust] (150,16.6)--(153.6,13)--(150,9.4)--(146.4,13)--cycle;
+    \node[left] at (-10,0) {$a$};
+    \foreach \i/\s in {0/0,1/{1/4},2/{1/2},3/{3/4},4/1}
+      \node at (50*\i,0) {$\s$};
+  \end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright The strict argument needs residual levels $a+\beta<1$. Along the horizontal slice $\beta=1/2$, the quartic levels $1/2$ and $3/4$ fail this test. The endpoint law covers both. At the diamond the calculation for $L=\lambda$ retains the sign $H_{U,1}(1+T^2)$.\end{minipage}\par
+\clearpage
+\hypertarget{p7}{}%
+\bookmark[level=2,dest=p7]{7. How does a polarization return?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 7\enspace $\cdot$ \enspace p.\ 43\hfill Komorebi P.\quad 7\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How does a polarization return?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\foreach \j in {0,...,4}{
+  \begin{scope}[shift={({82*\j},0)}]
+   \node[ink] at (0,53) {$P_{\j}$};
+   \draw[sea] (0,-18)--(0,18);
+   \draw[rust,dashed] (-18,0)--(18,0);
+   \foreach \i/\tone in {0/sea,1/rust,2/sea,3/rust}{
+      \pgfmathtruncatemacro{\d}{mod(4+\i-\j,4)}
+      \ifnum\d<2\relax
+        \fill[\tone] ({90-90*\i}:18) circle (3.8pt);
+      \else
+        \draw[\tone,line width=.8pt,fill=white] ({90-90*\i}:18) circle (3.45pt);
+      \fi
+      \node at ({90-90*\i}:29) {$\i$};
+   }
+   \ifnum\j<4\relax
+    \draw[ink,-{Stealth[length=4pt]}] (31,15)--(51,15) node[midway,above] {$T$};
+   \fi
+  \end{scope}
+}
+\draw[guide!45] (-29,-41)--(357,-41);
+\foreach \j/\l in {0/{0\leftrightarrow 2},1/{1\leftrightarrow 3},2/{0\leftrightarrow 2},3/{1\leftrightarrow 3}}
+  \node at ({41+82*\j},-57) {$\l$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Each of four slots pairs with the slot opposite it. The filled pair selects the invariants defining the marked line. Each translation by $T$ changes one selection. Each opposite pair switches twice over the full cycle, returning to the original marked line.\end{minipage}\par
+\clearpage
+\hypertarget{p8}{}%
+\bookmark[level=2,dest=p8]{8. Why is the numerator exactly 64?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 8\enspace $\cdot$ \enspace p.\ 55\hfill Komorebi P.\quad 8\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Why is the numerator exactly 64?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \x/\name in {0/{Translation},244/{Modulation}}{
+    \begin{scope}[shift={(\x,0)}]
+      \node[ink] at (44,119) {\name};
+      \draw[guide!55,line width=.4pt,step=22pt] (0,0) grid (88,88);
+      \foreach \i/\v in {0/0,1/1,2/\omega,3/{\omega^2}}{
+        \node at (11+22*\i,98) {$\v$};
+        \node at (-13,77-22*\i) {$\v$};
+      }
+    \end{scope}
+  }
+  \draw[guide!80,line width=.45pt] (-27,110)--(-3,90) (217,110)--(241,90);
+  \node[ink] at (-22,94) {$r$};
+  \node[ink] at (-7,105) {$s$};
+  \node[ink] at (220,94) {$w_1$};
+  \node[ink] at (238,105) {$w_2$};
+  \foreach \i in {0,...,3}{
+    \foreach \j in {0,...,3}{
+      \ifnum\i=\j
+        \fill[sea] (22*\i,66-22*\j) rectangle ++(22,22);
+        \node[white] at (11+22*\i,77-22*\j) {$16$};
+      \else
+        \node[guide!85] at (11+22*\i,77-22*\j) {$0$};
+      \fi
+      \fill[sea!9] (244.5+22*\i,66.5-22*\j) rectangle ++(21,21);
+      \node[sea] at (255+22*\i,77-22*\j) {$+1$};
+    }
+  }
+  \draw[rust,line width=1.05pt] (65,-1) rectangle (89,23);
+  \draw[rust] (89,11)--(99,11)--(119,46);
+  \draw[rust,->] (119,46)--(205,46);
+  \node[above,rust] at (160,49) {$r=s=\omega^2$};
+  \node[below,ink] at (163,38) {$4^2$ choices of $w$};
+  \node[ink] at (44,-14) {Sum over $w$};
+  \node[ink] at (288,-14) {One diagonal entry};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Over the four-element residue field, translation forces $s=r$. For each of the four surviving entries all sixteen modulation signs equal $+1$. With the indicators assigned weight one, the unnormalized sum is $4\cdot16=64$.\end{minipage}\par
+\clearpage
+\hypertarget{p9}{}%
+\bookmark[level=2,dest=p9]{9. What changes at the half cut?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 9\enspace $\cdot$ \enspace p.\ 64\hfill Komorebi P.\quad 9\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}What changes at the half cut?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \x/\name in {0/{Block degrees in (Q5)},218/{Degrees of the lifts}}{
+    \begin{scope}[shift={(\x,0)}]
+      \node[ink] at (73,121) {\name};
+      \draw[guide!60,line width=.45pt] (0,-3)--(0,101);
+      \draw[guide!60,densely dotted] (146,-3)--(146,101);
+      \foreach \y/\z in {0/{0},32/{1/4},64/{1/2},96/{3/4}}{
+        \draw[guide!40,line width=.45pt] (-3,\y)--(146,\y);
+        \node[left] at (-4,\y) {$\z$};
+      }
+      \node[below] at (0,-5) {$1/4$};
+      \node[below] at (146,-5) {$1/2$};
+      \draw[guide,->] (88,-13)--(112,-13);
+      \node[guide] at (73,-13) {$r$};
+    \end{scope}
+  }
+  \foreach \y/\stat/\mov in {0/1/x,64/{x_0}/{x_0x}}{
+    \draw[ink,line width=1pt] (0,\y)--(146,\y);
+    \draw[sea,line width=1.15pt] (0,32+\y)--(146,\y);
+    \node[ink,above] at (29,\y) {$\stat$};
+    \node[sea,above,fill=white] at (56,22+\y) {$\mov$};
+    \fill[sea] (0,32+\y) circle (2);
+    \fill[ink] (0,\y) circle (2);
+    \fill[rust] (146,\y) circle (3);
+  }
+  \begin{scope}[shift={(218,0)}]
+    \fill[sea!9] (0,96)--(146,64)--(0,64)--cycle;
+    \draw[sea,line width=1.15pt] (0,96)--(146,64);
+    \draw[ink,line width=1pt] (0,64)--(146,64);
+    \node[sea,above,rotate=-12.36] at (71,81) {$n_{21},m_{21}\quad 1-r$};
+    \node[ink,below] at (73,62) {$m_{11},m_{22}\quad 1/2$};
+    \fill[sea] (0,96) circle (2);
+    \fill[ink] (0,64) circle (2);
+    \fill[rust] (146,64) circle (3);
+    \node[guide,align=center,fill=white] at (73,24) {$n_{21},m_{21}$ are strict\\for $r<1/2$.};
+  \end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright The gap between each pair of block degrees on the left is $1/2-r$. On the right this is also the excess degree of the moving lifts over $1/2$. Both gaps close at $r=1/2$, explaining why the calculation changes at precisely that endpoint.\end{minipage}\par
+\clearpage
+\hypertarget{p10}{}%
+\bookmark[level=2,dest=p10]{10. How many relative positions are needed?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 10\enspace $\cdot$ \enspace p.\ 70\hfill Komorebi P.\quad 10\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How many relative positions are needed?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=20pt,y=18pt]
+\foreach \j/\offset/\lab in {3/0/{g=1,\ m=24},4/10.5/{g=4,\ m=8}}{
+ \begin{scope}[shift={(\offset,0)}]
+ \node[text=ink] at (3.5,2.16) {$d=8,\ j=\j$};
+ \foreach \i in {0,...,7}{\node[guide] at (\i,1) {$\i$};}
+ \pgfmathtruncatemacro{\last}{\j-1}
+ \foreach \r in {0,...,\last}{
+   \node[guide] at (-1,-\r) {$\r$};
+   \foreach \i in {0,...,7}{
+     \pgfmathtruncatemacro{\k}{mod(\i+8-\r,4)*(\j-3)}
+     \ifcase\k\def\bg{ink!80}\def\fg{white}\or
+        \def\bg{sea!20}\def\fg{black}\or
+        \def\bg{rust!76!black}\def\fg{white}\or
+        \def\bg{guide!7}\def\fg{black}\fi
+     \fill[\bg] (\i,-\r) ++(-.48,-.48) rectangle ++(.96,.96);
+     \ifnum\j=3\relax
+       \pgfmathtruncatemacro{\step}{\i+8*mod(\i+3-\r,3)}
+       \node[text=\fg] at (\i,-\r) {$\step$};
+     \else
+       \node[text=\fg] at (\i,-\r) {$\k$};
+     \fi
+   }
+ }
+ \draw[guide!35,thin] (-.5,.5) rectangle (7.5,{.5-\j});
+ \node at (3.5,-4.4) {$\lab$};
+ \end{scope}
+}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Simultaneous Frobenius moves one column right and one row down, wrapping at both edges. At degrees $(8,3)$ the entries give the order of the 24 visits. At $(8,4)$ the four labels separate the orbits, each of length eight. In general $g=\gcd(d,j)$ and $m=dj/g$.\end{minipage}\par
+\clearpage
+\hypertarget{p11}{}%
+\bookmark[level=2,dest=p11]{11. Which digits determine the defect?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 11\enspace $\cdot$ \enspace p.\ 79\hfill Komorebi P.\quad 11\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Which digits determine the defect?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\node[ink] at (47,31) {Degree in $u$};
+\node[ink,rotate=90] at (-25,-31) {Degree in $w$};
+\foreach \a in {2,...,5}{
+ \node at ({23*(\a-2)+12},13) {$\a$};
+ \node at (-6,{-20*(\a-2)}) {$\a$};
+ \foreach \b in {2,...,5}{
+  \pgfmathtruncatemacro{\d}{\a+\b}
+  \begin{scope}[shift={({23*(\a-2)+12},{-20*(\b-2)})}]
+  \ifnum\d<8\relax
+    \ifnum\d=7\relax \def\tone{ink}\def\fg{white}\else\def\tone{sea!13}\def\fg{ink}\fi
+    \fill[\tone] (-11,-9.5) rectangle (11,9.5);
+    \node[\fg] {$\d$};
+  \else
+    \node[guide!75] {--};
+  \fi
+  \end{scope}
+ }}
+\draw[guide!45] (122,32)--(122,-72);
+\foreach \lev/\lo/\hi/\lab/\col in {10/2/5/{w,\ u\bmod\mathfrak p^6}/sea,-46/4/7/{wu\bmod\mathfrak p^8}/ink}{
+  \node[anchor=west] at (143,{\lev+20}) {$\lab$};
+  \foreach \j in {2,...,8}{
+   \ifnum\j<\lo\relax\def\bg{white}\else
+     \ifnum\j>\hi\relax\def\bg{white}\else\def\bg{\col!12}\fi\fi
+   \draw[guide!38,fill=\bg,thin] ({144+28*(\j-2)},\lev) rectangle ++(28,-20);
+   \node at ({158+28*(\j-2)},{\lev-10}) {$\j$};}
+  \draw[\col,line width=1pt] ({144+28*(\lo-2)},\lev) rectangle ++(112,-20);
+}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright For $a=5$, $m=7$ and $i=m-a=2$, the factors have degrees two through five. The product first appears in degree four. Terms of degree eight or higher vanish in the additive quotient, so four degrees suffice to compare the defect $\Psi(cwu)$.\end{minipage}\par
+\clearpage
+\hypertarget{p12}{}%
+\bookmark[level=2,dest=p12]{12. How can a short probe correct a later digit?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 12\enspace $\cdot$ \enspace p.\ 82\hfill Komorebi P.\quad 12\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How can a short probe correct a later digit?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=30pt,y=23pt]
+\fill[sea!10] (3.54,.45) rectangle (4.46,-3.45);
+\foreach \j in {1,...,8}{
+  \node[ink] at (\j,1) {$T^{\j}$};
+  \draw[guide!22,thin] (\j,.45)--(\j,-3.45);}
+\node[anchor=east,text=ink] at (.12,1) {Partial product};
+\foreach \j/\lab in {0/D_{13},1/{D_{13}D_{23}},2/{D_{13}D_{23}D_{33}},3/{D_{13}D_{23}D_{33}R}}{
+ \node[anchor=east] at (.12,-\j) {$\lab$};
+ \draw[guide!24,thin] (.5,-\j)--(8.48,-\j);
+ \fill[sea] (4,-\j) circle (3.6pt);}
+\foreach \i/\j in {5/0,6/0,8/0,6/1,7/1,7/2}
+ \fill[ink] (\i,-\j) circle (3.2pt);
+\foreach \i/\j in {5/0,6/1,7/2}
+ \draw[rust,line width=.9pt] (\i,-\j) circle (6.4pt);
+\foreach \i/\j in {5/0,6/1}
+ \draw[rust,-{Stealth[length=4pt]},shorten <=8pt,shorten >=8pt] (\i,-\j)--({\i+1},{-\j-1});
+\draw[guide!70] (-3.55,.52)--(8.48,.52);
+\draw[guide!70] (-3.55,-3.5)--(8.48,-3.5);
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright In binary units modulo $T^9$, let $P_i=1+T^i$, $Q_{ij}=1+T^i+T^j$, $D_{ij}=P_iP_j/Q_{ij}$ and $R=P_2 Q_{13}Q_{23}/P_1$. Each circle marks the first unwanted term. Multiplication clears it while preserving degree four. The last row is $1+T^4$.\end{minipage}\par
+\clearpage
+\hypertarget{p13}{}%
+\bookmark[level=2,dest=p13]{13. Which families require earlier comparisons?}
+{\small\color{ink}\textsc{Reciprocal cuts}\enspace $\cdot$ \enspace Figure 13\enspace $\cdot$ \enspace p.\ 84\hfill Komorebi P.\quad 13\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Which families require earlier comparisons?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=2.13pt,y=17pt]
+\node[text=ink,anchor=east] at (-4,1.02) {Swan};
+\node[text=ink,anchor=west] at (0,1.02) {Inertial families};
+\foreach \k in {0,25,50,75,100}{
+ \draw[guide!26] (\k,.51)--(\k,-7.55);
+ \node[below,guide] at (\k,-7.57) {$\k$};}
+\foreach \s/\a/\b/\lab in {0/30/0/30,1/1/0/1,2/0/5/5,3/4/0/4,4/3/70/{3+70},5/0/16/16,6/0/98/98,7/64/0/64}{
+  \node at (-12,-\s) {$\s$};
+  \ifnum\a>0\relax
+   \fill[sea] (0,{.3-\s}) rectangle (\a,{-.3-\s});\fi
+  \ifnum\b>0\relax
+   \draw[draw=rust,pattern=north east lines,pattern color=rust] (\a,{.3-\s}) rectangle ({\a+\b},{-.3-\s});\fi
+  \node[right=1.5pt] at ({\a+\b},-\s) {$\lab$};
+}
+\draw[guide!70] (-23,.58)--(110,.58);
+\begin{scope}[shift={(119,0)},x=1pt,y=1pt]
+\fill[sea] (0,-9) rectangle (15,1);
+\node[anchor=west] at (22,-4) {Covered here};
+\node[anchor=west,text=sea] at (22,-21) {$102$};
+\draw[draw=rust,pattern=north east lines,pattern color=rust] (0,-54) rectangle (15,-44);
+\node[anchor=west] at (22,-49) {Additional inputs};
+\node[anchor=west,text=rust] at (22,-66) {$189$};
+\draw[guide!55] (0,-85)--(110,-85);
+\node[anchor=west] at (0,-102) {Scalar total};
+\node[anchor=west,text=ink] at (0,-119) {$102+189=291$};
+\end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright In rank eight at Swan eight over the binary residue field, 9,033 nonscalar families and 102 scalar families are covered under the stated local inputs. The hatched 189 require earlier comparisons at Swan conductors two, four, five and six before twisting. Those assumptions give the conditional total of 9,324.\end{minipage}\par
+\clearpage
+\hypertarget{p14}{}%
+\bookmark[level=1,dest=p14]{Normalized twists}
+\bookmark[level=2,dest=p14]{1. Which part of a deep twist must match?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 1\enspace $\cdot$ \enspace p.\ 2\hfill Komorebi P.\quad 14\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Which part of a deep twist must match?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=31pt,y=24pt]
+\node[anchor=east] at (.3,.96) {Break};
+\foreach \j in {1,...,7}\node[ink] at (\j,.96) {$j=\j$};
+\draw[guide!55] (-1.55,.49)--(7.5,.49);
+\foreach \k/\m in {0/3,1/5,2/7}{
+ \node at (-.62,-\k) {$m=\m$};
+ \foreach \j in {1,...,7}{
+    \ifnum\j>\m\relax
+      \node[text=guide] at (\j,-\k) {$1$};
+    \else
+     \ifnum\j<\numexpr\m-2\relax
+      \draw[guide!55] (\j,-\k) ++(-.47,-.37) rectangle ++(.94,.74);
+     \else
+      \fill[sea!15] (\j,-\k) ++(-.47,-.37) rectangle ++(.94,.74);
+      \fill[sea] (\j,-\k) circle (2.25pt);
+     \fi
+    \fi}
+ \draw[sea] ({\m-2.47},-\k) ++(0,-.37) rectangle ++(2.94,.74);}
+\draw[guide!55] (-1.55,-2.5)--(7.5,-2.5);
+\draw[guide!55] (-1.48,-3.14) rectangle ++(.45,.42);
+\node[anchor=west] at (-.93,-2.93) {outside};
+\fill[sea!15,draw=sea] (1.73,-3.14) rectangle ++(.45,.42);
+\fill[sea] (1.955,-2.93) circle (1.8pt);
+\node[anchor=west] at (2.26,-2.93) {matched};
+\node at (4.98,-2.93) {$1$};
+\node[anchor=west] at (5.24,-2.93) {trivial};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright At truncation length $a=3$, each cell is one layer $U^j/U^{j+1}$. For a line of break $m$, only the subgroup from $m-2$ through $m$ must match in the dimension-zero comparison. The twist is trivial on deeper units. The three dots move together as $m$ increases.\end{minipage}\par
+\clearpage
+\hypertarget{p15}{}%
+\bookmark[level=2,dest=p15]{2. Why do the stationary classes split into two cases?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 2\enspace $\cdot$ \enspace p.\ 7\hfill Komorebi P.\quad 15\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Why do the stationary classes split into two cases?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \offset/\cutb/\cutj/\lo/\hi in {0/53/92/b/j,174/92/53/j/b}{
+    \begin{scope}[xshift=\offset pt]
+      \draw[ink!22,fill=ink!3] (0,24) rectangle (145,46);
+      \draw[ink!22,fill=ink!3] (0,0) rectangle (145,22);
+      \fill[ink!14] (0,24) rectangle (\cutb,46);
+      \fill[sea!14] (\cutj,0) rectangle (145,22);
+      \draw[ink,thick] (0,24) rectangle (\cutb,46);
+      \draw[sea,thick] (\cutj,0) rectangle (145,22);
+      \node[ink] at (26.5,35) {$\lambda(v)$};
+      \node[sea] at (118.5,11) {$\gamma(1+s)$};
+      \draw[guide,dashed,thin] (53,-5) -- (53,51) (92,-5) -- (92,51);
+      \foreach \px/\d in {0/0,53/\lo,92/\hi,145/{c+1}}
+        \node[above] at (\px,48) {$\d$};
+      \draw[ink,decorate,decoration={brace,mirror,amplitude=3pt}]
+        (0,-5) -- (53,-5);
+      \node[below,ink] at (26.5,-10) {$r=\lo$};
+    \end{scope}
+  }
+  \path[pattern=north east lines,pattern color=rust]
+    (228,25) rectangle (265,45) (228,1) rectangle (265,21);
+  \node[ink] at (72.5,75) {$b<j$};
+  \node[ink] at (246.5,75) {$j<b$};
+  \node[anchor=west] at (57,-17) {constant weight};
+  \node[anchor=west,rust] at (231,-17) {possible variation};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright The weight depends on $v$ modulo $U_E^b$, while matched increments begin at $j$. In a class modulo $U_E^r$ with $r=\min(b,j)$, the two bands overlap only for $j<b$. Hatching identifies the layers where the weight can still vary.\end{minipage}\par
+\clearpage
+\hypertarget{p16}{}%
+\bookmark[level=2,dest=p16]{3. How many independent signs remain?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 3\enspace $\cdot$ \enspace p.\ 9\hfill Komorebi P.\quad 16\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How many independent signs remain?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt,
+  generator/.style={circle,minimum size=22pt,inner sep=0pt,draw=ink,
+    fill=ink!7,text=ink},
+  power/.style={generator,draw=sea,fill=sea!7,text=sea}]
+  \foreach \i in {1,...,7}
+    \draw[guide!30,very thin] ({37*(\i-1)},-2) -- ({37*(\i-1)},91);
+  \foreach \y/\datum in {76/{odd indices},38/{squares},0/{fourth powers}}
+    \node[anchor=east] at (-21,\y) {\datum};
+  \foreach \i in {1,3,5}
+    \node[generator] (odd\i) at ({37*(\i-1)},76) {$g_{\i}$};
+  \node[generator,draw=rust,fill=rust!10,text=rust] at (222,76) {$g_7$};
+  \node[power] (even2) at (37,38) {$g_2$};
+  \node[power] (even6) at (185,38) {$g_6$};
+  \node[power] (even4) at (111,0) {$g_4$};
+  \foreach \m/\n in {odd1/even2,odd3/even6,even2/even4}
+    \draw[->,sea,thick,shorten >=2pt,shorten <=2pt] (\m) -- (\n);
+  \draw[ink,decorate,decoration={brace,amplitude=4pt}] (-10,94) -- (158,94);
+  \node[above,ink] at (74,100) {basis of $B/B^2$};
+  \node[above,rust] at (222,100) {$H(g_7)=-1$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Here the companion writes $G_8$ for binary units modulo $T^8$. Squaring $g_i=1+T^i$ doubles the index until the result is one. The four chains have orders $8,4,2,2$. Primitivity fixes $H(g_7)=-1$, leaving three independent sign choices on the other generators.\end{minipage}\par
+\clearpage
+\hypertarget{p17}{}%
+\bookmark[level=2,dest=p17]{4. How do three probes determine the lifts?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 4\enspace $\cdot$ \enspace p.\ 13\hfill Komorebi P.\quad 17\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How do three probes determine the lifts?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \node[ink] at (42,113) {Probe slice $x=0$};
+  \node[ink] at (248,113) {Centered lifts};
+  \foreach \i in {0,...,7}{
+    \node[below,font=\footnotesize] at (12*\i,-5) {$\i$};
+    \node[left,font=\footnotesize] at (-5,12*\i) {$\i$};
+    \foreach \k in {0,...,7}{
+      \fill[guide!45] (12*\i,12*\k) circle (.9pt);
+    }
+  }
+  \node[ink] at (42,-25) {$y$};
+  \node[ink] at (-25,42) {$z$};
+  \foreach \yp/\zp in {0/0,2/6,4/4,6/2}
+    \fill[ink] (12*\yp,12*\zp) circle (3.1pt);
+  \foreach \yp/\zp in {0/4,2/2,4/0,6/6}
+    \draw[rust,thick,fill=white] (12*\yp,12*\zp) ++(0,4)
+      -- ++(4,-4) -- ++(-4,-4) -- ++(-4,4) -- cycle;
+  \draw[sea,thick] (24,72) circle (5.7pt);
+  \draw[sea,thick,->] (29,75) -- (37,90) -- (131,90)
+    to[out=0,in=140] (190,72);
+  \node[sea,anchor=west] at (97,73) {$(y,z)=(2,6)$};
+  \fill[ink] (112,35) circle (3.1pt);
+  \draw[rust,thick,fill=white] (112,21) -- ++(4,-4)
+    -- ++(-4,-4) -- ++(-4,4) -- cycle;
+  \node[anchor=west] at (121,35) {$b=0$};
+  \node[anchor=west] at (121,17) {$b=1$};
+  \begin{scope}[shift={(248,41)}]
+    \foreach \theta/\w in {0/0,45/8,90/16,135/24,180/32,225/40,270/48,315/56}{
+      \draw[->,sea,thick] (\theta:42pt)
+        arc[start angle=\theta,end angle=\theta-39,radius=42pt];
+      \fill[sea] (\theta:42pt) circle (2.5pt);
+      \node at (\theta:55pt) {$\w$};
+    }
+    \node[ink] at (0,7) {$I=0$};
+    \node[ink] at (0,-8) {$w\bmod 64$};
+  \end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright At $x=0$ the acceptance conditions are that $y$ be even and $-y-z$ divisible by four. For the circled pair $(2,6)$ the recovered exponent is $I=0$. Under the standard-root identity, $w$ is a multiple of eight modulo 64. A twist adds 56 and moves one step clockwise.\end{minipage}\par
+\clearpage
+\hypertarget{p18}{}%
+\bookmark[level=2,dest=p18]{5. Where do the two phases cancel?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 5\enspace $\cdot$ \enspace p.\ 21\hfill Komorebi P.\quad 18\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Where do the two phases cancel?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\node[draw=ink,circle,fill=ink!6,minimum size=24pt] (a) at (0,0) {$V_1$};
+\node[draw=sea,circle,fill=sea!6,minimum size=24pt] (b) at (50,-76) {$V_2$};
+\node[draw=ink,circle,fill=ink!6,minimum size=24pt] (c) at (100,0) {$V_1$};
+\draw[ink,->] (a)--(b) node[midway,below left] {$L'$};
+\draw[ink,->] (b)--(c) node[midway,below right] {$x$};
+\draw[rust,->] (c)--(a) node[midway,above] {$\Delta$};
+\draw[guide!40] (136,14)--(136,-85);
+\node[anchor=west,text=ink] at (151,5) {Row at $V=xL'$};
+\node[anchor=west] at (151,-16) {$\psi\bigl(+\operatorname{tr}_{V_1}(\Delta xL')\bigr)$};
+\draw[guide!45] (151,-34)--(282,-34);
+\node[anchor=west,text=sea] at (151,-51) {Change of graph phase};
+\node[anchor=west] at (151,-72) {$\psi\bigl(-\operatorname{tr}_{V_2}(L'\Delta x)\bigr)$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright The two traces follow one cycle starting on different spaces. The row reads $\operatorname{tr}_{V_1}(\Delta x L')$ and the graph reads $\operatorname{tr}_{V_2}(L'\Delta x)$. Cyclicity equates the traces, even when $x$ is rectangular. The two phase factors multiply to one.\end{minipage}\par
+\clearpage
+\hypertarget{p19}{}%
+\bookmark[level=2,dest=p19]{6. Why pass through an extension of degree five?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 6\enspace $\cdot$ \enspace p.\ 26\hfill Komorebi P.\quad 19\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Why pass through an extension of degree five?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \x/\j in {0/5,84/10,168/20,252/40}{
+    \node[text=ink] (field\j) at (\x,90) {$F_{\j}$};
+  }
+  \foreach \a/\b in {40/20,20/10,10/5}{
+    \draw[->,sea,line width=1pt] (field\a.west) --
+      node[above,font=\footnotesize] {norm} (field\b.east);
+  }
+  \node at (0,73) {$P_{d,8}$};
+  \node at (84,73) {$4$ factors};
+  \node at (168,73) {$2$ factors};
+  \node at (252,73) {$1+dT$};
+  \draw[guide!55,thin] (-35,61) -- (287,61);
+  \node (lh) at (0,46) {$H_{F_5}(P_{d,8})$};
+  \node (rh) at (252,46) {$R_{F_{40}}(d)$};
+  \node (lf) at (0,0) {$H_F(P_{d,8})$};
+  \node (rf) at (252,0) {$R_E(d)$};
+  \foreach \a/\b in {lh/rh,lf/rf}{
+    \draw[guide!75,thin] (\a.east) -- (\b.west);
+  }
+  \foreach \y in {46,0}{
+    \node[fill=white,inner xsep=5pt] at (126,\y) {$=$};
+  }
+  \foreach \a/\b in {lf/lh,rf/rh}{
+    \draw[->,rust,densely dashed,line width=.9pt] (\a.north) --
+      node[right] {$x\mapsto x^5$} (\b.south);
+  }
+  \node[text=ink] at (126,23) {$5^2\equiv 1\pmod{8}$};
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright Each quadratic norm doubles the number of conjugate factors. The three steps give the upper equality over enlarged constants. Extending constants by degree five raises both original values to the fifth power. Since their orders divide eight, taking the fifth power again recovers the original values.\end{minipage}\par
+\clearpage
+\hypertarget{p20}{}%
+\bookmark[level=2,dest=p20]{7. Why does the Swan conductor drop from 32 to 28?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 7\enspace $\cdot$ \enspace p.\ 34\hfill Komorebi P.\quad 20\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}Why does the Swan conductor drop from 32 to 28?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \node[text=ink] at (48,31) {Test digit};
+  \node[rotate=90,text=ink] at (-35,-40) {Row digit};
+  \foreach \i/\e in {0/d,1/d^2,2/d^4,3/d^8}{
+    \node at (12+24*\i,12) {$\e$};
+    \node at (-13,-10-20*\i) {$\e$};
+  }
+  \foreach \i in {0,...,3}{
+    \foreach \j in {0,...,3}{
+      \ifnum\i=\j
+        \fill[ink] (24*\j,-20*\i) rectangle ++(24,-20);
+        \node[text=white] at (12+24*\j,-10-20*\i) {$1$};
+      \else
+        \fill[sea!10] (24*\j,-20*\i) rectangle ++(24,-20);
+        \node[text=ink] at (12+24*\j,-10-20*\i) {$2$};
+      \fi
+    }
+  }
+  \draw[white,line width=.85pt,xstep=24pt,ystep=20pt] (0,-80) grid (96,0);
+  \begin{scope}[shift={(121,0)}]
+    \fill[ink] (0,0) rectangle ++(8,8);
+    \node[anchor=west,text=ink] at (13,4) {Same digit};
+    \node[anchor=west] at (13,-11) {Rank $2$ at break $1/2$};
+    \filldraw[fill=sea!10,draw=sea] (0,-38) rectangle ++(8,8);
+    \node[anchor=west,text=ink] at (13,-34) {Different digits};
+    \node[anchor=west] at (13,-49) {Rank $2$ at break $1$};
+    \draw[guide!55,thin] (0,-63) -- (128,-63);
+    \node[anchor=west] at (0,-77) {$4\cdot1+12\cdot2=28$};
+  \end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright For disjoint quartic digits every sector contributes two. In the coincident case the four diagonal sectors lose the common leading digit, leaving a quadratic residual of break $1/2$. Each diagonal contribution falls to one, so the sum falls by four.\end{minipage}\par
+\clearpage
+\hypertarget{p21}{}%
+\bookmark[level=2,dest=p21]{8. How does the contact test distinguish all four lifts?}
+{\small\color{ink}\textsc{Normalized twists}\enspace $\cdot$ \enspace Figure 8\enspace $\cdot$ \enspace p.\ 46\hfill Komorebi P.\quad 21\,/\,21}\par
+{\color{ink!45}\rule{\linewidth}{.55pt}}\par\vspace{7pt}
+{\fontsize{16}{19}\selectfont\bfseries\color{ink}How does the contact test distinguish all four lifts?}\par
+\vfill\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \a in {0,160}{
+    \begin{scope}[shift={(\a,0)}]
+      \draw[guide!55,thin] (-32,0) -- (32,0) (0,-32) -- (0,32);
+      \draw[ink] (0,0) circle[radius=32pt];
+    \end{scope}
+  }
+  \node[text=ink] at (0,61) {Line test};
+  \node[text=ink] at (160,61) {Contact test};
+  \node at (0,-62) {$\zeta_8^{12j}=(-1)^j$};
+  \node at (160,-62) {$\zeta_8^{22j}=\zeta_4^{-j}$};
+  \draw[rust,line width=1pt,-{Stealth[length=5pt]}]
+    (0:32pt) arc[start angle=0,end angle=164,radius=32pt];
+  \foreach \a/\lab/\pos in {0/{0,2}/right,180/{1,3}/left}{
+    \fill[rust] (\a:32pt) circle[radius=3pt];
+    \node[\pos=4pt] at (\a:32pt) {$\lab$};
+  }
+  \begin{scope}[shift={(160,0)}]
+    \draw[sea,line width=1pt,-{Stealth[length=5pt]}]
+      (0:32pt) arc[start angle=0,end angle=-74,radius=32pt];
+    \foreach \a/\lab/\pos in {0/0/right,270/1/below,180/2/left,90/3/above}{
+      \fill[sea] (\a:32pt) circle[radius=3pt];
+      \node[\pos=4pt] at (\a:32pt) {$\lab$};
+    }
+  \end{scope}
+\end{tikzpicture}}\par\vfill
+{\color{ink!28}\rule{\linewidth}{.45pt}}\par\vspace{4pt}
+\begin{minipage}[t][58pt][t]{\linewidth}\raggedright For the 27 families at residual Swan two with $t_R=1$, label the four shifts by $j=0,1,2,3$. The line ratio $\zeta_8^{12j}$ sees only parity. The contact ratio $\zeta_8^{22j}=\zeta_4^{-j}$ takes four different values. Both ratios are relative to the same initial lift.\end{minipage}\par
+\end{document}

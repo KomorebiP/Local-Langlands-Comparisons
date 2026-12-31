@@ -1,0 +1,381 @@
+\section{Swan five by a cubic cover}\label{sec:fivecover}
+
+\begin{proposition}\label{prop:fivecover}
+Over a field with residue field $\F_2$, take the compatible lower
+maps through rank four of \cite[Theorem 1.4]{RC}. At rank eight
+and Swan five there is an unramified-equivariant bijection preserving
+the center and both factors against every prescribed test through rank
+four. We parametrize the sixteen inertial classes on a cubic cover.
+\end{proposition}
+
+\begin{proof}
+Put $\zeta=\exp(2\pi i/8)$. We center the rows of level below one.
+Once the standard phases agree, the strict reciprocal cuts at $1/2$
+and $1$ settle all test levels outside $[1/2,1]$. The four levels
+inside the interval fall into three cases. We use $R$ of
+\cite[\S 1]{RC} with the shallower row first throughout.
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+Test level & Comparison & Data to compute\\
+\midrule
+$1/2$ & Reverse endpoint & $K_X(1+T)$ on $G_2$\\
+$2/3,\ 3/4$ & One Fourier step & Line sums on the cubic cover\\
+$1$ & Forward endpoint & $H_{X,1}(1+T)$ on $G_1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\smallskip
+\noindent\emph{The arithmetic parametrization.}
+For levels below one we work after length-one transfer.
+Over $\F_2((u))$ take $w^3=u$ and the line $\eta$ of prime value one
+and Swan five given by
+\[
+ \eta(1+w)=\zeta^i,\qquad
+ \eta(1+w^3)=(-1)^d,\qquad \eta(1+w^5)=-1
+ \quad (i\bmod 8,\ d\bmod 2).
+\]
+These prescriptions determine the line by repeated squaring.
+Let $V=\ind_{w/u}\eta$, using the indicated extension of local fields.
+Figure~\ref{fig:five-cover} shows how this induction also places
+the two interior tests on the same cover.
+
+\input{five/Cover}
+
+After extending constants to $\F_4$, the three conjugates have
+distinct last characters, since multiplication of $w$ by a cube
+root of unity acts on the fifth coefficient by its fifth power.
+The only conjugate with the original last character is the original
+one. The norm in the constant extension is onto on principal units,
+by surjectivity of the residue trace on each successive quotient.
+Hence $V$ is irreducible, and the sixteen choices remain distinct
+on inertia. Its slope is $5/3$. Apply the inverse of the local
+$(\infty,0)$ transform to get a row $X$ of rank eight and Swan five,
+up to unramified twist. This exhausts the coprime count
+by the local equivalence and count used in \cite[\S\S 3, 5]{RC}.
+
+To specify the corresponding split labels, set
+\[
+ a=i\bmod 2,\qquad b=(a+d)\bmod 2,\qquad
+ j=\begin{cases}i+4(1-b),&a=0,\\4-i,&a=1,\end{cases}
+ \qquad U=\zeta^j .
+\]
+The change of labels is a bijection onto the triples with
+$a,b\in\{0,1\}$ and $U^4=(-1)^a$.
+
+\smallskip
+\noindent\emph{The centered standard power.}
+Extend $\eta$ canonically on the punctured $w$-line and push it
+forward by $u=w^3$, giving $C_0$. At infinity the original line
+is unramified with Frobenius one by reciprocity on $w$.
+By finite pushforward and the leading Euler coefficient of
+\cite[\S 8]{RC}, the phase of the inverse compact determinant is
+\[
+ D=\eta(1+a w+d w^2)^{-1}.
+\]
+Write $C_1$ for the shifted compact Fourier transform of the zero
+extension of $C_0$, restricted to the punctured $x$-line.
+Its wild end gives our row at $t=1/x$. As in \cite[\S 8]{RC},
+inversion and removal of the stalk at zero give the same inverse
+compact determinant phase $D$ for $C_1$.
+The local exact sequence at $x=0$ gives a constant contribution of
+rank five and determinant phase $D$, and the local transform of
+the tame cubic permutation representation.
+
+\smallskip
+\noindent\emph{The tame cubic contribution.}
+We compute this term separately since it need not be unipotent.
+For the same cubic cover with the trivial line the constant stalk
+complex has virtual rank zero and determinant phase one
+($H_c^1,H_c^2$ of the punctured line). The full transform on the
+punctured $x$-line has fibers
+$H_c^1(\mathbb G_{m,\bar k},\mathcal L_{\psi_k}(x w^3))$.
+It becomes constant on the cubic cover of $x$. The deleted point
+supplies one trivial summand in the Grothendieck group.
+
+At $x=1$ let $F_1$ denote Frobenius on the rank-two affine part.
+Summing over $\F_2$ and $\F_4$ gives the traces in degrees one
+and two, hence
+\[
+ \Tr F_1=0,\qquad \Tr(F_1^2)=-4,\qquad
+ \det F_1=\frac{(\Tr F_1)^2-\Tr(F_1^2)}{2}=2 .
+\]
+The two geometric characters are the nontrivial cubic
+characters, since the invariant affine summand computes the
+cohomology of the nontrivial linear additive sheaf and Frobenius
+exchanges the two nontrivial characters.
+
+The Frobenius at $1$
+computes the local action for the lift fixing a cube root of $x$,
+since the covering above $1$ has a rational point. On the pair,
+\[
+ \det(ZI-F_1)=Z^2+2
+ \quad\Longrightarrow\quad F_1^2=-2I
+ \quad\Longrightarrow\quad (F_1/\sqrt{2})^2=-I .
+\]
+After positive unramified normalization the pair is
+self-dual. Its zero-extended local epsilon phase has square one by
+duality, since $-1=1$ and the pair has no inertia invariants.
+Consequently the tame local transform has determinant phase one
+and its phase at the regular end disappears on taking eighth powers.
+
+The whole tame determinant phase is therefore $D$, also the
+prime determinant phase at the wild end by reciprocity on $t$.
+In the product formula with $dx$ as in \cite[\S 8]{RC},
+the regular end contributes $D$ up to sign, and changing the
+differential at the wild end contributes $D^{-1}$. Hence the
+uncentered standard phase is $D$ up to sign. Centering gives
+\begin{equation}\label{eq:five-power}
+                  W(X)^8=D^{8-5}=U^{5(a+2b)} .
+\end{equation}
+The last equality follows in the four bit cases using
+$(1+w)(1+w+w^2)=1+w^3$.
+
+\smallskip
+\noindent\emph{Test labels.}
+At level $1/2$ use the common reciprocal polynomial $g$ of
+\cite[\S\S 6--7]{RC}. Here $h=2,v=5,c=2$ in the reverse formula,
+so only $G_2$ occurs. Its generator is $1+T$.
+
+At level one the
+forward character sees only $G_1$ since
+$\lfloor 5/(8-5)\rfloor=1$. The coefficient of $T$ agrees for
+the lower partners by the upper endpoint argument of
+\cite[\S 9]{RC}. In degree four one can read it with the rank-two
+Swan-one probe. This uses the mixed-characteristic endpoint of
+\cite[\S 5]{RC} when needed.
+
+At the two interior levels write $s=2,3$ respectively. A test $Y$
+of rank $s+1$ transforms to a line $\xi$ of Swan $s$. Its principal
+character is $H_{Y,1}^{-1}$ in the notation of \cite[\S 5]{RC}.
+We take prime value one. The value $H_{Y,1}(1+T)$ agrees on the
+two sides by comparison with the ground break-one line.
+
+For $s=2$ take the ordinary split parameter $w_0^{-2}$ with
+$w_0^3=t$ and write $v=\theta(1+w_0)=\pm i_{\mathbb C}$ for
+its field character, where $i_{\mathbb C}=\zeta^2$. These two
+models exhaust the coprime count, since \cite[\S 2]{RC} gives
+\[
+             H_{Y,1}(1+T)=-v^{-1}=v,\qquad \xi(1+u)=v^{-1}.
+\]
+Indeed the constant coefficient of $Z^3-t^{-2}$ contributes the
+logarithmic sign at index two.
+
+For $s=3$ write $D_Y$ for the split
+dual companion and set $R_Y=\overline{\Tr(D_Y^{-1})/t}$.
+Then
+\[
+     \xi(1+u^2)=H_{Y,1}(1+T^2)=(-1)^{R_Y}.
+\]
+The first equality follows by squaring the common test value and
+using the order two of $1+T^2$ in $G_3$.
+In the split formula the logarithmic term vanishes and the strict
+trace is $t^2\Tr((-D_Y)^3)$ modulo $\pp_F$. Newton's identity
+retains just the linear coefficient of the monic quartic times
+$t^2$, with residue $R_Y$.
+
+\smallskip
+\noindent\emph{Reduction to line sums.}
+Write $\rho=\xi\circ N_{w/u}$, and let $S(\chi)$ be the line phase
+for $dw/w$. For the computation of $K_X(1+T)$ include $s=1$,
+with $\xi$ the break-one line of prime value one.
+The three required ratios are
+\[
+    \frac{S(\eta\rho)}{S(\eta)}\quad(s=1),\qquad
+    \frac{S(\eta\rho)}{S(\rho)}\quad(s=2,3).
+\]
+For $s=1$ use the reverse line formula of \cite[\S 6]{RC}
+and induction in rank zero.
+
+For $s=2,3$ apply the Fourier recursion of \cite[\S 3]{RC} once.
+The output comparison is $V$ plus a tame virtual term of rank
+$-3$, with total determinant one on $u$. An unramified factor in
+$V$ can be absorbed into the tame term by the equal twist exponents
+against $\xi$ for $V$ and any rank-three tame row. Explicitly,
+if the term is $\nu V$, the error
+\[
+ (\nu-1)(V-\ind_{w/u}\one)
+\]
+has trivial determinant and contributes one against $\xi$.
+We may therefore subtract $\ind_{w/u}\one$, since $\eta(u)=1$ and the remaining
+tame difference has determinant one. Use the strict tame twisting
+theorem as in \cite[\S 3]{RC} and induction in rank zero.
+The differential $du=w^3dw/w$ gives no change since both prime
+values are one.
+
+At level one the inverse determinant of the transform on $1+u$ gives
+\[
+                    H_{X,1}(1+T)=\eta(1+w^3)^{-1}=(-1)^d .
+\]
+
+\smallskip
+\noindent\emph{Evaluation of the three ratios.}
+At Swan $m$, put
+$L=\chi^{-1}$ on units. Write $A$ for the polynomial of degree
+at most $\lfloor(m-1)/2\rfloor$ with
+$(-1)^{A_j}=L(1+w^{m-j})$. Then
+\[
+ S(\chi)=L(A)
+ \begin{cases}
+ 1,&m\text{ odd},\\
+ (1+L(1+w^{m/2}/A))/\sqrt2,&m\text{ even}.
+ \end{cases}
+\]
+Indeed the Tate sum over constant-one units modulo $w^{m+1}$
+weights $L$ by the sign of the last digit. Pairing the two choices
+of that digit reduces the sum to minus twice the leading
+coefficient sum in \cite[\S 8]{RC}. For odd $l$ we use
+\[
+ N_{w/u}(1+w^l)=
+ \begin{cases}
+ 1+u^l,&3\nmid l,\\
+ (1+u^{l/3})^3,&3\mid l.
+ \end{cases}
+\]
+
+For $s=1$, twisting changes $(i,d)$ to $(i+4,1-d)$ in the formula
+for $D$. The quotient is $U^{-2}(-1)^{a(1+b)}$.
+
+For $s=3$ the two high polynomials at Swan nine are
+$1+R_Y w^3$ for $\rho$ and $1+R_Y w^3+w^4$ for $\eta\rho$.
+Their norms agree modulo $u^4$ since the latter norm is
+$(1+R_Y u)^3+u^4$. The quotient is $(-1)^{a+dR_Y}$.
+
+For $s=2$ the high polynomials at Swan six are $1$ and
+$A=1+w+a w^2$. The two middle values are
+\[
+ \rho^{-1}(1+w^3)=v^{-1},\qquad
+ (\eta\rho)^{-1}(1+w^3/A)=(-1)^d v^{-1}.
+\]
+Indeed the factorization through degree six is
+\[
+ 1+w^3/A\equiv (1+w^3)(1+w^4)(1+w^5)^{1+a}(1+w^6)
+                  \pmod{w^7}.
+\]
+The middle factors thus contribute $v^d$ to the quotient.
+The norm of $A$ is $(1+u)^{1+a}$. Substitution gives
+\begin{equation}\label{eq:five-cube}
+ q_v=(\eta\rho)^{-1}(A)v^d
+       =U^{-1}v^{b-1}(-1)^{b(1+a)}.
+\end{equation}
+
+\input{five/Example}
+
+\smallskip
+\noindent\emph{Split calculation.}
+We evaluate the weak cut explicitly. Throughout we use the
+unequal-level formula of \cite[\S 2]{RC}, including its weak-row
+identity. Take
+\[
+ \pi^8=t(1+a\pi+b\pi^2+\pi^7),\qquad B=\pi^{-5},\qquad
+ \Lambda(1+\pi)=U,\quad \Lambda(\pi)=z .
+\]
+The equation is separable Eisenstein and $v_F(B)=-5/8$.
+For this minimal type of odd index five the strict trace starts
+at shift three in the integral chain. The polynomial
+$Z^8+aZ^7+bZ^6+Z-t^{-1}$ of $\pi^{-1}$ has power sums of
+residue $a$ at indices $1,2,5$. Thus
+\[
+ \Lambda(1+\pi^3)=\Lambda(1+\pi^4)=(-1)^a,\qquad
+ \Lambda(1+\pi^5)=1.
+\]
+This allows exactly the four choices of $U$ above, since the first
+two unit layers are generated by $1+\pi$ and $v_\pi(2)\ge8$
+in mixed characteristic. The value on $1+a\pi+b\pi^2+\pi^7$ is
+$U^{a+2b}$. For $a=b=1$ the quotient by $(1+\pi)^3$ is
+$1+\pi^3+\pi^4$ modulo $\pi^5$. Centering and the odd-index
+strict integral of \cite[\S 8]{RC}, retaining its trace phase, give
+\[
+ z^8=U^{a+2b},\qquad W=(-1)^a z^5,\qquad
+ \text{in agreement with \eqref{eq:five-power}.}
+\]
+
+\smallskip
+\noindent\emph{The two endpoints.}
+At $1/2$ the reverse logarithmic term is trivial since $h=2$.
+The dual character gives $U^{-2}(-1)^{a(1+b)}$ on the unit
+\[
+ 1+t^{-1}\pi^{10}\equiv1+\pi^2+a\pi^3+b\pi^4\pmod{\pi^5}.
+\]
+
+Write $P_B(Z)=Z^8+\sum c_jZ^{8-j}$. Then
+$\overline{c_1}=a$, $\overline{tc_2}=a+b$. For the second identity
+the coefficient of $t^{-1}$ in the tenth power sum of $\pi^{-1}$
+is $10(a^2-b)$, and the fifth sum is integral. Taking the second
+elementary symmetric function before reduction gives $5(b-a^2)$.
+At level one the forward formula has trivial field term because
+$t\Tr(B^2)=t(c_1^2-2c_2)$ has positive valuation. The logarithmic
+term at $1+T$ gives $(-1)^{a+b}$ as required.
+
+\smallskip
+\noindent\emph{The quartic test at $3/4$.}
+Write $P_{D_Y}=\sum d_j Z^j$. In $P_{D_Y}(B)/d_0$
+the shifts at indices $j=1,2,3,4$ are at least
+$3/8,3/4,9/8,1/2$. They are strict, and only one and four
+can contribute. The first trace vanishes as above and the fourth
+has residue $a$, since
+$t^3 B^5=\pi^{-1}(1+a\pi+b\pi^2+\pi^7)^{-3}$.
+
+In $P_B(D_Y)D_Y^{-8}$ each increment has shift at least
+$3j/4-\lfloor5j/8\rfloor>3/8$. The strict trace at index one
+cancels the frame, leaving only indices two and five.
+The fifth gives zero since $D_Y^{-4}/t^3$ has leading scalar one
+with multiplicity four. The second gives $(a+b)R_Y$ in the
+residue field. The result is $(-1)^{a+dR_Y}$.
+
+\smallskip
+\noindent\emph{The cubic test at $2/3$.}
+The forward unit is $1+t^2B^3=1+\pi(1+a\pi+b\pi^2+\pi^7)^{-2}$.
+After division by $1+\pi$ we obtain a unit of character one,
+\[
+ \frac{1+t^2B^3}{1+\pi}\equiv1+a\pi^3+a\pi^4+b\pi^5\pmod{\pi^6}.
+\]
+The reverse unit on the dual cubic parameter $-w_0^{-2}$ is
+\[
+ \det(1+w_0^2 B)
+   \equiv 1+(1-b)w_0+(a+b+ab)w_0^2\pmod {w_0^3}.
+\]
+The resultant of the equation for $\pi$ with $X^5+w_0^2$,
+divided by $(-t)^5$, gives
+\[
+ \prod_{\lambda^5=1} f(\lambda V_0),\qquad
+ f(Z)=1-Z-aZ^2+bZ^4-Z^{14},\qquad V_0^5=w_0 .
+\]
+Modulo $w_0^3$ we may reduce coefficients modulo two.
+The cyclic shift $S_5$ has the fifth roots of unity as eigenvalues,
+so the product is $\det f(V_0S_5)$. For each permutation $\tau$
+the offsets $\tau(j)-j\bmod 5$ sum to a multiple $h$ of five.
+Every degree is congruent to $h$ modulo five, so terms using
+$Z^{14}$ have degree at least $15$ and vanish. The remaining
+choices give $V_0^h=w_0^{h/5}$.
+
+\input{five/Offsets}
+
+For $(a,b)=(1,0)$ the eleven choices at five and the single choice
+at ten in Figure~\ref{fig:five-offsets} give $1+w_0+w_0^2$ after
+reduction.
+
+The dual character gives $v^{b-1}(-1)^{a+b+ab}$. With the frame
+$(-1)^a$ and forward factor $U^{-1}$ this is \eqref{eq:five-cube}.
+In particular the linear unit digit at the weak cut has been retained.
+
+\smallskip
+\noindent\emph{Recovering the labels.}
+By \eqref{eq:five-cube} the two cubic readings recover the
+bits $a,b$ and then the phase $U$ through
+\[
+ q_v^4=(-1)^a,\qquad \frac{q_v}{q_{-v}}=(-1)^{1-b},\qquad
+ U=q_v^{-1}v^{b-1}(-1)^{b(1+a)} .
+\]
+Thus the split types exhaust
+the sixteen coprime classes by separation and count.
+The eighth roots in \eqref{eq:five-power} occur without repetition
+under the centered shifts since $(5,8)=1$. Match by the standard
+phase and undo centering on both sides. All comparisons are then
+equivariant. The pair Swan conductor against a rank-$r$ test of
+Swan $s$ is $\max(5r,8s)$, with trivial Euler factors, so this
+gives the full assertion.
+\end{proof}
+
+

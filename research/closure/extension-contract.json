@@ -1,0 +1,41 @@
+{
+  "claim_id": "LL-RankChange-30",
+  "mathematics": {
+    "assertion_tested": "Recompute the Swan-four field reductions, Swan-six masks and opposite volumes, and the coprime split character correction in the binary Laurent models.",
+    "coefficient_domain": "Finite fields, integer exponents, valuations, truncated binary Laurent series",
+    "conventions": "Swan conductors. Field degrees and probe labels as in RankChange, FieldFour and WeakSix.",
+    "inputs": [
+      "All admissible binary polynomial labels for coprime 0<v<n<=15 and strictly ordered unequal slopes",
+      "Swan-four quartic shifts and character lifts",
+      "Quarter and eighth degree weak rectangles as specified in WeakSix"
+    ],
+    "bounds": {
+      "largest_rank": 15,
+      "quartic_pole_reductions": 448,
+      "weak_boundary": 8192,
+      "pairs": 187870
+    },
+    "non_claims": [
+      "Does not prove the local type or integral inputs.",
+      "Does not verify the rank change for all ranks."
+    ]
+  },
+  "execution_artifacts": [
+    "closure/verify_extension.py",
+    "closure/verify.py",
+    "closure/four/fieldcheck.py",
+    "closure/six/weakcheck.py",
+    "closure/six/rankcheck.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

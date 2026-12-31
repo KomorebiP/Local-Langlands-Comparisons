@@ -1,0 +1,5 @@
+Twist transfer: 21 extensions with break choices, 100 matched pairs of twists, 2669 ratios by finite Fourier inversion.
+48 pairs had different raw denominator sums before cancellation.
+Q_2 octic by cubic Tate sums: 176 level-one, 352 at 4/3, 704 at 5/3.
+Ranks up to seven: checked the quadratic exceptions and the quartic two-jump bounds.
+Swan 0-7: 291 families, 1446 lifts. Swan 8: 9324 families, 11802 lifts by two counts.

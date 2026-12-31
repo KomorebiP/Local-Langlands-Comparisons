@@ -1,0 +1,505 @@
+\section{The standard root number in the two binary families}
+\label{sec:standards}
+
+We keep $k=\F_2$ and put $n=hw+\sigma$. For $\sigma=1$ we take
+$h,w\geq1$ and use the label $L=H$. For $\sigma=-1$ we take
+$h,w\geq2$ and use $L=K$. In each case $L$ is a primitive character
+of $G_w$. The high coefficients of $L$ determine the polynomial
+\[
+ A(T)=\sum_{j=0}^{\lfloor(w-1)/2\rfloor} A_jT^j,\qquad
+ (-1)^{A_j}=L(1+T^{w-j}).
+\]
+In particular $A_0=1$. Define
+\begin{equation}\label{eq:standard-value}
+ \mathcal W_w(L)=
+ \begin{cases}
+ L(A),&w\ \text{odd},\\[2pt]
+ L(A)\dfrac{1+L(f)}{\sqrt 2},\quad f=1+T^a/A,
+    &w=2a .
+ \end{cases}
+\end{equation}
+\flushbottom
+The division here takes place in $k[[T]]$ before truncation.
+For $w=2a$ one has $f^2=1+T^{2a}$ in $G_w$, so $L(f)^2=-1$.
+
+\begin{theorem}\label{thm:standard-power}
+Let $X$ be a row of rank $n$ and Swan conductor $w$ on either side,
+with label $L$ and $\omega_X=1$. Then
+\begin{equation}\label{eq:standard-power}
+                         W(X)^n=\mathcal W_w(L)^\sigma .
+\end{equation}
+In each inertial class every $n$th root of the right hand side occurs
+on precisely one centered row.
+\end{theorem}
+
+We call a row centered when its determinant or central character is
+trivial. Since $w/n<1$ and $k^\times=1$, this can be achieved by an
+unramified twist. Twisting by an unramified character of prime value
+$z$ of modulus one multiplies the standard phase by $z^w$. Indeed the
+ordinary conductor is $n+w$ and the additive character has conductor
+ideal $\pp_F$. The centered twists are therefore parametrized without
+repetition by $z^n=1$, since $(n,w)=1$. This proves the uniqueness
+assertion once the power is known. We compute the power separately
+on the two sides.
+
+\subsection{The leading Euler coefficient}
+
+On the $T$-line take the canonical extension $C_0$ of the local line
+at zero with principal character $L^{-1}$ and prime value one.
+It is lisse on $\mathbb G_m$ and tame at infinity
+\cite[Lemma 4]{KLaumon}. The tame line is unramified since
+$k^\times=1$, and reciprocity on $T$ gives Frobenius value one there.
+For $j\colon\mathbb G_m\hookrightarrow\mathbb A^1$ we write
+\[
+ D_0(L)=\ph D(j_!C_0)
+       =\ph\!\left(\det\bigl(\Fr\mid R\Gamma_c
+       (\mathbb G_{m,\bar k},C_0)\bigr)^{-1}\right),
+\]
+where $\Fr$ is geometric Frobenius. In particular $D_0(L)$ uses
+the punctured line in both families.
+
+\begin{lemma}\label{lem:standard-euler}
+One has $D_0(L)=(-1)^{w+1}\mathcal W_w(L)$.
+\end{lemma}
+
+\begin{proof}
+For a closed point of $\mathbb G_m$ with monic irreducible polynomial
+$P$, reciprocity on $P(T)$ gives the Frobenius value $L(P)$.
+Here $P(0)=1$ and the local value at zero is $L(P)^{-1}$.
+The only compact cohomology is in degree one, of dimension $w$ by
+the Euler characteristic formula. Indeed the local wild line has
+no inertia coinvariants. The Euler product and the trace formula give
+\begin{equation}\label{eq:standard-leading}
+ \sum_{\substack{\deg Q=w\\ Q(0)=1}} L(Q)
+      =(-1)^w\det\bigl(\Fr\mid H_c^1(\mathbb G_{m,\bar k},C_0)\bigr).
+\end{equation}
+The monic condition is automatic over $k$.
+
+Put $b=\lfloor w/2\rfloor$ and
+$I=T^{b+1}k[[T]]/T^{w+1}k[[T]]$. Each class has a unique expression
+$P(1+B)$ with $P(0)=1$, $\deg P\leq b$ and $B\in I$, obtained
+by truncating first at degree $b$. Since $I^2=0$, the prescribed
+high coefficients give
+\[
+ L(1+B)=(-1)^{[T^w]AB}.
+\]
+For fixed $P$ the degree condition in \eqref{eq:standard-leading}
+cuts out the affine hyperplane $[T^w]PB=1$. Both linear forms take
+the value one at $T^w$. The character sum on this hyperplane vanishes
+unless the forms agree, in which case it equals $-2^{w-b-1}$.
+Agreement means $P\equiv A\bmod T^{w-b}$. For $w=2b+1$ only $A$
+survives. For $w=2a$ the two choices are $A$ and $A+T^a=Af$.
+Taking phases in \eqref{eq:standard-leading}, including its sign,
+gives the assertion.
+\end{proof}
+
+\subsection{The two inverse Fourier constructions}
+
+We work first in equal characteristic. We use the compact Fourier
+transform $\FT$ with shift $[1]$. Both kernel signs agree over $k$,
+and the Tate twists in Fourier inversion have positive phase. After
+each transform we use the reciprocal of the output coordinate as the
+new parameter $t_i$. Thus the wild point of $C_i$ is $t_i=0$ and
+the tame point is $t_i=\infty$. Denote the corresponding generic
+local representations by $V_i,U_i$ and put
+\[
+ D_i=\ph D(j_!C_i),\qquad c_i=\ph\det(\Fr\mid U_i).
+\]
+Here $c_i$ uses the determinant on the whole tame representation.
+The inertia there will be unipotent, so the determinant is unramified.
+We set $t_0=T$, $D_0=D_0(L)$ and $c_0=1$.
+
+In the plus family we take $h$ steps starting with $C_0$. Each step
+transforms the extension by zero at the finite origin, restricts the
+result to $\mathbb G_m$ and changes coordinate as above. In the minus
+family the first step is different. We put $x=1/T$, extend $C_0$ as a
+lisse line $M$ on $\mathbb A^1_x$ and transform $M$ there. We restrict
+the output and change coordinate, then take $h-1$ steps with extension
+by zero. In the first construction the local operation is the inverse
+of $(\infty,0)$ at every step. In the second the initial operation
+inverts $(\infty,\infty)$. These are the inverse constructions for
+the labels $H,K$ up to unramified twist by
+\cite[Theorems 8 and 13]{KLaumon}.
+
+\begin{lemma}\label{lem:standard-fourier}
+For $1\leq i\leq h$, $V_i$ is irreducible of rank $iw+\sigma$
+and Swan conductor $w$, and $U_i$ is inertia-unipotent. Moreover
+\begin{equation}\label{eq:standard-transport}
+             D_i=D_0,\qquad c_i=D_0^i,\qquad
+             \ph\bigl((\det V_i)(t_i)\bigr)=c_i .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For any input $N$ on the affine line, the stalk of $\FT N$ at zero
+is $R\Gamma_c(\mathbb A^1_{\bar k},N)[1]$. Inversion gives
+\[
+ R\Gamma_c(\mathbb A^1_{\bar k},\FT N)
+             \simeq N_{\bar 0}(-1)[-1].
+\]
+We first check the exceptional initial step for $\sigma=-1$.
+The break $w>1$ persists under every linear additive twist of $M$.
+The transform is lisse on the affine line and its representation at
+infinity is the local $(\infty,\infty)$ transform, irreducible of
+rank $w-1$ and Swan $w$
+\cite[Theorems 2, 3 and 8, Remark 9]{KLaumon}. The stalk $M_{\bar 0}$
+has Frobenius one. Thus adding it to the punctured input leaves the
+inverse compact determinant phase equal to $D_0$. By the shift $[1]$
+the determinant phase of the transformed stalk at zero is $D_0$.
+This gives $c_1=D_0$ with $U_1$ unramified. The compact cohomology of
+the full transform has determinant phase one by inversion. Removing
+the transformed stalk therefore gives $D_1=D_0$.
+
+At an ordinary step put $N=j_!C_{i-1}$.
+Stationary phase gives a lisse sheaf on the punctured output line.
+The tame input at infinity has no $(\infty,\infty)$ contribution,
+so the new wild representation is exactly the local $(0,\infty)$
+transform of $V_{i-1}$. This adds $w$ to the rank, preserves the Swan
+conductor and preserves irreducibility
+\cite[Theorems 2, 3 and 13, Lemma 5]{KLaumon}.
+There is no compact cohomology in degrees zero or two on the input,
+since it is lisse on $\mathbb G_m$ and has no inertia coinvariants
+at the wild end. The exact sequence at the output origin is therefore
+\[
+ 0\longrightarrow H_c^1(\mathbb G_{m,\bar k},C_{i-1})
+ \longrightarrow U_i
+ \longrightarrow \FT^{\infty,0}(U_{i-1})\longrightarrow0
+\]
+by \cite[Theorem 10]{KLaumon}. The last term is inertia-unipotent
+and has determinant phase $c_{i-1}$ by exactness and the unramified
+calculation on successive quotients \cite[Lemma 11 and Proposition 12]{KLaumon}.
+Thus $c_i=D_{i-1}c_{i-1}$. The full transformed compact cohomology
+vanishes since $N_{\bar 0}=0$. Removing the stalk at zero cancels
+the shift $[1]$ in the stalk formula, giving $D_i=D_{i-1}$.
+Finally, the principal divisor of $t_i$ gives the last assertion of
+\eqref{eq:standard-transport} by reciprocity for $\det C_i$.
+\end{proof}
+
+To extract the ordinary local sign, we take $x=1/t_h$ and use $dx$
+on the projective line. We apply the product formula to $C_h$ minus
+$n$ trivial systems, all extended by zero at both ends
+\cite[Theorems 1.8 and 1.9]{Guignard}. The trivial system on the
+punctured line has inverse compact determinant of phase one. At the
+regular end $x=0$ the local quotient contributes $c_h$. Indeed each
+unramified constituent has the same lisse factor as a trivial line
+for a regular differential, and deleting its stalk multiplies the
+geometric factor by the Frobenius determinant of the stalk
+\cite[1.6(iii), (iv), (vii)]{Guignard}. At the wild end the
+zero-extended trivial line has phase one, also for a pole of $dx$,
+by the change of differential law. The actual wild representation
+has no inertia invariants. Its geometric factor has the classical
+phase multiplied by $(-1)^{n+w}$, since the conductor for the zero
+extension is $n+w$. Passing from $dt_h/t_h$ to
+$dx=-t_h^{-2}dt_h$ multiplies the classical phase by $c_h^{-1}$.
+Here $dt_h/t_h$ gives conductor ideal $\pp_F$, and $\det V_h$ is
+unramified by the break bound. Consequently
+\[
+ D_0=D_h=c_h\,(-1)^{n+w}W(V_h)c_h^{-1},
+ \qquad W(V_h)=(-1)^{n+w}D_0 .
+\]
+If a centering twist has prime phase $z$, then $z^n=c_h^{-1}$.
+Its absolute value has no effect on the calculation. This gives
+\[
+ W(X)^n=(-1)^{n(n+w)}D_0^n c_h^{-w}
+       =(-1)^{w+1}D_0^\sigma=\mathcal W_w(L)^\sigma .
+\]
+For the sign, $w$ odd makes $n(n+w)$ even, while $w$ even forces
+$n$ odd. This proves the arithmetic assertion. In mixed characteristic
+the length-one comparison used for the labels applies to the original
+row and its determinant, because $w/n<1$. It transports the centered
+standard factor as well. No intermediate transform has to descend.
+
+\subsection{The strict matrix integral}
+
+For the split calculation we use the ordinary row $\Pi=X$ in the plus
+family and the dual row $\Pi=X^\vee$ in the minus family. Thus
+$W(X)=W(\Pi)^\sigma$ by the functional equation and $\omega_X=1$.
+Write $\lambda=\beta$ or $\delta$ respectively, $E=F(\lambda)$,
+and use the field prime $x$ given by
+\[
+\begin{array}{c|c|c}
+ \sigma &P_\lambda(Z)&x\\ \hline
+ 1 & Z^n-t^{-w}A(tZ^h)+t^NZ & t\lambda^h\\
+ -1 & Z^n A(t^{-1}Z^{-h})-t^{-w}+t^NZ & t^{-1}\lambda^{-h}.
+\end{array}
+\]
+We lift coefficients by zero and one and take $N>nw+n$. Put
+$Q=\lambda x^w$. In both cases
+\begin{equation}\label{eq:standard-prime}
+ x^n=tQ^h,\qquad \lambda^n=t^{-w}Q^\sigma,\qquad
+ Q\equiv A(x)\pmod{\pp_E^{\,2n+w}} .
+\end{equation}
+Indeed $Q=A(x)-t^{N+w}\lambda$ in the first case and
+$Q=A(x)/(1-t^{N+w}\lambda)$ in the second, with $v_E(\lambda)=-w$.
+The coefficient of $Z^{n-1}$ gives $\Tr_{E/F}\lambda\in\pp_F$.
+This includes $n=2$, when the perturbation contributes to that
+coefficient.
+
+Write $\Lambda$ for the centered extended type of $\Pi$ and
+$\theta$ for its scalar character on $U_E^1=1+\pp_E$.
+With $p(C)=-TC'/C$ the two boundary formulas specialize to
+\begin{equation}\label{eq:standard-label}
+ L(C)=\theta(C(x))^{-\sigma}(-1)^{h[T^w]A p(C)} .
+\end{equation}
+Indeed in \eqref{eq:boundary} the coefficient at monic index $hi+1$
+after scaling by $t^i$ reduces to $A_{w-i}$. In the reverse formula
+\eqref{eq:reverse-split} deduced from \eqref{eq:matrix}, the
+coefficient of $Z^{hi-1}$, divided by
+the constant term and scaled by $t^{-i}$, has the same reduction.
+These hold for $1\leq i\leq w$ with missing coefficients of $A$ set
+to zero. In particular
+\begin{equation}\label{eq:standard-field}
+ \Lambda(\lambda)^{-n}=\theta(A(x))^{-\sigma}=L(A).
+\end{equation}
+Here we used \eqref{eq:standard-prime}, the trivial center, the
+triviality of $\theta$ on $U_E^{w+1}$, and $A p(A)=-TA'$.
+
+Let $\mathfrak P^j$ be the lattice of endomorphisms carrying
+$\pp_E^i$ into $\pp_E^{i+j}$ for every $i$. Put
+$l=\lfloor w/2\rfloor+1$ and $b=\lceil w/2\rceil$.
+For this minimal type of multiplicity one we use
+\cite[Section 6, Local input 16.1(i)--(iii)]{R}. The restriction of
+$\Lambda$ to $J^1=U_E^1(1+\mathfrak P^b)$ is irreducible and
+\[
+ \Lambda(1+Z)=\psi(\operatorname{tr}(\lambda Z))\,\mathrm{Id}
+          \qquad (Z\in\mathfrak P^l).
+\]
+The scalar action of $U_E^1$ and this rule specify the simple
+character on $H^1=U_E^1(1+\mathfrak P^l)$. We use a unitary model
+of the type. The quotient of its inducing group by $F^\times$
+is compact.
+
+In the Godement--Jacquet functional equation we use the positive trace
+kernel and the function $\Phi$ supported on $1+\mathfrak P^l$ with
+$\Phi(1+Z)=\psi(-\operatorname{tr}(\lambda Z))$. For the convention
+in Swan conductor one see \cite[Section 2.2, Lemma]{BH}.
+The trace dual of $\mathfrak P^l$ is $\mathfrak P^{1-l}$ for this
+character. Indeed in the basis $1,x,\ldots,x^{n-1}$ the $(i,j)$
+entry has valuation at least $\lceil(l+j-i)/n\rceil$, and the
+dual bound on the transposed entry is one minus that integer.
+Thus
+\[
+ \widehat\Phi(Y)=\operatorname{vol}(\mathfrak P^l)
+     \psi(\operatorname{tr}Y)\,
+     \one_{\lambda+\mathfrak P^{1-l}}(Y),\qquad
+ \lambda+\mathfrak P^{1-l}=\lambda(1+\mathfrak P^b).
+\]
+Take the matrix coefficients given by vectors supported on the
+inducing group in the compact induction. There they are the matrix
+coefficients of $\Lambda$, and the dual integral uses $\Lambda(Y^{-1})$.
+The direct integral is a positive scalar times the identity. At
+$Y=\lambda(1+V)$ the operator in the dual integral, apart from a
+positive scalar, is
+\begin{equation}\label{eq:standard-integral}
+ \psi(\operatorname{tr}(\lambda V))\Lambda(1+V)^{-1}
+                         \Lambda(\lambda)^{-1},
+\end{equation}
+since $\psi(\operatorname{tr}\lambda)=1$. The determinant modulus
+is constant there and all cosets modulo $\mathfrak P^l$ in
+$\mathfrak P^b$ have equal measure. Both Euler factors are trivial.
+Thus a unitary scalar obtained by summing \eqref{eq:standard-integral}
+and normalizing by a positive real number is exactly $W(\Pi)$.
+
+For odd $w$ one has $b=l$, so $J^1=H^1$ and the type is
+one-dimensional. The first two terms of \eqref{eq:standard-integral}
+cancel, leaving $W(\Pi)=\Lambda(\lambda)^{-1}$. This proves
+\eqref{eq:standard-power} by \eqref{eq:standard-field} for odd $w$.
+
+\subsection{The cyclic operator at the middle grade}
+
+Suppose $w=2a$, so $n$ is odd and $(2a,n)=1$. We first record
+\begin{equation}\label{eq:standard-traces}
+ \Tr_{E/F}(\lambda x^a)\in\pp_F,\qquad
+ \overline{\Tr_{E/F}(x^{-a})}=h p_a(A).
+\end{equation}
+For $\sigma=1$ one has $\lambda x^a=t^a\lambda^{ha+1}$. Apart
+from the perturbation, the first possible nonleading index of
+$P_\lambda$ is $ha+h+1$. Newton identities through index $ha+1$
+therefore give the first assertion. For $\sigma=-1$ one has
+$\lambda x^a=t^{-a}\lambda^{1-ha}$. The normalized polynomial
+$P_\lambda(Z)/P_\lambda(0)=\det(1-Z\lambda^{-1})$ has no terms
+of indices $1$ through $ha-1$ except $-t^{N+w}Z$. Thus
+$\Tr_{E/F}(\lambda^{1-ha})$ is divisible by $t^{N+w}$.
+For the second assertion the monic polynomial of $x$ agrees with
+$Z^n-tA(Z)^h$ modulo $t^2$. Indeed their difference has degree
+less than $n$ and its value at $x$ has base valuation at least two
+by \eqref{eq:standard-prime}. The distinct fractional valuations
+of $1,x,\ldots,x^{n-1}$ force every coefficient into $t^2\OO_F$.
+Dividing the monic polynomial by its constant term gives
+$\det(1-Zx^{-1})$, whose coefficients below degree $n$ are integral
+and reduce to those of $A(Z)^h$. Logarithmic differentiation
+through degree $a<n$ gives the claimed trace residue.
+
+For $V\in\mathfrak P^a$ denote its class in
+$\mathfrak P^a/\mathfrak P^{a+1}$ by $v=(v_i)_{i\in\mathbf Z/n}$,
+where $Vx^i\equiv v_i x^{i+a}\bmod\pp_E^{i+a+1}$.
+This identifies the quotient with $\F_2^n$. The bases are periodic
+up to multiplication by $t$ since $x^n/t$ has residue one.
+Define
+\[
+ T(v)=\psi(-\operatorname{tr}(\lambda V))\Lambda(1+V),\qquad
+ B(v,z)=\sum_{i\bmod n}v_{i+a}z_i,\qquad
+ G=2^{-n/2}\sum_{v\in\F_2^n}T(v)^{-1}.
+\]
+Changing $V$ by $Z\in\mathfrak P^{a+1}$ changes the group element
+by the right factor $1+(1+V)^{-1}Z$. Its strict trace cancels the
+additive change since $VZ\in\mathfrak P^{2a+1}$. The product of
+two lifts contributes the extra trace of $\lambda VZ$ for
+$V,Z\in\mathfrak P^a$. On the successive grades this has trace
+residue $B(v,z)$, since $\lambda x^{2a}$ has residue one.
+Consequently
+\begin{equation}\label{eq:standard-cocycle}
+ T(v)T(z)=(-1)^{B(v,z)}T(v+z),\qquad
+ T(\one)=\eta\,\mathrm{Id},\quad \eta=\theta(1+x^a).
+\end{equation}
+Here $\one$ is the constant word of ones, lifted by multiplication
+by $x^a$, and we used \eqref{eq:standard-traces}. In particular
+$\eta^2=(-1)^n=-1$.
+
+\begin{lemma}\label{lem:standard-operator}
+The operator $G\Lambda(\lambda)^{-1}$ is a unitary scalar and
+\begin{equation}\label{eq:standard-G}
+ G^n=\frac{1-(-1)^{(n-1)/2}\eta}{\sqrt2}\,\mathrm{Id}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In $G^*G$ the terms with difference $z$ give
+$2^{-n}\sum_v(-1)^{B(z,v)}T(z)$. The bilinear form $B$ is
+nondegenerate, so $G^*G=1$. Write $(Sz)_i=z_{i+2a}$.
+Then $B(z,v)=B(v,Sz)$. Expanding by \eqref{eq:standard-cocycle}
+gives $GT(z)=T(Sz)G$, since the signs at $T(v)$ have exponents
+$B(v,v)+B(z,v)$ and $B(v,v)+B(v,Sz)$ respectively. Conjugation by
+$\Lambda(\lambda)$ implements the same shift. In fact $\lambda$
+has grade $-2a$ with leading coefficient one and the trace in
+$T(v)$ is unchanged under this conjugation. The operators $T(v)$
+act irreducibly since they and the scalars generate the action of
+$J^1$. Schur's lemma gives the scalar assertion, and $S^n=1$ gives
+that $G^n$ is scalar as well.
+
+The radical of $B+B^{\mathsf t}$ consists of the constants, since
+its equations are $v_{i+a}=v_{i-a}$ and $(2a,n)=1$.
+For a nonconstant word, conjugation by a suitable $T(z)$ negates
+$T(v)$, so its trace vanishes. As $n$ is odd, the even-weight words
+represent the quotient by constants exactly once. Their matrices
+are mutually orthogonal for the trace inner product and span an
+algebra by \eqref{eq:standard-cocycle}. This is the full endomorphism
+algebra by irreducibility. Thus the type has dimension
+$d_0=2^{(n-1)/2}$.
+
+% visual:start cycles
+Figure~\ref{fig:cycles} illustrates the two roles of the shift
+for $h=2$, $w=4$ and $n=9$. Its single cycle forces the radical
+to consist of constant words, whereas the cycles of its third
+power will count the basis matrices fixed by conjugation.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\foreach \j in {0,...,8}{
+ \pgfmathtruncatemacro{\k}{mod(4*\j,9)}
+ \node[draw=ink,fill=ink!5,circle,minimum size=16pt,inner sep=0pt] (s\j) at ({54*cos(90-40*\j)},{54*sin(90-40*\j)}) {$\k$};
+}
+\foreach \j in {0,...,8}{
+ \pgfmathtruncatemacro{\k}{mod(\j+1,9)}
+ \draw[ink,-{Stealth[length=4pt]}] (s\j) to[bend left=10] (s\k);}
+\node[ink] at (0,5) {$S$};
+\node[guide] at (0,-10) {one cycle};
+\draw[guide!48] (94,-56)--(94,56);
+\node[ink] at (176,53) {$S^3$};
+\node[ink] at (277,53) {even words};
+\foreach \j/\tone in {0/sea,1/rust,2/ink}{
+  \pgfmathsetmacro{\level}{29-33*\j}
+  \foreach \k in {0,1,2}{
+    \pgfmathtruncatemacro{\idx}{\j+3*\k}
+    \node[circle,draw=\tone,fill=\tone!7,minimum size=16pt,inner sep=0pt] (c\j\k) at ({138+38*\k},\level) {$\idx$};}
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j1) -- (c\j2);
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j0) -- (c\j1);
+  \draw[\tone,-{Stealth[length=4pt]}] (c\j2.south) to[out=-136,in=-44] (c\j0.south);
+}
+\foreach \j/\bits in {0/000,1/011,2/101,3/110}{
+ \node at (277,{28-23*\j}) {$\bits\,\bits\,\bits$};}
+\end{tikzpicture}
+\caption{On coordinate indices we follow $i\mapsto i+4$ in
+$(Sz)_i=z_{i+4}$. The third power has the three cycles shown at
+right. An $S^3$-fixed word repeats three bits three times, so exactly
+four of the eight choices have even weight.}\label{fig:cycles}
+\end{figure}
+
+% visual:end cycles
+We identify scalar operators with their values. Expanding
+$2^{n^2/2}G^n$ gives an integral linear combination of the $T(v)$.
+Taking the trace divided by $d_0$ leaves a Gaussian integer of norm
+$2^{n^2}$, since the only surviving words are $0,\one$ and $G$ is
+unitary. Unique factorization in $\mathbf Z[i]$ and
+$2=-i(1+i)^2$ imply $G^n\in\mu_8$. Choose $c\in\mu_8$ with
+$c^n=G^n$ and put $U=c^{-1}G$. For every $d\mid n$ the same
+expansion puts $\operatorname{tr}U^d$ in $\mathbf Q(\zeta_8)$.
+Since $U^n=1$ the trace is an algebraic integer in
+$\mathbf Q(\zeta_n)$. The two cyclotomic fields intersect in
+$\mathbf Q$ since $n$ is odd, so the trace is a rational integer.
+
+Conjugation by $U^d$ permutes the even-weight basis by $S^d$ with
+no scalar multipliers. The fixed words consist of $n/d$ repeats
+of a word of length $d$. As $n/d$ is odd, the short word must
+have even weight. Taking the trace of conjugation on endomorphisms
+gives
+\[
+ |\operatorname{tr}U^d|^2=2^{d-1},\qquad
+ \operatorname{tr}U^d=s_d\,2^{(d-1)/2},\qquad s_d\in\{1,-1\}.
+\]
+For a prime $\ell\mid n/d$, reduction of the eigenvalue sum gives
+\[
+ \operatorname{tr}U^{\ell d}
+       \equiv(\operatorname{tr}U^d)^\ell
+       \equiv\operatorname{tr}U^d\pmod{\ell}.
+\]
+The congruence descends to the rational integers by integrality.
+Euler's criterion and oddness of $d$ give
+$s_d=(\frac{2}{\ell})s_{\ell d}$, since the signs are distinguished
+modulo $\ell$. Descending from $s_n=1$ yields
+$s_1=(\frac{2}{n})$, with the Jacobi symbol counting prime
+multiplicities. Finally only $0,\one$ contribute to
+$\operatorname{tr}G$, giving
+\[
+ \operatorname{tr}G=\frac{1-\eta}{\sqrt2},\qquad
+ G^n=c^n=
+ \left(\left(\frac{2}{n}\right)\frac{1-\eta}{\sqrt2}\right)^n .
+\]
+Using $(\frac{2}{n})=(-1)^{(n^2-1)/8}$ and $\eta^2=-1$ gives
+\eqref{eq:standard-G} on the four odd classes modulo eight.
+\end{proof}
+
+\subsection{The middle coefficient and the inverse power}
+
+For $w=2a$ the integral \eqref{eq:standard-integral} gives
+$W(\Pi)=G\Lambda(\lambda)^{-1}$ by
+Lemma~\ref{lem:standard-operator}. These two operators commute
+because their quotient is scalar. It remains to express $\eta$ by
+the label. We evaluate $f(x)$ using $1+x^a/A(x)$, which is a valid
+lift since $n>w$. Its quotient by $1+x^a$ belongs to $U_E^{a+1}$.
+By \eqref{eq:standard-prime},
+\[
+ \lambda\left(\frac{f(x)}{1+x^a}-1\right)
+ \equiv x^{-a}\frac{1-A(x)}{1+x^a}
+ \equiv x^{-a}-\lambda x^a\pmod{\pp_E}.
+\]
+The trace of $\pp_E$ lies in $\pp_F$ by the full ideal chain.
+The strict character and \eqref{eq:standard-traces} therefore give
+$\theta(f(x))=\eta(-1)^{h p_a(A)}$. On the other hand,
+\[
+ A p(f)=\frac{T^a(TA'/A-a)}{1+T^a/A},\qquad
+ [T^{2a}]A p(f)=p_a(A)+a\quad\text{in }\F_2 .
+\]
+The two occurrences of $h p_a(A)$ cancel in
+\eqref{eq:standard-label}, giving
+\begin{equation}\label{eq:standard-middle}
+                         L(f)=(-1)^{ha}\eta^{-\sigma}.
+\end{equation}
+For $n=2ha+1$ one has $(n-1)/2=ha$ and $\eta^{-1}=-\eta$.
+For $n=2ha-1$ one has $(n-1)/2=ha-1$. Thus in both cases
+\[
+ W(\Pi)^n=G^n\Lambda(\lambda)^{-n}
+       =L(A)\frac{1+L(f)}{\sqrt2}=\mathcal W_w(L).
+\]
+Passing from $\Pi$ to $X$ gives the inverse power in the minus
+family. This completes the proof of Theorem~\ref{thm:standard-power}.

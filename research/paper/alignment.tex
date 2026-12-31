@@ -1,0 +1,109 @@
+\subsection{A quartic with a further ramified change}\label{sec:align}
+
+We give a local model for the next comparison. Section~\ref{sec:quarter}
+uses this model to complete the count. Use units $a,c\in\OO_E^\times$
+and an integer $N\ge1$. Let
+\[
+ P(Z)=Z^2+t^N Z-a/t,\qquad P(D)=0,\qquad \gamma=\alpha+D.
+\]
+The new coefficient $C$ will have the same leading quadratic
+relation as $D$. As before $Q_\gamma$ denotes the ground minimal
+polynomial of $\gamma$.
+
+\begin{lemma}\label{lem:align}
+There is a totally ramified quartic $K/E$ with generator $C$ such that
+\[
+ R=P(C),\qquad R^2=ct^{-1}C,\qquad v(R)=-3/4,\qquad v(C)=-1/2.
+\]
+Put $A=\alpha+C$ and $T=Q_\gamma(A)$. On the respective powers
+presentations over $E$ and $F$ the two last changes from $D$ to $C$
+and from $\gamma$ to $A$ have shift $-1/4$ and critical depth $1/4$.
+For the maps to $E[D]$ given by reduction in the two presentations,
+\[
+ L_E'(f(C)+R g(C))=f(D),\qquad
+ L_F'(h(A)+T j(A))=h(\gamma),
+\]
+with $\deg f,\deg g<2$ and $\deg h,\deg j<4$, one has
+$\nu(L_F'-L_E')\ge3/4$. The first pair of polynomials has coefficients
+in $E$, the second in $F$. The prime $tR$ and the element $t^3T$
+have the same initial form.
+\end{lemma}
+\begin{proof}
+Take a root $x$ of the Eisenstein polynomial
+\[
+ X^4+ct^{N+1}X^2-c^2tX-ac^2t.
+\]
+It is separable, since at a root the constant term of its derivative
+has strictly smaller valuation than the other terms. Put
+$C=x^2/(ct)$. Substitution gives $P(C)=x/t$, proving all the
+relations, including $E[C]=E[x]$. For the quadratic, $tD$ satisfies
+an Eisenstein equation of degree two. In the following computations
+$O_{\ge s}$ denotes an element of valuation at least $s$. Write
+$\Delta=\alpha-\alpha^\sigma$. Since $t\Delta$ reduces to one
+and $v(2)\ge1$ in mixed characteristic, we get
+\[
+ tP_\alpha(A)=(t\Delta)C+tC^2,\qquad
+ t^2T=R\,t^2P^\sigma(\Delta+C)=R(1+O_{\ge1}).
+\]
+For the second equality expand the square. The term $2t^2\Delta C$
+has valuation at least $3/2$ when present. In particular $v(T)=-11/4$.
+
+The $E$-basis $1,C,R,CR$ has four distinct value classes. Repeating
+the quadratic action of $D$ on the two blocks, multiplication by $C$
+differs only on $C,CR$, with errors $R,R^2$. Both shifts are $-1/4$.
+Over $F$ use the four vectors
+\[
+  1,\quad A,\quad tP_\alpha(A),\quad A tP_\alpha(A)
+\]
+and their multiples by $T$. This is a valuation basis. Within each
+pair with common fractional weight the leading residues are
+independent by the residue of $tA$. The two pairs have fractional
+weights zero and $1/2$, and multiplication by $T$ gives the other
+two weights. The first four vectors with $\gamma$ substituted for
+$A$ give the analogous basis of $E[D]$ over $F$.
+Consequently $[F[A]:F]=8$ and $[F[\gamma]:F]=4$.
+The action differs from two copies of $\gamma$ only on the last
+vector of each block, by $tT,tT^2$ respectively. The shifts are
+again $-1/4$.
+
+To check the critical depth use \cite[Proposition 6.8]{R}.
+The two predecessors have critical depth $1/2$ by their minimal
+quadratic change. The last coefficient functionals have negatives
+of their degrees $-1/2,-5/2$, respectively, by the bases just
+given. Subtracting $1/4$ gives the two weights $-3/4,-11/4$ of
+$R,T$. In either presentation the square of the block variable has
+its unique expansion in the two blocks. There can be no cancellation
+between blocks by their distinct value cosets. Its initial relation
+therefore has degree two, with nonzero constant term and no linear
+term. The new weight has order two modulo the old value group, so
+the graded quotient is a field in the graded sense. This verifies
+the hypotheses at $1/4$.
+
+Finally $L_E'$ has degree zero by the first basis. In the first
+four ground vectors replace $C^2$ by $a/t-t^NC$ and
+$C^3$ by its linear remainder modulo $P$. The discarded terms are
+$R$ and $(C-t^N)R$, respectively. For $tP_\alpha(A)$ the discarded
+term has valuation $1/4$, a gain of $3/4$. For $A tP_\alpha(A)$
+the coefficients of $C^2,C^3$ have valuations at least zero and
+one. The discarded terms have valuations at least $-3/4$ and
+$-1/4$, respectively, for a vector of valuation $-3/2$.
+The other two vectors are already linear. Reduction of each linear
+remainder agrees with ground evaluation at $\gamma$.
+On the second block replace $t^2T$ by $R$, at a cost of relative
+degree at least one. Multiplication of the linear remainders by
+$R$ gives zero under $L_E'$. The discarded terms retain their
+relative gain of at least $3/4$. Ground evaluation kills the
+whole second block. This proves the asserted bound.
+\end{proof}
+
+For each presentation separately \cite[Lemma 6.9]{R} now gives a
+choice of simple character continuing a prescribed predecessor by
+the linear perturbation on the strict half group. Also, composing
+the difference of evaluations with an increment of degree at least
+$1/4$ costs degree at least one. This estimate concerns the maps
+before the character calculation. At degree one a trace against
+$\alpha$ can still contribute. To turn the model into a comparison
+one must identify the prescribed interior character in the ground
+construction, transport the marked functional, and compare phases
+for the matching and nonmatching columns with the same prime
+choice. The separation argument below will also verify exhaustion.

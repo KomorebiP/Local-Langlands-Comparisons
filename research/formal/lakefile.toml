@@ -1,0 +1,12 @@
+name = "reciprocal_cuts"
+version = "0.1.0"
+defaultTargets = ["ReciprocalCuts"]
+
+[[lean_lib]]
+name = "ReciprocalCuts"
+roots = ["ArithmeticCuts", "Reconstruction", "Moments", "Middle", "Transfer", "Contact", "Multiplicity", "Digit", "ReverseSum", "Quarter", "High", "Defect", "Scalar", "Generation", "ProbeWords", "LongProbes", "Fifth", "OrbitLift", "ReciprocalCuts"]
+
+
+
+
+

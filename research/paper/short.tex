@@ -1,0 +1,201 @@
+\section{The two short mixed-characteristic ranges}\label{sec:short}
+
+We remove the absolute ramification restriction in
+Proposition~\ref{prop:high}. The issue is to transport enough
+of the arithmetic response in the absence of a matching
+truncated ground field at length $\lfloor y\rfloor+1$.
+
+\begin{theorem}\label{thm:short}
+Over every local field with residue field $\F_2$ the conclusions
+of Proposition~\ref{prop:high} and
+Theorems~\ref{thm:regular} and \ref{thm:four} hold for every
+test through rank four in their respective scopes, with
+no restriction on absolute ramification.
+\end{theorem}
+
+\subsection{Responses under unramified extension}
+Allow any finite residue field $k$ of characteristic two in the argument. Use a fixed additive character of conductor ideal the maximal ideal with nontrivial residue character $\psi_k$, and trace pullbacks. For a pure row $Y$ of slope $1<y\le2$ put
+\[
+ B_F(Y,g_z)=
+ \frac{\varepsilon_{F_d}(Y_{F_d}\xi_z)}
+      {\varepsilon_{F_d}(Y_{F_d})},\qquad
+ g_z(T)=\prod_{i=0}^{d-1}(1-z^{q^i}T)
+\]
+for $z$ of degree $d$ in $k_d^\times$. The line $\xi_z$ has digit $z$ on the first principal group, trivial residue and prime values. Multiply over irreducible factors to define $B$ on all constant-one polynomials. All ratios have equal conductor exponents in numerator and denominator. Unramified changes of $Y$ cancel. Induction in dimension zero identifies this with the corrected ratio of Section~\ref{sec:high}, including $(-1)^{(d-1)\operatorname{Sw}Y}$ from the product of the unramified permutation characters.
+
+A digit can be evaluated over an unramified field larger than its minimal one. The answer is the original ratio raised to the relative degree. Indeed the digit pulls back by norm, and the unramified permutation twists have identical exponents in numerator and denominator. Consequently for an unramified extension $F'/F$ and any polynomial $P$ over its residue field,
+\[
+ B_{F'}(Y_{F'},P)=B_F(Y,N P),                     \tag{H1}
+\]
+where $N$ multiplies the conjugate polynomials. This follows first by
+writing a single orbit over the larger field as part of an orbit
+over the smaller one, with repetitions counted by the degree
+ratio, and then by multiplication. In particular a response that kills the fifth layer continues to kill that layer on every unramified extension, provided it already factors through $G_5$. On $1+cT^5$ the norm induces the residue trace at that layer.
+
+In equal characteristic the Fourier determinant argument of Section~\ref{sec:reverse} with no preliminary steps gives a character through $J=\lfloor y/(y-1)\rfloor$. For the direct ratio here only the rank comparison of the two Fourier stalks is needed. There is no tame replacement of the first slot. With any choice of the conductor-one additive character, changing from the constant-coefficient character with the same residue value by a principal unit adds only a character of $G_1$ by additive covariance. The determinant argument works over all finite constant extensions.
+
+\subsection{Transferring an inducing field at the specified slope}
+
+In mixed characteristic write $F_0=k((t_0))$. By the last-group Brauer argument of Section~\ref{sec:tr-one}, after a harmless unramified shift it suffices to treat
+\[
+                  Y=\operatorname{Ind}_{A/F}\eta
+\]
+where $\eta$ is a finite-order line of break $m=\Psi_{A/F}(y)$ and all permutation breaks of $A/F$ are strictly less than $y$. Indeed all conjugate inducing subgroups contain the last ramification group. The response is multiplicative in this Brauer expression. Let $e=e(A/F)$, $f=f(A/F)$, and $a=\lfloor\Psi_{A/F}(1)\rfloor$. Then
+\[
+                    1\le a\le e\le v_A(2),\qquad m>a .
+\]
+
+Match the maximal unramified subfields. For a prime $\pi$ of $A$ take its monic Eisenstein polynomial $\sum_{i=0}^e p_i Z^i$ over $F_f$. Over the corresponding constants of $F_0$ keep the valuation and leading residue of each nonzero coefficient, with the same zero positions. Take a root $\pi_0$ of that polynomial to define $A_0$. The next check proves separability and the precise ramification comparison
+\[
+ \Psi_{A_0/F_0}(1)=\Psi_{A/F}(1),\qquad
+ \Psi_{A_0/F_0}(y)=m,\qquad
+ \text{all permutation breaks of }A_0/F_0\text{ are }<y.       \tag{H2}
+\]
+
+Give $Z$ weight $v>0$ in the valuation of $A$. The Gauss valuation of the polynomial evaluated at $\pi(1+Z)$ is $e+e\phi_{A/F}(v)$ by \eqref{eq:tr-gauss}. Its candidates are
+\[
+       w_{ij}=v_A(p_i)+i+v_A\binom ij+jv,\qquad 1\le j\le i\le e .
+\]
+At fixed $j$ there is no cancellation, since the finite valuations for distinct $i$ are distinct modulo $e$. The characteristic-two candidates keep exactly those with odd binomial coefficient. All omitted candidates exceed $2e$, which proves the equality at the first threshold once separability is checked.
+
+At $v=m$ the coefficient of $Z$ is the unique minimizing degree. In the product over the roots each other factor is dominated strictly by its constant term because every nonidentity contact is $<m$. Thus some $w_{i1}=e(1+y)\le3e$ is uniquely minimal. If $i$ were even, then
+\[
+                 w_{i2}-w_{i1}=m-v_A(2)
+\]
+would force $m>v_A(2)\ge e$. But $v_A(p_i)+i\ge e$ and $v_A(i)\ge e$, contradicting $w_{i1}\le3e$. Thus $i$ is odd. The derivative survives and the same minimum is strictly attained at degree one over $A_0$. Factoring there shows all other contacts are still $<m$, proving (H2). A contact at least $m$ would contribute a factor with
+a minimizing linear term in addition to the factor at the
+distinguished root. The product of initial polynomials would
+then have degree at least two. This explains the use of the
+strict minimum even at $y=2$.
+
+\subsection{A line quotient at the extra unit digit}
+
+We claim there exists a line $\eta_0$ of break $m$ over $A_0$ for which
+\[
+ B_F(\operatorname{Ind}_{A/F}\eta,\cdot)
+       = B_{F_0}(\operatorname{Ind}_{A_0/F_0}\eta_0,\cdot)
+             \quad\text{up to a character of }G_1.                 \tag{H3}
+\]
+The line will be chosen once for all digits and all constant extensions. By (H2) the right-hand inducing row is pure of slope $y$. Below $y$, near that slope, all conjugate line restrictions still act nontrivially. Above $y$ every such restriction is trivial.
+
+After base extension by $F_d$, the factors of $A\otimes_F F_d$ are unramified extensions $A_s/A$, with $s=d/(d,f)$ and $(d,f)$ different embeddings of the constants. On each component Mackey and induction in dimension zero give
+\[
+ \frac{\varepsilon_{A_s}(\eta_s\rho)}
+      {\varepsilon_{A_s}(\eta_s)},\qquad
+ \eta_s=\eta\circ N_{A_s/A},\qquad
+ \rho=\xi_z\circ N_{A_s/F_d}.
+\]
+Here $\rho$ has break at most $a$ by the upper ramification intersection formula and integrality of line breaks. The same holds on the other side by (H2).
+
+The principal restrictions of $\rho$ through $U^1/U^{a+1}$ agree under $\pi\leftrightarrow\pi_0$ and the matched constants. In fact on $\mathfrak p/\mathfrak p^{e+1}$ the matching of prime expansions is additive and preserves all positive products, since coefficient carries cost at least $e$ and every power has positive degree. For the norm of $1+w$ modulo $t^2$ use the powers basis of the totally ramified extension. Every positive elementary coefficient of multiplication by $w$ is an integral polynomial vanishing upon setting the constant coordinate of $w$ and the nonleading Eisenstein coefficients to zero. The specialized matrix is strictly triangular. Thus each monomial requires only those indicated entries modulo $t^2$ and all other entries modulo $t$. These data agree. For the constant coordinate use the relation for $\pi^e$ with coefficients matched modulo $t^2$. The remaining unramified norm preserves the assertion. This proves the comparison for residue extensions of every degree, also when $a=e$.
+
+Use $\Psi$ for the additive character over $A$ pulled back by trace. Choose $c\in A^\times$ so that $w\mapsto\Psi(cw)$ has conductor ideal $\mathfrak p^{m+1}$ and agrees with $\eta(1+w)$ for $v_A(w)>m/2$. This is the ordinary additive linearization on that subgroup. The same $c$ works over every unramified extension by the norm expansion.
+Write $\mathfrak p$ also for the maximal ideal in each such
+extension when taking a sum there. The line ratio is the ratio of the two unit Tate sums with additive argument $cV$, times $\rho(c)^{-1}$. Factors of this last form with fixed $c$ contribute only on $G_1$ after multiplying over the components. Indeed the product of component norms of $c$ is $N_{A/F}c$, so the value reads the residue trace of $z$ times a fixed ground coefficient. This permits independent choices of $c$ and $c_0$.
+
+If $m>2a$, averaging on $U^{m-a}$ leaves only $V\equiv1\bmod \mathfrak p^{a+1}$ by the perfect additive pairing. The unit quotient is one. The same proof works with any $\eta_0$ of break $m$ over $A_0$, proving (H3) in this case.
+
+Suppose $a<m\le2a$, and write $i=m-a$. Averaging on $U^{a+1}$ retains exactly $V=1+w$ with $w\in\mathfrak p^i$. After discarding common factors the unit ratio is
+\[
+ \frac{\sum_{w\in\mathfrak p^i/\mathfrak p^{a+1}}
+          h_s(w)\rho(1+w)^{-1}}
+      {\sum_{w\in\mathfrak p^i/\mathfrak p^{a+1}} h_s(w)},\qquad
+ h_s(w)=\eta_s(1+w)^{-1}\Psi\big(c\operatorname{Tr}_{A_s/A}w\big).
+\]
+For $s=1$ abbreviate this by $h(w)$. It is well defined because $i+a+1=m+1$ and the linearization holds on $U^{a+1}$. For example, multiplying $V$ by $1+u$ with $v(u)\ge a+1$
+changes the common summand by the additive character at
+$c(V-1)u$, which gives the asserted support. The denominator
+is nonzero by the nonvanishing of the original Tate sum.
+The multiplicative defect is
+\[
+        h(w+u+wu)=h(w)h(u)\Psi(cwu).
+\]
+Only the additive character on $\mathfrak p^{2i}/\mathfrak p^{m+1}$ is needed for this defect. Its length is $m+1-2i=2a-m+1\le a\le v_A(2)$. Match this additive character by $\Psi_0(c_0\,\cdot)$ using the perfect additive pairing on the other field. The top value is nontrivial, hence its conductor ideal is $\mathfrak p_0^{m+1}$. Prime expansions on the two relevant quotients match products $wu$ and all higher products. The possible carry costs $2i+e\ge m+1$.
+
+% visual:start defect
+In Figure~\ref{fig:defect} we take the indices $a=5$, $m=7$.
+The first possible product degree is four. A carry from this
+degree has valuation at least $4+e\ge9$, beyond the last
+degree seven seen by the character.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\node[ink] at (47,31) {Degree in $u$};
+\node[ink,rotate=90] at (-25,-31) {Degree in $w$};
+\foreach \a in {2,...,5}{
+ \node at ({23*(\a-2)+12},13) {$\a$};
+ \node at (-6,{-20*(\a-2)}) {$\a$};
+ \foreach \b in {2,...,5}{
+  \pgfmathtruncatemacro{\d}{\a+\b}
+  \begin{scope}[shift={({23*(\a-2)+12},{-20*(\b-2)})}]
+  \ifnum\d<8\relax
+    \ifnum\d=7\relax \def\tone{ink}\def\fg{white}\else\def\tone{sea!13}\def\fg{ink}\fi
+    \fill[\tone] (-11,-9.5) rectangle (11,9.5);
+    \node[\fg] {$\d$};
+  \else
+    \node[guide!75] {--};
+  \fi
+  \end{scope}
+ }}
+\draw[guide!45] (122,32)--(122,-72);
+\foreach \lev/\lo/\hi/\lab/\col in {10/2/5/{w,\ u\bmod\mathfrak p^6}/sea,-46/4/7/{wu\bmod\mathfrak p^8}/ink}{
+  \node[anchor=west] at (143,{\lev+20}) {$\lab$};
+  \foreach \j in {2,...,8}{
+   \ifnum\j<\lo\relax\def\bg{white}\else
+     \ifnum\j>\hi\relax\def\bg{white}\else\def\bg{\col!12}\fi\fi
+   \draw[guide!38,fill=\bg,thin] ({144+28*(\j-2)},\lev) rectangle ++(28,-20);
+   \node at ({158+28*(\j-2)},{\lev-10}) {$\j$};}
+  \draw[\col,line width=1pt] ({144+28*(\lo-2)},\lev) rectangle ++(112,-20);
+}
+\end{tikzpicture}
+\caption{The defect at $i=m-a=2$. The grid records the degree of a product
+of two digits of $w$ and $u$. Dashes indicate products killed by
+the conductor ideal $\mathfrak p^8$. Although the two intervals
+begin at different depths, each has length four.}\label{fig:defect}
+\end{figure}
+
+\raggedbottom
+% visual:end defect
+Transport $h$ on $\mathfrak p^i/\mathfrak p^{a+1}$ to $h_0$. On $U_0^i$ set
+\[
+       \eta_0(1+w_0)=\Psi_0(c_0w_0)/h_0(w_0).
+\]
+The defect identity proves multiplicativity exactly. On increments of degree $>m/2$ the transported $h_0$ is
+one by the original linearization. Thus this character has
+break $m$ and extends to a finite-order line on $A_0^\times$. For unramified extensions the transfer persists. Indeed put $N(1+w)=1+\operatorname{Tr}w+\sum_{j\ge2}e_j(w)$, with elementary symmetric functions of the conjugates. Then
+\[
+        h_s(w)=h(N(1+w)-1)\,
+                  \Psi\left(-c\sum_{j\ge2}e_j(w)\right).
+\]
+The first term uses only the matched principal units through $a$. The second uses the matched additive quotient starting at $2i$, with all products taken in matched constant extensions. Thus $h_s$ and $\rho$ in both Tate sums agree simultaneously. This proves (H3). The shortened precision comes from transferring the defect of the phase after removing its linear part. Matching the two factors of $h$ separately would demand an extra digit.
+
+Multiplying over the Brauer terms now proves the character law through $G_J$ for every pure row of slope $1<y\le2$, with no bound on absolute ramification or rank.
+
+\subsection{Why the arithmetic character is primitive at rank four and Swan five}
+
+A virtual Brauer expression alone does not give primitivity. For this paragraph take an irreducible $Y$ of rank four and slope $5/4$ over the binary field. Make the image finite, and take the fixed field $B$ of a Sylow two-subgroup of that image. This is a tame extension of odd degree, of ramification index $l$ and residue degree $f$, both odd. The restriction of $Y$ has slope $5l/4$ and remains irreducible by integrality of Swan on every constituent. The image is a finite two-group, so this irreducible is monomial. One can see this by taking a faithful quotient and a noncentral abelian normal subgroup supplied by the second center in a nonabelian two-group. The weight spaces are permuted transitively and give induction from a smaller stabilizer, iterating until a line remains. The last ramification group acts by scalars and is contained in the inducing subgroup. Indeed the original $Y$ is irreducible on wild inertia by coprimality and the self-twist criterion, and the last group is central there. Equivalently every central scalar lies in each weight stabilizer.
+
+Write $H=F_f$ for the maximal unramified subextension of $B$. We have $Y_B=\operatorname{Ind}_{A/B}\eta$ with $[A:B]=4$. This extension is totally ramified because $Y_B$ remains irreducible after every unramified extension by the same denominator argument. It follows that $A/H$ is totally ramified of degree $4l$ and its permutation breaks are all below $5/4$. In fact the last group at $5/4$ lies in the inducing subgroup, and is normal over $H$. Put $W=\operatorname{Ind}_{A/H}\eta=Y_H\otimes\operatorname{Ind}_{B/H}1$. \cite[Theorem 4.9]{DH} on the tame permutation difference and $\xi_z-1$ over each unramified extension gives
+\[
+                        B_H(W,\cdot)=B_H(Y_H,\cdot)^l .
+\]
+The gaps sum to $5/4+(5/4-1)>5/4$. By (H3) this response agrees up to degree one with that of a genuine pure equal-characteristic induction $W_0$ from a totally ramified field of degree $4l$.
+
+That field contains a totally tamely ramified degree-$l$ extension $B_0/H_0$. Indeed $t_0/\pi_0^{4l}$ is a residue lift times a principal unit, and the latter has an $l$th root. The intermediate induction to $B_0$ is a rank-four constituent of the restriction of $W_0$, of slope $5l/4$, and is irreducible on inertia by the same denominator argument. After a finite unramified extension make the tame degree-$l$ extension cyclic and all inertia constituents stable. On inertia the induction is from a normal subgroup with cyclic quotient of order $l$. It splits into $t$ distinct irreducibles differing by tame characters, for some $t\mid l$. Indeed the inducing inertia representation extends to its stabilizer because the intervening quotient is cyclic, and all extensions arise by cyclic characters. Inducing the extensions gives the claimed constituents. After enlarging constants they are Weil rows with irreducible inertia, differing by tame twists including possible unramified changes. Their dimensions are $4l/t$. The responses of these rows are equal by \cite[Theorem 4.9]{DH} against $\xi_z-1$ and a tame difference.
+
+For any one of these rows the wild Fourier output has rank $l/t$ and slope five and is irreducible on inertia. This follows from the local $(\infty,\infty)$ equivalence and its compatibility with constant extension, since the input stays irreducible over every such extension. Its determinant has break five. To check the last point, an odd-rank row irreducible on inertia has wild constituents of dimension one. The tame multiplicity is one and the stabilizer field is totally tamely ramified of degree $l/t$ by \cite[Theorem 2.2 and Proposition 2.3]{R}. The row is induced from a line of break $5l/t$. The determinant of induction is its restriction on base units times a tame determinant. On the last unit layer the inclusion from the base is an isomorphism of the two residue additive groups, since the extension is totally ramified. Hence the determinant is nontrivial there.
+
+Thus this constituent's character on $G_5$ is primitive. The $t$ copies of the same response have odd multiplicity, so their product is primitive too. By (H1) an unramified extension cannot turn a trivial last-layer character into a nontrivial one. Applying this observation first to $W_0$ and then to $Y_H=Y|_H$, using (H3) and the displayed odd-power formula, proves primitivity over the original binary field.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:short}]
+We now have an arithmetic character on $G_J$ in exactly
+the range used in Proposition~\ref{prop:high}, with primitivity
+at $(4,5)$ even in mixed characteristic. Its restriction to
+the binary fifth layer is therefore the unique nontrivial one.
+The split character and the identification by degree-one and
+degree-two probes in that proposition used no assumption on
+absolute ramification. The proof for tame changes was likewise
+independent of it. This proves the extension of the proposition.
+The only use of the range restriction in the two subsequent
+theorems was that proposition.
+\end{proof}

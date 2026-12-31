@@ -1,0 +1,74 @@
+[
+  {
+    "degree": 1,
+    "modulus": 3,
+    "units_per_ring": 4,
+    "digits": 2,
+    "mixed_denominator": [
+      0,
+      2,
+      0,
+      -2
+    ],
+    "equal_denominator": [
+      2,
+      0,
+      -2,
+      0
+    ]
+  },
+  {
+    "degree": 2,
+    "modulus": 7,
+    "units_per_ring": 48,
+    "digits": 4,
+    "mixed_denominator": [
+      -8,
+      0,
+      0,
+      0
+    ],
+    "equal_denominator": [
+      0,
+      0,
+      8,
+      0
+    ]
+  },
+  {
+    "degree": 3,
+    "modulus": 11,
+    "units_per_ring": 448,
+    "digits": 8,
+    "mixed_denominator": [
+      0,
+      16,
+      0,
+      -16
+    ],
+    "equal_denominator": [
+      -16,
+      0,
+      -16,
+      0
+    ]
+  },
+  {
+    "degree": 4,
+    "modulus": 19,
+    "units_per_ring": 3840,
+    "digits": 16,
+    "mixed_denominator": [
+      -64,
+      0,
+      0,
+      0
+    ],
+    "equal_denominator": [
+      64,
+      0,
+      0,
+      0
+    ]
+  }
+]

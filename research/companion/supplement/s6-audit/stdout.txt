@@ -1,0 +1,12 @@
+{
+  "families": 98,
+  "lifts": 504,
+  "profiles": 15,
+  "strict_drop": 50,
+  "strict_lifts": 312,
+  "t1_standard_keys": 15,
+  "t2_standard_keys": 17,
+  "refined_classes": 32,
+  "largest_group": 6,
+  "sha256": "7638c407dd91106a79b72dc6303549f32d8ef909489a07ea7d0510590d5d7ecf"
+}

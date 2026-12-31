@@ -1,0 +1,203 @@
+Local Langlands comparisons for general linear groups
+Komorebi P. | Reference runs for the collected preprints | 30 December 2026
+
+Python 3.12.14, Tectonic 0.17.0+20260731, PyMuPDF, Lean 4.24.0 and 4.34.1.
+The formal projects check selected statements. Passing these checks does
+not establish the local input theorems or certify the papers in full.
+The main and companion module counts overlap. The main verifier lists
+the seven compiler-generated executable companions it omits from replay.
+For the assembled volume we checked internal destinations and preserved
+external URLs. This is not a test of availability of the remote websites.
+
+I and II. Original release verifier with rendering
+--------------------------------------------------
+SHA-256 inventory verified for 353 files.
+SHA-256 matches for 269 files.
+check.py matched.
+even_check.py matched.
+digit_check.py matched.
+quarter_check.py matched.
+gauss_check.py matched.
+probe_check.py matched.
+ReciprocalCuts.pdf 88 pages matched in text and pixels.
+Binary-Local-Factors.pdf 49 pages matched in text and pixels.
+LocalLanglandsFigures.pdf 21 pages matched in text and pixels.
+Rebuilding main project and replaying declarations...
+The reference source digests and replay counts match.
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+ArithmeticCuts: 88 constants, 87 theorem constants
+  Omitting compiler companion LocalMoments.total._unsafe_rec
+  Omitting compiler companion LocalMoments.mass._unsafe_rec
+  Omitting compiler companion LocalMoments.word._unsafe_rec
+Moments: 57 constants, 24 theorem constants
+  Omitting compiler companion UAI5.parity._unsafe_rec
+Reconstruction: 166 constants, 103 theorem constants
+Middle: 79 constants, 63 theorem constants
+  Omitting compiler companion Komorebi.Transfer.total._unsafe_rec
+Transfer: 147 constants, 76 theorem constants
+  Omitting compiler companion LocalContact.power._unsafe_rec
+  Omitting compiler companion LocalContact.orbitProduct._unsafe_rec
+Contact: 109 constants, 49 theorem constants
+Multiplicity: 63 constants, 26 theorem constants
+Digit: 45 constants, 15 theorem constants
+ReverseSum: 27 constants, 14 theorem constants
+Quarter: 27 constants, 19 theorem constants
+High: 45 constants, 18 theorem constants
+Defect: 12 constants, 12 theorem constants
+Scalar: 12 constants, 8 theorem constants
+Generation: 35 constants, 30 theorem constants
+ProbeWords: 14 constants, 13 theorem constants
+LongProbes: 81 constants, 60 theorem constants
+Fifth: 7 constants, 5 theorem constants
+OrbitLift: 46 constants, 29 theorem constants
+External dependencies: 524. Axioms: [Quot.sound, Classical.choice, propext]
+Kernel replay passed for 1060 constants including 651 theorem constants.
+
+202 explicit theorem declarations (including private helpers)
+Rebuilding companion project and checking tables...
+350 public theorems checked across 23 modules.
+40 public theorems use no axioms.
+Axioms found ['Classical.choice', 'Quot.sound', 'propext'].
+Python regenerated both Swan-seven tables in Lean source and checked all three Swan-eight CSV files and the boundary sums.
+All requested checks passed.
+
+III and IV. Extension verifier with both addendum builds
+--------------------------------------------------------
+Lower-layer manifest passed.
+Extension hashes checked.
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'SwanTwo.displacement' depends on axioms: [propext, Quot.sound]
+'SwanTwo.exceptionalConductor' depends on axioms: [propext, Quot.sound]
+'SwanTwo.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.unique' depends on axioms: [propext, Quot.sound]
+'SwanTwo.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanFive.twoSided' depends on axioms: [propext, Quot.sound]
+'SwanFive.power' depends on axioms: [propext, Quot.sound]
+'SwanFive.cubicInverse' depends on axioms: [propext, Quot.sound]
+'SwanFive.separate' depends on axioms: [propext, Quot.sound]
+'SwanFive.centeredTwist' depends on axioms: [propext, Quot.sound]
+'Fourier.swan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reverseOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.commonChoice' depends on axioms: [propext, Quot.sound]
+'Fourier.liftRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.recovery' depends on axioms: [propext, Quot.sound]
+'Assembly.recoverBoth' depends on axioms: [propext, Quot.sound]
+'Assembly.evenShift' depends on axioms: [propext, Quot.sound]
+'Assembly.oddChoice' depends on axioms: [propext, Quot.sound]
+'Assembly.jointLift' depends on axioms: [propext, Quot.sound]
+'Assembly.shapeOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.orbitCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.stabilizer' depends on axioms: [propext, Quot.sound]
+'Assembly.shiftsDiffer' depends on axioms: [propext, Quot.sound]
+'Assembly.uniqueLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.sameSymm' does not depend on any axioms
+'Assembly.sameTrans' does not depend on any axioms
+'Assembly.sameOmitted' depends on axioms: [propext, Quot.sound]
+'Assembly.sameTranslate' depends on axioms: [propext, Quot.sound]
+'Assembly.reducedSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.attain' depends on axioms: [propext, Quot.sound]
+'Assembly.matchCentered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.counts' does not depend on any axioms
+'Assembly.sameReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.separateLifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.commonFibers' depends on axioms: [propext]
+'Assembly.matchFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.fourDigits' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.middle' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.strictPower' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.rankTwoCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.shallower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.strictForward' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.strictReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.mixedHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.mixedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoints.horner' does not depend on any axioms
+'TwoPoints.boundedShift' depends on axioms: [propext, Quot.sound]
+'TwoPoints.cancelLeft' does not depend on any axioms
+'TwoPoints.cancelRight' does not depend on any axioms
+'TwoPoints.strip' depends on axioms: [propext, Quot.sound]
+'TwoPoints.fromTop' depends on axioms: [propext, Quot.sound]
+'TwoPoints.fullJet' depends on axioms: [propext, Quot.sound]
+'TwoPoints.window' depends on axioms: [propext, Quot.sound]
+'TwoPoints.uniqueness' depends on axioms: [propext, Quot.sound]
+'TwoPoints.doubleZero' depends on axioms: [propext, Quot.sound]
+'TwoPoints.tailStep' depends on axioms: [Quot.sound]
+'TwoPoints.conjugate' depends on axioms: [Quot.sound]
+'TwoPoints.shiftedStep' depends on axioms: [propext, Quot.sound]
+'TwoPoints.twice' depends on axioms: [propext, Quot.sound]
+'TwoPoints.divideCorrect' depends on axioms: [Quot.sound]
+'TwoPoints.fits' depends on axioms: [propext, Quot.sound]
+'TwoPoints.reconstruct' depends on axioms: [propext, Quot.sound]
+SwanTwo: 128 constants, 82 theorem constants
+SwanFive: 27 constants, 20 theorem constants
+Fourier: 20 constants, 20 theorem constants
+Assembly: 184 constants, 113 theorem constants
+ChangeBounds: 43 constants, 43 theorem constants
+TwoPoints: 56 constants, 45 theorem constants
+External dependencies: 333. Axioms: [Quot.sound, Classical.choice, propext]
+Kernel replay passed for 458 constants including 323 theorem constants.
+matrices.py passed 256 cosets, 2048 generator products, two parity signs, T^8 and GJ phase verified.
+illustrations.py passed Verified both sign grids, 128 summands, 120 permutations per case, 98 families and 504 centered rows.
+four/chain.py passed 
+four/octic.py passed 
+five/compare.py --companion companion/supplement/swan-five.csv passed 16 families, 16 distinct cubic signatures, 112 pair quotients verified.
+six/induced.py passed 48 Fourier-line records, 192 full-Swan quartic phases, 48 distinct minimal types.
+six/drop.py passed 22 induced contact records, 88 quartic comparisons, exact Gaussian sums.
+six/quadratic.py passed All 28 distinct torsion-one signatures and 112 contact expressions agree.
+six/joint.py passed 28 distinct joint signatures, 112 contact entries. Independent of archived tables.
+six/joint22.py passed 22 distinct joint signatures, 88 contact entries. Independent of archived tables.
+six/check.py passed 98 orbits, 392 normalized entries, 504 distinct seven-test records
+four/fieldcheck.py Direct norms to x and w verified. All four rho choices, 8 quartic shifts and 448 pole reductions passed.
+six/weakcheck.py Five opposite volume pairs, 256 mask pairings, 8192 quartic boundary evaluations.
+six/rankcheck.py 629 models, 39802 strict units, 191 even middle signs, 187870 unequal-slope pairs.
+Strict exponents {0: 20776, 1: 19026} middle exponents {1: 115, 0: 76} pair correction exponents {(1, 1): 45280, (0, 0): 118133, (1, 0): 9546, (0, 1): 14911}
+Tectonic build passed without box or reference warnings.
+Rank change PDF built without box or reference warnings.
+
+Two companion experiments
+-------------------------
+64 families; 8 lower tuples; 23 signatures with W^8; sizes {8: 1, 4: 6, 2: 16}.
+44 octics; 88 cubic tests; 19 lower signatures with W^8; middle sums passed.
+44 octic standards and 176 quartic entries verified, including both tower orientations.
+Primitive characters checked by exact Fourier sums: {2: 1, 4: 4, 6: 16, 8: 64, 10: 256, 12: 1024, 14: 4096}
+Separating fixed subsets of seven by size 1, 2, 3 (include standard = False): [0, 0, 24]
+Separating fixed subsets of seven by size 1, 2, 3 (include standard = True): [0, 0, 24]
+64 families, 448 line quotients, 512 centered rows. Three probes H3 H7 H11 suffice.
+All 44 binary and four quadratic-residue sample sums reproduced by full Tate enumeration.
+Decoder: 512 lifts recovered, 64 accepted triples and 448 rejected triples.
+Both tables verified byte for byte.
+
+Twists and counts
+-----------------
+Twist transfer: 21 extensions with break choices, 100 matched pairs of twists, 2669 ratios by finite Fourier inversion.
+48 pairs had different raw denominator sums before cancellation.
+Q_2 octic by cubic Tate sums: 176 level-one, 352 at 4/3, 704 at 5/3.
+Ranks up to seven: checked the quadratic exceptions and the quartic two-jump bounds.
+Swan 0-7: 291 families, 1446 lifts. Swan 8: 9324 families, 11802 lifts by two counts.
+
+Standalone TeX builds
+---------------------
+ReciprocalCuts.tex 88 pages matched in text and pixels. Bookmarks and link counts match.
+Binary-Local-Factors.tex 49 pages matched in text and pixels. Bookmarks and link counts match.
+LowerLayers.tex 21 pages matched in text and pixels. Bookmarks and link counts match.
+RankChange.tex 12 pages matched in text and pixels. Bookmarks and link counts match.
+LocalLanglandsFigures.tex 21 pages matched in text and pixels. Bookmarks and link counts match.
+Introduction.tex 2 pages matched in text and pixels. Bookmarks and link counts match.
+
+Collected volume and navigation
+-------------------------------
+193 pages match their source text and rendering.
+1044 links and 169 bookmarks verified, with page labels for each paper.

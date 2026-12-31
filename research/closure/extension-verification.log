@@ -1,0 +1,102 @@
+Lower-layer manifest passed.
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'SwanTwo.displacement' depends on axioms: [propext, Quot.sound]
+'SwanTwo.exceptionalConductor' depends on axioms: [propext, Quot.sound]
+'SwanTwo.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.unique' depends on axioms: [propext, Quot.sound]
+'SwanTwo.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanFive.twoSided' depends on axioms: [propext, Quot.sound]
+'SwanFive.power' depends on axioms: [propext, Quot.sound]
+'SwanFive.cubicInverse' depends on axioms: [propext, Quot.sound]
+'SwanFive.separate' depends on axioms: [propext, Quot.sound]
+'SwanFive.centeredTwist' depends on axioms: [propext, Quot.sound]
+'Fourier.swan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reverseOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.commonChoice' depends on axioms: [propext, Quot.sound]
+'Fourier.liftRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.recovery' depends on axioms: [propext, Quot.sound]
+'Assembly.recoverBoth' depends on axioms: [propext, Quot.sound]
+'Assembly.evenShift' depends on axioms: [propext, Quot.sound]
+'Assembly.oddChoice' depends on axioms: [propext, Quot.sound]
+'Assembly.jointLift' depends on axioms: [propext, Quot.sound]
+'Assembly.shapeOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.orbitCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.stabilizer' depends on axioms: [propext, Quot.sound]
+'Assembly.shiftsDiffer' depends on axioms: [propext, Quot.sound]
+'Assembly.uniqueLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.sameSymm' does not depend on any axioms
+'Assembly.sameTrans' does not depend on any axioms
+'Assembly.sameOmitted' depends on axioms: [propext, Quot.sound]
+'Assembly.sameTranslate' depends on axioms: [propext, Quot.sound]
+'Assembly.reducedSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.attain' depends on axioms: [propext, Quot.sound]
+'Assembly.matchCentered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.counts' does not depend on any axioms
+'Assembly.sameReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.separateLifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assembly.commonFibers' depends on axioms: [propext]
+'Assembly.matchFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.fourDigits' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.middle' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.strictPower' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.rankTwoCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.shallower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.strictForward' depends on axioms: [propext, Quot.sound]
+'ChangeBounds.strictReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.mixedHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChangeBounds.mixedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPoints.horner' does not depend on any axioms
+'TwoPoints.boundedShift' depends on axioms: [propext, Quot.sound]
+'TwoPoints.cancelLeft' does not depend on any axioms
+'TwoPoints.cancelRight' does not depend on any axioms
+'TwoPoints.strip' depends on axioms: [propext, Quot.sound]
+'TwoPoints.fromTop' depends on axioms: [propext, Quot.sound]
+'TwoPoints.fullJet' depends on axioms: [propext, Quot.sound]
+'TwoPoints.window' depends on axioms: [propext, Quot.sound]
+'TwoPoints.uniqueness' depends on axioms: [propext, Quot.sound]
+'TwoPoints.doubleZero' depends on axioms: [propext, Quot.sound]
+'TwoPoints.tailStep' depends on axioms: [Quot.sound]
+'TwoPoints.conjugate' depends on axioms: [Quot.sound]
+'TwoPoints.shiftedStep' depends on axioms: [propext, Quot.sound]
+'TwoPoints.twice' depends on axioms: [propext, Quot.sound]
+'TwoPoints.divideCorrect' depends on axioms: [Quot.sound]
+'TwoPoints.fits' depends on axioms: [propext, Quot.sound]
+'TwoPoints.reconstruct' depends on axioms: [propext, Quot.sound]
+SwanTwo: 128 constants, 82 theorem constants
+SwanFive: 27 constants, 20 theorem constants
+Fourier: 20 constants, 20 theorem constants
+Assembly: 184 constants, 113 theorem constants
+ChangeBounds: 43 constants, 43 theorem constants
+TwoPoints: 56 constants, 45 theorem constants
+External dependencies: 333. Axioms: [Quot.sound, Classical.choice, propext]
+Kernel replay passed for 458 constants including 323 theorem constants.
+matrices.py passed 256 cosets, 2048 generator products, two parity signs, T^8 and GJ phase verified.
+illustrations.py passed Verified both sign grids, 128 summands, 120 permutations per case, 98 families and 504 centered rows.
+four/chain.py passed 
+four/octic.py passed 
+five/compare.py --companion companion/supplement/swan-five.csv passed 16 families, 16 distinct cubic signatures, 112 pair quotients verified.
+six/induced.py passed 48 Fourier-line records, 192 full-Swan quartic phases, 48 distinct minimal types.
+six/drop.py passed 22 induced contact records, 88 quartic comparisons, exact Gaussian sums.
+six/quadratic.py passed All 28 distinct torsion-one signatures and 112 contact expressions agree.
+six/joint.py passed 28 distinct joint signatures, 112 contact entries. Independent of archived tables.
+six/joint22.py passed 22 distinct joint signatures, 88 contact entries. Independent of archived tables.
+six/check.py passed 98 orbits, 392 normalized entries, 504 distinct seven-test records
+four/fieldcheck.py Direct norms to x and w verified. All four rho choices, 8 quartic shifts and 448 pole reductions passed.
+six/weakcheck.py Five opposite volume pairs, 256 mask pairings, 8192 quartic boundary evaluations.
+six/rankcheck.py 629 models, 39802 strict units, 191 even middle signs, 187870 unequal-slope pairs.
+Strict exponents {0: 20776, 1: 19026} middle exponents {1: 115, 0: 76} pair correction exponents {(1, 1): 45280, (0, 0): 118133, (1, 0): 9546, (0, 1): 14911}
+Tectonic build passed without box or reference warnings.
+Rank change PDF built without box or reference warnings.

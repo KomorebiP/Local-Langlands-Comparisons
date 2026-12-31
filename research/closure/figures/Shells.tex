@@ -1,0 +1,56 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+% Each cell denotes its whole permitted set of entries, before reduction.
+\foreach \midpt/\forced in {-128/1,128/4}{
+  \begin{scope}[shift={(\midpt,0)}]
+    \ifnum\forced=1
+      \node[text=ink] at (0,73) {\textsc{Nonscalar} $C\quad \ell=8$};
+      \node at (0,56) {$Y'=tY,\quad j=1$};
+    \else
+      \node[text=ink] at (0,73) {\textsc{Scalar} $C\quad \ell=6$};
+      \node at (0,56) {$Y'=Y\Phi^3,\quad j=4$};
+    \fi
+    \foreach \i in {1,...,4}{
+      \foreach \j in {1,...,4}{
+        \ifnum\j=\forced
+          \def\shadecell{rust!10}\def\lettercell{rust}\def\entrycell{0}
+        \else\ifnum\i<\j
+          \def\shadecell{sea!12}\def\lettercell{sea}\def\entrycell{\OO_F}
+        \else
+          \def\shadecell{ink!5}\def\lettercell{ink}\def\entrycell{\pp_F}
+        \fi\fi
+        \fill[\shadecell] ({22*\j-66},{40-20*\i}) rectangle ++(22,20);
+        \node[text=\lettercell] at ({22*\j-55},{50-20*\i}) {$\entrycell$};
+      }
+    }
+    \draw[step=1pt,xstep=22pt,ystep=20pt,white,line width=.8pt]
+       (-44,-40) grid (44,40);
+    \draw[rust,line width=.9pt] ({22*\forced-66},{40-20*\forced})
+       rectangle ++(22,20);
+    \draw[guide] (-47,40)--(-51,40)--(-51,-40)--(-47,-40)
+                 (47,40)--(51,40)--(51,-40)--(47,-40);
+    \ifnum\forced=1
+      \node at (0,-54) {Block row addition};
+      \node[text=ink] at (0,-74)
+        {$P=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)
+          \quad G=\xi(a)$};
+    \else
+      \node at (0,-54) {Block swap};
+      \node[text=ink] at (0,-74)
+        {$P=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)
+          \quad G=-b^{-3}$};
+    \fi
+  \end{scope}
+}
+\node[guide] at (0,56) {$Y'\in p_{22}I_4+\mathfrak r$};
+\node[rust] at (0,30) {$Y'e_j=0$};
+\draw[->,guide] (0,20)--(0,10);
+\node at (0,0) {$\overline{Y'_{jj}}=p_{22}=0$};
+\draw[->,guide] (0,-10)--(0,-20);
+\node at (0,-30) {$Y'\in\mathfrak r$};
+\end{tikzpicture}
+\caption{Support of $Y'$ on each determinant shell. A zero is exact,
+whereas $\pp_F$ permits every multiple of $t$. The outlined entry
+forces the common diagonal residue to vanish.}\label{fig:shells}
+\end{figure}

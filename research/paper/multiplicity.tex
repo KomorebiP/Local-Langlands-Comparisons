@@ -1,0 +1,138 @@
+\section{Arbitrary multiplicity on small wild orbits}\label{sec:mult}
+
+We use residue characteristic two and hypotheses PP1--PP3 of
+\cite[p.~6]{R} in degrees one and two over finite tame extensions,
+including the equal rank-two comparison. For the latter input see
+\cite[Theorem 25.2.21]{Q}. We call $r=d[D:F]$ the full degree of a
+wild orbit, where $d$ is the dimension of one constituent on wild
+inertia and $W_D$ its stabilizer. Equivalently $r$ is the sum of the
+dimensions of the distinct constituents, each counted once.
+
+\begin{theorem}\label{thm:mult}
+In every multiplicity and at every conductor the orbits of full degree
+$r\le 2$ admit bijections onto the corresponding endo-classes. They
+preserve determinants as centers and commute with unramified twists.
+Any two rows so constructed have matching ordinary pair factors.
+If a compatible system as in Theorem~\ref{thm:rows} is given through
+rank $N$, the construction agrees with it on these orbits and matches
+all of its tests through $N$, even above half the rank of the new row.
+\end{theorem}
+
+The rank bound in \cite[p.~105]{R} prevents applying Theorems 18.1 and
+21.2 there directly in large multiplicity. We give the argument from
+the local calculations. The only use of Theorem A is through three.
+
+\subsection{The one-copy data}
+Use \cite{R} Theorem A with $p=2,k=1$ and its construction through rank three. \cite{R} Sections~13, 14 and 23 identify the wild orbit with an oriented endo-class $\Theta$, of degree $r$ and tame parameter field $D$, and the one-copy image with the type normalized in \cite{R} Proposition 18.15. These uses are within the bound. Choose an extension $\eta$ of the wild constituent, write
+\[
+ U=\operatorname{Ind}_{D/F}\eta,\qquad
+ T(\tau)=\operatorname{Ind}_{D/F}(\eta\otimes\tau),
+\]
+and let $\tau$ range over irreducible tame representations of $W_D$ of degree $m$. \cite{R} Theorem 2.2 parametrizes exactly this arithmetic orbit in rank $rm$. Write $K$ for the oriented parameter field with $[K:D]=d$ totally ramified. For $r=2$, either $D=F$ and $d=2$, or $D/F$ is unramified quadratic and $K=D$. For $r=1$, remove the common scalar by opposite twists.
+
+Let $\tau=\operatorname{Ind}_{D_m/D}\chi$ from the unramified extension and let $\lambda_*,r_*$ be the one-copy finite label and simultaneous field scalar. Take precisely \cite{R} (21.1)--(21.2), in the dyadic form
+\[
+ \lambda_m=(\lambda_*\circ N_{k_m/k})\bar\chi^{\,d},
+ \qquad r_m(y)=r_*(y)^m(\det\tau)(N_{K/D}y).
+\]
+Here $k=k_K=k_D$. The quadratic residue character in the formula is trivial in residue characteristic two. The prime value still includes the unramified induction sign $(-1)^{m-1}$ in $\det \tau$. Erasing this sign at even $m$ would change the extension. The orbit lengths are preserved because raising to $d$ is a residue Frobenius power. The prime action varies bijectively since $v_D(N_{K/D}\varpi_K)=1$. The central calculation of \cite{R} Lemma 21.1 gives
+\[
+ \omega_{\Pi(\tau)}(z)=(\det U)(z)^m(\det\tau)(z)^d=\det T(\tau)(z)
+ \quad(z\in F^\times).
+\]
+This proof uses the local type statement \cite{R} 16.1 and compatible simultaneous action of Lemma 16.6 in arbitrary multiplicity. Unramified twisting follows by restriction to $D$ and norm transitivity. If $\eta$ is changed by a tame line, the one-copy scalar changes by the norm pullback by Corollary 18.16 in the bounded construction. This cancels the inverse change in the tame multiplicity factor, including its finite label. Thus this is a bijection on the fixed class as in \cite{R} Lemma 21.1 and the choice check on page 172.
+
+In particular the image of $T(\mu)$ for a tame \emph{line} $\mu$ over $D$ is the actual rank-$r$ one-copy image. This includes $\mu=\det\tau$. When $D\ne F$, this uses Corollary 18.16 with the correctly oriented field. Arbitrary character twists on the ground field alone would not identify the residue labels of all such lines.
+
+\subsection{Same orbit by determinant interpolation}
+
+Fix $\tau,\nu$ of dimensions $a,b$ and put $Z=\tau\otimes\nu^\vee$. We use the second argument dualized. Normalize $\psi_F$ to conductor one and residue character the absolute trace, and $\psi_D=\psi_F\circ\operatorname{Tr}_{D/F}$. In the two models let $E(\tau,\nu)$ be the epsilon factor over $F$, including its whole complex variable, divided by $\varepsilon_D(Z,\psi_D)$. On \emph{both} sides we obtain
+\[
+ \boxed{\quad E(\tau,\nu)=
+ E(1,1)^{ab}
+ \left(\frac{E(\det\tau,1)}{E(1,1)}\right)^b
+ \left(\frac{E(1,\det\nu)}{E(1,1)}\right)^a.\quad}                 \tag{I}
+\]
+All three entries on the right are rank-$r$ by rank-$r$ comparisons with the same one-copy choice. \cite{R} Theorem A identifies them, so (I) is sufficient.
+
+\smallskip\noindent\emph{Arithmetic proof.}
+
+The wild-invariant summand is $\operatorname{Ind}_{D/F} Z$. This follows from Mackey and Schur since different conjugates of the wild constituent are inequivalent. Its Euler factor is $L_D(Z)$, and the positive-break complement has no Euler terms.
+
+For (I) expand using $R_1=\tau-a$ and $R_2=\nu-b$ in the virtual tame representation ring. The constant term is $ab$ copies of $\operatorname{End} U$. In the first linear term use induction in dimension zero and the projection formula to obtain $b$ copies of
+\[
+ R_1\otimes (\eta\otimes U^\vee|_{W_D})=R_1\otimes(1+Y).
+\]
+Here $Y$ has no wild invariants. The second linear term similarly gives $a$ copies of $R_2^\vee\otimes(1+Y^\vee)$. On each Mackey field the mixed change has a tame tensor of two virtual rank-zero changes. Its determinant is trivial. On every positive-break summand the variation is therefore one by the tame determinant rule \cite{R} (21.8), equivalently Deligne--Henniart 4.6. The dimension-zero inductions introduce no constants. The scalar terms together vary by $Z-ab$ over $D$ and are precisely removed by the denominator in $E$. Finally $R_1$ can be replaced in the first positive-break term by $\det\tau-1$ since the two rank-zero changes have the same determinant. The other change is replaced by $(\det\nu)^\vee-1$. This proves (I), including the dual in the second slot. These positive-break variations have zero virtual conductor so the calculation holds for the full epsilon functions.
+
+\smallskip\noindent\emph{Split proof.}
+
+For $r=1$ opposite determinant twists remove the common scalar and \cite{R} Proposition 21.5 gives the entire result. Suppose $r>1$ and $a\ge b$. \cite{R} Theorem 16.2 is a local comparison on a fixed simple character with unrestricted multiplicities. In its depth-zero pair the two undualized factors have the same one-copy twist $r_*$, which cancels after dualizing the second. The finite correction at two is trivial. Under \cite{R} Proposition 21.5 the two factors before this common twist are the unramified inductions over $K$ with tame inducing characters pulled back by the norms $K_j/D_j$, where $j=a,b$. The prime sign in the depth-zero correspondence cancels the one in $\det\tau$ and $\det\nu$, exactly as in \cite{R} pp. 161--162.
+
+Write $\ell_F$ for the last coefficient on the powers basis and choose $C_F\in K^\times$ so that $\psi_F(\ell_F(C_F x))$ has conductor one and the same residue character as $\psi_D$. At this normalized additive character the depth-zero pair gives exactly $L_D(Z)$ and $\varepsilon_D(Z,\psi_D)$. Indeed on each unramified Mackey term of degree $\operatorname{lcm}(a,b)$ the residue label is the $d$th power of the $D$-label and the absolute trace additive character is invariant under this Frobenius power. The unramified prime values agree by the norm of valuation one for a totally ramified field. This handles unramified Euler terms and the induction signs as well. The argument works also for inseparable $K/D$ by the polynomial norm.
+
+Set $A=N_{K/D} C_F$ and $\delta=(\det U)(-1)^{r-1}$. Replacing the normalized character by $\psi_F\circ\ell_F$ and keeping the exterior sign in \cite{R} (16.1) gives
+\[
+ E_{\rm split}(\tau,\nu)
+  =\delta^{ab}|A|_D^{-ab(s-1/2)}
+          (\det\tau)(A)^{-b}(\det\nu)(A)^a .
+\]
+For the sign, $(\det T(\nu))(-1)=(\det U)(-1)^b$ because $\det\nu$ is tame and $-1$ is a principal unit at two. The wild determinant of $U$ need not kill $-1$. This explicit expression obeys (I). The case $a<b$ follows by reversing the two rows and using duality with the inverse additive character. Unequal multiplicities have trivial Euler factors and the centers agree. Additive covariance restores any additive character.
+
+This establishes the common-orbit comparison with no need to identify $A$ independently. An alternative is \cite{R} Proposition 21.8, whose proof uses the supplied degree $d\le r$ over the tame fields $D,N$, as confirmed on p. 162, followed by replaying Sections~21.6--7. Interpolation avoids both that proposition and the independent adjoint sign calculation in Lemma 21.6.
+
+\subsection{Disjoint replacement in arbitrary multiplicity}
+
+For $W$ of a different wild orbit compare $T(\tau)$ with $W^\vee$. Put
+\[
+ U'=T(\det\tau),\qquad
+ T^\circ=(m-1)U\oplus U',\qquad
+ \Pi^\circ=\Pi(1)^{\times(m-1)}\times\Pi(\det\tau).
+\]
+On the Weil side $\tau-(m-1)-\det\tau$ has rank zero and trivial determinant. The tensor $\eta\otimes W^\vee|_{W_D}$ has no wild invariants. The projection formula and tame variation therefore give equality on replacing $T(\tau)$ by $T^\circ$ as in \cite{R} 18.17.
+
+The corresponding split lemma concerns \emph{any} supercuspidal of different endo-class in the second undualized slot. Here is the local argument needed beyond the standing rank range of \cite{R} Section~18.
+
+
+Twist to unitary representatives. For each individual comparison take the finite list consisting of the two aligned presentations and the generic product. Choose the cut $a_0>0$ below every positive distance, with $ma_0$ below the positive gaps, $2a_0<Q_\beta$, $ma_0<1/e_K$ and $\operatorname{den}(e_K a_0)>2m$, imposing also the analogous inequalities in the test slot. These hold simultaneously for a sufficiently small reciprocal of a large prime. No cut uniform in the test conductor is necessary.
+
+Use the local initial-space argument \cite{R} 18.18, pp. 125--130. Its inequalities control offsets, neighboring shears, Heisenberg multiplicity one, the lifting of field translations and the projector identity (7.4). The support exhaustion uses the split conductor and norm computation of \cite{R} Section~7. As explained on p. 172 these inputs precede the comparison with the Weil side. None requires a correspondence of rank $rm$ or a supplied comparison for the test. This is the unrestricted split calculation also replayed on p. 178 in the proof of Lemma 25.2.
+
+For occurrence on the repeated cuspidal take upper fixed Heisenberg vectors and the finite regular Whittaker line, using Lemma 16.6 also over the field of two elements. In the lower parabolic product take sections supported on the parabolic times the initial strict group. On the intersection the lower off-diagonal character is trivial and the modulus is one. The two initial modules thus have the same tensor of diagonal weak actions, with all other entries in the strict group. The same initial-space construction applies to the test.
+
+If $x=g(\beta)\ne0$ with $\deg g<r$, the action of $g(A)$ on these modules is the action of $xI_m$ by the triangular calculation of \cite{R} 18.18(ii). On the repeated module this is
+\[
+ r_*(x)^m(\det\tau)(N_{K/D}x) T_1(x)^{\otimes m}.
+\]
+  On the parabolic sections the modulus is one because the diagonal determinant absolute values are equal, and the $m-1$ original copies plus the single altered copy give this same operator by the one-copy tame twist law. This checks the entire translation character including a prime, even if $m$ is divisible by two. The centers agree. Thus the translation quotient of \cite{R} 18.18(iii) is one. Functional equation gives the other order, and unramified shifts restore the arbitrary representatives.
+
+The split proof just used the calculations underlying \cite{R} 18.18--19. It would be insufficient to appeal to the rank-bounded conclusion of \cite{R} 18.1. For a disjoint test both Euler factors are one. Consequently it remains only to compare $U$ and $U'$ separately with that test.
+
+\subsection{Identification with any preassigned lower system}
+
+First the lower maps commute with contragredients. Induct on rank using the functional equation with the inverse additive character, duality already established for each smaller test, the determinant law, lower surjectivity, generic multiplicativity and the local converse theorem as in \cite{R} 15.5--6. Likewise they agree with \cite{R} Theorem A through $\min(3,N)$ by uniqueness against the common half-rank tests. There is no use of a full all-pairs identity on the prescribed lower system.
+
+For $r\le2$ the needed one-copy comparison against a test of any rank $t\le N$ now holds. If $t\le3$, use Theorem A. If $t\ge4$, then $2r\le t$, so the prescribed system already supplies it. In the latter case $N\ge4$, so the one-copy partners are already prescribed. These observations apply equally to $U'$.
+
+Induct on $n=rm\le N$ to identify the whole prescribed fiber. For a test of rank $t\le n/2$, use its \emph{dual} as the undualized variable $W$. If its orbit coincides, its image is the constructed one by induction, and the interpolation compares the factors. Otherwise its image is outside the class $\Theta$ by injectivity and exhaustion of that class at rank $t$ by the preceding induction. When $r\nmid t$ the class cannot occur by divisibility. The replacement above and the one-copy comparison now give the factors. The constructed and prescribed images have the same center and match every generic test through half rank by surjectivity and \cite{R} 15.5. The local converse theorem \cite{JL} identifies them. Exhaustion here is essential since injectivity on its own would not exclude a stray image in the same endo-class.
+
+
+Once all these fibers are known through $N$, the same two cases apply for \emph{every} $t\le N$ against any newly constructed multiplicity. All comparisons are ordinary after the lower duality check. The standard and Swan requirements follow from the rank-one test. For pairs of newly constructed rows in these fibers, disjoint replacement can be made in both slots and reduces to Theorem A. On a common orbit the interpolation suffices. These last assertions initially use the second slot dualized. 
+
+In fact duality of the entire constructed locus follows by local converse even without any larger prescribed system. Induct on the multiplicity of $T=T(\tau)$. The one-copy case is known, and the dual class corresponds to the dual wild orbit by that case. Compare $\Pi(T^\vee)$ with $\Pi(T)^\vee$ against any split supercuspidal $Z$ of rank at most half. Here $\Pi(T)$ denotes the construction applied to the parameter $T$. If $Z$ has class $\Theta$, write $Z=\Pi(W)$ by exhaustion of this class. Its smaller multiplicity gives $Z^\vee=\Pi(W^\vee)$ by induction. Apply the same-orbit comparison to $T^\vee,W^\vee$ and to $T,W$, dualizing the second slot in each, and use the functional equation on the latter comparison. If $Z$ is outside $\Theta$, use the split replacement on $\Pi(T^\vee)\times Z$ and the reversed dual of the replacement on $\Pi(T)\times Z^\vee$. The two products coincide since the dual presentation uses $\eta^\vee,\tau^\vee$ and $(T^\vee)^\circ=(T^\circ)^\vee$ at the level of one-copy factors, where duality holds. This argument needs no arithmetic partner for $Z$ outside the class. The centers agree, so local converse proves duality. This gives ordinary comparisons for arbitrary pairs of the constructed rows.
+This proves Theorem~\ref{thm:mult}.
+
+\begin{corollary}\label{cor:sixty}
+For binary $F$ the quadratic digit at level one with a tame residual
+quartic gives $60$ inertial families in rank eight matching every
+test through rank four, without a conductor restriction.
+\end{corollary}
+\begin{proof}
+Here $r=2$, $D=E$ is unramified quadratic and $m=4$. Through rank four
+take \cite[Theorem A]{R} through three and \cite[Theorem I.1]{Q} in
+rank four with the same rank-two input. There are
+$(4^4-1)-(4^2-1)=240$ regular characters over the degree-four residue
+extension of the field of size four. Dividing by four gives the count.
+The fixed digit representative has removed the ground Frobenius
+ambiguity. Prime values vary by unramified twisting.
+\end{proof}

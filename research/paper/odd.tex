@@ -1,0 +1,366 @@
+\section{Quadratic digits with odd residual Swan conductor}\label{sec:odd}
+
+We now compare the actual split factors at the two unequal residual
+levels of Section~\ref{sec:contact}. The formulas in this section use
+the local type and projector calculations of \cite[Sections 6, 7, 16
+and 18]{R}. We take the lower maps through four over the relevant
+fields as in Corollary~\ref{cor:sixty}. Their use includes the
+comparisons of ranks two by two and four by two.
+
+\begin{theorem}\label{thm:odd}
+Let $F$ have residue field $\mathbf F_2$, let $E/F$ be unramified
+quadratic, and fix a break-one line $\xi$ over $E$ whose digit has
+orbit length two. For every irreducible rank-four row $U$ over $E$
+of Swan conductor one or three, the parameter
+$\ind_{E/F}(\xi U)$ has a rank-eight supercuspidal partner with the
+prescribed center and all pair factors against tests through rank four.
+The assignments are injective for a fixed digit representative and
+commute with unramified twists. They account for $9+144=153$ inertial
+families.
+\end{theorem}
+
+Let \(F\) have residue field \(\mathbf F_2\), \(E/F\) be unramified quadratic with automorphism \(\sigma\), \(t\) a common uniformizer, \(\psi\) of conductor ideal \(\mathfrak p_F\), and \(\psi_E=\psi\circ\operatorname{Tr}_{E/F}\). Write
+\[
+ \Gamma_L(C,D)=\gamma_L(s,C\times D^\vee,\psi_L)
+\]
+for \emph{split} factors. Take \(\alpha=t^{-1}\zeta\), where \(\zeta\) is a primitive cube root in \(E\). Let \(\xi\) be any unitary character of \(E^\times\) acting on \(1+\mathfrak p_E\) by \(1+u\mapsto\psi_E(\alpha u)\). Put \(P=P_\alpha=(Z-\alpha)(Z-\alpha^\sigma)\).
+
+For \(d\in\{2,4\}\) and \(0<u<d\) relatively prime to \(d\), let \(I=\xi\pi\), where \(\pi\) is a rank-\(d\) supercuspidal over \(E\) of Swan \(u\). We give a type \(X(I)\) on \(\mathrm{GL}_{2d}(F)\) and prove, on the indicated local inputs, that for two such rows \(I,J\) with \emph{different} residual levels,
+\[
+ \boxed{\Gamma_F(X(I),X(J))
+     =\Gamma_E(I,J)\,\Gamma_E(I,J^\sigma).}                         \tag{D1}
+\]
+
+Both $3/4$ against $1/2$ and $1/4$ against $1/2$ occur. For the ordinary pair of Section~\ref{sec:contact} use $I=\xi\pi_U$, $J=\xi\pi_V^\vee$ and dualize the second ground row. Formulas (7.1)--(7.13) cited below refer to \cite{R}.
+
+\subsection{The type and the prime action}\label{odd:1}
+
+It suffices to take unitary data. Write \(y=u/d\). The coprime minimal type of \(\pi\) uses a totally ramified degree-\(d\) field \(K=E[\beta]\), \(v(\beta)=-y\). All valuations here extend \(v(t)=1\). The degree assertion follows also from the denominator of \(y\), since the ramification index divides the rank. The radical index \(u\) is odd. In particular the extended type for \(I\) on the field is a character \(\Lambda_I\) of \(K^\times\), incorporating the twist \(\xi\circ N_{K/E}\). Put
+\[
+ A=\alpha+\beta,\quad Q(Z)=N_{K/E}(Z-A),\quad P_A=QQ^\sigma,
+ \qquad T=P(A)=\beta(\alpha-\alpha^\sigma+\beta).
+\]
+The residue of \(tA\) gives the quadratic unramified subfield, so \(F[A]=K\). At the first change the coefficient is \(\alpha\) of critical depth one. At \(y\) the graded return of \(P(A)\) has denominator \(d\) and nonzero \(d\)-th power on the cyclic basis. Its degree is \(d\) over the preceding graded field since its first \(d\) powers have distinct value classes. This is the full final change, as in \cite{R} Sections~6.3--6.5. Equivalently, in the decomposition of \(F\)-linear endomorphisms into \(E\)-linear and \(\sigma\)-semilinear maps, the leading commutator with \(A\) on the latter is multiplication by \(\alpha-\alpha^\sigma\) of shift \(-1\). On the former it is the minimal commutator with \(\beta\) at \(y\).
+
+Choose the simple character over \(F\) by the strict recursion from \(\alpha\) at \(y\) and the field character \(\Lambda_I|_{U_K^1}\). On the \(E\)-linear strict subgroup this requires the determinant character of \(\xi\) times the linear perturbation by \(\beta\), exactly the restriction defining \(I\) by trace transitivity. This checks the intersection with the field. The choices and transfer here are \cite{R} (6.2), Lemma 6.9 and Section~6.7. In particular neither a norm to \(F\) nor squaring is used on the principal character of \(K\).
+
+We specify the extension on field translations explicitly. For the one-copy Heisenberg representation \(\eta\), the only quotient \(J^1/H^1\) comes from the degree \(1/2\) semilinear maps. Indeed the \(E\)-linear cutoff \(y/2\) misses the lattice \((1/d)\mathbf Z\), and the remaining cutoff is the weak versus strict boundary at \(1/2\) for the scalar predecessor of \(\alpha\). This is the recursion in \cite{R} pp. 23, 35 and Lemma 28.2, here with vanishing new grade. Use \(P\)-blocks numbered \(0,\ldots,d-1\), with weights \(-i(1+y)\), and on each block the basis \(1,\alpha\) over \(F\). In the ordinary powers quotient these basis elements mean \(P^i,ZP^i\). Their identification with \(T^i,\alpha T^i\) in the actual \(E\)-linear coordinates has identity graded map since \(v(A-\alpha)=-y>-1\). Thus the semilinear quotient consists of one slot
+\[
+       i\longrightarrow i+d/2\pmod d
+\]
+for each \(i\), with coefficient in \(k_E\). The congruence follows from \(u\) odd and invertible modulo \(d\).
+
+For the graded semilinear maps \(x\) set
+\[
+ D(x)=\psi(-\operatorname{tr}_F(A X))\,\eta(1+X)
+\]
+using a lift \(X\) of degree at least \(1/2\). This is independent of the lift with the given symbol. A change of degree \(>1/2\) is strict for the predecessor of level one, and its linear trace cancels, with the mixed product above degree one. The law is
+\[
+ D(x)D(x')=\psi(\operatorname{tr}_F(A X X')) D(x+x').
+\]
+Only opposite slots pair. For two opposite semilinear coefficients the commutator pairing is the residue trace pairing with nonzero coefficient \(t(\alpha-\alpha^\sigma)\), up to the invertible slot scalings. Indeed the two compositions have coefficients \(c\,\sigma(c')\) and \(c'\,\sigma(c)\). Taking the trace of their difference after multiplication by \(\alpha\) gives the assertion. Thus each of the two slots is paired perfectly with its opposite, and different pairs commute. On a set of slots containing just one from each pair the representation is additive. The corresponding fixed space is a line by Heisenberg irreducibility. For the upper slots this is the Whittaker marked line, since the lifts can be chosen strictly upper in the \(P\)-blocks and the trace removed is exactly the upper Whittaker character. Write \(e\) for a unit vector on it.
+
+Each field translation \(b\) implements \(D(x)\mapsto D(bxb^{-1})\) on grades, without an extra character. The lift formula proves this because \(b\) commutes with \(A\). Implementers exist by the Heisenberg uniqueness theorem or by taking any extension initially. Principal units act by the prescribed character. For a residue unit choose the implementer fixing \(e\), which is possible since it preserves each slot. Denote by \(W\) the implementer of \(T\) normalized by \(\langle We,e\rangle>0\). The following two checks justify this normalization and its power.
+
+
+The initial action of \(T\) is the cycle \(i\mapsto i+1\) on blocks, with invertible return coefficient. Thus each step replaces exactly one slot by its opposite in the moving polarization. The orthogonal projector onto the invariants of one slot is the average of its \(D\)'s. If \(P_+,P_-\) belong to opposite slots, then \(P_+P_-P_+=|k_E|^{-1}P_+\) by perfect pairing. The projectors for unrelated pairs commute. In particular neighboring marked lines have nonzero overlap.
+
+Let \(P_j\) project to the \(j\)-th translated marked line. The product \(P_d\cdots P_1 e\) is a positive multiple of \(e\). To see this, group the factors by opposing pair. Each pair switches once and then switches back during a full cycle, and the preceding projector identity applies. On the other hand this vector is \(\langle We,e\rangle^d W^d e\), with the overlap positive real by choice. Hence \(W^d e=e\). The same overlap argument shows \(W\) commutes with the normalized residue implementers. Conjugation by one of them gives an implementer of the same substitution and the same positive overlap.
+
+% visual:start slots
+For $d=4$ we can see the change of polarization directly in
+Figure~\ref{fig:slots}. Number the slots cyclically so that the
+initial two upper slots are $0$ and $1$.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+\foreach \j in {0,...,4}{
+  \begin{scope}[shift={({82*\j},0)}]
+   \node[ink] at (0,53) {$P_{\j}$};
+   \draw[sea] (0,-18)--(0,18);
+   \draw[rust,dashed] (-18,0)--(18,0);
+   \foreach \i/\tone in {0/sea,1/rust,2/sea,3/rust}{
+      \pgfmathtruncatemacro{\d}{mod(4+\i-\j,4)}
+      \ifnum\d<2\relax
+        \fill[\tone] ({90-90*\i}:18) circle (3.8pt);
+      \else
+        \draw[\tone,line width=.8pt,fill=white] ({90-90*\i}:18) circle (3.45pt);
+      \fi
+      \node at ({90-90*\i}:29) {$\i$};
+   }
+   \ifnum\j<4\relax
+    \draw[ink,-{Stealth[length=4pt]}] (31,15)--(51,15) node[midway,above] {$T$};
+   \fi
+  \end{scope}
+}
+\draw[guide!45] (-29,-41)--(357,-41);
+\foreach \j/\l in {0/{0\leftrightarrow 2},1/{1\leftrightarrow 3},2/{0\leftrightarrow 2},3/{1\leftrightarrow 3}}
+  \node at ({41+82*\j},-57) {$\l$};
+\end{tikzpicture}
+\caption{A slot with source $i$ has target $i+2$ modulo four. The solid
+and dashed diameters join opposite slots. Filled dots select the
+two slots whose invariants give the marked line. At each step
+exactly one pair switches, and after four steps each has switched
+twice.}\label{fig:slots}
+\end{figure}
+
+% visual:end slots
+Consequently there is a multiplicative family \(W_b\) on \(K^\times\) with these normalizations, trivial on \(t\) and principal units. Indeed \(v_K(T)=-(d+u)\), \(v_K(t)=d\) in integral \(K\)-units, and these integers are coprime. For the one relation \(T^dt^{d+u}\in\mathcal O_K^\times\), both proposed operators implement the same substitution and fix \(e\). Give the field translations in the extended type the action
+\[
+                     \Lambda_X(b)=(-1)^{v_K(b)}\Lambda_I(b) W_b.                \tag{D2}
+\]
+The sign here is the unramified quadratic character of the field line. It is trivial on \(t\) since \(d\) is even, and it is \(-1\) on \(T\) since \(d+u\) is odd. Its necessity will follow from (D4). This prescription extends \(\eta\) because it implements the conjugations and agrees on \(K^\times\cap J^1=U_K^1\). Take the usual compact induction of this extended maximal type. The center restricts as \(\omega_X=\omega_I|_{F^\times}\), appropriate since \(d\) is even. For the single predecessor let \(Z\) be the degree-two full type at \(\alpha\) with field action \(\Lambda_Z=\delta\xi\), where \(\delta\) is the unramified character of \(E^\times\) taking \(t\) to \(-1\). The same sign gives the permutation determinant on \(F^\times\). This line has no nontrivial weak quotient.
+
+\subsection{The two calibrations}\label{odd:2}
+
+We claim
+\[
+ \begin{gathered}
+ \Gamma_F(X(I),Z)=\Gamma_E(I,\xi)\Gamma_E(I,\xi^\sigma),\\
+ \Gamma_F(X(I),1)=\Gamma_E(I,1),\qquad
+ \Gamma_F(Z,1)=-\Gamma_E(\xi,1).
+ \end{gathered}                                   \tag{D3}
+\]
+The equalities include the complex variable. First take phases at the central point. Use \cite[(7.9), (7.12)--(7.13), pp. 40--42]{R}. At the meeting with \(Z\) the comparison map \(L'\) is projection onto block zero, evaluation modulo \(P\). The weak rectangle consists of maps \(v\) from that single block into the row. Modulo its strict rectangle there is only the semilinear slot from zero to \(d/2\). Choose representatives in this one block, so \(L'v=0\).
+
+Here is a direct check of the reduction of the reverse integral to those representatives. For the scalar of the reverse translation \(S=P_A(\alpha)\) remove \(\Lambda_Z(S)^{-1}\). The remaining pointwise expression has the phase of the graph times the two weak evaluations at \(1+vL'\) and \((1+L'v)^{-1}\). For \(v=v_0+h\) with \(v_0\) one of the representatives and \(h\) strict,
+\[
+ 1+vL'=(1+v_0L')\bigl(1+(1-v_0L')hL'\bigr),
+ \qquad 1+L'v=1+L'h.
+\]
+The second row increment inside the product is strict by the bimodule property. The nonlinear correction in it, \(v_0 L'hL'\), has degree \(> (1+y)/2\). If \(L'h\ne0\) its degree on the column is in fact at least one, since the column is unramified and \(h\) has positive shift. Thus the correction lies above one and is invisible. The strict row character at \(1+hL'\) evaluates the predecessor determinant and the linear perturbation. Only the diagonal block \(L'h\) enters the former, since the other entries form a lower shear. The column inverse character cancels this diagonal character. The remaining linear term is \(\psi(\operatorname{tr}_F((L'A-\alpha L')h))\), cancelling the change in the graph. This proves invariance on these cosets. At \(v_0\) the graph term cancels the linear part of the row exactly, leaving \(D(v_0 L')\).
+
+Use the marked vector \(e\) in the row. At this final critical cut the strict character is already present in the inducing space by the defining recursion, so the earlier projections do not change the evaluation. The reverse average is the upper marked functional on the projection of \(e\) to the opposite-slot invariants, positive by the projector calculation above. The forward value after removing \(-\Lambda_I(T)^{-1}\) also has positive phase, since it is the marked functional on \(W^{-1}e\). In particular neither vanishes. The sign \(\omega_Z(-1)^{2d}\) is one. Writing \(a(C)\) for the subleading coefficient of a monic polynomial, we get
+\[
+ \Gamma_F(X(I),Z)\big|_{s=1/2}
+ = \psi\big(2d\,a(P)-2a(P_A)\big)\,
+              \Lambda_I(T)^{-1}\,\xi(S).                              \tag{D4}
+\]
+In fact \(v(S)=-(u+d)\) is odd. The translation contributes \(\Lambda_Z(S)=-\xi(S)\). Its minus sign cancels the minus sign on the inverse of \(T\) in (D2). Omitting either unramified quadratic multiplier would reverse (D4).
+
+Over \(E\) the matched meeting with \(\xi\) is at \(y\). There is no half grade since \(u\) is odd. The other meeting with \(\xi^\sigma\) is at one and has integral weights, again no half grade. On either strict rectangle the graph and linear characters cancel (at the matched meeting the two scalar determinant characters cancel as well). The product of the row translations is \(T\). The two column readings multiply to \(\xi(Q(\alpha)Q^\sigma(\alpha))=\xi(S)\) by conjugating the second reading. The monic terms agree with (D4) by trace transitivity. Both column signs are one since \(d\) is even.
+
+The shifted conductor exponents in the first equality of (D3) are
+$2(d+u)$ over $F$ and $u+d$ in total over $E$ by the resultant
+valuations. This gives the full functions since $q_E=q_F^2$. For the
+standard comparisons at one all weights are integral and the
+rectangle is strict. The row translation $A$ has $v_K(A)=-d$ and
+$tA$ is a unit, so its implementer fixes $e$. Thus the ground phase
+is $\psi(-a(P_A))\Lambda_I(A)^{-1}$, which is the interior phase
+by trace. For $Z$ there is the additional sign $\delta(\alpha)=-1$.
+The exponents are $2d,d$ for the first standard comparison and $2,1$
+for the second. The first equality of (D3) holds in reverse order
+by the functional equation. The two interior center signs multiply
+to one, and the ground ranks are even.
+
+\subsection{An exact variation at two nonzero residual levels}\label{odd:3}
+
+Put the shallower residual row first. Use \(I,A,Q,d,u\) for it and \(J,B,R_0,e,v\) for the other, where \(R_0\) is the degree-\(e\) polynomial over \(E\), \(R=R_0R_0^\sigma\). Here \(e\) denotes the second rank over \(E\). Put \(z=v/e>y=u/d\), \(j=e+v\). Write \(X=X(I), Y=X(J)\), and \(N\) for the companion of \(P^d\) belonging to the normalized generic product of \(d\) copies of \(Z\). Thus \(P_A=QQ^\sigma\), \(P_N=P^d\). Put \(\Delta=A-N\) in the common ordinary powers basis. We get
+\[
+\begin{aligned}
+ \frac{\Gamma_F(X,Y)}{\Gamma_F(Z,Y)^d}
+ &=\psi\bigl(-2e(a(P_A)-a(P_N))\bigr) \\
+ &\qquad{}\cdot\frac{\xi(R(\alpha))^d}{\Lambda_I(R(A))}
+       \,\theta_Y\bigl(P_A(B)/P(B)^d\bigr),                          
+\end{aligned}\tag{D5}
+\]
+where \(\theta_Y\) denotes the principal field character on the second line. This identity keeps the complete phase. The argument is related to \cite[Proposition 28.3, pp. 196--197]{R}, but here a noncritical cut and the integral valuation of the translation allow direct evaluation of both rows. In particular there is no loss of odd-order roots.
+
+\emph{Common cut.} Both ground meetings have predecessor \(\alpha\) and depth \(z\). The two first initial relations at this depth are nilpotent, the second is coprime to them. Indeed \(P(A)\) has shift \(-1-y>-1-z\) on the original line, and \(P(B)\) has shift \(-1-z\) with nonzero return. The powers presentations are those of \cite{R} Sections~6.4--6.5 and pp. 37, 128. In the \(P\)-blocks at cuts \(c\in(y,z]\) the weights on either row are \(-i(1+c)\), \(0\le i<d\), with integral internal weights. The internal field here is unramified and the last-coefficient functional on \(1,\alpha\) has degree \(1\). The weak group at \(c\) uses the \(E\)-centralizer cutoff \(c/2\) and the previous cutoff \(1/2\), with strict inequalities for the strict group. Choose a rational \(c\) strictly between \(y\) and \(z\) whose reduced denominator is greater than \(2d\). An entry degree belongs to \(\mathbf Z+(i-i')c\). It cannot equal \(c/2\), since then \((2(i-i')-1)c\) would be integral. It cannot equal \(1/2\), since for \(i\ne i'\) this would make \(2(i-i')c\) integral, and the diagonal difference gives only integers. Therefore \(J_c=H_c\) on the common row space. This argument uses only the row. The terminal weak rectangle need not be strict.
+
+\emph{Reverse evaluation.} Choose the same column data throughout and initial row vectors with Whittaker values one. For \(X\) take the marked vector of Section~\ref{odd:1}. For \(N\) use the initial character space of \cite{R} Proposition 18.18(i) and the lower-parabolic occurrence argument on p. 130. At \(c\) the two strict characters differ by
+\[
+ l(g)=\psi(\operatorname{tr}_F(\Delta(g-1)))
+\]
+because the predecessor and its transferred character are common. By the preceding equality of groups the projected Whittaker rows satisfy \(W_A(g)=l(g)W_N(g)\) on the whole weak group there. This propagates to \(z\). In fact at successive stages of \cite{R} (7.3)--(7.4) write \(g=u_+g'\) with upper unitriangular first factor and the second in both successive weak groups. The two upper evaluations agree, and \(\Delta u_+=\Delta\) since \(\Delta\) has only a last column. Hence \(l(g)=l(g')\), as required. Inserting \(c\) into the finite subdivision is permissible by \cite{R} pp. 38--39, 128.
+
+The map \(L'\) of \cite{R} (7.11) is unchanged because reduction is by the fixed column relation. At \(g=1+v_0L'\) the new factor \(l(g)\) cancels the graph change \(\psi(-\operatorname{tr}_F(L'\Delta v_0))\) pointwise. The ratio of the two column translations is \(G=P_A(B)/P(B)^d\). It has identity symbol at \(z\) since both initial row relations there are the same. On the column it is a principal field unit. It acts by its initial scalar on every terminal weak translate. To see this, it commutes with \(B\) and has positive increment, hence its commutator with the predecessor has degree strictly greater than \(-z\). \cite{R} Lemma 7.1(ii), (7.1), gives trivial strict character on the commutator with each weak element. The translations commute with the projectors as on \cite{R} p. 128. This reads the factor \(\theta_Y(G)^{-1}\) in the reverse evaluation.
+
+\emph{Forward evaluation.} The valuations \(v_F(R(A))=v_F(R(\alpha))=-j\) use the extended ground valuation. The matching component has \(e\) roots at difference valuation \(-v/e\), and the other \(e\) roots at difference valuation \(-1\). In particular \(t^jR(A)\) is a unit. Hence \(W_{R(A)}\) in (D2) fixes the marked vector, and the sign in (D2) is positive because \(dj\) is even. \cite{R} (7.4) therefore gives the inverse scalar \(\Lambda_I(R(A))^{-1}\) in the forward evaluation. On \(N\) the operator before inversion is \(R(N)\), possibly with nilpotent terms. \cite{R} Proposition 18.18(ii) reduces its action on the initial space to the simultaneous diagonal evaluation \(R(\alpha)\). On the parabolic section its value is \(\Lambda_Z(R(\alpha))^d=\xi(R(\alpha))^d\), since the diagonal modulus is one, the diagonal spaces are one-dimensional, and \(d\) is even. In particular both forward values are nonzero.
+
+The common volume, absolute determinants, forward monic term and column sign cancel. After division by the reverse formula the reverse monic term and the column reading have precisely the signs in (D5), by \cite{R} (7.9), (7.12)--(7.13). Both pairs have the same shifted conductor by the common distance or the determinant, and trivial Euler factors.
+
+\emph{The two interiors.} Apply the preceding row calculation over \(E\) to \(I\) and the product \(\xi^{\times d}\), first against \(J\), then against \(J^\sigma\). The respective distances are \(z\) and \(1\). The predecessor for the row before its scalar change is \(\alpha\), the block variable \(Z-\alpha\), and the weights \(-ic\) at a cut \(y<c<z\). Again \(J_c=H_c\) by the denominator choice. The common comparison continues up to the second meeting at one. At the change the monic binomial basis preserves the weights and the scalar determinant character on the strict group is the linear trace character, by \cite{R} p. 28. The relative row identity thus propagates over this endpoint as well. The field actions for the genuine row are now the character \(\Lambda_I\) itself, so the individual translation valuations need not be integral.
+
+The two row readings multiply to \(\Lambda_I(R(A))^{-1}\xi(R(\alpha))^d\). The genuine column readings, bringing the second back by \(\sigma^{-1}\), are at
+\[
+     \frac{Q(B)}{(B-\alpha)^d}\ ,\qquad
+     \frac{Q^\sigma(B)}{(B-\alpha^\sigma)^d}.
+\]
+They are principal by strict inequality of residual levels, and their product is \(G\). The field restriction on the column is exactly \(\theta_Y\) by construction. Each monic exponent has rank weight \(e\), so the two together agree with the weight \(2e\) in (D5) using \(a(P_A)=\operatorname{Tr}_{E/F} a(Q)\), with the same identity for the predecessor. We conclude
+\[
+ \frac{\Gamma_F(X,Y)}{\Gamma_F(Z,Y)^d}
+   =\prod_{\rho\in\{1,\sigma\}}
+          \frac{\Gamma_E(I,J^\rho)}{\Gamma_E(\xi,J^\rho)^d}.
+\]
+The reversed calibration of (D3) gives (D1). No restriction on the sum of residual levels was used. The target shifted conductor is \(2dj\) over \(F\) and \(dj\) in total over \(E\). Reversal of order follows by the functional equation, since both ranks over \(E\) are even. Unramified twists reduce the general case to the unitary one. A twist with value \(z_0\) at \(t\) on \(E\) gives on the field line \(b\mapsto z_0^{v_K(b)}\), realized by either ground twist with prime value a square root of \(z_0\), since \(f(K/F)=2\). The determinant valuations show equality of twist factors.
+
+\subsection{A regular unramified quartic of level one}\label{odd:4}
+
+Let \(M/F\) be unramified of degree four, containing \(E\). Choose a lift \(\tau\) of \(\sigma\) to \(M\), and put \(D=t^{-1}\rho\) with \(\rho\) a Teichmüller lift of a residue generator of \(k_M/k_F\). Let \(\chi\) be a character of \(M^\times\) acting on \(1+\mathfrak p_M\) by the linear character with coefficient \(D\) for the trace character \(\psi_M\). The digit orbit has length four. Write
+\[
+ B_0(Z)=N_{M/E}(Z-D),\qquad B=B_0B_0^\sigma=N_{M/F}(Z-D).
+\]
+For \(L=F,E\) let \(Y_L\) be the regular full-line type with coefficient \(D\) over \(L\), and field character \(\Lambda_L=\delta_M\chi\), where \(\delta_M\) is the unramified character of \(M^\times\) taking \(t\) to \(-1\). Then
+\[
+ \boxed{\Gamma_F(X(I),Y_F)=
+   \Gamma_E(I,Y_E)\,\Gamma_E(I,Y_E^\sigma).}                      \tag{D6}
+\]
+For ordinary pairs take the contragredient of the test on each side. The argument treats the complete pair phase and includes the principal, tame and prime values of the testing character.
+
+\emph{Prime normalization.} Both normalizations use exactly \(\delta_M\), because \([M:F]\) and \([M:E]\) are both even. The period is one and at level one there is no half grade. Thus the inducing type is one-dimensional with the indicated field action and the strict trace action on positive matrix units. They agree on the intersection by the specified digit. The determinant on \(L^\times\) of the induced Weil character is \(\chi|_{L^\times}\) times the sign of the permutation on unramified cosets, equal to the indicated central restriction. One can also check the prime sign without any correspondence. The standard split factor at the center is \(\psi_M(D)\Lambda_L(D)^{-1}\) by \cite{R} (7.9), (7.12)--(7.13) against the trivial character, since the weights at one are integral and the graph cancels on the strict rectangle. The character factor over \(M\) is \(\psi_M(D)\chi(D)^{-1}\) by the same one-dimensional calculation. The induction sign is \((-1)^{[M:L]-1}\) by the unramified permutation calculation in \cite[p. 122]{R}, agreeing with \(\delta_M(D)^{-1}\). This verifies the standard normalization for both fields. For a given arithmetic quartic the two inducing characters over \(E\) are \(\chi,\chi^\tau\) by Mackey restriction, and the two prescribed matrix characters are their products with the same \(\delta_M\).
+
+\emph{The three split calculations.} All three meetings have zero scalar predecessor at level one. The leading digit of \(I\) lies in \(k_E\setminus k_F\). Neither it nor its conjugate occurs amongst the four digits of \(D\), so the initial relations in every comparison are coprime. At one the powers weights are integral. The two weak groups and the weak rectangle are strict. In (7.13) the strict linear traces on \(1+v_0L'\) and \((1+L'v_0)^{-1}\) cancel the graph pointwise. Concretely, terms quadratic in \(v_0\) have shift at least two before pairing with the multiplication of shift \(-1\). The terminal row translation is evaluated at the initial vector by (7.4). Since \(v_F(B(A))=-4\), its \(W\)-operator fixes the marked vector by (D2) and its unramified sign is one. The reverse translation acts on the one-dimensional test by its field character. The rank of the first slot is even in all three comparisons, so the column signs of (7.9) are one. The resulting ground value at the center is
+\[
+ \psi\bigl(2d\,a(B)-4a(P_A)\bigr)
+         \Lambda_I(B(A))^{-1}\Lambda_F(P_A(D)).
+\]
+Over \(E\) the first value is
+\[
+ \psi_E\bigl(d\,a(B_0)-2a(Q)\bigr)
+         \Lambda_I(B_0(A))^{-1}\Lambda_E(Q(D)).
+\]
+For the second replace \(B_0,D,\Lambda_E\) by \(B_0^\sigma,D^\tau,\Lambda_E^\tau\) while holding \(Q\) and the row action fixed. The two forward actions multiply to the ground action. In the reverse readings transport the second value back by \(\tau^{-1}\). The result is
+\[
+  \Lambda_E(Q(D))\Lambda_E(Q^\sigma(D))
+       =\Lambda_F(P_A(D)),
+\]
+since \(\tau^{-1}|_E=\sigma\) and \(\Lambda_E=\Lambda_F\) on the entire field. In particular no square root of a test character is involved. The monic phases combine because \(a(B_0)+a(B_0^\sigma)=a(B)\in F\), \(\operatorname{Tr}_{E/F}(a(Q))=a(P_A)\), and the trace of a ground element is twice that element. This proves (D6) at the center. The shifted conductors are \(8d\) over \(F\) and \(2d+2d\) over \(E\), and the Euler factors are trivial, so (D6) holds as a function. On the arithmetic side induction from \(E\) has even rank \(4d\) and contributes no extra sign. The only comparisons now required in this case are the two degree-\(d\) by degree-two comparisons over \(E\) for the prescribed regular lines.
+
+\subsection{The quadratic digit with a tame residual test}\label{odd:5}
+
+Let \(T_0\) be a depth-zero supercuspidal of rank \(m\) over \(E\) with tame center \(\omega_0\). This includes the case of a tame character. Put \(J=\xi T_0\). For the ground test take the repeated type \(Y\) on the \(m\) copies of the line \(\alpha\), using the finite cuspidal factor of \(T_0\) twisted by the residue determinant character of \(\xi\), and simultaneous field action
+\[
+                   b\longmapsto(\delta(b)\xi(b))^m\omega_0(b)
+                   \qquad (b\in E^\times).
+\]
+The formulas are the special case of \cite[(17.5), (17.13)--(17.14), pp. 99--102]{R} with wild degree one and vanishing one-copy symplectic space. In elementary terms, the principal character is the determinant transfer of the field principal character, the specified finite factor has exactly the given central restriction on residue units, and the common uniformizer completes the extension. The extra sign on the prime is \((-1)^m\). This requires no assignment on the tame finite representations other than choosing the given finite factor.
+
+Let \(Z_\nu\) denote the one-copy type on the same line with field action \(\delta\xi\nu\) for a tame character \(\nu\) of \(E^\times\). The strict characters for \(Z_\nu,Z\) are the same. We have the exact reduction
+\[
+ \Gamma_F(X(I),Y)=\Gamma_F(X(I),Z)^{m-1}
+                      \Gamma_F(X(I),Z_{\omega_0}).
+\]
+Indeed compare \(Y\) with the product of \(m-1\) copies of \(Z\) and \(Z_{\omega_0}\). The center agrees on the entire ground field and the initial simple character is common. The initial character spaces of \cite{R} Proposition 18.18(i) occur by the finite genericity and lower-parabolic constructions on p. 130. At the small cut the one-copy quotient is zero, so the marked space is a line. By (ii) the actions of polynomial translations reduce to the common simultaneous field action just specified. Thus the character in (iii) is trivial. Apply (iii) with the test first, since its class at \(\alpha\) is disjoint from the class at \(A\), and then reverse by the functional equation. The center equality ensures that the reversal signs cancel. This invokes the split argument on p. 130 only.
+
+Over \(E\) the identical comparison with scalar line \(\xi\) replaces \(J\) by \(m-1\) copies of \(\xi\) and \(\xi\omega_0\) against \(I\), and likewise after conjugation. One may remove the scalar from both slots before applying \cite{R} Proposition 18.18, reducing the repeated line over \(E\) to a null type. Finally the first calibration of (D3) continues to hold with \(Z_\nu,\xi\nu\) replacing \(Z,\xi\). The tame twist changes the reverse reading in (D4) by \(\nu(S)\) on both sides and leaves the strict characters and column signs unchanged. Multiplication gives
+\[
+          \Gamma_F(X(I),Y)=\Gamma_E(I,J)\Gamma_E(I,J^\sigma).        \tag{D7}
+\]
+Thus for \(d=4\) with residual Swan one or three, the same-digit test of rank four is covered for both possible residual quadratic levels, zero by (D7) and \(1/2\) by (D1). The same-digit test of rank two is covered by the tame-character version of (D3).
+
+\subsection{The other test levels for the odd residual quartic}\label{odd:6}
+
+Here \(d=4\), \(u=1\) or \(3\), and we assume the lower rank comparisons specified each time. On the arithmetic side take \(S=\operatorname{Ind}_{E/F}(\xi U)\), where \(U\) corresponds to \(\pi\) and has determinant \(\kappa=\omega_\pi\), a tame character of \(E^\times\). Write \(S_0=\operatorname{Ind}_{E/F}\xi\). The standard identity follows from (D3), the lower standard comparison for \(\xi U\), and unramified induction with exponent \(d\), which kills the induction sign. Also \(\omega_X=\det S\), since the permutation sign has even exponent \(d\).
+
+Here is a useful strengthening of (D3). For \emph{any ground character \(\mu\) of level at most one},
+\[
+        \Gamma_F(X,\mu)=\Gamma_E(I,\mu\circ N_{E/F}).                \tag{D8}
+\]
+For a tame test take the null coefficient zero, and for a positive-level test take its scalar \(b\in F\) of valuation \(-1\). In either case the digits at one are disjoint on both fields, since the two digits of \(X\) are not rational over the ground residue field. At that meeting both graphs are strict. The forward translation is \(A-b\), of integral base valuation \(-1\), so (D2) reads precisely \(\Lambda_I(A-b)\) before inversion, with \(W_{A-b}\) fixing the marked line. The reverse action is at \(P_A(b)=N_{E/F}Q(b)\). The monic terms match by trace and the column signs are trivial. This proves (D8) as a function, since the exponents on \(F,E\) are \(2d,d\). It compares the standard factors of the corresponding twists with no need to prove transport of the whole type under such a twist.
+
+\emph{Tests below one.} For a lower test of rank \(r\le4\) and level \(<1\), the endpoint character in the opposite order only reads degrees through \(r-1\) by Section~\ref{sec:boundary}. The level-one polynomial of the large row is \((1+T+T^2)^4\) on each side. Its two nonrational digits are the roots or their inverses, which have the same orbit, with multiplicity four. On the split side this is also immediate by reducing the polynomial of \(tA\) and passing to reciprocal roots. In characteristic two this polynomial is one through degree three. The endpoint character gives one, without requiring any comparison of the smaller boundary labels. Since the determinant or center of the smaller test is tame, (D8) and the lower standard identity compare the entire pair.
+
+\emph{Tests of level one with a ground digit.} If a test becomes shallower after twisting by a ground line of level one, move the twist to the large row. Its two digits are translated by one, interchanging them. On the matrix side the twist adds the scalar to the top trace coefficient, since the determinant is linear there on increments strictly beyond \(1/2\). Thus the fourth-power polynomial is unchanged. The preceding argument applies to the twisted standard factor given by (D8). This requires the lower comparison to respect the chosen twist of the small test.
+
+\emph{All tests above one.} Let \(L\) be an arbitrary irreducible arithmetic test of rank \(r\), level \(z>1\), in the second, dualized slot. Write \(C\) for its matrix partner, \(D\) for the coefficient of \(C\) itself, and \(P_D(Z)=\sum_i c_i Z^i\) including multiplicity. We claim
+\[
+ \frac{\Gamma_F(X,C)}{\Gamma_F(Z,C)^d}
+   =\kappa(t)^{rz}
+   =\frac{\gamma_F(S\otimes L^\vee)}{\gamma_F(S_0\otimes L^\vee)^d}.   \tag{D9}
+\]
+This uses the arithmetic reciprocal cut at one, including the transfer result at absolute ramification index one. It needs no rank-four by rank-four input over \(E\).
+
+On the split side apply the unequal-level formula \eqref{eq:matrix} to both pairs. In the forward units the difference made by replacing \(A=\alpha+\beta\) by \(\alpha\) at index \(i\ge1\) has valuation at least
+\[
+            \lceil iz\rceil-(i-1)-u/d\ \ge\ 2-u/d>1.
+\]
+Thus the principal actions agree after taking \(d\) copies of \(Z\). Indeed on \(E\)-principal units the row action is \(\xi^d\), since \(\kappa\) is tame. In the reverse translation the \(j\)-th subleading coefficients of \(P_A\) and \(P^d\) differ by valuation at least \(1-j\), because all roots agree at the leading grade with their scalar approximations and the coefficients lie in \(F\). At \(D\) after normalizing by the monic term, the index \(j\ge2\) therefore contributes valuation at least \(1+j(z-1)>z\). At \(j=1\) the valuation is at least \(z\). Both normalized denominators have initial value one. The strict trace rule gives precisely the linear phase cancelling the difference of monic factors, including multiplicities in the trace. The remaining center correction is \(\kappa|_{F^\times}(c_0^{-1})=\kappa(t)^{rz}\) because the binary ground field has no nontrivial tame unit character.
+
+On the Weil side projection and induction in virtual dimension zero reduce the quotient to the twist of \((U-d)\) by \(\xi L^\vee|_{W_E}\). Every constituent of this latter representation has level \(z>1\). The reciprocal cut \(u/d<1<z\) therefore replaces \(U-d\) by \(\kappa-1\) in local factors. Now apply \cite[Theorem 4.9]{DH} to the rank-zero differences \(\kappa-1,\xi-1\) against \(L^\vee|_{W_E}\). The two gaps sum to \(z+(z-1)>z\), so one can remove \(\xi\). The quotient on tame characters is multiplicative by the same theorem applied to two tame differences. It is fixed by \(\sigma\) since the representation is restricted from \(F\) and the additive character is a trace pullback. On the order-three residue characters \(\sigma\) acts by inversion, so this quotient is trivial on them. Its value on the unramified part is \(\kappa(t)^{rz}\) by the twist rule. This proves (D9). The residual comparison against \(Z\) requires the lower rank-two by rank-\(r\) comparison over the ground field.
+
+
+\subsection{Checking the lower choices locally}\label{odd:7}
+
+For ranks through three use \cite[Theorem A]{R}. For rank four use \cite[Theorem I.1]{Q}, with its twist and duality assertions. Thus the required comparisons against rank two hold once $Z$ is identified. We include explicit checks of the lower labels.
+
+\smallskip\noindent\emph{Regular quadratic lines over fields of residue characteristic two.}
+
+Let \(L/H\) be unramified quadratic, with \(\psi_L\) pulled back by trace and both additive characters of conductor ideal the maximal ideal. Let \(D\) have valuation \(-1\) with residue of \(tD\) generating \(k_L/k_H\). Let \(\chi\) have this coefficient and let \(Z_\chi\) have field action \(\delta_L\chi\) as in Section~\ref{odd:4}. The center agrees with \(\det\operatorname{Ind}_{L/H}\chi\). Here we show the agreement in every character test \(\mu\) over \(H\).
+
+For a test of level at most one, the disjoint meeting at one gives the strict graph calculation of (D8), with the extra sign \(-1\) since \(v_L(D-b)=-1\). On \(L\) the column sign is \(\mu(N_{L/H}(-1))=1\). Thus
+\[
+       \Gamma_H(Z_\chi,\mu)=-\Gamma_L(\chi,\mu_L),
+       \qquad \mu_L=\mu\circ N_{L/H}.
+\]
+For a test of integer level \(z>1\), take a linearizing element \(b\in H\) on the strict half group. The same \(b\) works for \(\mu_L\) since the norm is \(1+\operatorname{Tr}_{L/H}(x)\) modulo valuation \(>z\) on \(1+x\) with \(v(x)>z/2\). Use \eqref{eq:matrix} over \(H,L\) with first rows \(Z_\chi,\chi\) and dualized tests \(\mu,\mu_L\) respectively. The forward principal action on \(1-D/b\) is the same. The reverse arguments are \(N_{L/H}(1-D/b)\) on \(H\) and \(1-D/b\) on \(L\), giving the same value again. The monic terms agree by trace and the ratio of the center terms is \(\delta_L((-b)^{-1})=(-1)^z\). For the standard factors of the tests, projection for the unramified extension and the ordinary unramified twist rule give
+\[
+       -\gamma_L(\mu_L^\vee)=(-1)^z\gamma_H(\mu^\vee)^2 .
+\]
+These two signs give the same displayed identity as for \(z\le1\), including the even half index. It is exactly the induction law for the desired arithmetic parameter. The rank-two local converse theorem identifies \(Z_\chi\). This checks \(Z_\nu\) over \(F\), and also the regular quadratic lines over \(E\) in Section~\ref{odd:4}.
+
+\smallskip\noindent\emph{Two quartic test types over the ground field.}
+
+For a quartic with four unramified self-twists the candidate in \cite[(1.1.3), Proposition 1.1.19, pp. 36--37]{Q}, verified on this stratum as recorded on \cite[p. 1416]{Q}, uses algebraic induction of the character on \(M\) multiplied by the unramified sign. For the regular digit of degree four the field action is precisely \(\delta_M\chi\) in Section~\ref{odd:4}. Indeed the wild field is unramified, the one-copy Heisenberg quotient vanishes, and the tame coordinate of the inducing character gives the residue and prime action.
+
+For the repeated quadratic digit in Section~\ref{odd:5} with \(m=2\), write the tame parameter as \(\operatorname{Ind}_{M/E}\chi_0\). The quartic is induction of \(\chi_0(\xi\circ N_{M/E})\) from \(M\). Its algebraic inducing character after the sign has simultaneous restriction on \(E^\times\)
+\[
+ (\delta_M\chi_0(\xi\circ N_{M/E}))|_{E^\times}
+    =\xi^2\delta_E\chi_0|_{E^\times}
+    =(\delta_E\xi)^2\omega_0 .
+\]
+Here \(\delta_E\) denotes the unramified sign on \(E\), and \(\omega_0=\delta_E\chi_0|_{E^\times}\) by the tame determinant formula. To see that this restriction gives the simultaneous multiplier, use \cite{R} pp. 99--101, especially the scalar restriction of the finite cuspidal factor and the simultaneous action in the proof of (17.10). In this case the simple character extends by the determinant on the unramified field centralizer and the Heisenberg quotient is zero. The compatible normalized extension on one copy and its repetitions is trivial on residue lifts and on the fixed ground prime. The tame inducing character therefore supplies exactly the indicated restriction on these generators, and the simple character supplies it on principal units. The argument of Section~\ref{odd:5} only uses finite genericity and this simultaneous action, so identification of the full Green label over \(E\) with the one used in the lower tame correspondence is unnecessary.
+
+\smallskip\noindent\emph{The quartic with odd residual Swan.}
+
+Apply Sections~\ref{odd:1}--\ref{odd:3} and \ref{odd:6} with \(d=2,u=1\) over \(F\), taking \(I=\xi\pi\) from the lower quadratic map over \(E\). Tests now have rank at most two. The small boundary polynomial \((1+T+T^2)^2\) is one through degree one, which suffices. Tests of level one which lose level under a scalar twist follow in the same way. The only non-scalar orbit left at level one has length two and multiplicity one. Its comparison is the tame-character form of (D3), using the already identified regular quadratic test and character tests over \(E\). For higher tests the proof of (D9) applies and uses the known quadratic by quadratic theorem. These are all character and rank-two tests. The common center and local converse now identify the constructed rank-four type with the rank-four partner in \cite{Q} of the quadratic induction. This avoids assuming that a sign in the homogeneous operators is the same as the sign used to define algebraic induction.
+
+\subsection{Check for the odd cubic orbit}\label{odd:8}
+
+Let \(H/F\) be unramified cubic and \(M=EH\). The regular line \(D\in H\) of level one with field character \(\chi\) over \(H\) stays regular after extension to \(E\), with character \(\chi\circ N_{M/H}\). There is no unramified sign in degree three. The ground regular cubic identification follows by the proof for regular quadratic lines in Section~\ref{odd:7} with the cubic norm. The induction sign and product of unramified twist values are now one, and the column signs match by \(\mu(N_{H/F}(-1))=\mu(-1)^3\). Rank-three local converse uses only these character tests. Write \(Y_F,Y_E\) for the regular lines over the indicated fields. The meetings with \(X(I),I\) are disjoint at one. As in Section~\ref{odd:4} the row translation is the same polynomial \(N_{H/F}(Z-D)\) evaluated at \(A\), of valuation \(-3\). The sign of (D2) is one and its normalized operator fixes the marked line. The reverse reading agrees by \(N_{M/H}(Q(D))=P_A(D)\), and the monic terms by trace. This gives \(\Gamma_F(X(I),Y_F)=\Gamma_E(I,Y_E)\).
+
+For the resulting degree-four by degree-three comparison over \(E\), move \(\xi\) to the test. Its digit is translated by an element of \(k_E\), so is still regular. Its standard and tame-twisted factors agree by the period-one calculation with the cubic induction sign. The only remaining comparison is of the two boundary characters for \(\pi,U\) over \(k_E\). They factor through degree \(\lfloor u/(4-u)\rfloor\le3\). They agree on irreducibles of degree one and two by the comparisons in \cite{Q} and the regular quadratic identification above. These generate through degree three, since
+\[
+ (1+aT)(1+bT^2)/(1+aT+bT^2)=1+abT^3\bmod T^4 .
+\]
+This proves the remaining boundary comparison. The arithmetic cubic restriction is the single line induction from \(M/E\) by Mackey, and the induction from \(E/F\) in the pair has even exponent \(3d\).
+
+\subsection{Assembly of the odd cases}
+
+This list exhausts the tests. In rank at most four the length of
+the digit orbit at one divides the test rank. A fixed digit is
+removed by a scalar twist. Length two gives a line or a quadratic
+over $E$ after removing $\xi$. In the latter case the residual
+Swan is zero or one. Lengths three and four give the regular tests
+treated above. The other levels were compared in
+Section~\ref{odd:6}. All these comparisons use the single choice
+of field operators in (D2). The arithmetic expressions on the
+interior pairs are the Mackey factors with the trace character.
+Ranks eight and at most four exclude Euler terms. The determinant
+law handles changes of additive character.
+
+For a fixed digit, the arithmetic eigenspace recovers
+$\xi U$ and gives irreducibility by the two distinct conjugates.
+All presentations of a fixed interior row lead to the same ground
+image by the comparisons just proved and local converse.
+Injectivity follows directly from the type construction.
+Interior lifting of the ground simple character to the specified
+embedding of $E$ recovers the endo-class of $I$ by
+\cite[Sections 6.7 and 14.1]{R}. The other embedding has the
+other leading digit. Thus for two coincident ground images we can
+use the same fixed realization of this interior class, by
+\cite[Sections 4 and 13]{R}. In that realization the two interior
+types differ by a character of $K^\times/U_K^1$. The common
+Heisenberg operators in (D2) cancel, so the ground extensions
+differ by exactly the same character. The classification on this
+fixed realization forces it to be trivial. Unramified equivariance
+follows either by the field action or by uniqueness with the
+translated factors. The positive residual entries are disjoint
+from the tame ones, as is seen by their different contacts with $Z$.
+
+Finally \cite[Section 1]{Count} in rank four over the residue
+field of size four gives $(4-1)^2 4^{u-1}$ inertial families
+for $u=1,3$. The two shifted conductors against $Z$ are $10,14$,
+respectively. Against the quartic with residual Swan one they are
+$24,28$. In the latter case the two contributions over $E$ have
+exponents $6$ and $8$. This proves Theorem~\ref{thm:odd}.

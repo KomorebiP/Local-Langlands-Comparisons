@@ -1,0 +1,97 @@
+\section{The forward endpoint and its moments}\label{sec:boundary}
+
+Fix $0<b<1/h$ and a test of level $1/h$. Write $H_{X,h}$ for the character in \eqref{eq:boundary} on the split side. On the arithmetic side apply Lemma~\ref{lem:rec} with opposite signs $h-1$ times. The new first slope stays below one and the test ends at slope one. At this point form
+\[
+ f(T)=\prod_{z\in\bar k^\times}(1-T/z)^{d_z},\qquad
+ H_{X,h}=(\det C_{\eta_0}|_{1+uk[[u]]})^{-1},\qquad T=u ,
+\]
+where $C$ is the transform at the last comparison, the $h$th on the first row. In particular the digits are those for the \emph{transformed} test. They occur with their geometric multiplicities. The finite factors in \eqref{eq:recursion} give
+\begin{equation}\label{eq:forward}
+                         R(X,Y)=H_{X,h}(f).
+\end{equation}
+Indeed the principal idèle of $f$ has value one under the determinant. The local component at infinity contributes one. At zero the argument has constant term one and at a closed zero its order is the common geometric multiplicity, with no extra factor of its residue degree. This gives exactly the indicated inverse. At each earlier step the replacement of the tame comparison is legitimate by Section~\ref{sec:FT}. For a tame first row the character is trivial.
+
+If $X$ has rank $n$ and Swan $v$, put $a=n-hv>0$. Both characters factor through $G_{\lfloor v/a\rfloor}$. Indeed the last wild transform has rank $a$ and slope $v/a$, and the determinant has integral conductor. In \eqref{eq:boundary}, the field argument at degree $i$ has shift at least $ia/n$. Also $ia>v$ implies $\lfloor(hi+1)v/n\rfloor<i$. This kills the logarithmic term too.
+
+% visual:start moments
+For a first look at the orthogonality in Theorem~\ref{thm:moment},
+take $k=\F_2$ and $w=3$. In $G_3$ put
+$P=1+T$ and $D=1+T^3$. Since $P$ has order four and
+$D\notin\langle P\rangle$, the eight products $P^aD^b$
+with $0\le a<4$ and $0\le b<2$ exhaust the group.
+The four primitive characters have $H(D)=-1$ and
+$H(P)\in\{1,i,-1,-i\}$. Figure~\ref{fig:moments} displays
+the sum in \eqref{eq:moment} one column at a time.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=39pt,y=22pt]
+\fill[sea!9] (-.46,-3.48) rectangle (.46,.48);
+\fill[rust!9] (.54,-3.48) rectangle (1.46,.48);
+\foreach \a/\t in {0/1,1/D,2/P,3/PD,4/P^2,5/P^2D,6/P^3,7/P^3D}
+  \node[text=ink] at (\a,1) {$\t$};
+\draw[guide,thin] (-1.91,1.46)--(-.64,.57);
+\node at (-1.58,.79) {$H(P)$};
+\node at (-.8,1.27) {$g$};
+\foreach \j/\r in {0/1,1/i,2/{-1},3/{-i}}{
+ \node at (-1.28,-\j) {$\r$};
+ \foreach \m in {0,...,3}{
+  \foreach \d in {0,1}{
+    \pgfmathtruncatemacro{\ang}{mod(90*\j*\m+180*\d,360)}
+    \begin{scope}[shift={({2*\m+\d},-\j)}]
+      \draw[thin,guide!28] (0,0) circle[radius=7.7pt];
+      \draw[ink,line width=1.05pt,-{Stealth[length=4pt,width=4.5pt]}] (\ang:-5.5pt)--(\ang:6.5pt);
+    \end{scope}
+  }
+ }
+}
+\foreach \j in {1.5,3.5,5.5} \draw[guide!32] (\j,1.4)--(\j,-3.5);
+\foreach \y in {.53,-3.53} \draw[guide!65] (-1.95,\y)--(7.51,\y);
+\node at (-1.28,-4.11) {Sum};
+\node[sea] at (0,-4.11) {$4$};
+\node[rust] at (1,-4.11) {$-4$};
+\foreach \j in {2,...,7}\node at (\j,-4.11) {$0$};
+\end{tikzpicture}
+\caption{Each arrow represents $H(g)$ in the complex plane, with $1$
+pointing to the right and $i$ pointing up. The first two columns
+give the two nonzero moments. In each later column the arrows
+cancel, even though the individual character values need not agree.}\label{fig:moments}
+\end{figure}
+
+\raggedbottom
+% visual:end moments
+\subsection{The mixed-characteristic endpoint}
+For $h\ge2$ the original pair transfers at length one. For $h=1$ and $v_F(p)\ge2$ use length two. We give the remaining argument over an unramified mixed-characteristic field, extending the binary calculation of \cite[Section 1]{Upper}. A pure break-one row $Y$ has a single Frobenius orbit of terminal linear digits. Here are the details for general finite $k$.
+
+Work in finite quotients. The last positive ramification group is central in the image of wild inertia by the lower commutator law. On a chosen irreducible wild constituent it acts by a scalar character invariant under its stabilizer. The corresponding tame field has ramification index $e$ and residue field $k_f$ of size $q^f$. The scalar character at upper index $e$ comes from a break-one line over the unramified extension with that residue field. To see this, include in the quotient all the linear digits of that unramified field and the chosen representation, taking the normal closure of the tame field as well. Over the tame field the last positive upper index is still $e$. At the last lower index $i$, the map
+$\sigma\mapsto\overline{(\sigma\pi-\pi)/\pi^{i+1}}$ into the top residue field is injective, for a top uniformizer $\pi$. A Frobenius lift acts on the image by $x\mapsto c x^{q^f}$ for some $c\ne0$. Its fixed space has at most $q^f$ elements, and the dual has the same fixed-space dimension. The $q^f$ linear digits including zero have distinct restrictions there, by tame scaling of the break of every nontrivial difference. This exhausts the invariant characters. Tame inertia fixes these digits. Thus all the digit spaces are inertia stable and Frobenius is transitive on them.
+
+Take one digit $z$ of orbit length $d$ and its eigenspace over the unramified field $F_d$. It gives
+$Y=\ind_{F_d/F}(\xi S)$ with $\xi$ a break-one line and $S$ of breaks below one. Choose $z$ so the matching equal-characteristic digit is $\mathcal L_{\psi_k}(zx)$, using the trace pairing on first principal units. For $V=X-(n-1)\one-\det X$, use Proposition~\ref{prop:tr-twist} with $a=m=1$ on $V|_{F_d}\otimes S$. This transfers the ratio by degree-zero induction. The equal-characteristic induced row has exactly the specified linear digits, each repeated $\dim S$ times. This proves \eqref{eq:forward} here too. The length-one correspondence has been used only on the shallower terms. The proof requires no identification of the individual roots of two break-one lines.
+
+\subsection{Exhausting the labels}
+Call a character of $G_w$ primitive if it is nontrivial on $L_w$. Set $n=hw+1$. On the arithmetic side the successive ranks of the first row are $(h-j)w+1$. The last wild output is a line of Swan $w$. Its inverse principal character gives $H=H_{X,h}$ since the correction is tame. The local Fourier equivalences \cite[Theorem 13]{KLaumon} identify the classes up to unramified shift in both directions. They preserve the tame determinant restriction on constants. Indeed the global determinant of the virtual transform is trivial at infinity, so at zero it is trivial on $k^\times$ by reciprocity. In the generic local class the other terms are the negative of the local transform of $T_\infty$ and unramified terms. The tame transform preserves the inertia determinant in the parameters $1/x$ and $u$. On a Kummer constituent with character $\chi$ in $1/x$, the character in $x$ is $\chi^{-1}$, and substitution $xu$ in the Fourier sum gives $\chi$ in $u$. The trivial constituent changes by an unramified twist. This check on geometric tame inertia after splitting the characters proves the determinant assertion over the original field. Thus for any fixed restriction every primitive $H$ occurs once.
+
+On the split side put $l=\lfloor w/2\rfloor+1$. Choose a polynomial $A$ of degree at most $w-l$ by lifting residue coefficients, with $\overline A_0\ne0$. Use a root $\beta$ of
+\begin{equation}\label{eq:plusmodel}
+ P(Z)=Z^n-t^{-w}A(tZ^h)+t^N Z,\qquad x=t\beta^h,\qquad N>nw+n.
+\end{equation}
+The single Newton segment is coprime, the derivative is nonzero, and $K=F(\beta)$ is totally ramified of degree $n$ with prime $x$. The minimal character on the complete chain is the trace character on $1+\mathfrak P^l$ for the chain radical $\mathfrak P$. Extend its field restriction in every way to $U_K^1$. It kills $U_K^{w+1}$ and $w+1\le n$, so substitution of $x$ identifies the truncated unit group with $U_K^1/U_K^{w+1}$. We use the minimal type construction with multiplicity one, including the Heisenberg representation for even $w$, and freely prescribe the tame scalar restriction \cite[Section 6 and Local Input 16.1]{R}.
+
+For $l\le i\le w$, Newton's identity gives
+\[
+ \overline{\Tr(\beta x^i)}=(hi+1)\overline A_{w-i}.
+\]
+All nonleading indices except the perturbation are at least $hl+1>n/2$. Products involving the perturbation disappear at this precision. At $1+cT^i$ the logarithmic contribution of \eqref{eq:boundary} adds $hi c\overline A_{w-i}$ to the negative strict trace. Hence
+\[
+                  H(1+cT^i)=\psi_k(-c\overline A_{w-i}).
+\]
+These readings recover $A$. Varying the field character gives each extension of the high readings once. In particular allowing an additional middle coefficient at even $w$ would overcount by $q$.
+
+Every normalized irreducible polynomial of degree $d$ occurs as a test at rank $hd$. On the arithmetic side take a linear Artin--Schreier character over the unramified extension of degree $d$ whose digit has degree $d$ over $k$. Induce it to the ground field and undo $h-1$ Fourier steps. At the unramified mixed endpoint use the corresponding line directly. On the split side for
+$f(T)=\prod_\sigma(1-\alpha^\sigma T)$ lift $\alpha$ to a unit $a$ of the unramified degree-$d$ extension. Use a dual parameter $\delta=y^{-1}$ where $y^h=t(a+y)$. This is Eisenstein for $h>1$, with unequal valuations in the derivative terms when both are nonzero. For $h=1$ take $y=ta/(1-t)$. The field generated by $y$ contains $a$, and the leading unit of $t\delta^h$ reduces to $\alpha^{-1}$. Scaling the normalized dual polynomial therefore gives $f$. Factorization now separates all the constructed labels.
+
+For coprime $(n,w)$ the count of \cite[Section 1]{Count} is $(q-1)^2q^{w-1}$ inertial classes across the tame centers. The constructed list has this cardinality. This proves exhaustion. An unramified self-twist has order dividing both $n$ and $w$ by the center and standard shift exponents, so it is trivial.
+
+\begin{proof}[Proof of Theorem~\ref{thm:moment}]
+The product of evaluations is $H(g)$. Subtract the sum over the dual of $G_w/L_w$ from the sum over the full dual. A nontrivial evaluation has zero sum by translating by one character on which the evaluation is nontrivial. These two orthogonality relations give \eqref{eq:moment}. If one fixes the central value at a prime instead of quotienting by unramified twists, the answer is multiplied by $n$. For $g=1+cT^w$ with $c\ne0$ the answer before that multiplication is $-q^{w-1}$, so a constant answer one for each normalized factor would fail at the endpoint.
+\end{proof}

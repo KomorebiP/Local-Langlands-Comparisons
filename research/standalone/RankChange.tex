@@ -1,0 +1,1002 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.12in,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ink}{RGB}{26,66,101}
+\definecolor{sea}{RGB}{0,106,102}
+\definecolor{rust}{RGB}{150,62,27}
+\usepackage{hyperref,bookmark}
+\usepackage[figure]{hypcap}
+\hypersetup{colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,pdfauthor={Komorebi P.},pdftitle={A split rank change for local Langlands comparisons at unequal slopes}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\F}{\mathbf F}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\sw}{\operatorname{Sw}}
+\newcommand{\gl}{\operatorname{GL}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\dl}{\mathrm d\log}
+\newcommand{\p}{\mathfrak P}
+\newcommand{\oo}{\mathcal O}
+\newcommand{\step}[1]{\par\smallskip\noindent\emph{#1.}\enspace\ignorespaces}
+\setlength{\emergencystretch}{1.5em}
+\title[A split rank change at unequal slopes]{A split rank change for local Langlands comparisons at unequal slopes}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\begin{document}
+\begin{abstract}
+We change the base prime on a simple field line from $t$ to $t\beta$.
+For coprime rank and Swan conductor over the binary Laurent series
+field, this gives a bijection of inertial classes under the local
+inputs specified below. A differential correction to the principal
+character gives the split analogue of the one-step Weil identity for
+two unequal slopes below one. We also compare standard powers,
+including the middle sign at even Swan conductor. We apply this
+calculation to odd rank $n$ and Swan conductor $n-2$ in both
+characteristics, under a compatible lower system. A two-point
+interpolation argument recovers every level-one polynomial from
+the lower comparisons. It removes a separate digit hypothesis
+both here and at Swan conductor $n-1$.
+\end{abstract}
+\maketitle
+
+\section{The comparison}
+Let $F=\F_2((t))$ and $L=\F_2((u))$. We use geometric reciprocity.
+The additive character is the
+sign of the constant coefficient in the indicated variable. For an
+individual row or ordinary pair we write $W$ for the phase of the local
+epsilon factor at $1/2$. Use unitary lifts, centered by making the
+central character one on the base prime. A family is an orbit of
+unramified twists. We use the following local inputs.
+\begin{itemize}
+\item Use minimal simple types on a full ideal chain with
+multiplicity one, including occurrence and irreducibility
+\cite[\S6 and Local input 16.1]{R}. We take the local count in
+\cite[\S1]{Count}. For rank $d$ prime to the positive Swan conductor
+$v$ it gives $2^{v-1}$ families and trivial unramified stabilizers.
+\item Use the ordinary unequal-level matrix formula of
+\cite{Cuts}, the Godement--Jacquet functional equation and the
+cyclic operator calculation in the section on standard root numbers
+in \cite{Cuts}. We spell out the change needed in the latter calculation.
+\end{itemize}
+
+\begin{theorem}\label{main}
+For $0<v<n$ with $(n,v)=1$, put $a=n-v$. There is a choice of
+bijection from rank $n$, Swan $v$ families over $F$ to rank $a$,
+Swan $v$ families over $L$. For centered lifts $X,V$ in corresponding
+families,
+\begin{equation}\label{standard}
+                    W(X)^n=W(V)^a .
+\end{equation}
+Make these choices once in each bidegree. Let $Y,U$ correspond in
+bidegrees $(r,w),(c,w)$ with $c=r-w$, $(r,w)=1$ and
+$0<v/n<w/r<1$. Then
+\begin{equation}\label{pair}
+ \frac{W(X\times Y)}{W(Y)^n}
+       =\frac{W(V\times U)}{W(U)^a},\qquad
+ \sw(X\times Y)=vw+\sw(V\times U).
+\end{equation}
+\end{theorem}
+
+\noindent The construction uses no correspondence in rank $n$.
+Only the original centers are necessarily unramified. In particular
+one must retain the central character term on the right of \eqref{pair}.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,thick]
+ \foreach \x/\q/\s/\t/\col in {0/X/V/{n-v}/ink,4.8/Y/U/{r-w}/sea}{
+   \node[\col] at (\x,0){$\q$};
+   \node[\col] at (\x,-1.58){$\s$};
+   \draw[->,\col] (\x,-.25)--node[right] {$\t$}(\x,-1.31);
+ }
+ \draw[->,ink] (.47,0)--node[above] {$v/n<w/r$}(4.33,0);
+ \draw[->,sea] (.47,-1.58)--node[below] {$v/a<w/c$}(4.33,-1.58);
+ \node[anchor=east] at (-.72,0) {Prime $t$};
+ \node[anchor=east] at (-.72,-1.58) {Prime $u$};
+ \node[anchor=west] at (6,0) {Pair Swan $nw$};
+ \node[anchor=west] at (6,-1.58) {Pair Swan $aw$};
+ \draw[->,rust] (6.3,-.29)--node[right] {$-vw$}(6.3,-1.28);
+\end{tikzpicture}
+\caption{The vertical labels give the new ranks. The two field
+lines use their own parameters to realize the same base variable $u$.}
+\end{figure}
+
+\step{Relation to the Weil calculation}
+Coprimality gives a unique $s_X$ with
+$W(X)=s_X^{-a}$ and $W(V)=s_X^{-n}$ by \eqref{standard}
+and B\'ezout. Define $s_Y$ likewise. With $k=\sw(V\times U)=aw$,
+\eqref{pair} says
+\[
+ W(X\times Y)=W(V\times U)s_X^{k-aw}s_Y^{k-cv}.
+\]
+Indeed $ar-cn=aw-cv$. For unequal original ranks the exponents
+agree with \cite[Theorem 6.1]{Lower}. A comparison with Weil rows still
+requires compatible partners in the transformed bidegrees.
+
+\section{Changing the field on a simple line}
+Let $K=\F_2((x))$ with its integral valuation. Fix integers $e,h$
+such that $ne-vh=1$. Set $b=\lceil v/2\rceil$ and $l=\lfloor v/2\rfloor+1$.
+For each polynomial $M_0\in 1+x\F_2[x]$ of degree $<b$ take
+$M=M_0+x^N$ with $N>2(n+v)$ odd. Define
+\begin{equation}\label{coordinates}
+ t=x^n M^{-h},\qquad \beta=x^{-v}M^e,\qquad
+ u=t\beta=x^a M^{-(h-e)}.
+\end{equation}
+The formulas have an integral inverse,
+\[
+ x=t^e\beta^h=u^e\beta^{h-e},\qquad
+ M=t^v\beta^n=u^v\beta^a.
+\]
+Hence $\beta$ generates $K$ over each base. The degrees $n,a$
+are the respective orders of the base primes. Either odd degree
+gives separability at once. For an even degree the corresponding
+exponent of $M$ is odd by B\'ezout and $M'\ne0$. This also gives
+separability. The parameter is minimal on both sides by coprimality
+and total ramification.
+
+\step{Residues}
+Write $\res_K$ for the coefficient of $x^{-1}\dd x$.
+For either base prime $q=t,u$ put
+\[
+ \epsilon_q(z)=(-1)^{[q^0]\tr_{K/\F_2((q))}(z)}
+              =(-1)^{\res_K z\,\dl q}.
+\]
+Indeed, for $q=f(x)$ and integral $g$, prepare $f(x)-T$ as a unit
+times the monic distinguished polynomial in $x$ over $\F_2[[T]]$.
+Its logarithmic derivative in $x$ is regular apart from the sum of
+$(x-x_i)^{-1}$ over the conjugates. Multiply by $g(x)\dd x$ and
+take residues, expanding in $T$ on the left and in $x_i/x$ on the
+right. This gives $[T^j]\tr(g)=\res_K gf' f^{-j-1}\dd x$
+for $j\ge0$ since all $x_i$ have positive $T$-valuation.
+Multiplication by a power of $q$ gives the Laurent case.
+
+\begin{lemma}\label{transport}
+For a principal character $\theta$ satisfying
+$\theta(1+z)=\epsilon_t(\beta z)$ for $\ord_x z\ge l$, put
+\[
+ C_\beta(g)=(-1)^{\res_K\beta\,\dl g},\qquad
+ \theta'(g)=\theta(g)C_\beta(g) \qquad(g\in 1+x\oo_K).
+\]
+Then $\theta'(1+z)=\epsilon_u(\beta z)$ on the same range.
+Multiplication by $C_\beta$ bijects the sets of extensions.
+\end{lemma}
+\begin{proof}
+For $\ord_x z\ge l$ the term $\beta z\,\dd z/(1+z)$ has zero
+residue since $2l>v$. In characteristic two,
+\[
+ \res_K\beta\,\dl(1+z)=\res_K\beta\,\dd z
+      =\res_K z\,\dd\beta=\res_K\beta z\,(\dl u+\dl t).
+\]
+The correction is multiplicative and squares to one.
+\end{proof}
+
+\begin{proposition}\label{families}
+The labels $(M_0,\theta)$ over $F$ and $(M_0,\theta')$ over $L$
+each give every family exactly once.
+\end{proposition}
+\begin{proof}
+Use $(q,d,j)=(t,n,h)$ or $(u,a,h-e)$, so $de-vj=1$.
+Write $\p^i$ for endomorphisms raising the ideal chain by at least
+$i$. Use the minimal construction with group $K^\times(1+\p^b)$
+and strict character on $1+\p^l$ given by the trace against $\beta$.
+The actions on $1+x\oo_K$ are scalar even in the Heisenberg case,
+since these units lie in $H^1$ and the representation restricts
+there to copies of the simple character. The two prescriptions
+agree on $1+x^l\oo_K$ and the strict trace is invariant under
+field conjugations by cyclicity. Thus each extension is allowed.
+The standard integral below has dual determinant valuation $-v$
+and constant direct term, giving Swan $v$. For $d=1$ the strict
+sign is negative on $1+q^v$ and trivial on $1+q^{v+1}\oo_K$.
+Each character then has a unique extension with value one on $q$.
+There are
+$2^{b-1}2^{l-1}=2^{v-1}$ labels on each side.
+
+\step{Forcing the ideal chain}
+Suppose two inducing representations intertwine up to unramified
+twist, as is necessary for equal families by compact induction.
+Identify their chains by the bases of powers of the respective primes.
+The affine Bruhat decomposition writes an intertwiner as $g=i_2wi_1$
+with $w$ monomial and $i_1,i_2$ in the Iwahori.
+The Iwahori acts trivially on associated
+grades over $\F_2$. Write $i\mapsto i+D_i$ for the permutation
+of the periodic basis indices, with $D_{i+d}=D_i$.
+Take the grade-$v$ matrix unit $E$ from $i$ to $i+v$.
+Test $i_1^{-1}(1+E)i_1$. This gives sign $-1$
+because $\beta$ shifts the grades by
+$-v$ with leading coefficient one. Its image is
+$1+i_2wEw^{-1}i_2^{-1}$. If $D_{i+v}>D_i$, the increment
+has grade $>v$ and gives sign $+1$ on the intersection.
+Thus $D_{i+v}\le D_i$ for every $i$. Coprimality makes $D$ constant.
+The intertwiner $g$ therefore shifts the whole chain.
+
+\step{Recovering the label}
+Put $\widetilde\beta=g^{-1}\beta_2g$ and $\beta=\beta_1$.
+The trace dual of $\p^l$ is $\p^{1-l}$, as is seen entry by entry
+on the complete chain. Hence
+\[
+ \widetilde\beta-\beta\in\p^{-v+b},\quad
+ q^e\widetilde\beta^j-x\in\p^{1+b},\quad
+ q^v\widetilde\beta^d-M(x)\in\p^b .
+\]
+The last two follow by telescoping, using the inverse identity
+for negative powers. Substituting the second relation in the third
+shows the two $M_0$ agree modulo $x^b$, hence agree exactly.
+
+Identify the resulting field models. After a field translation
+$g$ lies in $1+\p$. If $g=1+Z$ with $Z\in\p^i$, $1\le i<b$,
+then $[Z,\beta]\in\p^{b-v}$. Thus its grade-$i$ coefficients
+are constant along the shift by $v$ and hence constant. Multiplying
+by a field unit removes this grade. Induction puts the original
+$g$ in $K^\times(1+\p^b)$. Intertwining inside the inducing group
+forces identical scalar characters on the field units. The local
+count now proves exhaustion.
+\end{proof}
+
+\section{The two pair factors}
+Use $\beta,\delta$ for the ordinary parameters of the two rows.
+The primes on $E'_\beta,P'_\beta,E'_\delta,P'_\delta$ denote
+the change of base. Put
+\[
+ \begin{aligned}
+ E_\beta(t,s)&=\det_F(1-s\beta),&
+ P_\beta(Z)&=Z^n E_\beta(t,Z^{-1}),\\
+ E'_\beta(u,s)&=\det_L(1-s\beta),&
+ P'_\beta(Z)&=Z^a E'_\beta(u,Z^{-1}).
+ \end{aligned}
+\]
+Make the analogous definitions for $\delta$. The two fields
+have distinct coordinates $x$. We evaluate each expression on
+the field line indicated by its argument.
+
+\begin{lemma}\label{prepare}
+There is a unit $B\in1+us\,\F_2[[u,s]]$ with
+\[
+ u^v E_\beta(us,s)= B(u,s)\,u^v E'_\beta(u,s).
+\]
+In particular $[t^0]\tr_F\beta=[u^0]\tr_L\beta$.
+\end{lemma}
+\begin{proof}
+In $E_\beta$ a term $t^j s^i$ has $j\ge-\lfloor iv/n\rfloor$.
+Consequently the left side belongs to $\F_2[[u,s]]$. At $u=0$
+only $(i,j)=(n,-v)$ survives and gives $s^a$. At $s=0$
+the value is $u^v$. The distinguished factor of degree $a$ in
+$s$ vanishes at $1/\beta$ since $u/\beta=t$. This element has
+degree $a$ over $L$, so the factor is a scalar multiple of
+$E'_\beta$. Setting $s=0$ fixes the normalization. At $u=0$
+the normalized right polynomial also gives $s^a$ by the valuation
+bounds for the transformed roots. Thus $B(0,s)=B(u,0)=1$.
+
+For the trace assertion divide out $u^v$ and take the coefficient
+of $s$ and constant coefficient in $u$. In the substitution the
+only term contributing has $j=0,i=1$. The remaining unit contributes
+zero to this coefficient.
+\end{proof}
+
+\step{The two field arguments}
+Define
+\[
+ g_\beta=u^w P'_\delta(\beta),\qquad
+ g_\delta=E'_\beta(u,\delta^{-1}).
+\]
+Both are principal units since $v/a<w/c$ and the leading residue
+of the normalized determinant of $\delta$ is one.
+The original arguments reduce to these units,
+\begin{align*}
+ \frac{P_\delta(\beta)}{P_\delta(0)}
+   &=g_\beta\cdot \frac{B_\delta(u,1/\beta)}{t^w P_\delta(0)}
+                                      &&(u=t\beta),\\
+ E_\beta(t,1/\delta)&=g_\delta B_\beta(u,1/\delta)
+                                      &&(u=t\delta).
+\end{align*}
+The extra factors lie in $1+t\oo_K$ on the respective lines,
+hence act trivially since $n>v$ and $r>w$.
+
+\begin{lemma}\label{sign}
+Put $T=[u^0]\tr_L\beta$. The changes of principal character satisfy
+\[
+                 C_\beta(g_\beta) C_\delta(g_\delta)=(-1)^{wT}.
+\]
+\end{lemma}
+\begin{proof}
+Take traces of the two logarithmic differentials over $L$ before
+taking residues. In a common separable splitting field let $p$
+run over the $a$ conjugates of $\beta$ and $q$ over the $c$
+conjugates of $\delta$. Each pair contributes
+\[
+ p\,\dl(p+q)+q\,\dl(1+p/q)
+   =(p+q)\dl(p+q)-\dd q=\dd p .
+\]
+The denominators are nonzero by the unequal slopes. Summing gives
+$c\,\dd\tr_L\beta$, whose residue is zero. The term $u^w$
+contributes $w\tr_L(\beta)\,\dl u$, giving the stated sign.
+The computation is an equality of forms over $L$ by separability.
+In particular we take no residue in the splitting field.
+\end{proof}
+
+\begin{proof}[Proof of \eqref{pair}]
+Denote the two principal characters by $\theta,\phi$.
+The matrix formula in \cite{Cuts} uses the dual second row.
+In characteristic two its parameter is again $\delta$ and its
+character is inverted. For the original pair the central character
+of $X$ is trivial by centering and $v/n<1$. The normalized phase is
+\[
+ (-1)^{rT}\theta(g_\beta)^{-1}\phi(g_\delta)^{-1}.
+\]
+For the new pair the matrix formula includes
+$\omega_V(P'_\delta(0)^{-1})$. Since $\omega_V(u)=1$, its product
+with $\theta'(P'_\delta(\beta)/P'_\delta(0))^{-1}$ is precisely
+$\theta'(g_\beta)^{-1}$. Thus the new normalized phase is
+\[
+ (-1)^{cT}\theta'(g_\beta)^{-1}\phi'(g_\delta)^{-1}.
+\]
+The signs agree after Lemma~\ref{sign} since $c+w=r$. The two
+pair Swans are $nw$ and $aw$ by the unequal-level formula.
+\end{proof}
+
+\step{A sign that moves between the two lines}
+Take $(n,v)=(7,5)$, $(e,h)=(3,4)$ and $M_0=1+x+x^2$.
+Then $T=[x^5]M^3=1$. On the second line take $(r,w)=(4,3)$,
+$(e,h)=(1,1)$ and write $y=u$ for its prime. Vary its polynomial
+$N_0$ between $1$ and $1+y$. We keep the high separating digits
+implicit. Since $u^3\beta=x$ on the first field, we have
+$g_\beta=x+N_0(u)$ through degree five. To compute $g_\delta$,
+we first reduce $u^5\beta^2=M$ on the first line in the basis
+$1,\beta$. This gives
+\[
+ u^5P'_\beta(Z)=u^5 Z^2+(u^3+u^4+u^5)Z+1+u+u^2
+              \pmod{\text{weight}>5},
+\]
+where $u^i Z^j$ has weight $2i-5j$. Indeed substitution of
+$u=x^2/M$ and $\beta=x^{-5}M^3$ verifies the relation modulo
+$x^6$. The weights are distinct on the basis. The omitted terms
+give zero modulo $y^4$ after division by $u^5\delta^2$ with
+$\delta=y^{-3}N_0(y)$ to this precision.
+
+\begin{figure}[htb]
+\centering
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$N_0$ & $g_\beta\bmod x^6$ & $g_\delta\bmod y^4$ &
+$C_\beta$ & $C_\delta$\\
+\midrule
+$1$ & $1+x$ & $1$ &
+ \textcolor{rust}{$-1$} & \textcolor{sea}{$+1$}\\
+$1+y$ & $1+x+x^2+x^3+x^5$ & $1+y^2+y^3$ &
+ \textcolor{sea}{$+1$} & \textcolor{rust}{$-1$}\\
+\bottomrule
+\end{tabular}
+\caption{The two corrections change places. Their product is
+$(-1)^{3T}=-1$ for both tests. Dropping either correction would
+give one incorrect comparison.}
+\end{figure}
+
+\section{Standard powers}
+For the base $q=t,u$ use $d=n,a$, $\theta_q=\theta,\theta'$,
+and $W_q=W(X),W(V)$, respectively. Both trace signs on $\beta$
+are $(-1)^T$. With $M$ from \eqref{coordinates}, we claim
+\begin{equation}\label{power}
+ W_q^d=(-1)^{dT}\theta_q(M)^{-1}
+ \begin{cases}
+ 1 & v\ \text{odd},\\
+ (1-(-1)^{(d-1)/2}\eta_q)/\sqrt2 &v=2m,
+ \end{cases}
+ \quad \eta_q=\epsilon_q(\beta x^m)\theta_q(1+x^m)
+\end{equation}
+where $\eta_q$ is needed only in the even case.
+
+\step{The matrix integral}
+Let $\Lambda$ be the centered extended type. Use the inverse strict
+trace character supported on $1+\p^l$ as in the strict matrix
+integral of \cite{Cuts}. Its Fourier transform is supported on
+$\beta+\p^{1-l}=\beta(1+\p^b)$ by the trace duality above.
+After dividing by positive factors the operator at $\beta(1+Z)$ is
+\[
+ (-1)^T\,\psi_q(\tr(\beta Z))\,\Lambda(1+Z)^{-1}
+                   \Lambda(\beta)^{-1},\qquad Z\in\p^b ,
+\]
+where $\psi_q$ is the base sign. The direct integral is positive
+scalar. The term with $Z$ depends only on its grade modulo $\p^l$.
+For odd $v$ it cancels identically. Also
+$\Lambda(\beta)^d=\theta_q(M)$ since $\beta^d=q^{-v}M$.
+
+\step{The middle grade}
+For $v=2m$ the degree $d$ is odd. Write
+$Zx^i\equiv z_i x^{i+m}\pmod{x^{i+m+1}}$ and define
+\[
+ T_z=\psi_q(-\tr(\beta Z))\Lambda(1+Z),\qquad
+ G=2^{-d/2}\sum_{z\in\F_2^d}T_z^{-1}.
+\]
+The product law follows from the degree $2m$ cross term,
+\[
+ T_zT_y=(-1)^{\sum_i z_{i+m}y_i}T_{z+y},
+ \quad T_{\mathbf1}=\eta_q I,\quad \eta_q^2=-1 .
+\]
+Indeed $\beta x^{2m}$ has residue one. Conjugation by $\Lambda(\beta)$
+shifts the indices by $2m$ and preserves the trace. These are exactly
+the hypotheses in the proof of the cyclic operator lemma of \cite{Cuts}.
+The proof uses $(2m,d)=1$, odd $d$, the displayed cocycle and
+irreducibility of the grade operators, which follows from the
+Heisenberg construction. In particular it uses no restriction on
+$m$ relative to $d$. That proof gives a unitary scalar
+$G\Lambda(\beta)^{-1}$ and
+\[
+ G^d=\frac{1-(-1)^{(d-1)/2}\eta_q}{\sqrt2}I .
+\]
+For $d=1$ this follows directly from the two summands. This proves
+\eqref{power}, retaining the trace phase in $\eta_q$.
+
+\begin{proof}[Proof of \eqref{standard}]
+First,
+\[
+ C_\beta(M)=(-1)^{\res_K\beta(v\dl t+n\dl\beta)}
+           =(-1)^{vT},
+\]
+since $\dd\beta$ is exact. This accounts for the difference
+between the two exponents $nT$ and $aT$. At $v=2m$ the remaining
+change is
+\begin{align*}
+ \eta_u/\eta_t
+ &=(-1)^{\res_K(x^m\dd\beta+\beta\,\dl(1+x^m))}\\
+ &=(-1)^{\res_K\beta x^m\dd(x^m)/(1+x^m)}
+   =(-1)^m .
+\end{align*}
+Here $\beta x^{2m}$ has constant term one. This is exactly the
+change of $(-1)^{(d-1)/2}$, since $a=n-2m$. The two middle factors
+therefore agree.
+\end{proof}
+
+\section{Odd rank and Swan conductor two below the rank}\label{app}
+We retain the base field $\F_2((t))$. Write $G_j$ for principal
+units modulo $1+T^{j+1}\F_2[[T]]$. We use the endpoint convention
+of \cite{Cuts}. For a row $Y$ of rank $r$ and positive Swan $w<r$,
+let $H_Y$ be its forward character at level one. With $c=r-w$
+it factors through $G_{\lfloor w/c\rfloor}$. On the Weil side
+this is the inverse determinant on principal units of the wild
+Fourier transform. The other summands have tame determinant there.
+
+\begin{lemma}\label{endpoint}
+On the split side the bijection of Theorem~\ref{main}
+satisfies $H_X(f)=\omega_V(f(u))^{-1}$ for every principal unit $f$.
+\end{lemma}
+\begin{proof}
+Write $E_\beta(t,s)=\sum d_j(t)s^j$ and
+$p_i(f)=[T^i](-Tf'/f)$. In Lemma~\ref{prepare} compare coefficients
+of $s$ after dividing by $u^v$. The coefficient of $u^{-i}$ in
+$\tr_L\beta$ is $[t^{-i}]d_{i+1}(t)$ for $i>0$, with missing entries
+zero. Thus
+\[
+ \res_K\beta\,\dl f(u)
+  =\sum_{i\ge1}[t^{-i}]d_{i+1}(t)\,p_i(f).
+\]
+This is precisely the logarithmic term in the split endpoint of
+\cite{Cuts}. The field term is $\theta(f(t\beta))^{-1}$.
+Lemma~\ref{transport} combines the two terms into the asserted
+inverse central value.
+\end{proof}
+
+\begin{theorem}\label{two}
+Let $n\ge5$ be odd, $v=n-2$. Use the inputs of Theorem~\ref{main},
+the local Fourier equivalence and Theorem 6.1 of \cite{Lower},
+the reciprocal cuts and endpoint formulas of \cite{Cuts},
+and the determinant variation theorem \cite[Theorem 4.6]{DH}.
+Take a quadratic correspondence over $L$ preserving Swan conductors,
+determinants, standard factors, unramified twists and line twists.
+Over $F$ use compatible lower bijections through rank $\lfloor n/2\rfloor$
+preserving Swan conductors, determinants, unramified twists, standard
+factors and all half-rank tests. Assume also that they identify the
+level-one polynomials, including those of regular probes.
+We discharge this last assumption in Section~\ref{allbits}.
+
+Then we obtain an unramified-equivariant bijection at rank $n$ and
+Swan $n-2$, preserving determinant as center and ordinary factors
+against every prescribed irreducible test through half rank, with
+no bound on test conductor.
+\end{theorem}
+
+\begin{proof}
+On the Weil side transform the family of $X$ to rank two, Swan $v$.
+Use its quadratic partner and the inverse split bijection of
+Theorem~\ref{main} to obtain the split family of $X$. In both
+calculations we may center the transformed lift $V$ at $u$. By
+\eqref{standard} and the Weil power identity, $W(X)^n=W(V)^2$
+agrees on both sides. For the original rows the centered twists
+$z^n=1$ multiply $W(X)$ by $z^v$. Since $(n,v)=1$ they give each
+root exactly once. Matching these roots and extending by unramified
+twists is therefore well defined. The original centers are trivial
+after centering, since their levels are below one.
+
+\step{The lower characters}
+Center the lower rows of level below one by unramified twisting.
+For every positive lower slope $w/r<1$ the characters $H_Y$
+agree on the two sides. Indeed let $m=\lfloor r/2\rfloor$.
+Regular probes of degrees at most $m$ identify the values on all
+irreducible polynomials of these degrees with constant term one.
+Their products generate through degree $2m$. For $m<j\le2m$,
+the quotient
+\[
+ \frac{(1+T^m)(1+T^{j-m})}{1+T^m+T^{j-m}}
+ \equiv1+T^j\pmod{T^{j+1}}
+\]
+supplies the missing leading degree, as in \cite{Cuts}.
+Now $\lfloor w/c\rfloor\le r-1\le 2m$.
+
+\step{Dividing the tests}
+Tame tests and those of level $>1$ are disposed of by the strict
+cuts, using the matched standard roots. At level one apply
+Lemma~\ref{endpoint}, the matched determinant of $V$ and the
+assumed polynomial identification. For all other tests,
+\[
+ 0<w/r<1,\qquad c=r-w\ge1,\qquad
+ \frac{c}{r}\ge\frac1r>\frac2n .
+\]
+Thus $X$ is deeper. Write $U$ for the transformed Weil test,
+normalized at $u$. The Weil identity gives
+\begin{equation}\label{quotient}
+ \frac{W(X\otimes Y)}{W(X)^r}
+                =\frac{W(V\otimes U)}{W(V)^c}.
+\end{equation}
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+ \node[ink] at (1.8,1.96) {Test $(r,w)$};
+ \node[ink] at (6.25,1.96) {After one step $(c,w)$};
+ \node[ink] at (10.55,1.96) {Data used};
+ \draw[ink!40] (.3,1.68)--(12.35,1.68);
+ \foreach \r/\w/\c/\y/\col/\obs in
+ {2/1/1/1.3/ink/{line of break one},3/2/1/.81/ink/{line of break two},4/3/1/.32/ink/{line of break three},3/1/2/-.43/sea/{trivial quotient},4/1/3/-.92/sea/{trivial quotient},4/2/2/-1.41/sea/{one binary digit}}{
+   \node at (1.8,\y) {$(\r,\w)$};
+   \draw[->,\col] (2.7,\y)--(5.3,\y);
+   \node[\col] at (6.25,\y) {$(\c,\w)$};
+   \draw[->,\col] (7.25,\y)--(8.45,\y);
+   \node[\col] at (10.55,\y) {\obs};
+ }
+ \draw[ink!32] (.3,-.05)--(12.35,-.05);
+\end{tikzpicture}
+\caption{All test bidegrees of positive slope below one for rank
+nine and Swan seven. In the last three rows the transformed Weil test
+enters only through its determinant.}\label{ninefig}
+\end{figure}
+
+\noindent
+When $c=1$, the test has coprime rank and Swan. Theorem~\ref{main}
+gives the same formula on the split side after exchanging the slots.
+The transformed lines agree by Lemma~\ref{endpoint} and equality
+of $H_Y$, since we normalized them at $u$ and the residue field is
+binary. The quadratic comparison with this line suffices.
+
+\step{The strict range in the transformed coordinate}
+For $c\ge2$ we have $2w/c\le r-2<v/2$.
+The determinant variation theorem applied to the virtual row
+$U-(c-1)\mathbf1-\det U$ of rank zero and determinant one replaces
+the right side of \eqref{quotient} by $W(V\otimes\det U)/W(V)$.
+It is enough to apply the quadratic correspondence to this one line.
+Let
+\[
+ A(u)=u^vP'_\beta(0)\in 1+u\F_2[[u]],\qquad J=\lfloor w/c\rfloor .
+\]
+The line has break $j\le J$ and value one on $u$.
+The split matrix formula for its twist on $V$ gives
+$(\det U)(A)^{-1}=H_Y(A)$.
+Indeed for a positive break and line parameter $\gamma$ of valuation
+$-j$, $P'_\beta(\gamma)/P'_\beta(0)$ differs from one at valuation
+at least $v/2-j>j$. The reverse displacement $-\gamma/\beta$
+is strict and its trace cancels the frame. This leaves only the
+central factor. At break zero the normalized line is trivial.
+
+\step{The same value directly on the split side}
+Here $Y$ need not have coprime invariants. Write $D$ for its ordinary
+field parameter of valuation $-w/r$, $\ell$ for its multiplicity and $\phi$ for its
+character on one copy. Write
+\[
+ E_D(t,s)=1+\sum_{i=1}^r d_i(t)s^i,\qquad
+ \ord_t d_i\ge-\lfloor iw/r\rfloor .
+\]
+The forward argument is $P_\beta(D)/P_\beta(0)$.
+Evaluate Lemma~\ref{prepare} with $u=tD,s=1/D$. Its unit and the
+normalizing factor $t^vP_\beta(0)$ act trivially. In
+$u^vP'_\beta(D)$ the terms of positive index $i$ in $D$ have
+ground valuation at least
+\[
+             i\bigl(cv/2-w\bigr)/r>w/r.
+\]
+Thus the forward character contributes $\phi(A(tD))^{-\ell}$.
+In the reverse unit $E_D(t,1/\beta)$ all increments are strict,
+since
+\[
+ iv/n-\lfloor iw/r\rfloor
+ =\lceil ic/r\rceil-2i/n
+ \ \ge\ \lceil ic/r\rceil(1-2r/(cn))>1/2.
+\]
+Taking the strict trace cancels the $d_1$ term against the frame.
+For $i=j+1\ge2$ the trace of $\beta^{-j}$ has valuation at least
+$\lceil jv/n\rceil=j$, since $j< n/2$. Only the coefficient
+$[t^{-j}]d_{j+1}$ can contribute and it vanishes for $j>J$.
+
+\step{Identifying the trace}
+For $1\le j\le J$ we claim that
+\begin{equation}\label{recip}
+ [t^0]\tr_F((t\beta)^{-j})=p_j(A).
+\end{equation}
+Indeed set
+\[
+ Z(T)=P_\beta(T/t)/P_\beta(0)=\det_F(1-T/(t\beta)).
+\]
+Through degree $J<v/2$ the coefficient of $T^j$ is integral,
+since its valuation is at least
+$v-j-\lfloor (n-j)v/n\rfloor=0$. Its residue is
+$[t^{j-v}]d^{\beta}_{n-j}$, where $d_i^\beta=[s^i]E_\beta(t,s)$.
+This is $[u^js^2]u^v E_\beta(us,s)$. By Lemma~\ref{prepare}
+it is $[u^j]A$ since in $u^v E'_\beta(u,s)$ every lower power of $s$
+has coefficient of valuation at least $v/2$, and $B(u,0)=1$.
+Logarithmic differentiation gives \eqref{recip}.
+Consequently the reverse sign after the frame cancellation is
+\[
+ (-1)^{\sum_{j=1}^J ([t^{-j}]d_{j+1})\,p_j(A)} .
+\]
+Together with the forward character this is exactly $H_Y(A)$ by
+the split endpoint formula. We have proved equality on the same
+large row for every test. All original pair levels differ, so the
+Euler factors are trivial and the pair Swan is $\max(rv,nw)$.
+Unramified covariance restores the full factors.
+\end{proof}
+
+\step{Rank nine at Swan seven}
+There are $2^6=64$ families. Figure~\ref{ninefig} includes the
+quartic of Swan two, allowing repeated types. Here $J=1$, so
+the quotient is $H_Y(A)$ and uses only $[u]A$.
+The argument never chooses a rank-two transform of that
+quartic on the split side.
+
+\section{Changing the original ground field}\label{mixed}
+Let $F_*$ be any mixed-characteristic local field with binary
+residue field and prime $t_*$. Use a character of conductor ideal
+$\mathfrak p_{F_*}$. We continue to perform the rank change over
+$L=\F_2((u))$.
+
+\begin{lemma}\label{digits}
+For every original coprime model of Section 2 there is a model
+over $F_*$ with the same principal character on the truncated
+units, the same centered standard power and the same $H_X$.
+The families so obtained exhaust the bidegree over $F_*$.
+For two such models of unequal slopes below one, the normalized
+left side of \eqref{pair} is unchanged.
+\end{lemma}
+\begin{proof}
+Keep $e,h$ from \eqref{coordinates}. Lift $M$ coefficientwise
+by $0,1$. All integer powers of this unit are integral series.
+Prepare $x^n-t_* M(x)^h$ at $x=0$.
+Its distinguished polynomial is Eisenstein of degree $n$ since
+its constant coefficient has valuation one. Use a root $x$ and
+$\beta=x^{-v}M(x)^e$. We still have $x=t_*^e\beta^h$ and
+$M=t_*^v\beta^n$. The truncated rings through degree $v<n$
+are identified by $x$, since $2$ has order at least $n$.
+
+\step{Precision of the matrix}
+In the basis $1,x,\ldots,x^{n-1}$, the entry in position $(i,j)$
+of multiplication by $\beta$ has valuation at least
+\[
+                 m_{ij}=\left\lceil(j-v-i)/n\right\rceil .
+\]
+Its coefficient at this bound is the same in the two fields.
+Indeed expand $x^j\beta$ successively in the monomials
+$x^i t_*^m=x^{i+nm}M^{-hm}$ in order of increasing degree.
+The first $n$ degrees starting at $j-v$ use only the binary
+truncation modulo $x^n$ after dividing by $x^{j-v}$.
+They contain $i+nm_{ij}$ for each $i$. This also proves equality
+of constant trace residues for $\beta z$ with integral $z$ read
+through degree $v$, since $j-v\le j<j-v+n$. In particular the
+strict character on field units agrees.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=.9cm,y=.57cm,font=\small]
+ \node[anchor=east] at (-.65,0) {Row $i$};
+ \node[anchor=east] at (-.65,-1) {Power $m_{i3}$};
+ \node[anchor=east] at (-.65,-2) {$x$-degree};
+ \foreach \j/\i/\m/\d in {0/5/-1/-4,1/6/-1/-3,2/7/-1/-2,3/8/-1/-1,4/0/0/0,5/1/0/1,6/2/0/2,7/3/0/3,8/4/0/4}{
+    \ifnum\j<4 \def\tone{ink}\else\def\tone{sea}\fi
+    \fill[\tone!9] (\j-.46,-2.44) rectangle (\j+.46,.44);
+    \node[\tone] at (\j,0) {$\i$};
+    \node at (\j,-1) {$\m$};
+    \node[\tone] at (\j,-2) {$\d$};
+ }
+ \draw[rust,thick] (6.54,-2.44) rectangle (7.46,.44);
+ \draw[->,rust] (7,-3.05)--(7,-2.52);
+ \node[rust,anchor=east] at (6.95,-3.08) {Diagonal coefficient};
+\end{tikzpicture}
+\caption{The column $j=3$ at $(n,v)=(9,7)$. Each row occurs once
+in degrees $-4$ through $4$. A carry from the first digit has degree
+at least $5$, beyond the last entry.}
+\end{figure}
+
+In every principal minor of order $k$ the sum of entry bounds in
+a permutation is at least $\lceil-kv/n\rceil$, since the row and
+column indices cancel. Thus $[s^k]E_\beta$ has the same residue
+at this bound over both bases. The reciprocal polynomial divided
+by its constant term has the same property at $\lceil kv/n\rceil$
+by reversing coefficients.
+
+\step{Consequences}
+The field extensions of the strict character now correspond.
+The chain argument of Proposition~\ref{families} uses only the
+graded residual lines and the exact inverse coordinates, so applies
+over $F_*$ as well. Formula~\eqref{power} for the original rank
+uses only these trace residues, the unit $M$ and the middle-grade
+operators. The product law of the operators remains valid. The
+degree-$v$ cross term is integral on the diagonal and its residue
+is computed in the same binary grades. This proves the equality
+of standard powers. The endpoint formula involves just the
+indicated coefficient residues and the value on $f(t_*\beta)$,
+so gives the same $H_X$.
+
+Finally, in the two arguments of the unequal-level formula the
+increments of index $i\ge1$ have respective shifts at least
+\[
+ \lceil iw/r\rceil-iv/n>0,\qquad iw/r-\lfloor iv/n\rfloor>0 .
+\]
+Raising the coefficient valuation by one makes the increment
+invisible. At the indicated bound its value on the other line
+is given by the binary expression in $x,M$ from \eqref{coordinates},
+through degree $v$ or $w$ on that line. Negating the second
+parameter for the dual preserves the residues and inverts the
+character. The frame sign agrees by the trace calculation.
+\end{proof}
+
+\begin{corollary}\label{mixedresult}
+The conclusion of Theorem~\ref{two} holds over $F_*$ under the
+same hypotheses on its lower system, using the equal-characteristic
+quadratic correspondence over $L$, the length-one Weil comparison
+\cite[\S2]{CI} and the mixed-characteristic cuts and endpoint of
+\cite{Cuts}.
+\end{corollary}
+\begin{proof}
+Transfer only the original Weil rows of slope below one and
+their tensors at length one. Their determinants are unramified
+and their phases and conductors agree by the stated comparison.
+Use the endpoint in \cite{Cuts} for the level-one tests themselves,
+and its strict cut above level one. On the split side construct the
+original partner using Lemma~\ref{digits}. In particular the
+two uses of $H$ in Theorem~\ref{two}, on the large row and on
+the smaller tests, are valid with the same identifications.
+For $c=1$ the split test comes from a unique equal-characteristic
+family by Lemma~\ref{digits}. Its transformed line is determined
+by $H_Y$. This proves that case.
+
+For $c\ge2$ we need no lift of the smaller split row.
+In the forward argument use the polynomial $Z(T)$ from the proof
+of \eqref{recip} with the
+lifted parameter and $t_*$ in place of $t$, evaluated at $-t_*D$
+for the dual convention. Its coefficient of $T^j$ has valuation
+at least $-\lfloor 2j/n\rfloor$. Through degree $J$ its residue
+still agrees with $A$ by Lemma~\ref{digits} and the coefficient
+calculation in \eqref{recip}. Higher terms have valuation after
+evaluation at least
+\[
+ \frac{jc}{r}-\left\lfloor\frac{2j}{n}\right\rfloor
+  \quad\begin{cases}
+   >w/r,&J<j<n/2,\\
+   >1,&n/2<j<n,\\
+   >2,&j=n,
+  \end{cases}
+\]
+using $2r<n$ and $c\ge2$. Thus the character still reads the
+lift of $A(t_*D)$. The reverse strict inequality is unchanged.
+The traces in \eqref{recip} through degree $J$ follow by the same
+logarithmic differentiation over $F_*$ followed by reduction.
+All surviving traces are integral, so their signs are binary.
+This proves the endpoint expression $H_Y(A)$ without transferring
+the smaller split type.
+\end{proof}
+\section{Recovering the level-one polynomial in every rank}\label{allbits}
+The extra polynomial hypothesis can be removed. We make a second
+reading after translating the digits. We use the whole lower system
+twice, without requiring it to commute with ramified twists.
+
+\begin{theorem}\label{digitall}
+Let the residue field be $\F_2$, in either characteristic.
+Suppose we have bijections through rank $N$ preserving rank, Swan
+conductor, determinant as center, standard factors, unramified twists
+and ordinary factors against every irreducible test through half
+rank. Use the level-one digit and strict character descriptions
+and the forward endpoint of \cite{Cuts}. Then all matched level-one
+rows through rank $N$ have identical polynomials, including
+multiplicities.
+\end{theorem}
+
+\begin{proof}
+Write $t$ for the chosen prime in either characteristic. Take the
+ground character $\chi$ trivial on $t$ and on $1+t^2\oo_F$, with
+$\chi(1+t)=-1$. Thus $\chi^2=1$. For a system $B$ as above put
+\[
+ B^\chi(S)=B(S\otimes\chi)\otimes\chi ,
+\]
+where the twist on the split side uses the determinant.
+This is again such a system. Indeed the determinant changes twice
+by $\chi^{\dim S}$, and unramified twists commute with this operation.
+In rank one both systems are fixed by the determinant. In higher
+ranks the original test by $\chi$ on $S\otimes\chi$ gives the standard
+factor and conductor for the new partner. Pair factors follow by
+twisting both entries simultaneously, since $\chi^2=1$.
+In particular $B^\chi$ pairs $S\otimes\chi$ with $B(S)\otimes\chi$.
+
+\step{Translation on the last grade}
+In rank $d$ write
+\[
+ f(T)=\prod_{i=1}^d(1-T/z_i)=\prod_{i=1}^d(T-z_i).
+\]
+The product of the nonzero digits $z_i$ is one. They form a single
+orbit with repetitions. On the Weil side twisting adds one to every
+last digit by the trace pairing on first units in the unramified
+digit field. Thus the level drops exactly for the scalar orbit
+$z_i=1$. Otherwise the new polynomial is $f(T+1)$.
+Moreover $(\det S)(1+t)=(-1)^{f_{d-1}}$, where $f_j=[T^j]f$.
+Indeed the lower-slope determinant in the inducing description is
+tame, the induction sign is unramified and the remaining exponent
+is the trace of the digit times its multiplicity.
+
+On the split side choose the ideal chain for a parameter $D$ and
+let $\mathfrak A$ be its order. The grade-zero action $C$ of $tD$
+has characteristic polynomial $f$ on the sum of one period of
+graded spaces. This is the normalized dual polynomial of \cite{Cuts}
+since the extreme coefficients reduce to one and signs disappear.
+On $1+tX$ for $X\in\mathfrak A$ the strict character
+\cite[(6.2) and Local input 16.1]{R} is
+$(-1)^{\tr(C\bar X)}$, using the full graded trace. Thus the center
+at $1+t$ reads $(-1)^{f_{d-1}}$. The twist replaces $C$ by $C+I$,
+as $\det(1+tX)\equiv1+t\tr X\bmod t^2$.
+
+\step{Independence of the chain}
+The twisted split row has level at most one by the comparison
+with $\chi$ in rank $d>1$. Its own type gives another graded
+matrix, taken to be zero at level below one since the character
+there is trivial on increments of shift one.
+Both characters occur in the same irreducible representation
+and so agree on the intersection after conjugating one chain.
+Indeed a translate of the first character space has nonzero
+projection onto the second, by irreducibility.
+
+Refine both chains to complete chains and use affine Bruhat to
+take a common adapted basis. Write $\lambda_i,\mu_i$ for the
+weights in this basis, with $t$ of weight one, and
+$\Delta_i=\mu_i-\lambda_i$. If $\lambda_j-\lambda_i$ is integral,
+take $X=t^{\lambda_j-\lambda_i}E_{ij}$. It has shifts zero and
+$\Delta_i-\Delta_j$. When the latter is positive the first
+matrix has zero entry $ji$, and when it is zero the two entries
+agree. Interchanging the chains gives the opposite vanishing.
+Entries joining distinct fractional weights in a given chain
+are already zero in its graded matrix. Ordering by $\Delta_i$
+therefore gives opposite block triangular matrices with the same
+diagonal blocks. They have the same characteristic polynomial.
+
+Consequently a drop on the Weil side gives $f_{\rm split}(T+1)=T^d$,
+which settles the scalar case. Otherwise the translated split
+polynomial is $f_{\rm split}(T+1)$ with constant term one as well.
+
+\step{The first coefficients}
+Induct on $d$ simultaneously for every such system.
+Rank one has polynomial $1+T$. Put $m=\lfloor d/2\rfloor$.
+For $1\le j<m$ take a matched probe of rank $j+1$ and Swan $j$.
+Its two forward characters on $G_j$ are primitive by the plus
+calculation of \cite{Cuts}. Center the probe, so that for a
+level-one row $Z$ the normalized denominator is $\gamma(Z)^{j+1}$.
+
+The two characters agree. Indeed all regular level-one probes
+of degrees at most $\lfloor(j+1)/2\rfloor$ are allowed against
+this row of rank $j+1$. Their polynomials agree by the induction
+hypothesis. Factorization and the generation argument in
+Section~\ref{app} give equality on $G_j$. For $j=1$ this also
+follows by uniqueness of the primitive character.
+Since $2(j+1)\le d$, the common character reads the degree-$j$
+coefficient once the earlier coefficients agree. A discrepancy
+would give the quotient $1+T^j$, with value $-1$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,thick,font=\small]
+ \node[ink] at (0,1.35) {Original system $B$};
+ \node[sea] at (6.6,1.35) {Translated system $B^\chi$};
+ \node[ink] at (0,.66) {$f(T)\bmod T^m$};
+ \node[sea] at (6.6,.66) {$f(T+1)\bmod T^m$};
+ \draw[->,rust] (1.6,.66)--node[above] {$\otimes\chi$}(4.77,.66);
+ \draw[->,ink] (0,.32)--(0,-.12)--(1.99,-.64);
+ \draw[->,sea] (6.6,.32)--(6.6,-.12)--(4.61,-.64);
+ \node at (3.3,-.92) {$T^m(T+1)^m\mid D$};
+ \node[rust] at (3.3,-1.65) {Center and leading term give $\deg D\le d-2<2m$.};
+\end{tikzpicture}
+\caption{Two readings of a nonscalar orbit. Here $D$ is the
+difference of the two degree-$d$ polynomials. Both readings use
+only tests through rank $m$.}
+\end{figure}
+
+\step{Interpolation}
+For a nonscalar row apply the first-coefficient argument to $B$ on
+$S$ and to $B^\chi$ on $S\otimes\chi$. The difference $D$ of the
+two original polynomials is divisible by both $T^m$ and $(T+1)^m$.
+They are coprime. Both polynomials are monic and their coefficients
+at $d-1$ agree by the center. Thus $D$ has degree at most
+$d-2<2m$ if nonzero, proving equality.
+\end{proof}
+
+\begin{corollary}\label{nobits}
+The polynomial hypothesis in Theorem~\ref{two} and
+Corollary~\ref{mixedresult} may be deleted. The same holds for
+the regular-orbit hypothesis in the plus family at $h=1$ of
+\cite{Cuts}. Thus the latter induction step applies at every
+rank $n=s+1$ and Swan $s\ge1$ under its other inputs.
+\end{corollary}
+\begin{proof}
+Take $N=\lfloor n/2\rfloor$ in Theorem~\ref{digitall}.
+For the plus family this supplies the regular orbits at level one
+used in the last subsection of the half-rank matching argument
+of \cite{Cuts}. It also identifies the repeated orbits directly.
+\end{proof}
+
+\step{The lower ranks needed at rank nine}
+Through rank four one can shorten the calculation. For $d>1$ the
+test by $\chi$ determines $f(1)$ by the drop criterion above.
+At $d=4$ the centered rank-two probe of Swan one reads $(-1)^{f_1}$.
+Since $f_0=f_d=1$ this gives
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+$d$ & Readings & Reconstruction\\
+\midrule
+$1$ & none & $f=1+T$\\
+$2$ & $f_1$ & complete\\
+$3$ & $f_2,\ f(1)$ & $f_1=f(1)+f_2$\\
+$4$ & $f_3,\ f(1),\ f_1$ & $f_2=f(1)+f_3+f_1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus the rank-nine application uses the original lower system
+through rank four and the quadratic system over $L$.
+\section{Scope and checks}
+There are two restrictions of different kinds. Theorem~\ref{main}
+uses minimal field lines with coprime invariants. When the leading
+terms meet at equal slope, $p+q$ in Lemma~\ref{sign} need no longer
+have the expected valuation. The principal units used there can then
+fail to be units. Theorem~\ref{two} avoids this situation because
+$2r<n$. It requires the stated lower system and imposes no
+coprimality on its tests. The mixed-characteristic argument
+compares explicit models at the original slopes. It uses no
+transfer theorem for supercuspidals.
+
+The exact calculation in \texttt{closure/six/rankcheck.py} uses
+multiplication matrices and reduction in the powers basis. For
+$0<v<n\le15$ it checks $629$ parameter models, $39802$ strict
+units, $191$ even middle signs and $187870$ ordered pairs of models
+with increasing slopes. This checks the sign and field computations
+in a finite range. The sign in Lemma~\ref{sign} is negative for
+$24457$ of these pairs of parameter models.
+
+The Lean file \texttt{ChangeBounds.lean} checks the periodic
+displacement argument for arbitrary coprime periods, the exponent
+identities, the integer bounds at the strict cut and the binary
+coefficient recovery through rank four.
+The file \texttt{TwoPoints.lean} proves uniqueness and gives an
+explicit inverse for the two-point interpolation with arbitrary
+truncation lengths. The construction of the representations
+and the local integral identities remain written arguments.
+
+\begin{thebibliography}{9}
+\bibitem{CI} K. \v Cesnavi\v cius and N. Imai, \emph{The remaining cases of the Kramer--Tunnell conjecture}, \href{https://arxiv.org/abs/1504.02546}{arXiv:1504.02546}.
+\bibitem{DH} P. Deligne and G. Henniart, \emph{Sur la variation, par torsion, des constantes locales d'\'equations fonctionnelles de fonctions $L$}, Invent. Math. \textbf{64} (1981), 89--118.
+\bibitem{Cuts} Komorebi P., \emph{Reciprocal cuts and joint moments of local factors in the local Langlands correspondence for general linear groups}, illustrated preprint, 2026.
+\bibitem{Count} Komorebi P., \emph{Local counting and a test for geometric parameters}, research notes accompanying \cite{Cuts}, 2026.
+\bibitem{Lower} Komorebi P., \emph{Rank-eight local Langlands comparisons and a Fourier identity for local factors}, illustrated addendum, 2026.
+\bibitem{R} F. Ueda, \emph{Local constructions for the local Langlands correspondence for $\gl_n$, I. Reduction to prime-power degrees}, \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf}{author's preprint}, 2026.
+\end{thebibliography}
+\bookmark[level=1,dest=figure.1]{Guide to the figures}
+\bookmark[level=2,dest=figure.1]{1. The two rank changes}
+\bookmark[level=2,dest=figure.2]{2. Moving the sign between field lines}
+\bookmark[level=2,dest=figure.3]{3. The six test bidegrees at rank nine}
+\bookmark[level=2,dest=figure.4]{4. Precision of a column over two ground fields}
+\bookmark[level=2,dest=figure.5]{5. Two readings of a level-one polynomial}
+\end{document}

@@ -1,0 +1,174 @@
+\section{The unramified lines of degrees four and eight}\label{sec:regular}
+
+\begin{theorem}\label{thm:regular}
+Use the binary field and prescribed lower maps as in
+Section~\ref{sec:odd}. Let $d=4$ or $8$ and take any tame change
+of the pair $Z_a,\Pi_a$ of Section~\ref{sec:high}. All comparisons
+through rank four hold in equal characteristic and in mixed
+characteristic with $v_F(2)\ge3$. Over the other binary fields
+this assertion holds for tests of level at most one and in
+the higher ranges of Proposition~\ref{prop:high}.
+\end{theorem}
+
+\begin{proof}
+Write $\chi$ for the inducing line including the tame change,
+$A$ for its coefficient, and $M=F_d$. The center agrees by
+the determinant of unramified induction. The strict graph
+calculation at one against a ground character $\mu$ of level at
+most one gives
+\[
+ \Gamma_F(\Pi_a,\mu)=
+       (-1)^{d-1}\Gamma_M(\chi,\mu\circ N_{M/F}).
+\]
+As in Section~\ref{odd:7} the row translation has valuation $-1$.
+The column reading is the norm, the frame terms agree by trace,
+and the column sign on either side is $\mu(-1)^d$. This also
+proves the standard comparison by the unramified induction sign.
+
+For a lower test $Y$ of level below one the only possible
+nontrivial ratio after the standard and determinant terms is
+the endpoint character $H_{Y,1}$ at the regular degree-$d$
+polynomial. The polynomial agrees on both sides by the same
+choice of leading line and its dual in Section~\ref{sec:boundary}.
+Since $\Sw Y<\rk Y\le4$, this character factors through $G_3$.
+Its values on the degree-one and degree-two regular probes
+agree by the supplied comparisons and the quadratic formula in
+Section~\ref{odd:7}. In forming the ratio one also needs the
+tame determinant twists of these probes, included in the same
+lower comparisons. Lemma~\ref{lem:binary-generation} gives
+agreement everywhere. If a scalar digit of level one occurs,
+move its canceling twist to the regular row. The type is still
+a regular line with the translated coefficient. Indeed the
+determinant twist acts by the norm on field elements and by
+the linear trace on positive increments of the period-one chain.
+Translation by a ground residue preserves the degree. This
+reduces to the preceding comparison.
+
+\smallskip\noindent\emph{Disjoint unramified lines.}
+Take a regular test over $H=F_j$ of degree $j=2,3,4$ with
+line $\lambda$ and coefficient $B$ whose digit orbit differs
+from that of $A$. Its split label is $\delta_H^{j-1}\lambda$
+by Sections~\ref{odd:7}--\ref{odd:8}. Put
+$g=(d,j)$, $m=dj/g$ and $N=F_m$. The integral weights give
+strict graphs. Let $P_A,P_B$ be the two ground polynomials.
+Removing the two unramified signs, the split phase is
+\[
+ \psi_F\big(j\Tr_{M/F} A-d\Tr_{H/F}B\big)
+       \chi(P_B(A))^{-1}\lambda(P_A(B)).
+\]
+Indeed the frame has this trace, the column sign is one
+since $d$ is even, and the graph cancels as in (D6).
+The split multiplier is $(-1)^{(d-1)j+(j-1)d}$ by the
+two translation valuations.
+
+By Mackey the arithmetic expression is the product of $g$
+line comparisons over $N$, with the lines pulled back by
+norm and the second line conjugated by representatives of the
+$g$ relative positions. At one position the Tate factor is
+the additive character at $A-B'$ times the inverse first
+character and the second character evaluated at $A-B'$.
+The norm products in the first and second fields are
+$P_B(A)$ and $(-1)^dP_A(B)$ respectively, conjugating back
+before the second norm. Indeed the relative positions and
+the Frobenius powers over each field enumerate all conjugates
+of the other coefficient exactly once. The traces sum to the
+displayed one. Induction contributes $(-1)^{g(m-1)}$,
+equal to the split multiplier since $d$ is even and $g$
+has the parity of $j$. This proves the disjoint formula.
+
+% visual:start mackey
+We can count the relative positions by following simultaneous
+Frobenius on a pair of indices. In Figure~\ref{fig:mackey}
+the residue of the column index minus the row index modulo
+$g$ is constant on an orbit. Each orbit has length $m$.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=20pt,y=18pt]
+\foreach \j/\offset/\lab in {3/0/{g=1,\ m=24},4/10.5/{g=4,\ m=8}}{
+ \begin{scope}[shift={(\offset,0)}]
+ \node[text=ink] at (3.5,2.16) {$d=8,\ j=\j$};
+ \foreach \i in {0,...,7}{\node[guide] at (\i,1) {$\i$};}
+ \pgfmathtruncatemacro{\last}{\j-1}
+ \foreach \r in {0,...,\last}{
+   \node[guide] at (-1,-\r) {$\r$};
+   \foreach \i in {0,...,7}{
+     \pgfmathtruncatemacro{\k}{mod(\i+8-\r,4)*(\j-3)}
+     \ifcase\k\def\bg{ink!80}\def\fg{white}\or
+        \def\bg{sea!20}\def\fg{black}\or
+        \def\bg{rust!76!black}\def\fg{white}\or
+        \def\bg{guide!7}\def\fg{black}\fi
+     \fill[\bg] (\i,-\r) ++(-.48,-.48) rectangle ++(.96,.96);
+     \ifnum\j=3\relax
+       \pgfmathtruncatemacro{\step}{\i+8*mod(\i+3-\r,3)}
+       \node[text=\fg] at (\i,-\r) {$\step$};
+     \else
+       \node[text=\fg] at (\i,-\r) {$\k$};
+     \fi
+   }
+ }
+ \draw[guide!35,thin] (-.5,.5) rectangle (7.5,{.5-\j});
+ \node at (3.5,-4.4) {$\lab$};
+ \end{scope}
+}
+\end{tikzpicture}
+\caption{The same disjoint calculation with $d=8$ and two different test
+degrees. Each cell pairs two conjugates. A step moves one column
+right and one row down, wrapping at both edges. The left array shows the step number on a single orbit. On the
+right the labels distinguish four orbits of length eight.}\label{fig:mackey}
+\end{figure}
+
+% visual:end mackey
+\smallskip\noindent\emph{The same regular quartic digit.}
+Here $d=j=4$. Align the digits by conjugation. The second
+line is $\chi\mu$ with $\mu$ tame on $M$. In
+\cite[Theorem 16.2]{R} the common type cancels, leaving the
+character $\mu^{-1}$ and additive character $\psi_F\circ\ell$
+for the last coefficient $\ell$. With
+$G=P_A'(A)=\prod_{i=1}^{d-1}(A-A^{(i)})$, interpolation gives
+$\ell(y)=\Tr_{M/F}(y/G)$. Thus the common-type formula reads
+\[
+ (\chi\mu)(-1)^{d-1}\mu(G)
+      q_M^{(d-1)(1/2-s)}\gamma_M(s,\mu^{-1},\psi_M).
+\]
+On the arithmetic side the matched term is the displayed
+line factor. In the other $d-1$ comparisons the additive
+characters multiply to one since $\Tr_{M/F}(A-A^{(i)})=0$.
+The first readings give $\chi(G)^{-1}$, the second
+$(\chi\mu)((-1)^{d-1}G)$ by conjugating back. Every off-diagonal
+term has shifted conductor one over $M$. The induction sign
+is trivial since the rank over $M$ is even. This verifies the
+formula including the Euler term.
+
+
+\smallskip\noindent\emph{The other quartic tests.}
+For a quadratic digit with tame residual type the disjoint
+replacement of Section~\ref{sec:mult} reduces the test to
+two quadratic lines on both sides. For the residual quadratic
+of Swan one reverse the order and use the calculation (D6),
+with $E=F_2$ and the regular test field now $F_d$.
+Here is the degree check for that substitution. The regular
+line over $F$ splits over $E$ into two regular lines of degree
+$d/2$. Both $d$ and $d/2$ are even, so each of the three
+field actions has the same unramified sign. The row on the
+other side is the quadratic interior type of Section~\ref{odd:7}
+over $E$. Its ground row translation has base valuation $-d$,
+hence positive sign and a normalized action fixing the marking.
+The two interior row polynomials of the regular test multiply
+to its ground polynomial. The two column readings and frame
+characters multiply as in (D6). The induction exponent is even.
+Thus only comparisons of ranks two by $d/2$ over $E$ remain,
+including the regular quartic identification from \cite{Q}.
+The shifted conductors for these disjoint meetings are the
+products of the ground ranks since the leading orbits are
+disjoint. Higher tests were treated in
+Proposition~\ref{prop:high}. This proves the theorem.
+\end{proof}
+
+In particular the degree-eight orbit length contributes
+$(256-16)/8=30$ orbits of digits and $255$ residue labels
+per orbit. These give $7650$ inertial families. The type
+distinguishes the regular leading orbit and then the residue
+label on the fixed field line. A ground unramified twist of
+prime value $z$ acts there by $z^8$, as in the arithmetic
+induction. Thus the assignment has the required injectivity
+and equivariance.

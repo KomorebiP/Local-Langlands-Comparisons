@@ -1,0 +1,834 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor}
+\usepackage[margin=1.12in,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+% visual:start style
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning,decorations.pathreplacing}
+\definecolor{sea}{RGB}{0,110,107}
+\definecolor{rust}{RGB}{166,68,31}
+\definecolor{guide}{RGB}{84,94,104}
+\tikzset{plate/.style={font=\small,line cap=round,line join=round,>=Stealth,
+    every node/.style={inner sep=2pt},line width=.65pt}}
+% visual:end style
+\usepackage{hyperref}
+\definecolor{ink}{RGB}{26,66,101}
+% visual:start navigation
+\usepackage{bookmark}
+\usepackage[figure]{hypcap}
+% visual:end navigation
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdfauthor={Komorebi P.},pdfdisplaydoctitle=true,pdftitle={Rank-eight local Langlands comparisons and a Fourier identity for local factors}}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\F}{\mathbf F}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Sw}{\operatorname{Sw}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\ind}{\operatorname{Ind}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\FT}{\mathcal F}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\pp}{\mathfrak p}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ph}{\operatorname{ph}}
+
+\newcommand{\Fr}{\mathrm{Fr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\muunit}{\boldsymbol\mu}
+\title[Rank-eight comparisons and a Fourier identity]{Rank-eight local Langlands comparisons\\ and a Fourier identity for local factors}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\newcommand{\stephead}[1]{\par\smallskip\noindent\textit{#1.}\enspace\ignorespaces}
+\newcommand{\figtext}[1]{\textcolor{ink}{#1}}
+\begin{document}
+\begin{abstract}
+We give local constructions at Swan conductors two and five over
+fields with two residue elements, relative to the inputs of
+\emph{Reciprocal cuts}. At Swan two a quadratic twist forces the
+exceptional pair conductor, and two nonzero coefficients in the
+Rankin--Selberg integral determine the other conductors and phases.
+At Swan five a tame cubic cover after one Fourier step gives a
+common parametrization for sixteen families. We explain how these
+comparisons enter the scalar part of the Swan-eight problem. We also
+derive a one-step identity for ordinary Weil root numbers at slopes
+below one over the binary residue field, including a common normalization for the four
+quartic tests at Swan six. With the additional local calculations
+in the accompanying notes, the conditional assembly covers all
+$9324$ inertial families in rank eight at Swan eight.
+\end{abstract}
+\maketitle
+\raggedbottom
+\section{Two comparisons below the scalar digit}
+
+Let $F$ have residue field $\F_2$ and prime element $t$.
+We use complex coefficients, geometric reciprocity and an additive
+character $\psi$ trivial on $\pp_F$ and nontrivial on $\OO_F$.
+Write $\nu_z(t)=z$ for the unramified character and $W$ for the
+central epsilon value on unitary rows. Centering means making
+the determinant or central character trivial. At level less than
+one it suffices to prescribe its value at $t$. We call an orbit under
+unramified twists a \emph{family}. The order of the group of
+unramified self-twists is its \emph{torsion number}.
+
+\begin{theorem}\label{th:main}
+Take the hypotheses and local results of \cite[Theorem 1.4 and
+Corollary 19.1]{RC}, including the lower comparisons, the split
+integral formulas, local count, Fourier identities and transfer.
+At rank eight and Swan conductor two or five there is a bijection
+from irreducible Weil representations to supercuspidals preserving
+determinant as central character and commuting with unramified
+twists. The ordinary $L$- and epsilon factors agree against
+the prescribed tests of ranks one through four at every conductor.
+\end{theorem}
+
+The comparison is conditional on those inputs, including the
+hypotheses PP1--PP3 in the lower-rank construction cited in
+\cite{RC}. We use no separate matching assumption in either of
+the two layers. Our arguments refine the working notes \cite{Notes}.
+We retain the setting of \cite{RC} throughout.
+
+\begin{corollary}\label{cor:gain}
+Under the same inputs the construction at rank eight and Swan
+eight covers $9156$ of the $9324$ inertial families. For the
+bijection of \cite[Corollary 19.3]{RC} the remaining comparison
+inputs can be confined to Swan four and six.
+\end{corollary}
+\begin{proof}
+The scalar break-one twist permutes rows and allowed tests
+compatibly. Twisting back separates the preimages by Swan conductor,
+using the rank-one comparison for the nonscalar part. The separate
+hypothesis through rank seven for the finite table is unchanged.
+Counting the added families by lower Swan gives
+\[
+ \underbrace{9135}_{\text{already covered}}
+       +\underbrace{5}_{\mathrm{Swan}\ 2}
+       +\underbrace{16}_{\mathrm{Swan}\ 5}=9156,\qquad
+ 9324-9156=\underbrace{(73-3)}_{\mathrm{Swan}\ 4}
+             +\underbrace{98}_{\mathrm{Swan}\ 6}.\qedhere
+\]
+\end{proof}
+
+\section{The five families at Swan two}\label{sec:two}
+Let $D$ be the quartic Swan-one row with center or determinant
+one and $W(D)=1$. On each side it is unique and self-dual by
+the coprime count, unramified covariance and duality. For a centered
+row $X$ of rank eight and Swan two put
+\[
+       s=\Sw(X\times D),\qquad W=W(X),\qquad G=W(X\times D).
+\]
+Here $\times$ includes tensor product on the Weil side. For unequal
+supercuspidal ranks the pair Swan is the ordinary conductor less
+the rank product, and both Euler factors are one.
+
+\begin{proposition}\label{pr:two}
+On either side the data $(s,W,G)$ classify the centered rows
+without repetition. The following table gives their complete range.
+\begin{center}
+\begin{tabular}{cccll}
+\toprule
+$s$ & Families & Lifts & Free coordinate & Other coordinate\\
+\midrule
+6 & 1 & 4  & $W^4=1$    & $G=-W^3$\\
+7 & 1 & 8  & $G^8=-1$   & $W=-G^{-2}$\\
+8 & 3 & 12 & $W^{12}=1$ & $G=W^{-4}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+
+This gives the Swan-two assertion of Theorem~\ref{th:main}.
+The twist $\nu_z$ preserves centering precisely when $z^8=1$.
+Its effect on the two phases is
+\[
+        (W,G)\longmapsto(z^2W,z^sG),\qquad z^8=1.
+\]
+For example, at $s=7$ the twist $z=-1$ fixes $W$ and reverses
+$G$. At $s=8$ it is $W^4$ that distinguishes the three families
+in Figure~\ref{fig:circles}.
+Matching triples therefore descends from any choice of centering
+twist. All quartic tests of Swan one are unramified translates of
+$D$. Proposition 19.4 of \cite{RC} gives every other test. In
+particular the intervening cubic sign is $(-1)^{[s=8]}$.
+Unramified covariance restores the full epsilon functions, also
+for nonunitary twists. We prove the proposition in stages.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+\foreach \p/\n/\col/\m/\s in {0/4/ink/1/6,4.65/8/rust/1/7,9.3/12/sea/3/8}{
+ \begin{scope}[shift={(\p,0)}]
+ \node at (0,1.52) {$s=\s$};
+ \draw[guide!40] (0,0) circle (1.02);
+ \pgfmathtruncatemacro{\last}{\n-1}
+ \foreach \i in {0,...,\last}{
+  \pgfmathtruncatemacro{\grp}{mod(\i,\m)}
+  \ifnum\grp=0 \def\c{\col}\else\ifnum\grp=1 \def\c{ink}\else\def\c{rust}\fi\fi
+  \ifnum\s=7 \pgfmathsetmacro{\ang}{22.5+360*\i/\n}
+     \pgfmathsetmacro{\next}{\ang-45}
+  \else \pgfmathsetmacro{\ang}{360*\i/\n}
+     \pgfmathsetmacro{\next}{\ang+90}\fi
+  \draw[->,\c,shorten >=3.1pt,shorten <=2.7pt] (\ang:1.02)--(\next:1.02);
+  \fill[\c] (\ang:1.02) circle (2pt);
+ }
+ \ifnum\s=7 \node[fill=white] at (0,0) {$G$};
+ \else \node[fill=white] at (0,0) {$W$};\fi
+ \end{scope}
+}
+\end{tikzpicture}
+\caption{The centered lifts on their free coordinate circles.
+Each arrow twists by $\nu_{\exp(2\pi i/8)}$. The last circle has
+three disjoint four-cycles, distinguished by $W^4$. Crossings of
+edges are not lifts.}\label{fig:circles}
+\end{figure}
+
+\subsection{Arithmetic exhaustion}
+Work first in characteristic two with the constant-coefficient
+sign character. The three successive local Fourier equivalences
+of \cite[\S\S 3, 5, 7]{RC} send $X$ through ranks $6,4,2$
+at Swan two, and $D$ through ranks $3,2,1$ at Swan one. For the
+terminal rows $X',D'$ the equal-level Swan recursion gives
+\[
+                   s-8=\Sw(X'\otimes D')-2 .
+\]
+These equivalences commute with unramified twists. The last digit
+of $D'$ is one. We recover $s$ by adding six to the terminal
+pair Swan, as in Figure~\ref{fig:ladder}.
+
+\input{figures/Ladder}
+\stephead{Repeated digit}
+If $X'$ has this same digit twice, stripping the
+corresponding line leaves an irreducible rank-two row of Swan zero
+or one. Each is a single inertial family, by the regular tame
+orbit over $\F_4$ and the coprime count respectively. Their
+self-twist orders are two and one, and $s$ is six and seven,
+respectively.
+
+\stephead{Quadratic orbit}
+Otherwise the two digits form a quadratic orbit.
+Fixing one of them leaves three choices of a tame line on the
+unramified quadratic extension modulo unramified twist. All give
+$s=8$ and self-twist order two. Here one can read the digit
+decomposition directly on the last ramification group as in
+\cite[\S 7]{RC}. The digit spaces are lines in the quadratic case,
+and the stabilizer is the Weil group of the quadratic extension.
+
+Only the original rows, their twists by tame characters and their
+products of slopes below one need length-one transfer to mixed
+characteristic \cite[Propositions 2.7 and 2.11]{CI}.
+
+\subsection{The four induced families}
+Let $E/F$ be unramified quadratic. The restriction $D_1$ of $D$
+to $E$ stays irreducible since its Swan-one twist law excludes
+a quadratic self-twist. Write $D_a$ for the same construction
+in the variable $t/[a]$, $a\in\F_4^\times$, with $[a]$ the
+multiplicative lift. We compute in characteristic two. Suppress
+brackets in residue evaluations. The tame twisting elements of
+$D_a$ are $t/a$ modulo principal units by Frobenius invariance
+for $D_1$ and scaling \cite[\S 4]{DH}. 
+
+The three terminal digits are distinct. Indeed the local transforms of each have trivial
+determinant on constants by the tame determinant calculation of
+\cite[\S 5]{RC}. Equal digits would therefore give unramified
+translates, contrary to their distinct twisting elements.
+
+\stephead{Choosing the four orbits}
+Take $\theta$ tame with $\theta(t)=1$, put $\xi=\theta^4$ on
+constants and choose $\nu$ unramified with $\nu(t)^4=1$. Form
+\[
+ X=\ind_{W_E}^{W_F}(D_a\theta\nu),\qquad
+ \begin{array}{ccl}
+ a=1 & \xi\ne1\ \text{modulo Frobenius} & \text{one orbit},\\
+ a\ne1\ \text{fixed} & \xi\ \text{arbitrary} & \text{three orbits}.
+ \end{array}
+\]
+
+The two conjugates differ
+even on inertia by their twisting elements or their determinants.
+Thus the induction is irreducible, centered by transfer, and
+the four orbits are distinct.
+
+\stephead{The standard phase}
+By induction of the restriction we have
+\[
+ W_E(D_1)=W(D)\,W(D\nu_{-1})=1\cdot(-1)=-1.
+\]
+The induction constant has square one here and the ranks are even.
+Scaling preserves the additive character. Thus on the induction
+\[
+                 W=-\theta(a)^{-1}\nu(t),\qquad W^4=\xi(a)^{-1}.
+\]
+
+\stephead{The pair phase}
+Put $Q_{a,d}=D_a\otimes D_d$. Each is orthogonal with determinant
+one since the two factors are self-dual with the same symmetry
+sign. Its root is one by the characteristic-two case of
+\cite[(1.4)--(1.5)]{Del}. These representations have finite image,
+as do the centered irreducibles by the scalar action of a power
+of Frobenius and their finite determinants.
+
+If $a\ne d$ the
+terminal digits differ. The same Swan recursion gives Swan four,
+the full value, hence the tensor is purely wild. Its twisting
+element is $t^4/(ad)^2$. Indeed the pair of the two nonidentity
+labels is Frobenius stable, so the leading unit is one. Scaling
+$t\mapsto [u]t$ sends $(a,d)$ to $(a/u,d/u)$ and the element to
+$[u]^4$ times itself. These substitutions cover the three pairs.
+For $a\ne1$ we therefore obtain the last row of the table,
+\[
+      G=\theta(a)^{-2}=\theta(a)^4=\xi(a)=W^{-4}.
+\]
+
+For $a=d=1$ the same recursion gives Swan three. Wild inertia
+acts irreducibly on $D_1$. Inertia acts irreducibly by the
+Swan-one twist law, and the tame cyclic orbit of a wild constituent
+has odd length dividing four and multiplicity one by cyclic
+extension. Hence the tensor has a single invariant line and
+purely wild complement. The latter has root one and twisting
+element $t^3$ by Frobenius. The line twisted by $\theta$ has
+root one since the nontrivial cubic Gauss sum is
+$1-\exp(2\pi i/3)-\exp(4\pi i/3)=2$. Its shift exponent is zero.
+Consequently $G=\nu(t)^3=-W^3$ in this family.
+
+\subsection{The exceptional arithmetic family}
+In characteristic two put
+\[
+ u^8=t(1+u),\qquad L=F(u),\qquad
+ P=\ind_{W_L}^{W_F}\lambda,\qquad \lambda=\mathrm{AS}(1/u).
+\]
+Here $\mathrm{AS}$ is the sign on the roots of $x^2+x=1/u$.
+The Eisenstein polynomial has derivative $t$, hence different
+exponent eight. The line has Swan one and the induction law
+gives Artin conductor ten. Its real model is by signed permutations.
+
+\stephead{Separating the eight lines}
+Extend constants to $\F_8$. The change of variables
+\[
+             v^7=t,\qquad u=vz,\qquad
+             v^8 z^8=v^7(1+vz)
+             \quad\Longrightarrow\quad z^8+z=1/v
+\]
+gives an equation of degree eight
+by valuation. Its translations act transitively through wild
+inertia. On the subgroup fixing $z$ and the tame field the
+eight lines have classes $(z+c)^7+1$, $c\in\F_8$. Compare two
+distinct labels $c,c'$ by expanding the difference in characteristic two,
+\[
+ (z+c)^7-(z+c')^7
+   =(c+c')z^6+\underbrace{(c^2+c'^2)}_{\ne0}z^5
+       +\text{terms of degree at most four}.
+\]
+The degree-six term reduces to degree three
+modulo Artin--Schreier coboundaries. Since $1/z$ is a uniformizer,
+the odd pole of degree five distinguishes the lines on wild inertia.
+Transitivity now proves wild irreducibility, in particular trivial
+unramified stabilizer.
+
+\stephead{The determinant}
+The permutations belong to the affine group on $\F_2^3$.
+Translations and elementary transvections have respectively
+four and two transpositions, so their signs are positive.
+The determinant is therefore $\lambda|_{F^\times}$ by transfer.
+The norm of an Artin--Schreier root gives $\lambda(u)=1$,
+and nontriviality on the first unit digit gives $\lambda(1+u)=-1$.
+The character is trivial on $\OO_F^\times$ since $1+\pp_F$
+maps into the second principal units of $L$. Thus
+\[
+  \det P(t)=\lambda\!\left(\frac{u^8}{1+u}\right)
+         =\frac{\lambda(u)^8}{\lambda(1+u)}=-1,\qquad
+  \det P=\nu_{-1}.
+\]
+Applying
+\cite[(1.4)--(1.5)]{Del} to $P-\nu_{-1}-7\one$ yields $W(P)=-1$.
+The exhaustion above forces $s=7$. We return to the choice of
+self-dual lift after treating the split side.
+
+\section{The exceptional split representation}
+\subsection{Eight odd strings and a rotation}
+Take a complete lattice chain with basis indexed by
+$e_{i+8}=te_i$ and shift $\delta e_i=e_{i+1}$. Write
+$\mathfrak P^a$ for shifts by at least $a$ grades,
+$U^a=1+\mathfrak P^a$ for $a\ge1$ and
+$H=\langle\delta\rangle U^1$.
+We construct the representation on $H$ directly. This allows us
+to dispense with identifying a first proper approximation to the
+exceptional simple stratum.
+
+On $U^2$ use the character
+$\psi(\tr(\delta^{-2}Y))$ at $1+Y$. For binary digits $x_i$
+let $A(x)$ act for $1+\sum_i x_iX_i$, where $X_i$ sends
+$e_i$ to $e_{i+1}$ periodically and is zero on the other classes.
+Modulo $U^3$ the required multiplication is
+\[
+               A(x)A(y)=(-1)^{\sum_i x_{i+1}y_i}A(x+y).
+\]
+Indeed carries in the first grade have degree at least nine.
+The grade-two action is central on this quotient. Thus it
+suffices to give involutions $A_i$ anticommuting at neighbors
+and commuting otherwise, using the displayed cocycle to define
+the ordered products.
+
+With indices modulo four let $f_j$ be the unit vectors and
+$Sf_j=f_{j+1}$. On the odd strings $v\in\F_2^4$ take
+\[
+ E_j|v\rangle=(-1)^{v_j}|v\rangle,\qquad
+ O_j|v\rangle=(-1)^{[j=0]}|v+f_j+f_{j+1}\rangle
+\]
+for $A_{2j},A_{2j+1}$ respectively. The even product reads
+the parity of $v$, while the four odd flips cancel in pairs
+and leave a single minus sign. Thus
+\[
+                E_0E_1E_2E_3=O_0O_1O_2O_3=-I.
+\]
+The odd operators act transitively on the distinct simultaneous
+even weights, proving irreducibility on $U^1$.
+
+We construct the operator $T$ representing $\delta$ one column
+at a time. Start with the uniform column and propagate by the
+odd flips,
+\[
+      T|f_0\rangle=\frac{1}{\sqrt{8}}\!
+            \sum_{\mathrm{wt}(v)\ {\rm odd}}\!|v\rangle,
+      \qquad TO_j=E_{j+1}T.
+\]
+
+\input{figures/Signs}
+\noindent The only relation among the
+flips is their full product, with the same sign on both sides,
+so this prescribes every column consistently. The uniform sum
+has the required $O_j$ eigenvalues. Commuting across the generators
+then gives $TE_j=O_jT$. The columns are orthonormal since the
+weights are distinct.
+
+The row at $f_1$ is constant positive by the same propagation
+rule (Figure~\ref{fig:signs}),
+so $T^2|f_0\rangle=|f_1\rangle$. For
+$B|v\rangle=(-1)^{v_0}|Sv\rangle$, the operators $B$ and
+$T^2$ implement the same two-step shift. Hence
+\[
+                        T^2=-B,\qquad T^8=B^4=-I.
+\]
+
+\subsection{The displacement of an intertwiner}
+\begin{lemma}\label{lem:free}
+The compact induction from $H$ is irreducible supercuspidal
+with no nontrivial unramified self-twist.
+\end{lemma}
+\begin{proof}
+The Iwahori is $U^1$ since the residue multiplicative group is
+trivial. In its affine Bruhat decomposition take a monomial
+intertwiner $w$ with displacement $d$. The same argument applies
+between two unramified twists. We have
+\[
+           w(e_i)=e_{i+d(i)},\qquad d(i+8)=d(i).
+\]
+
+A grade-two elementary shear from $i$ to $i+2$ acts by $-I$.
+Its image has grade $2+d(i+2)-d(i)$. A grade of at least three
+would put it in $U^3$, where the action is trivial, contradicting
+intertwining on the intersection. Hence
+\[
+ d(i)\ge d(i+2)\ge d(i+4)\ge d(i+6)\ge d(i+8)=d(i).
+\]
+Equality throughout leaves one displacement per parity.
+
+The two displacements differ by an even integer since the image
+parities must be distinct. If they differ, write $d_-<d_+$ for
+their values. Each grade-one shear from the smaller parity has
+image of grade $1+d_+-d_-\ge3$. Their product acts by $-I$
+before conjugation and by $I$ afterwards. This is impossible,
+so $d$ is constant and $w$ is a power of $\delta$.
+
+Intertwining is therefore confined to $H$. The compact induction
+criterion for an irreducible unitary representation of an open
+compact-mod-center subgroup gives the first assertion. Any
+intertwiner on $U^1$ is scalar, and the determinant of $\delta$
+has valuation one. A self-twist is consequently trivial.
+\end{proof}
+
+\subsection{The standard root and the quartic conductor}
+The inducing matrices are real orthogonal, and the center is
+$\nu_{-1}$ by $T^8=-I$. In the Godement--Jacquet equation take
+the inverse scalar character on $U^2$, extended by zero, with
+a unit coefficient on the inducing coset. The direct integral
+is positive and supported in determinant valuation zero. The
+trace dual of $\mathfrak P^2$ is $\mathfrak P^{-1}$ by the
+chain coordinates. Writing $f$ for the test function, we obtain
+\[
+ \begin{aligned}
+ \operatorname{supp}\widehat f&=\delta^{-2}+\mathfrak P^{-1}
+                              =\delta^{-2}U^1,\\
+ \widehat f(Y)&=\operatorname{vol}(\mathfrak P^2)\,\psi(\tr Y)
+                   \quad (Y\in\delta^{-2}U^1).
+ \end{aligned}
+\]
+This gives standard Swan two by the determinant valuation $-2$.
+
+The degree-two character cancels against the inverse coefficient,
+and the trace of the constant and first-digit terms after shifting
+is zero. Equal coset measures leave, up to a positive multiplier,
+\[
+                         2^{-4}\sum_x A(x)^{-1}T^2 .
+\]
+For $x_{2j}=a_j$, $x_{2j+1}=b_j$ the inverse before $T^2$
+acts by
+\[
+ A(x)^{-1}|v\rangle=
+ (-1)^{\sum_j a_j(b_{j-1}+v_j)+b_0}\,|v+b+Sb\rangle .
+\]
+Here we have reindexed $\sum_j a_{j+1}b_j$ to collect each
+$a_j$. Summing independently over its two values gives
+\[
+  2^{-4}\!\sum_a(-1)^{\sum_j a_j(b_{j-1}+v_j)}
+           =\prod_j\one_{\{b_{j-1}=v_j\}} .
+\]
+Thus $b_j=v_{j+1}$, so $Sb=v$. The average before $T^2$ is
+$B^{-1}$, and $B^{-1}T^2=-I$ gives $W=-1$ by unitarity.
+
+\begin{lemma}\label{lem:odd}
+The pair Swan of this induction with $D$ equals seven.
+\end{lemma}
+\begin{proof}
+Use \cite[\S\S 4.4, 5.4]{BHR} with the quartic endo-class.
+The quartic affine character has index one and degree four,
+so there is no intermediate critical index. Its structure
+function has slope $1/4$ up to $1/4$ and agrees with the
+identity there. The distance of the two classes is in $[0,1/4]$
+by the ultrametric bound through the zero class. Thus
+\[
+         6=32\cdot\frac{3}{16}\ \le s\le\
+                              32\cdot\frac14=8 .
+\]
+If $s$ were even, twisting by $\nu_{-1}$ would preserve the
+center, standard factor and all quartic factors of Swan-one
+tests. Center both rows by the same twist.
+Proposition 19.4 of \cite{RC} makes their full half-rank tests
+identical. By multiplicativity and local converse \cite{JL}
+the two representations would be isomorphic, contradicting
+Lemma~\ref{lem:free}. Integrality now forces $s=7$.
+\end{proof}
+
+On both sides we have a self-dual representative with
+$W=-1$, center or determinant $\nu_{-1}$ and $s=7$. Its pair
+root squares to one by duality since the central signs at
+$-1$ are trivial. Of the two self-dual twists exactly one has
+pair root one. Starting there, the centered twists satisfy
+\[
+ z^8=-1,\qquad (W,G)=(-z^2,z^7)
+ \quad\Longrightarrow\quad
+ G^8=-1,\qquad WG^2=-z^{16}=-1.
+\]
+This gives precisely the middle row of Proposition~\ref{pr:two}.
+
+\section{The four split families}
+\subsection{The compact characters}
+We use the index-one case of the extended maximal simple type
+construction \cite[\S\S 4, 9]{Bush}. Take a period-four chain
+with blocks of size two. Write $\mathfrak A$ for the block order
+upper triangular modulo $t$, $\mathfrak P$ for its radical and
+$K^1=1+\mathfrak P$. In this order the shift $\beta$ and its
+only nonidentity block on the cycle are
+\[
+ \beta=\begin{pmatrix}
+       0&0&0&t^{-1}C\\
+       I_2&0&0&0\\
+       0&I_2&0&0\\
+       0&0&I_2&0
+      \end{pmatrix},\qquad
+ \begin{aligned}
+ C&=I_2 &&\text{in the scalar case},\\
+ C&=\text{multiplication by }[a] &&(a\in\F_4^\times\setminus\{1\}).
+ \end{aligned}
+\]
+For the nonscalar case we choose the basis so that
+$\bar C=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$.
+
+A separable parameter is $\beta$ plus the projection to the
+last block. Its equation over the coefficient field is
+$X^4-X^3-t^{-1}[a]=0$, with $a=1$ in the scalar case.
+The reciprocal polynomial after normalization is Eisenstein
+and separable, and $tX^4$ has residue $a$. This gives a minimal
+stratum of index one, of degree four or eight. The change is
+in $\mathfrak A$ so the character at $1+X\in K^1$ is still
+$\psi(\tr(\beta X))$.
+
+\stephead{Extending the character}
+Adjoin the simultaneous lifts to $K^1$ to obtain $J_0$.
+The parameter differs multiplicatively from $\beta$ by $K^1$.
+Thus the three groups are
+\[
+ H^1=J^1=K^1\ \subset\ J_0\ \subset\ J=\langle\beta\rangle J_0 .
+\]
+\noindent\begin{minipage}{\linewidth}
+We make the following choices at the two extensions.
+\par\smallskip\centering
+\begin{tabular}{@{}cclc@{}}
+\toprule
+Parameter degree & $J_0/K^1$ & Finite character & $b=\vartheta(\beta)$\\
+\midrule
+$4$ & $\GL_2(\F_2)$ & Sign on the nonzero vectors & $b^4=1$\\
+$8$ & $\F_4^\times$ & $\xi$ & $b^4=\xi(a)$\\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+These prescriptions
+are compatible since the lifts commute with the parameter and the
+trace character is trivial on their intersection with $K^1$.
+
+In the scalar case a centralizer-intertwined extension in
+\cite[\S 9]{Bush} is one-dimensional. On each simultaneous
+elementary transvection it is trivial. Indeed a diagonal element
+over the parameter field conjugates the transvection into the
+first principal subgroup of the centralizer, where the simple
+character factors through the centralizer determinant. Intertwining
+therefore gives value one. The transvections generate the finite
+group.
+
+Dividing by this extension leaves the sign, which is
+cuspidal since the nonidentity upper transvection acts by $-1$.
+In the other case every quotient character is cuspidal.
+Consequently compact induction gives supercuspidals.
+Extend the character $\vartheta$ by $\vartheta(\beta)=b$,
+where $b^4=1$ or $b^4=\xi(a)$ respectively, so that the
+center is trivial.
+
+The Godement--Jacquet test with the inverse character on $K^1$
+has transform supported on $\beta+\mathfrak A=\beta K^1$.
+The additive term cancels against the inverse coefficient
+because $\tr\beta=0$. The determinant valuation is $-2$,
+so we get standard Swan two and $W=b^{-1}$.
+
+\subsection{Whittaker vectors and the direct integral}
+Write the four blocks as $(x_i,y_i)$ for $1\le i\le4$.
+Collect the first coordinates and then the second, as in
+Figure~\ref{fig:blocks}.
+\par
+\input{figures/Blocks}
+\noindent Let $\Phi$ be the $4$ by $4$ rotation with superdiagonal
+ones and bottom left $t$. Write $\mathfrak r$ for the integral
+matrices strictly upper triangular modulo $t$ and $I=1+\mathfrak r$.
+In these coordinates $H\in J_0$ has blocks
+$H_{ij}\in p_{ij}I_4+\mathfrak r$ for a common residue matrix
+$P=(p_{ij})$ in the indicated finite group. For $1+X\in K^1$
+the character reads
+\[
+ \psi\left(\sum_{i=1}^2\sum_{h=1}^3(X_{ii})_{h,h+1}
+              +t^{-1}\sum_{i,j} C_{ji}(X_{ij})_{41}\right).
+\]
+\stephead{The Whittaker function}
+Let $N_j$ be upper unitriangular with adjacent-entry character
+$\psi_N$. Choose $L=\operatorname{diag}(I_4,Q)$ and set
+\[
+ Q=\begin{cases}
+       \Phi^{-3}&\text{in the scalar case},\\
+       t^{-1}I_4&\text{otherwise}.
+    \end{cases}
+ \qquad
+ \begin{aligned}
+ \operatorname{supp}\mathcal W&=N_8 L^{-1}JL,\\
+ \mathcal W(nL^{-1}HL)&=\psi_N(n)\vartheta(H).
+ \end{aligned}
+\]
+To check that the value is well defined, observe that the intersection
+in $J$ has determinant one, zero lower left block, and upper
+unitriangular $P$. In the nonscalar case $P=I_2$ and the middle
+entry reads $(H_{12})_{41}/t$, as required by $\bar C_{21}=1$.
+In the scalar case it reads $(H_{12})_{44}$ since $Qe_1=e_4$,
+giving exactly the finite sign. The diagonal characters agree
+because $\Phi$ preserves
+\[
+          \lambda(k)=\psi(k_{12}+k_{23}+k_{34}+k_{41}/t),
+                   \qquad k\in I .
+\]
+Removal of a finite upper lift does not affect those diagonal
+blocks. This intersection check realizes the stated function
+by the Whittaker integral on the inducing coset, normalized
+to value one at the identity.
+
+For $D$ take the inverse Whittaker
+character on support $N_4\langle\Phi\rangle I$ with values
+$\lambda^{-1}$ on $I$ and one on $\Phi$. Its rotation value
+gives standard root one by the same index-one calculation.
+
+\stephead{Support of the direct integral}
+Use \cite[Theorem 2.3]{JL} with $j=0$. In the direct integral
+$\operatorname{diag}(g,I_4)$ can be in the large support only
+if $g\in N_4 I$. To see this, after conjugating by $L$ an upper
+adjustment has diagonal blocks $u,Qu'Q^{-1}$ with $u,u'\in N_4$.
+In $\beta^{-\ell}J_0$ a zero lower left block forces the lower
+right determinant to have valuation $\ell$.
+
+Indeed write
+$\ell=4v+r$ with $0\le r<4$. In the original paired order
+remove $t^v$. The block rows are the last $4-r$ rows multiplied
+by $C^{-v}$ followed by the first $r$ multiplied by $tC^{-v-1}$.
+Divide the latter by $t$ and restore row order. The reduction is
+block upper triangular with invertible diagonal blocks, each
+upper triangular by the assumed zero block. Each lower right
+diagonal entry is a unit. Undoing the normalization gives
+the promised valuation. In our intersection the lower right block
+is $Qu'Q^{-1}$, so
+\[
+           4v+r=\ell=v_F(\det(Qu'Q^{-1}))=0,
+           \qquad ug\in I .
+\]
+Conversely each representative $k\in I$ gives $\lambda(k)$
+since $\bar C_{11}=1$. The two characters cancel, leaving a
+positive constant independent of the complex argument.
+
+\subsection{A nonzero coefficient determines the exponent}
+In the dual integral put $A=w_4\,{}^tg^{-1}$ with $w_4$ the
+reversal. The original Whittaker arguments become
+\[
+     M=\begin{pmatrix}0&I_4\\A&AY\end{pmatrix},\qquad A,
+                     \qquad Ye_1=0 .
+\]
+Indeed transposing the rectangular variable with a zero last
+row and reversing columns gives exactly the three free columns
+of $Y$, up to sign. The central character factor is one.
+Left upper adjustments of $A$ cancel in the two functions, so at
+$\ell=v(\det A)$ we use $A=\Phi^\ell k$ with $k\in I$.
+Each such shell contributes to the coefficient of
+$2^{-\ell(s'-1/2)}$ in the functional equation with complex
+argument $s'$. The support on the quotient is integrated with
+positive measure. Since the Euler factors are one and the direct
+integral is constant, the result is a single monomial. Put $Z=2^{-(s'-1/2)}$. With the positive
+direct integral divided out, we have
+\[
+         \sum_\ell c_\ell Z^\ell=G Z^s
+         \quad\Longrightarrow\quad
+         c_\ell\ne0\ \Longrightarrow\ (\ell,c_\ell)=(s,G).
+\]
+It therefore suffices to find one nonzero coefficient.
+Figure~\ref{fig:shells} shows the support condition in the two cases.
+
+\emph{Nonscalar case.}
+At $\ell=8$ put $Y'=tY$. Removing the center gives
+\[
+        t^{-1}LML^{-1}=\begin{pmatrix}0&I_4\\k&kY'\end{pmatrix}.
+\]
+An adjusted matrix must be in $J_0$ by determinant. Its lower
+left block has unit determinant, hence lies in $I$. Dividing
+the lower right block by it gives $Y'\in p_{22}I_4+\mathfrak r$.
+Since $Y'e_1=0$, we have $p_{22}=0$. The only possible $P$
+is $\bar C$. Conversely for every $Y'\in\mathfrak r$ with this
+column constraint add the lower block row to the upper one.
+The middle character is trivial because $Q$ is scalar and the
+$(4,1)$ entry of $I_4$ vanishes. This gives
+\[
+ \begin{pmatrix} I_4&I_4\\I_4&0\end{pmatrix}
+ \begin{pmatrix} k&kY'\\0&I_4\end{pmatrix}.
+\]
+The simultaneous lift gives $\xi(a)$ and the second matrix
+gives $\lambda(k)$ since $kY'$ has zero first column.
+
+\emph{Scalar case.}
+At $\ell=6$ put $Y'=Y\Phi^3$. Then
+\[
+       LML^{-1}=\beta^{-3}\begin{pmatrix}0&I_4\\k&kY'\end{pmatrix}.
+\]
+After moving the factor to the left, the lower adjusting block
+is $Q^2u'Q^{-2}$, still of determinant one. The same division
+now uses $Y'e_4=0$, again forcing $p_{22}=0$. Conversely for
+$Y'\in\mathfrak r$ with this constraint the displayed second
+factor already lies in $J_0$. It is the block swap times
+$\left(\begin{smallmatrix}k&kY'\\0&I_4\end{smallmatrix}\right)$.
+The swap has negative sign and the off-diagonal block gives no
+character for scalar $C$.
+
+\input{figures/Shells}
+\stephead{Reading the phases}
+In both cases $\lambda(k)$ cancels. The allowed $Y$ form a
+compact open lattice inside the free columns, containing zero.
+The image of $I$ in $N_4\backslash\GL_4(F)$ is compact open
+and nonempty. Changes of variables introduce only positive
+Jacobians. Thus the coefficient is nonzero with the indicated
+phase, and unitarity gives respectively
+\[
+         (s,G)=(8,\xi(a))\quad\text{and}\quad (6,-b^{-3}).
+\]
+\stephead{Exhaustion}
+These values and $W=b^{-1}$ give sixteen distinct triples.
+The order-two unramified twist is trivial on $J$ and the standard
+factor excludes any larger stabilizer. Together with the eight
+exceptional lifts this exhausts the split side. Indeed the local
+count of \cite[\S 1]{Count} gives $2-1=1$ orbit of order one
+and $(9-1)/2=4$ of order two, and the standard exponent excludes
+other orders. This proves Proposition~\ref{pr:two}.
+
+\input{five/Proof}
+
+\input{Fourier}
+\input{Assembly}
+\section{Verification and scope}
+The three Lean files contain twenty named theorems. We list the
+steps they verify so that each can be read alongside the proof.
+\begin{center}
+\small
+\begin{tabular}{@{}lrp{.655\linewidth}@{}}
+\toprule
+File & Theorems & Argument checked\\
+\midrule
+\texttt{SwanTwo.lean} & 7 &
+Integral displacements and parity in Lemmas~\ref{lem:free}
+and~\ref{lem:odd}. Soundness, completeness, uniqueness,
+stabilizers and unramified covariance of the table in
+Proposition~\ref{pr:two}, with exponents modulo $48$.\\[4pt]
+\texttt{SwanFive.lean} & 5 &
+Relabeling, the standard power, separation of the two cubic
+responses and centered twists in Section~\ref{sec:fivecover}.\\[4pt]
+\texttt{Fourier.lean} & 8 &
+Integer exponents for the two orders of transformation in
+Section~\ref{sec:uniform} and the common sign at a drop.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact computations check the finite matrices and line sums.
+The script \texttt{illustrations.py} checks the signs in
+Figure~\ref{fig:signs}, the summands in Figure~\ref{fig:five-sum},
+the permutation counts in Figure~\ref{fig:five-offsets} and the
+grouped records in Figure~\ref{fig:contacts}.
+
+We give written proofs of the local constructions, measure
+arguments and Fourier identities. These steps and the local
+inputs of Proposition~\ref{pr:all} remain outside Lean.
+
+\begin{thebibliography}{10}
+\raggedright
+\bibitem{Bush} C. J. Bushnell, \href{https://maths.dur.ac.uk/events/Meetings/LMS/2011/GRAF11/papers/bushnell.pdf}{\emph{Effective local Langlands correspondence}}, lecture notes, 2011.
+\bibitem{BHR} C. J. Bushnell and G. Henniart, \href{https://arxiv.org/abs/1510.01528}{\emph{Higher ramification and the local Langlands correspondence}}, arXiv:1510.01528.
+\bibitem{CI} K. \v Cesnavi\v cius and N. Imai, \href{https://arxiv.org/abs/1504.02546}{\emph{The remaining cases of the Kramer--Tunnell conjecture}}, arXiv:1504.02546.
+\bibitem{Del} P. Deligne, \href{https://publications.ias.edu/sites/default/files/Number26.pdf}{\emph{Les constantes locales de l'\'equation fonctionnelle de la fonction $L$ d'Artin d'une repr\'esentation orthogonale}}, Invent. Math. \textbf{35} (1976), 299--316.
+\bibitem{DH} P. Deligne and G. Henniart, \href{https://publications.ias.edu/sites/default/files/Number43.pdf}{\emph{Sur la variation, par torsion, des constantes locales d'\'equations fonctionnelles de fonctions $L$}}, Invent. Math. \textbf{64} (1981), 89--118.
+\bibitem{Gui} Q. Guignard, \href{https://arxiv.org/abs/1902.06523}{\emph{Geometric local epsilon factors}}, arXiv:1902.06523.
+\bibitem{KatzL} N. M. Katz, \href{https://web.math.princeton.edu/~nmk/old/travlaumon.pdf}{\emph{Travaux de Laumon}}, S\'eminaire Bourbaki, expos\'e 691 (1987--1988), 105--132.
+\bibitem{JL} H. Jacquet and B. Liu, \href{https://arxiv.org/abs/1601.03656}{\emph{On the local converse theorem for $p$-adic $\GL_n$}}, arXiv:1601.03656.
+\bibitem{RC} Komorebi P., \emph{Reciprocal cuts and joint moments of local factors in the local Langlands correspondence for general linear groups}, illustrated preprint, 2026.
+\bibitem{Count} Komorebi P., \emph{Local counting and a test for geometric parameters}, research notes accompanying \cite{RC}, 2026.
+\bibitem{Notes} Komorebi P., \emph{Normalized twists of local constants and binary rank-eight comparisons}, supplement, 2026. See \texttt{Binary-two}, \texttt{Eight-arithmetic}, \texttt{Eight-matrix}, \texttt{Standard}, \texttt{Equal-eight} and \texttt{Binary-five}.
+\bibitem{Q} F. Ueda, \emph{Local constructions for the local Langlands correspondence for $\GL_4$}, \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GL4_Complete.pdf}{author's preprint}, \href{https://arxiv.org/abs/2612.31387}{arXiv:2612.31387}, 2026.
+\bibitem{R} F. Ueda, \emph{Local constructions for the local Langlands correspondence for $\GL_n$, I. Reduction to prime-power degrees}, \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf}{author's preprint}, 2026.
+\bibitem{Layers} Komorebi P., \emph{The lower layers in rank eight}, accompanying research notes, 2026. See \texttt{Four}, \texttt{Six}, \texttt{Quadratic}, \texttt{Contact12}, \texttt{Contact16} and \texttt{Contact22}.
+\end{thebibliography}
+\bookmark[level=1,dest=figure.1]{Guide to the figures}
+\bookmark[level=2,dest=figure.1]{1. Centered lifts at Swan two}
+\bookmark[level=2,dest=figure.2]{2. Three rank reductions}
+\bookmark[level=2,dest=figure.3]{3. Squaring the eight-state matrix}
+\bookmark[level=2,dest=figure.4]{4. Pairing the eight coordinates}
+\bookmark[level=2,dest=figure.5]{5. Support on the two determinant shells}
+\bookmark[level=2,dest=figure.6]{6. Descent along the cubic cover}
+\bookmark[level=2,dest=figure.7]{7. A quotient of two 64-term sums}
+\bookmark[level=2,dest=figure.8]{8. Cyclic offsets in the resultant}
+\bookmark[level=2,dest=figure.9]{9. From a quartic test to a line twist}
+\bookmark[level=2,dest=figure.10]{10. Contributions to the conditional count}
+\bookmark[level=2,dest=figure.11]{11. From 98 families to 504 centered rows}
+\end{document}

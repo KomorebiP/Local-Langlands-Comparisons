@@ -1,0 +1,68 @@
+\subsection{A check on the Swan-two input}
+
+We can remove a separate phase computation from the first
+of the four earlier comparisons. This check uses the rank-eight row
+only against a quartic at the same level and a cubic at the
+next higher level.
+
+\begin{proposition}\label{prop:two}
+Let the residue field be $\F_2$. On either side take $X$ of
+rank eight and Swan two, $D$ of rank four and Swan one, and
+$L$ of rank three and Swan one. Put $s_0=\Sw(X\times D)$.
+Then
+\[
+                    R(X,L)=(-1)^{\one_{s_0=8}} .
+\]
+Consequently, given the prescribed lower maps through rank four
+and matching standard factors and centers for the rank-eight rows,
+comparison against the quartic tests of Swan one implies
+comparison against every test of rank at most four.
+\end{proposition}
+
+\begin{proof}
+At $h=4$ write $g$ for the reciprocal polynomial of $X$.
+The only possibilities are $1+T^2$ and $1+T+T^2$. The quartic
+has polynomial $1+T$. By the common-factor criterion in the
+proof of Proposition~\ref{prop:detection}, applied separately
+on each side, $s_0<8$ exactly in the first case. In the second
+case $s_0=8$ by the common level bound. Thus the coefficient
+$g_1$ is the indicated bit. This argument does not assume a
+matching of rank-eight rows.
+
+At $h=3$ the forward character of $X$ factors through $G_1$
+since $\lfloor 2/(8-3\cdot2)\rfloor=1$. The test $L$
+has polynomial $1+T$. In the split expression
+\eqref{eq:boundary}, the increment $t\beta^3$ has valuation
+$1/4>1/8$. The strict trace therefore reads
+$-t\operatorname{tr} A^4$, whose residue is zero by
+$\overline{t\operatorname{tr} A^4}=4p_1(g)$.
+The logarithmic term of index two vanishes since
+$v(t^2a_7)\ge 2-7/4>0$. The term of index one gives
+$(-1)^{\overline{t a_4}}=(-1)^{g_1}$.
+
+For the arithmetic calculation we can first transfer at length
+one. The three wild Fourier steps give successive ranks $6,4,2$
+at Swan two. At the last step the tame contribution has trivial
+determinant on principal units. The two digits of the remaining
+rank-two term are the ones defining the degree-two polynomial
+at $h=4$. In the repeated case we can strip off the break-one
+line of digit one. Its square is trivial on principal units,
+and the remaining determinant is tame. In the other case the
+term is induced from the unramified quadratic extension, with
+digit $z\in\F_4\setminus\F_2$. Its determinant on $1+u$ in
+the final coordinate is $(-1)^{\Tr_{\F_4/\F_2}z}=-1$ by
+transfer. Inversion in \eqref{eq:forward} preserves both signs.
+
+Among tests of ranks through four the only positive levels
+at most $1/3$ are $1/4$ and $1/3$. Every higher test is
+separated by $1/4<1/3<y$, so Theorem~\ref{thm:cut} applies.
+For a tame test apply the same theorem in the other order.
+Both shallow determinants in these strict comparisons are
+unramified over the binary residue field. The standard factors
+and unramified twist rule therefore restore the ordinary
+factors, as they do for $L$.
+\end{proof}
+
+This reduces the comparison needed at Swan two. It still
+requires a simultaneous construction with the specified
+standard factors and the matching quartic factors.

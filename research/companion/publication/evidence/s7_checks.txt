@@ -1,0 +1,10 @@
+64 families; 8 lower tuples; 23 signatures with W^8; sizes {8: 1, 4: 6, 2: 16}.
+44 octics; 88 cubic tests; 19 lower signatures with W^8; middle sums passed.
+44 octic standards and 176 quartic entries verified, including both tower orientations.
+Primitive characters checked by exact Fourier sums: {2: 1, 4: 4, 6: 16, 8: 64, 10: 256, 12: 1024, 14: 4096}
+Separating fixed subsets of seven by size 1, 2, 3 (include standard = False): [0, 0, 24]
+Separating fixed subsets of seven by size 1, 2, 3 (include standard = True): [0, 0, 24]
+64 families, 448 line quotients, 512 centered rows. Three probes H3 H7 H11 suffice.
+All 44 binary and four quadratic-residue sample sums reproduced by full Tate enumeration.
+Decoder: 512 lifts recovered, 64 accepted triples and 448 rejected triples.
+Both tables verified byte for byte.

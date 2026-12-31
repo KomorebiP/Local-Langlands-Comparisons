@@ -1,0 +1,163 @@
+\section{Recovering the level-one polynomial in every rank}\label{allbits}
+The extra polynomial hypothesis can be removed. We make a second
+reading after translating the digits. We use the whole lower system
+twice, without requiring it to commute with ramified twists.
+
+\begin{theorem}\label{digitall}
+Let the residue field be $\F_2$, in either characteristic.
+Suppose we have bijections through rank $N$ preserving rank, Swan
+conductor, determinant as center, standard factors, unramified twists
+and ordinary factors against every irreducible test through half
+rank. Use the level-one digit and strict character descriptions
+and the forward endpoint of \cite{Cuts}. Then all matched level-one
+rows through rank $N$ have identical polynomials, including
+multiplicities.
+\end{theorem}
+
+\begin{proof}
+Write $t$ for the chosen prime in either characteristic. Take the
+ground character $\chi$ trivial on $t$ and on $1+t^2\oo_F$, with
+$\chi(1+t)=-1$. Thus $\chi^2=1$. For a system $B$ as above put
+\[
+ B^\chi(S)=B(S\otimes\chi)\otimes\chi ,
+\]
+where the twist on the split side uses the determinant.
+This is again such a system. Indeed the determinant changes twice
+by $\chi^{\dim S}$, and unramified twists commute with this operation.
+In rank one both systems are fixed by the determinant. In higher
+ranks the original test by $\chi$ on $S\otimes\chi$ gives the standard
+factor and conductor for the new partner. Pair factors follow by
+twisting both entries simultaneously, since $\chi^2=1$.
+In particular $B^\chi$ pairs $S\otimes\chi$ with $B(S)\otimes\chi$.
+
+\step{Translation on the last grade}
+In rank $d$ write
+\[
+ f(T)=\prod_{i=1}^d(1-T/z_i)=\prod_{i=1}^d(T-z_i).
+\]
+The product of the nonzero digits $z_i$ is one. They form a single
+orbit with repetitions. On the Weil side twisting adds one to every
+last digit by the trace pairing on first units in the unramified
+digit field. Thus the level drops exactly for the scalar orbit
+$z_i=1$. Otherwise the new polynomial is $f(T+1)$.
+Moreover $(\det S)(1+t)=(-1)^{f_{d-1}}$, where $f_j=[T^j]f$.
+Indeed the lower-slope determinant in the inducing description is
+tame, the induction sign is unramified and the remaining exponent
+is the trace of the digit times its multiplicity.
+
+On the split side choose the ideal chain for a parameter $D$ and
+let $\mathfrak A$ be its order. The grade-zero action $C$ of $tD$
+has characteristic polynomial $f$ on the sum of one period of
+graded spaces. This is the normalized dual polynomial of \cite{Cuts}
+since the extreme coefficients reduce to one and signs disappear.
+On $1+tX$ for $X\in\mathfrak A$ the strict character
+\cite[(6.2) and Local input 16.1]{R} is
+$(-1)^{\tr(C\bar X)}$, using the full graded trace. Thus the center
+at $1+t$ reads $(-1)^{f_{d-1}}$. The twist replaces $C$ by $C+I$,
+as $\det(1+tX)\equiv1+t\tr X\bmod t^2$.
+
+\step{Independence of the chain}
+The twisted split row has level at most one by the comparison
+with $\chi$ in rank $d>1$. Its own type gives another graded
+matrix, taken to be zero at level below one since the character
+there is trivial on increments of shift one.
+Both characters occur in the same irreducible representation
+and so agree on the intersection after conjugating one chain.
+Indeed a translate of the first character space has nonzero
+projection onto the second, by irreducibility.
+
+Refine both chains to complete chains and use affine Bruhat to
+take a common adapted basis. Write $\lambda_i,\mu_i$ for the
+weights in this basis, with $t$ of weight one, and
+$\Delta_i=\mu_i-\lambda_i$. If $\lambda_j-\lambda_i$ is integral,
+take $X=t^{\lambda_j-\lambda_i}E_{ij}$. It has shifts zero and
+$\Delta_i-\Delta_j$. When the latter is positive the first
+matrix has zero entry $ji$, and when it is zero the two entries
+agree. Interchanging the chains gives the opposite vanishing.
+Entries joining distinct fractional weights in a given chain
+are already zero in its graded matrix. Ordering by $\Delta_i$
+therefore gives opposite block triangular matrices with the same
+diagonal blocks. They have the same characteristic polynomial.
+
+Consequently a drop on the Weil side gives $f_{\rm split}(T+1)=T^d$,
+which settles the scalar case. Otherwise the translated split
+polynomial is $f_{\rm split}(T+1)$ with constant term one as well.
+
+\step{The first coefficients}
+Induct on $d$ simultaneously for every such system.
+Rank one has polynomial $1+T$. Put $m=\lfloor d/2\rfloor$.
+For $1\le j<m$ take a matched probe of rank $j+1$ and Swan $j$.
+Its two forward characters on $G_j$ are primitive by the plus
+calculation of \cite{Cuts}. Center the probe, so that for a
+level-one row $Z$ the normalized denominator is $\gamma(Z)^{j+1}$.
+
+The two characters agree. Indeed all regular level-one probes
+of degrees at most $\lfloor(j+1)/2\rfloor$ are allowed against
+this row of rank $j+1$. Their polynomials agree by the induction
+hypothesis. Factorization and the generation argument in
+Section~\ref{app} give equality on $G_j$. For $j=1$ this also
+follows by uniqueness of the primitive character.
+Since $2(j+1)\le d$, the common character reads the degree-$j$
+coefficient once the earlier coefficients agree. A discrepancy
+would give the quotient $1+T^j$, with value $-1$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,thick,font=\small]
+ \node[ink] at (0,1.35) {Original system $B$};
+ \node[sea] at (6.6,1.35) {Translated system $B^\chi$};
+ \node[ink] at (0,.66) {$f(T)\bmod T^m$};
+ \node[sea] at (6.6,.66) {$f(T+1)\bmod T^m$};
+ \draw[->,rust] (1.6,.66)--node[above] {$\otimes\chi$}(4.77,.66);
+ \draw[->,ink] (0,.32)--(0,-.12)--(1.99,-.64);
+ \draw[->,sea] (6.6,.32)--(6.6,-.12)--(4.61,-.64);
+ \node at (3.3,-.92) {$T^m(T+1)^m\mid D$};
+ \node[rust] at (3.3,-1.65) {Center and leading term give $\deg D\le d-2<2m$.};
+\end{tikzpicture}
+\caption{Two readings of a nonscalar orbit. Here $D$ is the
+difference of the two degree-$d$ polynomials. Both readings use
+only tests through rank $m$.}
+\end{figure}
+
+\step{Interpolation}
+For a nonscalar row apply the first-coefficient argument to $B$ on
+$S$ and to $B^\chi$ on $S\otimes\chi$. The difference $D$ of the
+two original polynomials is divisible by both $T^m$ and $(T+1)^m$.
+They are coprime. Both polynomials are monic and their coefficients
+at $d-1$ agree by the center. Thus $D$ has degree at most
+$d-2<2m$ if nonzero, proving equality.
+\end{proof}
+
+\begin{corollary}\label{nobits}
+The polynomial hypothesis in Theorem~\ref{two} and
+Corollary~\ref{mixedresult} may be deleted. The same holds for
+the regular-orbit hypothesis in the plus family at $h=1$ of
+\cite{Cuts}. Thus the latter induction step applies at every
+rank $n=s+1$ and Swan $s\ge1$ under its other inputs.
+\end{corollary}
+\begin{proof}
+Take $N=\lfloor n/2\rfloor$ in Theorem~\ref{digitall}.
+For the plus family this supplies the regular orbits at level one
+used in the last subsection of the half-rank matching argument
+of \cite{Cuts}. It also identifies the repeated orbits directly.
+\end{proof}
+
+\step{The lower ranks needed at rank nine}
+Through rank four one can shorten the calculation. For $d>1$ the
+test by $\chi$ determines $f(1)$ by the drop criterion above.
+At $d=4$ the centered rank-two probe of Swan one reads $(-1)^{f_1}$.
+Since $f_0=f_d=1$ this gives
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+$d$ & Readings & Reconstruction\\
+\midrule
+$1$ & none & $f=1+T$\\
+$2$ & $f_1$ & complete\\
+$3$ & $f_2,\ f(1)$ & $f_1=f(1)+f_2$\\
+$4$ & $f_3,\ f(1),\ f_1$ & $f_2=f(1)+f_3+f_1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus the rank-nine application uses the original lower system
+through rank four and the quadratic system over $L$.

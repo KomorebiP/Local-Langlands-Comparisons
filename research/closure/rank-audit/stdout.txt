@@ -1,0 +1,4 @@
+four/fieldcheck.py Direct norms to x and w verified. All four rho choices, 8 quartic shifts and 448 pole reductions passed.
+six/weakcheck.py Five opposite volume pairs, 256 mask pairings, 8192 quartic boundary evaluations.
+six/rankcheck.py 629 models, 39802 strict units, 191 even middle signs, 187870 unequal-slope pairs.
+Strict exponents {0: 20776, 1: 19026} middle exponents {1: 115, 0: 76} pair correction exponents {(1, 1): 45280, (0, 0): 118133, (1, 0): 9546, (0, 1): 14911}

@@ -1,0 +1,135 @@
+{
+  "schema_version": 2,
+  "claim_id": "LL-RankChange-30",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "python",
+    "-B",
+    "closure/verify_extension.py",
+    "--new-finite-only"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.14"
+      }
+    ],
+    "hardware": "Windows-11-10.0.26300-SP0"
+  },
+  "mathematics": {
+    "assertion_tested": "Recompute the Swan-four field reductions, Swan-six masks and opposite volumes, and the coprime split character correction in the binary Laurent models.",
+    "coefficient_domain": "Finite fields, integer exponents, valuations, truncated binary Laurent series",
+    "conventions": "Swan conductors. Field degrees and probe labels as in RankChange, FieldFour and WeakSix.",
+    "inputs": [
+      "All admissible binary polynomial labels for coprime 0<v<n<=15 and strictly ordered unequal slopes",
+      "Swan-four quartic shifts and character lifts",
+      "Quarter and eighth degree weak rectangles as specified in WeakSix"
+    ],
+    "bounds": {
+      "largest_rank": 15,
+      "quartic_pole_reductions": 448,
+      "weak_boundary": 8192,
+      "pairs": 187870
+    },
+    "non_claims": [
+      "Does not prove the local type or integral inputs.",
+      "Does not verify the rank change for all ranks."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-30T23:33:35.389726+00:00",
+    "runtime_seconds": 4.812,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 140.0,
+    "max_output_bytes": 1048576,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": null
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "closure/verify_extension.py",
+    "closure/verify.py",
+    "closure/four/fieldcheck.py",
+    "closure/six/weakcheck.py",
+    "closure/six/rankcheck.py"
+  ],
+  "input_artifacts": [
+    {
+      "path": "closure/verify_extension.py",
+      "sha256": "40dffa1aa5d7252b1f14e2a8b82ef91583beec688b1aeac9aed3f93104a50822",
+      "sha256_after": "40dffa1aa5d7252b1f14e2a8b82ef91583beec688b1aeac9aed3f93104a50822"
+    },
+    {
+      "path": "closure/verify.py",
+      "sha256": "cc75554f1da42892e89080118f06a21bcac6a44411125b5a3fd6e23c39554481",
+      "sha256_after": "cc75554f1da42892e89080118f06a21bcac6a44411125b5a3fd6e23c39554481"
+    },
+    {
+      "path": "closure/four/fieldcheck.py",
+      "sha256": "ffe8c905b6588b1aab92d9ca15f0d80c651baa58a0779a2c8779bfcac89ee063",
+      "sha256_after": "ffe8c905b6588b1aab92d9ca15f0d80c651baa58a0779a2c8779bfcac89ee063"
+    },
+    {
+      "path": "closure/six/weakcheck.py",
+      "sha256": "1765280d7ad524a4808ea7c8a5b986f8f8e92978205210de4136ebf09c2a6faf",
+      "sha256_after": "1765280d7ad524a4808ea7c8a5b986f8f8e92978205210de4136ebf09c2a6faf"
+    },
+    {
+      "path": "closure/six/rankcheck.py",
+      "sha256": "1d84255855b5535bc223e7849871e001297b7785ead86ee70ce8a51254be6410",
+      "sha256_after": "1d84255855b5535bc223e7849871e001297b7785ead86ee70ce8a51254be6410"
+    }
+  ],
+  "output_directory": "closure/rank-audit",
+  "declared_results": [],
+  "outputs": [
+    {
+      "path": "closure/rank-audit/stdout.txt",
+      "sha256": "4379984fa54f97293c2f072779db62d2bf72ead1d9b843e05d29aa82b3e2ac1f",
+      "kind": "log"
+    },
+    {
+      "path": "closure/rank-audit/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions."
+  ]
+}

@@ -1,0 +1,410 @@
+\section{The split calculation at unequal levels}\label{sec:split}
+
+We write \(v\) for the valuation with \(v(t)=1\), extended to finite
+extensions without rescaling, and \(\psi_k\) for the character induced
+by \(\psi\) on \(k\).  In this section \(X,Y\) are supercuspidal of
+ranks \(n,r\) and levels \(b<y\), respectively.  We put
+\(\omega=\omega_X\).  We use the powers presentations of
+\cite[\S\S 6--7 and Proposition 18.18]{R} for \(X\) and
+\emph{the contragredient \(Y^\vee\)}.  Thus the factor in the answer
+is for the ordinary pair \(X\times Y\).
+
+Let \(A,D\) be multiplication by \(Z\) on the quotients of \(F[Z]\)
+by the respective polynomials
+\[
+ P_A(Z)=P_\beta(Z)^m=Z^n+\sum_{j=1}^n a_jZ^{n-j},
+ \qquad
+ P_D(Z)=P_\delta(Z)^\ell=\sum_{i=0}^r d_i Z^i .
+\]
+Here \(P_\beta,P_\delta\) are the monic minimal polynomials on the
+individual field lines.  We take the defining characters aligned to the
+zero scalar approximation at the separation \(y\) and write
+\(\theta_\beta,\theta_\delta\) for their restrictions to principal
+field units on \emph{one} copy.  For a null class we use coefficient
+zero and trivial principal character.  The valuation bounds are
+\begin{equation}\label{eq:split-valuations}
+\begin{gathered}
+ v(\beta)\ge -b,\qquad v(\delta)=-y,\qquad v(d_0)=-ry,\\
+ v(a_j)\ge-\lfloor jb\rfloor,\qquad
+ v(d_i/d_0)\ge\lceil iy\rceil .
+\end{gathered}
+\end{equation}
+Indeed the coefficients are elementary symmetric functions of the
+roots with multiplicities, using the reciprocal roots for \(P_D/d_0\).
+We use \(\Tr\) for the ordinary matrix trace over \(F\), including
+multiplicity.  If \(u\in F[\delta]\) has \(v(u)>y/2\), the strict
+restriction gives
+\begin{equation}\label{eq:strict-split}
+ \theta_\delta(1+u)
+   =\psi\bigl(\Tr_{F[\delta]/F}(\delta u)\bigr).
+\end{equation}
+This is the restriction to the field of the defining linear character
+at the strict half index, by \cite[(6.2), (6.9) and \S 7.2]{R}.
+In particular increments of valuation \(>y\) are invisible.  The same
+assertions apply at \(b\) to the first row, with the null convention
+above.  Restriction to ground scalars in the repeated type gives the
+bound \(b\) on the level of \(\omega\).
+
+\begin{proposition}\label{prop:split-matrix}
+For these presentations we have
+\begin{equation}\label{eq:matrix}
+\begin{aligned}
+ \frac{\gamma(z,X\times Y,\psi)}{\gamma(z,Y,\psi)^n}
+ &=\omega(d_0^{-1})\,\psi(-r a_1)\\
+ &\quad{}\cdot
+ \theta_\beta\bigl(P_D(\beta)/d_0\bigr)^{-m}
+ \theta_\delta\bigl(P_A(\delta)/\delta^n\bigr)^\ell .
+\end{aligned}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+We first use unitary data.  Write \(N\) for multiplication by \(Z\)
+modulo \(Z^n\), with representation the normalized generic product
+of \(n\) copies of the trivial character.  We compare \((A,D)\)
+and \((N,D)\), always using the same data on the second space.
+Both pairs have separation \(y\).  In the powers filtration at \(y\)
+the first relation in both cases has initial form \(Z^n\), and the
+second has nonzero initial constant term.  This is the scalar case of
+\cite[Lemma 7.2]{R}.  By \cite[(5.1) and the proof of (7.6)]{R} and
+multiplicativity, the shifted conductor is \(nry\) in both cases.
+The Euler factors are one since the crossing entries are on different
+inertial lines.  Thus it suffices to compare the central values.  The
+reference factor is \(\gamma(1/2,Y,\psi)^n\).
+
+\smallskip
+\noindent\emph{Initial spaces and scalar lines.}
+For clarity we specify which parts of the multiplicity argument we use.
+We apply \cite[Proposition 18.18(i),(ii) and Steps 4--5 of its proof]{R}
+to the individual calculations.  Part (iii) would require a common
+class and center for the two rows.  We take a common small positive
+rational initial cut \(a\) as on \cite[p.~125]{R}.  For each line of
+multiplicity \(M\), ramification index \(e\) and critical depth \(Q\),
+we require \(2a<Q\), \(Ma<1/e\) and the denominator of \(ea\) in
+lowest terms greater than \(2M\).  We also take \(a\) below the positive
+distances and \(Ma\) below the positive gaps in the finitely many
+lattice recursions there.  These conditions hold for sufficiently
+large prime denominators with numerator one.
+
+At a cut \(c\) write \(J_c,H_c\) for the weak and strict groups of
+\cite[\S 7.1]{R}.  The initial space is the eigenspace of the strict
+character at \(a\).  For occurrence we use the argument of
+\cite[Lemma 16.6 and the proof of Proposition 18.19, p.~130]{R}.
+In the repeated type one takes invariants of the strictly upper copy
+entries of \(J^1\) in the Heisenberg factor.  The integral upper field
+shears act trivially there.  The regular character on the adjacent
+upper residue entries comes from the finite cuspidal factor.  This
+gives the required strict character, including the perturbation in
+\cite[(18.25)]{R}.  For the reference product one uses a section on
+the lower parabolic times \(H_a\) with the indicated diagonal value.
+The lower radical has trivial character on the intersection and the
+modulus there is one.  This supplies occurrence also for \(N\).
+The Whittaker functional is nonzero on each initial space by
+\cite[Proposition 18.18(i)]{R}.  In applying the coefficient identity
+to the product, only exchanges across the two groups of blocks are
+needed.  The argument of \cite[proof of Proposition 18.9, Step 5,
+p.~117]{R} allows repeated unitary entries within a group.
+
+For a positive-level scalar coefficient \(\alpha\) of level
+\(d=-v(\alpha)\), we spell out the restoration of the twist removed
+on \cite[p.~125]{R}.  On that line take a unitary extension \(\xi\)
+of its character of principal units.  In the monic basis
+\((Z-\alpha)^i\) the operator is \(\alpha I\) plus the nilpotent
+shift.  Up to cut \(d\) one uses the null construction in this basis
+with the extra character \(\xi\circ\det\).  The change of monic basis
+is upper unitriangular, so the upper Whittaker character is unchanged.
+At \(d\) the binomial change and its inverse preserve the weights
+\(-id\).  For a strict increment \(u\) every term of degree at least
+two in \(\det(1+u)\) has valuation \(>d\), by cancellation of the
+weights around each cycle.  Hence
+\[
+ \xi(\det(1+u))=\psi\bigl(\alpha\Tr(u)\bigr)
+\]
+by the scalar strict restriction
+\cite[pp.~23, 28, especially Lemma 6.9]{R}.  Multiplying by the
+nilpotent perturbation gives the character of the full companion over
+the zero predecessor.  The weak groups agree at the change since
+their defining norm is the same.  This also handles \(d=y\) in the
+second slot.  We keep the actual scalar in all the polynomials.
+
+\smallskip
+\noindent\emph{The two flag values.}
+For \(C=A,N\) write \(P_C\) for the corresponding relation,
+\(a_1(C)\) for its subleading coefficient, and set
+\[
+ T_C=P_D(C),\qquad S_C=P_C(D),\qquad
+ S_N=D^n,\qquad T_N=P_D(N).
+\]
+In particular \(T_N\) can have nonzero nilpotent terms.  Its evaluation
+on the field line is \(d_0\).  In the respective bases
+\(1,Z,\ldots\), the map \(L'\) from the row space to the column
+space sends \(Z^j\) to \(D^j1\) for \(0\le j<n\).  It is the same
+map for both rows, also when \(j\ge r\).  The opposite map \(L_C\)
+sends \(Z^i\) to \(C^i1\) for \(0\le i<r\).  With \(\ell_r,\ell_n\)
+extracting the last coefficient in the indicated bases, one has
+\[
+ CL_C-L_CD=T_C1\otimes\ell_r,\qquad
+ DL'-L'C=S_C1\otimes\ell_n .
+\]
+Indeed only the last vector in each source uses its monic relation.
+The maps have nonnegative degree by filtered monic division.
+
+Project initial vectors successively to the strict characters up to
+the cut \(y\), using \cite[(7.3)--(7.4), pp.~38--39, 128]{R}.
+Write \(W_C(g),W_D(g)\) for the Whittaker evaluations on the resulting
+translated vectors.  We normalize their values at the identity to one,
+which is possible since each projection preserves this value.  For
+the weak rectangle \(\mathfrak j\) of maps from the column space to
+the row space, the two joint flag evaluations, omitting the common
+strict rectangle volume, are
+\begin{align}
+ B_C^+
+  &=\psi(n d_{r-1})|\det T_C|^{r/2}W_C(T_C^{-1})W_D(1),
+  \label{eq:flag-forward}\\
+ B_C^-
+  &=\psi(r a_1(C))|\det S_C|^{n/2}
+    \int_{\mathfrak j}\psi\bigl(-\Tr((L'C-DL')v_0)\bigr)
+    \notag\\
+  &\hspace{45mm}{}\cdot W_C(1+v_0L')\,
+    W_D\bigl(S_C^{-1}(1+L'v_0)^{-1}\bigr)\,dv_0 .
+    \label{eq:flag-reverse}
+\end{align}
+Here we use \cite[(7.10)--(7.13), (18.27) and pp.~128--129]{R}.
+In the forward frame the defect of \(L_C\) cancels the exchanged
+simple root against the strict character.  In the reverse frame the
+two diagonal factors of the conjugated shear are \(1+v_0L'\) and
+\((1+L'v_0)^{-1}\).  Its upper coordinate
+\(-(1+v_0L')^{-1}v_0\) lies in the weak rectangle exactly for
+\(v_0\in\mathfrak j\), by the bimodule property and inverse
+substitution.  The defect of \(L'\) gives the phase in
+\eqref{eq:flag-reverse}.  Both diagonal factors lie in their weak
+groups.  The subleading coefficients record the monic eliminations
+in the two orders.  The ratio \(B_C^+/B_C^-\) equals the central
+pair factor times \(\omega_{Y^\vee}(-1)^n q^{nry/2}\) by
+\cite[(7.9)]{R}, provided \(B_C^+\ne0\).  We verify nonvanishing below.
+
+\smallskip
+\noindent\emph{Comparing the weak rows.}
+We claim that for every \(g\) in the terminal weak group of the row,
+\begin{equation}\label{eq:weak-row}
+ W_A(g)=\psi\bigl(\Tr((A-N)(g-1))\bigr)W_N(g).
+\end{equation}
+Choose a rational cut \(c\) with \(\max(a,b)<c<y\).  We insert it
+among the stages in \cite[(7.3)--(7.4)]{R}.  This is allowed by the
+finite subdivision into lattice cuts, repeating a projector if the
+lattice and character are unchanged.  From \(c\) through \(y\) the
+predecessor is zero on both rows.  At cut \(u\) in this interval the
+powers basis has weights \(-iu\) starting at \(i=0\).  The weak and
+strict conditions on the increment \(x\) are respectively
+\[
+ v(x_{ij})\ge (i-j+1/2)u,\qquad
+ v(x_{ij})> (i-j+1/2)u .
+\]
+On the strict group the character for \(C\) is
+\(\psi(\Tr(Cx))\).
+
+At \(y\) eliminate \(g\) from the last pivot upwards to write
+\(g=u_+d\), with \(u_+\) upper unitriangular and \(d\) lower triangular,
+both in \(J_y\).  The diagonal pivots are units, and the product of
+two increments in positions \((i,k),(k,j)\) has valuation at least
+\((i-j+1)y\).  Thus each elimination preserves the weak bounds.
+On and below the diagonal the weak bound at \(y\) implies the strict
+one at \(c\) and the weak ones at every intervening cut.  Applying
+\cite[(7.4)]{R} with upper factor one at each step therefore reads
+the value at \(d\) back to the strict character at \(c\).  Consequently
+\[
+ W_C(g)=\psi\Bigl(\sum_i (u_+)_{i,i+1}\Bigr)
+            \psi\bigl(\Tr(C(d-1))\bigr).
+\]
+Since \(\Delta=A-N\) has only a last column, \(\Delta u_+=\Delta\).
+This proves \eqref{eq:weak-row}.  At \(g=1+v_0L'\) the extra factor is
+\(\psi(\Tr(\Delta v_0 L'))\), cancelling the change
+\(\psi(-\Tr(L'\Delta v_0))\) in \eqref{eq:flag-reverse} pointwise.
+In particular the weak rectangle need not be strict.
+
+\smallskip
+\noindent\emph{Translations and signs.}
+At the separation the row translations \(T_C\) have shift \(-ry\),
+and the column translations \(S_C\) have shift \(-ny\).  Indeed their
+initial multiplications are invertible by the coprime graded
+relations.  These translations persist to the initial cut and commute
+with the successive projectors by \cite[pp.~37--39 and the proof of
+Proposition 18.18, Step 4, p.~128]{R}.  In particular the two absolute
+determinants in either comparison agree.  By
+\eqref{eq:split-valuations} the two field values
+\[
+ U=P_D(\beta)/d_0,\qquad V=P_A(\delta)/\delta^n
+\]
+are principal units, since every increment of index \(j\ge1\)
+has valuation at least \(j(y-b)>0\).
+
+For a polynomial translation at the initial cut, its action there
+equals that of its evaluation repeated on the diagonal.  In fact
+after removing this diagonal operator the strictly lower block
+remainder gives a unit in \(H_a\) with character one by
+\cite[Proposition 18.18(ii) and Step 3 of its proof]{R}.
+On simultaneous principal units the diagonal character is the product
+of the one-copy restrictions by \cite[(6.2) and p.~23]{R}.
+This is where \(T_N\) acts as \(d_0 I\), with trivial central action
+in the reference product.  The inverse translation on the \(A\)
+space acts by \(\omega(d_0^{-1})\theta_\beta(U)^{-m}\).
+Commutation with the projectors preserves both scalar actions, giving
+\[
+ B_A^+/B_N^+=\omega(d_0^{-1})\theta_\beta(U)^{-m}.
+\]
+In particular both forward values are nonzero.
+
+For the reverse formula put
+\[
+ G=S_A S_N^{-1}=1+\sum_{j=1}^n a_jD^{-j}.
+\]
+The graded multiplication by \(D\) is invertible of shift \(-y\).
+Thus \(G\) has identity initial map at \(y\), again by
+\eqref{eq:split-valuations}.  Its inverse acts on the projected
+column vector by \(\theta_\delta(V)^{-\ell}\), by the same translation
+and principal-unit rules.  It also acts by this scalar after every
+terminal weak translate.  Indeed \(G^{-1}\) has positive-degree
+increment, commutes with \(D\), and the terminal predecessor is zero.
+By \cite[Lemma 7.1(ii), (7.1)]{R} its commutator with a weak element
+belongs to the strict group with character one.  The weak group
+preserves the strict character.  As \(G\) commutes with \(S_N\), the
+column factor in \eqref{eq:flag-reverse} therefore changes by precisely
+\(\theta_\delta(V)^{-\ell}\).  Together with \eqref{eq:weak-row} this
+gives
+\[
+ B_A^-=\psi(r a_1)\theta_\delta(V)^{-\ell}B_N^- .
+\]
+Dividing the two coefficient identities proves \eqref{eq:matrix} for
+unitary data.  Neither a pointwise division in the reverse integral
+nor a choice of roots of principal characters is involved.
+
+Finally an unramified twist of \(X\) taking \(t\) to \(\zeta\)
+multiplies the left side of \eqref{eq:matrix} by \(\zeta^{nry}\)
+and changes the central term on the right by the same amount since
+\(v(d_0)=-ry\).  An unramified twist of \(Y\) cancels in the quotient.
+This proves the assertion for all \(z\) and all the stated rows.
+\end{proof}
+
+\subsection{Strict separation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cut} on the split side]
+In both regions of the theorem we have
+\begin{equation}\label{eq:split-cut}
+\begin{gathered}
+ \lceil iy\rceil>(i+1)b\quad (i\ge1),\qquad
+ (j-1)y>\lfloor jb\rfloor\quad (j\ge2),\\
+ y/2>\lfloor b\rfloor .
+\end{gathered}
+\end{equation}
+For \(y>2b\) these follow from \(2i\ge i+1\) and \(2(j-1)\ge j\).
+For \(b<1/h<y\) use
+\[
+ \lceil iy\rceil\ge\lfloor i/h\rfloor+1\ge(i+1)/h,\qquad
+ \lfloor jb\rfloor\le\lfloor (j-1)/h\rfloor
+\]
+and \(\lfloor b\rfloor=0\).
+The first inequality of \eqref{eq:split-cut} puts the forward
+increment above \(b\).  In the reverse translation every term of
+index \(j\ge2\) lies above \(y\), and \(a_1/\delta\) lies strictly
+above \(y/2\).  Formula \eqref{eq:strict-split} gives the total reverse
+factor \(\psi(r a_1)\), cancelling the frame factor.  Hence
+\(\gamma(z,X\times Y,\psi)/\gamma(z,Y,\psi)^n=\omega(d_0^{-1})\).
+The same inequalities hold with \(b\) replaced by the level of
+\(\omega\).  Applying \eqref{eq:matrix} with first row \(\omega\)
+therefore gives
+\(\gamma(z,Y\omega,\psi)/\gamma(z,Y,\psi)=\omega(d_0^{-1})\).
+This proves \eqref{eq:ratio} equals one.
+\end{proof}
+
+\subsection{A test at the upper endpoint}
+
+Suppose now \(b<1/h=y\).  For the split test we define
+\begin{equation}\label{eq:split-polynomial}
+ f=f_Y(T)=\sum_{i=0}^{\lfloor r/h\rfloor}
+       \overline{t^{-i}d_{ih}/d_0}\,T^i,\qquad
+ p_i(f)=[T^i]\frac{-Tf'(T)}{f(T)} .
+\end{equation}
+The bars denote residue classes.  The test uses the polynomial of
+the dual slot, including its multiplicity.  The constant term is one.
+In fact \(h\mid r\) by integrality of the Swan conductor and
+\(\deg f=r/h\) by \(v(d_0)=-r/h\).
+
+\begin{proposition}\label{prop:split-boundary}
+Let \(\widetilde f\) be any integral lift with constant term one.
+Then \(R(X,Y)=H_{X,h}(f_Y)\), where
+\begin{equation}\label{eq:boundary}
+\begin{aligned}
+ H_{X,h}(f)
+ &=\theta_\beta\bigl(\widetilde f(t\beta^h)\bigr)^{-m}\\
+ &\quad{}\cdot
+ \psi_k\left(h\sum_{\substack{i\ge1\\ih+1\le n}}
+       \overline{t^i a_{ih+1}}\,p_i(f)\right).
+\end{aligned}
+\end{equation}
+This defines a multiplicative character on constant-one polynomials.
+Writing \(w=nb\), it depends only on coefficients through degree
+\[
+ J=\left\lfloor\frac{w}{n-hw}\right\rfloor
+       \le \left\lfloor\frac{n-1}{h}\right\rfloor .
+\]
+For \(J=0\) the character is trivial.
+\end{proposition}
+
+\begin{proof}
+In \(P_D(\beta)/d_0\) a term with \(h\nmid j\) has valuation at least
+\(\lceil j/h\rceil-jb\ge 1/h+j(1/h-b)>b\).
+For \(j=ih\) the coefficient after removing \(t^i\) is integral.
+Changing its lift changes the term in valuation at least
+\(1+i(1-hb)>b\).  Thus the first factor of \eqref{eq:boundary}
+is the full forward principal action.  Terms of degree \(i>J\) are
+invisible since \(i(1-hb)>b\).
+
+For every \(j\ge1\) we have
+\[
+ v(a_j\delta^{-j})\ge j/h-\lfloor jb\rfloor
+     \ge j/h-\lfloor(j-1)/h\rfloor\ge 1/h .
+\]
+The reverse character is consequently linear by
+\eqref{eq:strict-split}.  With all copies included its value is
+\[
+ \psi\left(\sum_{j=1}^n a_j\Tr(D^{1-j})\right).
+\]
+Indeed multiplication on the quotient by \(P_\delta^\ell\) has
+\(\ell\) diagonal blocks of multiplication on the field, so the
+trace has precisely the indicated multiplicity.  The term \(j=1\)
+cancels \(\psi(-r a_1)\).  For \(j>1\) only indices \(j=ih+1\) can
+attain equality in the last bound.  For these indices \(t^i a_{ih+1}\)
+is integral, and it vanishes in the residue field if \(i>J\), since
+then \((ih+1)b<i\).
+
+To compute the remaining traces we take \(\lambda^h=t\) in a valued
+extension.  In the power series variable \(u\) the polynomial
+\[
+ B(u)=\det(1-\lambda^{-1}uD^{-1})
+     =P_D(\lambda^{-1}u)/d_0
+\]
+is integral and reduces to \(f(u^h)\) by \eqref{eq:split-valuations}.
+The formal identity
+\[
+ \frac{-u B'(u)}{B(u)}
+    =\sum_{j\ge1}\lambda^{-j}\Tr(D^{-j})u^j
+\]
+follows by expanding the inverse of \(1-\lambda^{-1}uD^{-1}\)
+in the determinant derivative.  Reduction at degree \(ih\) gives
+\[
+ \overline{t^{-i}\Tr(D^{-ih})}=h\,p_i(f).
+\]
+This argument does not divide by \(h\) or by an index \(i\).  It
+therefore includes the case where the residue characteristic divides
+\(h\).  Substitution gives \eqref{eq:boundary} as the correction to
+\(\omega(d_0^{-1})\) in \eqref{eq:matrix}.  For first row \(\omega\)
+the level is zero since it is an integer below \(1/h\).  Its correction
+is one by the same computation.  Dividing gives the assertion for
+\(R(X,Y)\).
+
+Finally a product of lifts is a lift of the product, and the
+logarithmic derivative defining \(p_i\) is additive under products.
+Thus the two factors give a character.  Since \(n-hw\ge1\), one has
+\(J\le w\le\lfloor(n-1)/h\rfloor\).  The two vanishing statements
+above give the asserted sharper truncation.
+\end{proof}

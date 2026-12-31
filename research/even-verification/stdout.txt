@@ -1,0 +1,139 @@
+{
+  "operators": [
+    [
+      3,
+      16,
+      16
+    ],
+    [
+      5,
+      4096,
+      -4096
+    ],
+    [
+      7,
+      16777216,
+      16777216
+    ],
+    [
+      9,
+      1099511627776,
+      -1099511627776
+    ]
+  ],
+  "even": [
+    {
+      "w": 2,
+      "labels": 2,
+      "models": 1,
+      "endpoint_products": 2
+    },
+    {
+      "w": 4,
+      "labels": 8,
+      "models": 2,
+      "endpoint_products": 16
+    },
+    {
+      "w": 6,
+      "labels": 32,
+      "models": 4,
+      "endpoint_products": 128
+    },
+    {
+      "w": 8,
+      "labels": 128,
+      "models": 8,
+      "endpoint_products": 1024
+    },
+    {
+      "w": 10,
+      "labels": 512,
+      "models": 16,
+      "endpoint_products": 8192
+    }
+  ],
+  "reverse": [
+    {
+      "d": 2,
+      "irreds": 1,
+      "generated": 2
+    },
+    {
+      "d": 3,
+      "irreds": 2,
+      "generated": null
+    },
+    {
+      "d": 4,
+      "irreds": 3,
+      "generated": 4
+    },
+    {
+      "d": 5,
+      "irreds": 6,
+      "generated": null
+    },
+    {
+      "d": 6,
+      "irreds": 9,
+      "generated": 8
+    },
+    {
+      "d": 7,
+      "irreds": 18,
+      "generated": null
+    },
+    {
+      "d": 8,
+      "irreds": 30,
+      "generated": 16
+    },
+    {
+      "d": 9,
+      "irreds": 56,
+      "generated": null
+    },
+    {
+      "d": 10,
+      "irreds": 99,
+      "generated": 32
+    },
+    {
+      "d": 11,
+      "irreds": 186,
+      "generated": null
+    },
+    {
+      "d": 12,
+      "irreds": 335,
+      "generated": 64
+    },
+    {
+      "d": 13,
+      "irreds": 630,
+      "generated": null
+    },
+    {
+      "d": 14,
+      "irreds": 1161,
+      "generated": 128
+    },
+    {
+      "d": 15,
+      "irreds": 2182,
+      "generated": null
+    },
+    {
+      "d": 16,
+      "irreds": 4080,
+      "generated": 256
+    }
+  ],
+  "ranks": {
+    "strict": 5735,
+    "endpoint": 110,
+    "matrix_terms": 240091,
+    "total": 5845
+  }
+}

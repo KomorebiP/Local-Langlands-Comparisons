@@ -1,0 +1,136 @@
+\subsection{Determination in higher rank}\label{sec:longprobes}
+
+For larger ranks we can enlarge the set of probes while keeping
+their degrees within half the test rank. The first assertion of
+Lemma~\ref{lem:binary-generation} then falls short by at most two
+coefficients. We give the extra two explicitly. We continue to
+index $G_j$ by the last retained degree, so the modulus is
+$T^{j+1}$.
+
+\begin{lemma}\label{lem:extra}
+For every $b\ge3$ the polynomials with constant term one and
+degree at most $b$ generate $G_{2b+2}$ over $\F_2$. It suffices
+to use the binomials $1+T^i$ and the trinomials $1+T^i+T^j$
+with $1\le i,j\le b$.
+\end{lemma}
+
+\begin{proof}
+Put $P_i=1+T^i$, $Q_{ij}=1+T^i+T^j$ and
+$D_{ij}=P_iP_j/Q_{ij}$. The first nonconstant term of
+$D_{ij}$ is $T^{i+j}$. This supplies the degrees through $2b$
+as in Lemma~\ref{lem:binary-generation}. The square $D_{1b}^2$
+supplies degree $2b+2$.
+
+For degree $2b+1$, first let $b=5$ or $b\ge7$ and put
+\[
+ a=\lfloor(b+2)/2\rfloor,\quad d=2b+1-2a,\quad
+ c=a+1,\quad e=d-1 .
+\]
+Then $a+2\le d\le b$ and $a+d=c+e$. We have
+\[
+ P_cP_e Q_{ad}+P_aP_d Q_{ce}
+       =T^{a+d}(T^a+T^d+T^c+T^e).
+\]
+The right side starts in degree $2b+1$, since $a$ is the
+unique smallest index. The two products on the left have
+constant term one, so their quotient supplies this degree.
+
+For the three remaining values of $b$ we use the following
+polynomial identities in $\F_2[T]$.
+\[
+\begin{array}{c@{\qquad}l}
+ b & \multicolumn{1}{c}{\text{Identity}}\\ \hline
+ 3 & P_2 Q_{13} Q_{23}+P_1=T^7+T^8\\
+ 4 & P_2 Q_{13} Q_{14}+Q_{34}=T^9\\
+ 6 & Q_{12} Q_{45} Q_{36}+P_1P_2P_5=T^{13}.
+\end{array}
+\]
+Again divide the first product by the second. In each case
+we can now correct all coefficients successively without
+disturbing any previous coefficient.
+\end{proof}
+
+% visual:start probes
+We illustrate the correction in $G_8$ at $b=3$. Write
+$R=P_2 Q_{13}Q_{23}/P_1$. The first exceptional identity gives
+$R=1+T^7$ in this group. Figure~\ref{fig:probes} shows how
+$D_{13}D_{23}D_{33}R$ isolates $1+T^4$.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=30pt,y=23pt]
+\fill[sea!10] (3.54,.45) rectangle (4.46,-3.45);
+\foreach \j in {1,...,8}{
+  \node[ink] at (\j,1) {$T^{\j}$};
+  \draw[guide!22,thin] (\j,.45)--(\j,-3.45);}
+\node[anchor=east,text=ink] at (.12,1) {Partial product};
+\foreach \j/\lab in {0/D_{13},1/{D_{13}D_{23}},2/{D_{13}D_{23}D_{33}},3/{D_{13}D_{23}D_{33}R}}{
+ \node[anchor=east] at (.12,-\j) {$\lab$};
+ \draw[guide!24,thin] (.5,-\j)--(8.48,-\j);
+ \fill[sea] (4,-\j) circle (3.6pt);}
+\foreach \i/\j in {5/0,6/0,8/0,6/1,7/1,7/2}
+ \fill[ink] (\i,-\j) circle (3.2pt);
+\foreach \i/\j in {5/0,6/1,7/2}
+ \draw[rust,line width=.9pt] (\i,-\j) circle (6.4pt);
+\foreach \i/\j in {5/0,6/1}
+ \draw[rust,-{Stealth[length=4pt]},shorten <=8pt,shorten >=8pt] (\i,-\j)--({\i+1},{-\j-1});
+\draw[guide!70] (-3.55,.52)--(8.48,.52);
+\draw[guide!70] (-3.55,-3.5)--(8.48,-3.5);
+\end{tikzpicture}
+\caption{Successive products modulo $T^9$. A dot records a nonzero
+coefficient. The fourth coefficient stays fixed as the first
+unwanted term moves from degree five to six and then to seven.
+If degree eight is needed, $D_{13}^2=1+T^8$ supplies it.}\label{fig:probes}
+\end{figure}
+
+% visual:end probes
+\begin{proposition}\label{prop:long}
+Let $k=\F_2$. Take an irreducible test $Y$ of rank $r\ge5$,
+Swan conductor $r<v\le2r$ and a split partner of the same rank
+and Swan conductor with matching center and standard factor. Use the
+regular line inductions $Z_a$ and the types $\Pi_a$ of
+Section~\ref{sec:high}. Suppose their ordinary pair factors
+against the given test agree for digits of degrees at most
+$b=\lfloor r/2\rfloor$. In the case $(r,v)=(5,6)$ suppose
+also that they agree for the cubic $g_a=1+T+T^3$.
+Then they agree in every degree and after every tame change
+of the inducing line.
+\end{proposition}
+
+\begin{proof}
+Normalize as in Proposition~\ref{prop:high}. The split formula
+\eqref{eq:unitresponse} used only $1<y\le2$ before the
+determination step. The two precision inequalities there are
+$1+i(y-1)>y$ for $i>1$ and $(J+1)(y-1)>y$, independent
+of rank. The arithmetic character law proved above through
+(H3) likewise holds without a rank bound. Thus we compare
+characters of $G_J$ with
+\[
+ J=\left\lfloor\frac{v}{v-r}\right\rfloor
+     =1+\left\lfloor\frac r{v-r}\right\rfloor
+     \le r+1\le 2b+2 .
+\]
+The digit polynomials run over the irreducibles with constant
+term one in the indicated degrees. Factorization gives
+agreement on all the generators in Lemma~\ref{lem:extra} for
+$r\ge6$. For $r=5$ and $v\ge7$ we have $J\le3$, so
+Lemma~\ref{lem:binary-generation} suffices.
+
+For $(r,v)=(5,6)$ let $P=1+T$, $Q=1+T+T^2$ and $C=1+T+T^3$.
+In $G_6$ we have $(PQ)^2=1+T^6$. The quotient character
+therefore descends to $G_5$. There $Q^3=C(1+T^5)$, so the
+additional cubic determines the fifth layer. The images of
+$P,Q$ generate $G_4$. Finally the argument for a tame change
+in Proposition~\ref{prop:high} uses only the level inequality
+and the binary residue field, so it applies without change.
+\end{proof}
+
+The cubic resolves a genuine ambiguity for abstract characters.
+The sign $(-1)^{p_5+p_1}$ is trivial on $P,Q$ and nontrivial
+on $C$ and $1+T^5$. Indeed, for coefficients $a,b,c,d,e$
+in increasing positive degree through five the exponent is
+$bc+ac+ad+e$ in $\F_2$, by logarithmic differentiation.
+The kernel of $G_5\to G_4$ has order two, so there are exactly
+two possible extensions of the prescribed values when such an
+extension exists. This calculation does not assert that both
+occur for a particular local test. Nor does the proposition
+construct the lower partners or identify their regular digits.

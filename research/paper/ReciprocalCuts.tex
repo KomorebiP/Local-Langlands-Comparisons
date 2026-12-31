@@ -1,0 +1,246 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor}
+\usepackage[margin=1.12in,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+% visual:start style
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning,decorations.pathreplacing}
+\definecolor{sea}{RGB}{0,110,107}
+\definecolor{rust}{RGB}{166,68,31}
+\definecolor{guide}{RGB}{84,94,104}
+\tikzset{plate/.style={font=\small,line cap=round,line join=round,>=Stealth,
+    every node/.style={inner sep=2pt},line width=.65pt}}
+% visual:end style
+\usepackage{hyperref}
+\definecolor{ink}{RGB}{26,66,101}
+% visual:start navigation
+\usepackage{bookmark}
+\usepackage[figure]{hypcap}
+% visual:end navigation
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdfauthor={Komorebi P.},pdfdisplaydoctitle=true,pdftitle={Reciprocal cuts and joint moments of local factors in the local Langlands correspondence for general linear groups}}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\F}{\mathbf F}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Sw}{\operatorname{Sw}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\ind}{\operatorname{Ind}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\FT}{\mathcal F}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\pp}{\mathfrak p}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ph}{\operatorname{ph}}
+\newcommand{\Fr}{\mathrm{Fr}}
+\begin{document}
+\title[Reciprocal cuts and joint moments]{Reciprocal cuts and joint moments of local factors\\ in the local Langlands correspondence\\ for general linear groups}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 11F70, 22E50. Secondary 11S37, 11S40.}
+\keywords{Local Langlands correspondence, epsilon factors, local Fourier transform, simple characters, ramification}
+\begin{abstract}
+We study the simultaneous comparison of Artin and Rankin--Selberg
+factors over nonarchimedean local fields. When the levels straddle
+a reciprocal integer, we obtain a determinant formula. At the
+endpoint we compute joint moments of the normalized factors in
+rank $hw+1$ and Swan conductor $w$. Over the residue field $\F_2$
+a reverse calculation in rank $hw-1$ gives a second conditional
+induction step. For test ranks $r\ge6$ and levels $1<y\le2$,
+we show that regular probes through degree $\lfloor r/2\rfloor$
+determine the normalized response in every degree.
+
+For the same residue field, in rank eight and Swan conductor
+eight we construct partners for $9033$ nonscalar and $102$
+scalar inertial families under specified local inputs. Each
+partner works for all tests of ranks one through four, without
+a conductor bound. Assuming four earlier comparisons at lower
+Swan conductors, we obtain a bijection on all $9324$ families.
+The Lean companion verifies finite arguments and conditional
+implications.
+\end{abstract}
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{The comparison problem}
+
+Let $F$ be a nonarchimedean local field with residue field $k$ of order $q$, uniformizer $t$ and additive character $\psi$ of conductor ideal $\pp_F$. We use geometric reciprocity and ordinary pairs. Rows are either irreducible complex Weil representations with finite inertia or supercuspidal representations of $\GL_n(F)$. A row of rank $n$ and Swan conductor $w$ has level $w/n$. For a character the Swan conductor is $\max(0,a-1)$, with $a$ its ordinary conductor. Write $\omega_X$ for the determinant or central character of $X$. The symbols $\times$ and $\gamma$ denote tensor product and the Artin factor, or the ordinary Rankin--Selberg pair and its factor. For rows $X,Y$ of ranks $n,r$ and levels $b<y$, respectively, set
+\begin{equation}\label{eq:ratio}
+ R(X,Y)=\frac{\gamma(z,X\times Y,\psi)}
+ {\gamma(z,Y,\psi)^{n-1}\gamma(z,Y\omega_X,\psi)} .
+\end{equation}
+All Euler factors in this ratio are one. The pair Swan conductor is $nry$. Since the level of $\omega_X$ is at most $b$, the conductor exponents cancel. The determinant law removes the additive character. We can compute the ratio with unitary representatives at $z=1/2$. We write $W$ for the phase there.
+
+The complex correspondence is known. The question here is whether local calculations, allowing the geometry of curves over finite fields, can produce the simultaneous comparison without global automorphic existence. The comparison requires a single partner for each row, valid for every test. For instance, two signs can each have mean zero while their product is identically $1$ or identically $-1$. Joint moments distinguish the two cases. This is why we keep track of the factors on the \emph{same} row.
+
+\begin{theorem}[Reciprocal cuts]\label{thm:cut}
+On either side, using the inputs below, $R(X,Y)=1$ if
+\[
+                    2b<y\qquad\text{or}\qquad b<1/h<y
+                 \quad(h\in\mathbf Z_{\ge1}).
+\]
+There is no rank inequality in this assertion.
+\end{theorem}
+
+\begin{theorem}[An endpoint moment]\label{thm:moment}
+Let $n=hw+1$, with $h,w\ge1$. Fix a tame central restriction on units. Sum over inertial classes of rank $n$ and Swan $w$ with this restriction. For test rows $Y_j$ of level $1/h$ let $f_j$ be the polynomials with constant term one defined in Section~\ref{sec:boundary}. Put
+\[
+ G_w=(1+Tk[[T]])/(1+T^{w+1}k[[T]]),\quad
+ L_w=1+T^w k\subset G_w,\qquad g=\prod_j f_j^{a_j}.
+\]
+For arbitrary integers $a_j$ the value on each side is
+\begin{equation}\label{eq:moment}
+ \sum_{[X]}\prod_j R(X,Y_j)^{a_j}
+        =q^w\one_{g=1}-q^{w-1}\one_{g\in L_w}.
+\end{equation}
+Here inertial classes are orbits under unramified twisting. The two lists of test polynomials are defined independently.
+\end{theorem}
+
+% visual:start cuts
+For $b>0$ put $u=1/b$ and $v=1/y$. In Figure~\ref{fig:cuts}
+we can read off the strict cut by looking for an integer strictly
+between $v$ and $u$. The forward endpoint lies on a horizontal step.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=52pt,y=32pt]
+\fill[sea!14] (1,0)--(1,1)--(2,1)--(2,2)--(3,2)--(3,3)--(4,3)--(4,0)--cycle;
+\fill[ink!9] (0,0)--(1,.5)--(1,0)--cycle;
+\foreach \i in {1,...,4}{
+ \draw[guide!30,thin] (\i,0)--(\i,\i)--(0,\i);
+ \node[below] at (\i,-.02) {$\i$};
+ \node[left] at (0,\i) {$\i$};
+}
+\draw[guide,line width=.8pt] (0,0)--(4,4) node[pos=.41,above left] {$v=u$};
+\draw[sea,line width=1.05pt] (1,0)--(1,1)--(2,1)--(2,2)--(3,2)--(3,3)--(4,3);
+\draw[ink,densely dashed,line width=.9pt] (0,0)--(4,2);
+\draw[->] (0,0)--(4.25,0) node[right] {$u$};
+\draw[->] (0,0)--(0,4.33) node[above] {$v$};
+\node[below left] at (0,0) {$0$};
+\draw[rust,thin] (2.5,0)--(2.5,2);
+\fill[ink] (2.5,1.6) circle (2.3pt) node[left=3pt] {$A$};
+\draw[rust,fill=white,line width=1.1pt] (2.5,2) circle (2.5pt) node[above=3pt] {$B$};
+\begin{scope}[shift={(4.8,0)},x=1pt,y=1pt]
+\node[anchor=west,text=ink] at (0,121) {$b=2/5\quad (n=5,\ w=2)$};
+\draw[guide!55] (0,109)--(145,109);
+\fill[ink] (5,92) circle (2.3pt);
+\node[right] at (15,92) {$A\quad y=5/8$};
+\node[right] at (15,74) {$8/5<2<5/2$};
+\draw[rust,fill=white,line width=1.1pt] (5,50) circle (2.5pt);
+\node[right] at (15,50) {$B\quad y=1/2$};
+\node[right] at (15,32) {$2=v<5/2$};
+\draw[ink,densely dashed,line width=.9pt] (0,6)--(17,6);
+\node[right] at (21,6) {$v=u/2$};
+\end{scope}
+\end{tikzpicture}
+\caption{The reciprocal cut and its boundary. The shaded staircase is
+the union of $v<h<u$ over positive integers $h$, with the steps
+excluded. Below the dashed line $2b<y$ also suffices. At $u=5/2$
+the point $A$ admits $h=2$, whereas $B$ is the endpoint of
+Theorem~\ref{thm:moment} with $h=w=2$.}\label{fig:cuts}
+\end{figure}
+
+% visual:end cuts
+\begin{theorem}[Binary induction steps]\label{thm:rows}
+Suppose $k=\F_2$. Let $h\ge2$. Take either $n=hw+1$ with $w\ge1$, or $n=hw-1$ with $w\ge2$. Suppose through rank $\lfloor n/2\rfloor$ there are bijections preserving rank, Swan conductor, determinant as center, standard factors, unramified twists and ordinary pair factors against all tests of at most half rank. Then the same requirements for the new rank-$n$, Swan-$w$ rows against these lower tests can be met. There is no test conductor bound.
+\end{theorem}
+
+For $h=1$ we also give the plus family under the additional lower hypothesis on regular level-one digits in Section~\ref{sec:assembly}. For example, the earlier proposed lower construction through seven \cite{Seven} then supplies the indicated rows through rank fifteen. This application inherits that draft's verification obligations.
+
+\subsection*{Equal levels}
+The mixed identity in Corollary~\ref{cor:larger} removes a strict
+sum restriction on the residual breaks. Theorem~\ref{thm:mult}
+extends a fixed wild orbit by interpolation. Theorem~\ref{thm:odd}
+compares two split factors over an unramified quadratic field with
+one ground factor, including the sign of the field action.
+Theorem~\ref{thm:half} treats a meeting at two equal residual levels.
+Theorem~\ref{thm:quarter} completes the quadratic digit.
+We summarize the resulting comparison, including the other
+nonscalar digits, in the following form.
+
+\begin{theorem}[Nonscalar digits]\label{thm:nonscalar}
+Let $k=\F_2$. Use the lower comparisons through rank three
+of \cite[Theorem A]{R}, including its hypotheses PP1--PP3 over the requisite tame extensions, and the compatible rank-four map of
+\cite[Theorem I.1]{Q}, also over the indicated unramified
+extensions. Suppose $S$ is irreducible of rank eight and
+Swan eight and its last digit has Frobenius orbit of length
+greater than one. There is a supercuspidal partner of the
+same rank and Swan conductor with center $\det S$ and matching
+ordinary local factors against every prescribed test of rank
+at most four, of arbitrary conductor. The assignment is injective
+and commutes with unramified twists.
+\end{theorem}
+
+The proof uses two types of variation. At a common leading digit
+we compare the two integrals at the last separation, including
+their field actions. For a regular line against a higher test
+of slope $1<y\le2$, the normalized arithmetic response $B_Y$ of Section~\ref{sec:high} is a character on
+the first $\lfloor y/(y-1)\rfloor$ unit layers.
+Section~\ref{sec:short} proves this even when a direct transfer
+of the test to equal characteristic is unavailable.
+Proposition~\ref{prop:long} extends the determination argument to higher ranks under explicit probe hypotheses. Section~\ref{sec:assembly8} combines the results and gives the
+additional $102$ scalar families obtained here. The $189$ scalar families requiring further inputs here are isolated in Corollary~\ref{cor:eight}. With the four earlier comparison statements of \cite{Layers}, Corollary~\ref{cor:bound} gives the whole layer.
+
+\subsection*{Relation to the companion paper}
+The rank-eight comparison overlaps with
+\cite[Section 8.2, Theorem 14.4 and Corollary 14.5]{Companion}.
+There the scalar case uses all $291$ earlier partners, and the
+last $288$ families have a quadratic digit and a wild residual
+quartic. These $288$ occur here in Sections~\ref{sec:odd}--\ref{sec:quarter}.
+Here we derive $102$ scalar families from the two induction
+steps and the multiplicity argument. We specify the remaining
+lower-layer assumptions in Corollaries~\ref{cor:eight} and
+\ref{cor:bound}. Both papers treat the same set of $9324$
+inertial families. The transfer argument in Section~\ref{sec:tr-one}
+is related to \cite[Theorem 1.1]{Companion}.
+
+\subsection*{Inputs and status}
+The split argument uses the local identities, compatible powers presentations, occurrence and type theory in \cite[Sections 5--7, 16 and 18]{R}, including the projector calculations in the proof of Proposition 18.18. The count needed for coprime rank and Swan is the local count of \cite[Section 1]{Count}, using the parametrization in \cite[Theorem 3.20]{Dotto}. We take these as inputs. In particular the claims here are conditional on the cited local arguments, some of which are preprints. We use neither a prime-power matching in arbitrary degrees nor the conclusion of the all-rank half-rank criterion \cite{Half}. The arithmetic inputs are local class field theory, the twisting theorems of \cite{DH}, canonical extension \cite{Katz}, the Fourier and product formulas of \cite{Laumon,KLaumon,Guignard}, and the close-fields results of \cite{Deligne,AV,CI}. The accompanying notes give source locations and finite checks. Section~\ref{sec:scope} specifies which arguments have been formalized.
+\input{split}
+\input{fourier}
+\input{transfer}
+\input{boundary}
+\input{binary}
+\input{standards}
+\input{assembly}
+\input{contact}
+\input{multiplicity}
+\input{odd}
+\input{half}
+\input{alignment}
+\input{quarter}
+\input{high}
+\input{regular}
+\input{four}
+\input{short}
+\input{longprobes}
+\input{assembly8}
+\input{lowcheck}
+\input{conclusion}
+\clearpage
+\input{references}
+% visual:start bookmarks
+\bookmark[level=1,dest=figure.1]{Guide to the figures}
+\bookmark[level=2,dest=figure.1]{1. The strict cut and the reciprocal endpoint}
+\bookmark[level=2,dest=figure.2]{2. When the two Gauss valuations separate}
+\bookmark[level=2,dest=figure.3]{3. Which joint moments survive}
+\bookmark[level=2,dest=figure.4]{4. A cyclic shift and its third power}
+\bookmark[level=2,dest=figure.5]{5. The exceptional test at rank eleven}
+\bookmark[level=2,dest=figure.6]{6. Beyond the strict residual sum}
+\bookmark[level=2,dest=figure.7]{7. Four changes of polarization}
+\bookmark[level=2,dest=figure.8]{8. Why the reverse numerator is 64}
+\bookmark[level=2,dest=figure.9]{9. From the quarter cut to the half cut}
+\bookmark[level=2,dest=figure.10]{10. Relative positions under Frobenius}
+\bookmark[level=2,dest=figure.11]{11. The four degrees seen by the defect}
+\bookmark[level=2,dest=figure.12]{12. Correcting a binary product one digit at a time}
+\bookmark[level=2,dest=figure.13]{13. How the 291 scalar families split}
+% visual:end bookmarks
+\end{document}

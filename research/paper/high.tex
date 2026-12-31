@@ -1,0 +1,156 @@
+\section{A regular leading digit against higher tests}\label{sec:high}
+
+There is a boundary phenomenon in extending Section~\ref{sec:reverse}
+to $h=1$. The term lost by changing the lift of the first
+coefficient can have degree exactly equal to the test level. We
+retain it together with the monic term.
+
+Let $k=\mathbf F_2$ and let $M/F$ be unramified of degree $d$.
+For $a\in k_M^\times$ of degree $d$ take $A=\widetilde a/t$,
+with the multiplicative residue lift, and let $\xi_a$ be trivial on
+$t$ and on the residue lifts, acting by $\psi_M(Au)$ on $1+u$
+for $u\in\pp_M$. Use the arithmetic and split rows
+\[
+ Z_a=\ind_{M/F}\xi_a,\qquad
+ \Pi_a=\text{the full type at } A
+   \text{ with field character }\delta_M^{d-1}\xi_a .
+\]
+Here $\delta_M(t)=-1$ and $\delta_M$ is unramified. The powers
+chain has period one and strict and weak groups agree at the
+half index. Write $Z$ for either row as appropriate and set
+$g_a(T)=\prod_{j=0}^{d-1}(1-a^{2^j}T)$.
+
+\begin{proposition}\label{prop:high}
+Let $Y$ have rank $r\le4$, Swan $v$ and level $y=v/r>1$,
+with the prescribed lower partner. Then the ordinary factors
+of $Z$ against $Y$ agree for all $d$ and all tame changes of
+$\xi_a$ in either of the following ranges.
+\begin{enumerate}
+\item $y>2$ over every binary residue field,
+\item $1<y\le2$ in equal characteristic or when $v_F(2)>y$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The first range follows from Theorem~\ref{thm:cut}, since
+the centers agree by the determinant of unramified induction
+and the character tests of $Y$ are supplied. For the second
+range put
+\[
+ J=\left\lfloor\frac{v}{v-r}\right\rfloor,\qquad
+ B_Y(g_a)=(-1)^{(d-1)v}\frac{\gamma(Z\times Y)}{\gamma(Y)^d}.
+\]
+Use initially the indicated trivial prime and residue values.
+We claim that on each side these values extend to a character
+on $G_J$.
+
+\smallskip\noindent\emph{Matrix formula.}
+Use the dual test polynomial $P_D=\sum_{j=0}^r d_j Z^j$ of
+Section~\ref{sec:split} with parameter $\delta$ and multiplicity
+$\ell$. Write $x=t^{-1}\delta^{-1}$,
+$d_0^{-1}=t^v(1+ut)$ and
+\[
+ b_{j+1}=\overline{t^{-j-1}d_j/d_0}\quad(1\le j<J).
+\]
+For $G=1+\sum_i G_iT^i$ in $G_J$, choose an integral polynomial
+lift $\widetilde G$ with constant term one. Then
+\begin{equation}\label{eq:unitresponse}
+\begin{split}
+ B_Y(G)={}&
+ \psi(-r\widetilde G_1/t)\,\theta_\delta(\widetilde G(x))^\ell\\
+ &{}\cdot\psi_k\left(\bar uG_1-
+           \sum_{j=1}^{J-1} b_{j+1}p_{j+1}(G)\right).
+\end{split}
+\end{equation}
+Here $p_i$ is the power sum from Section~\ref{sec:reverse}.
+Indeed take $\widetilde G(T)=\prod_j(1-tA^{(j)}T)$ for
+the conjugates $A^{(j)}$ of $A$. The first line of
+\eqref{eq:unitresponse} is precisely the monic and reverse
+part of \eqref{eq:matrix}. The forward increment of index $j$
+has degree at least $\lceil j(y-1)\rceil$, so it is read by
+the strict trace. Only $j\le 1/(y-1)$ contribute, giving the
+displayed power sums. The sign in $B_Y$ cancels the center
+value on $t^v$. The remaining center reading is
+$\psi_k(\bar uG_1)$ because the trace of $a$ is $G_1$
+in characteristic two.
+
+Since $v_F(x)=y-1$, degrees past $J$ are invisible.
+A change by $t h_i$ in coefficient $i$ costs $1+i(y-1)>y$
+for $i>1$. For $i=1$ the change of the evaluated unit,
+after division by its old value, is $1+h_1\delta^{-1}$
+modulo degree $>y$. Its strict character with multiplicities
+is $\psi(rh_1)$, exactly canceling the change of the monic
+term. Thus the first line is independent of lifts and
+multiplicative by using product lifts. This proves the claim
+on the matrix side.
+
+
+\smallskip\noindent\emph{Arithmetic formula.}
+Over $k((t))$ normalize $\psi$ by the constant coefficient.
+This is allowed since the two determinants agree. Induction in
+virtual dimension zero gives
+\[
+ B_Y(g_a)
+   =\frac{\eps_M((Y|_{W_M})\xi_a,\psi_M)}
+           {\eps_M(Y|_{W_M},\psi_M)} .
+\]
+Indeed the missing summand is the permutation representation
+tensored with $Y$, with unramified twist product
+$(-1)^{(d-1)v}$. The wild levels are unequal, hence there
+are no Euler terms. As in Section~\ref{sec:reverse} the break-one
+line is the normalized Artin--Schreier digit $a$ in the variable
+$1/t$. The change of differential from $dt$ to $d(1/t)$
+has trivial relative value on this line.
+
+Now the last Fourier calculation of Section~\ref{sec:reverse}
+applies directly to $Y$, without any preceding local transforms.
+More explicitly, the determinant of the shifted transform
+of its canonical extension is lisse on the finite line. Its
+wild contribution before taking determinant at infinity has
+rank $v-r$ and slope $v/(v-r)$. The product formula at the
+closed point of $a$ divided by the value at zero to power $d$,
+followed by reciprocity on $g_a(1/b)$ in the output coordinate
+$b$, gives exactly \eqref{eq:reverse-det}. Hence $B_Y$ factors
+through $G_J$.
+
+In mixed characteristic in the stated range choose the integer
+length $\lfloor y\rfloor+1$. It is at most $v_F(2)$ and strictly
+greater than both levels. The triples agree with those of
+$\F_2((t))$ using the chosen prime. Apply
+\cite[Propositions 2.7 and 2.11]{CI} on the arithmetic side.
+Choose corresponding additive characters of conductor ideal
+the maximal ideal. The normalized digits correspond by the
+trace pairing on first units, the prime choice and the trivial
+residue values. This transports the formula for all finite
+unramified extensions with the same $Y$. The split expression
+was calculated over the original field.
+
+\smallskip\noindent\emph{Determination by the lower comparisons.}
+We have $J\le r+1\le5$. The degree-one and degree-two probes
+agree by the character tests, the quadratic identification of
+Section~\ref{odd:7} and the supplied comparisons of $Y$ with
+quadratics. In rank one this uses the character tests of the
+quadratic. These probes generate through $G_4$ by
+Lemma~\ref{lem:binary-generation}. The only extra case is
+$(r,v)=(4,5)$. On the arithmetic side the wild Fourier
+contribution is a line of Swan five, so $B_Y(1+T^5)=-1$.
+On the split side the coprime test is a single totally ramified
+field line. The strict trace of $\delta x^5=t^{-5}\delta^{-4}$
+reduces to $4=0$ in the residue field, since this element is
+a unit with residue one. The forward term has $b_5=1$
+and $p_5(1+T^5)=1$, giving the same sign. Agreement on the
+kernel of $G_5\to G_4$ and on lifts of generators of $G_4$
+suffices.
+
+Finally a tame change $\nu$ over $M$ multiplies the split
+answer by $\nu(P_D(A))^{-1}=\nu(t)^v$ by
+\eqref{eq:matrix}, since $P_D(A)/d_0$ is principal and
+$k^\times=1$. On the arithmetic side remove $\xi_a$ from
+the variation by $\nu-1$ using \cite[Theorem 4.9]{DH}, as
+the gaps sum to $y+(y-1)>y$. The variation on tame lines
+is multiplicative by \cite[Theorem 4.6]{DH} and invariant
+under residue Frobenius by descent of $Y$ and $\psi$.
+Invariance under squaring on the residue characters makes
+it trivial there. The unramified value is $\nu(t)^v$.
+This completes the comparison.
+\end{proof}

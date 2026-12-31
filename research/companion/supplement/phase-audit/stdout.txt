@@ -1,0 +1,106 @@
+{
+  "wild_character_shells": [
+    {
+      "p": 3,
+      "h": 1,
+      "n": 2,
+      "characters_and_types": 12,
+      "support_terms": 36,
+      "missing_sign_rejected": 8
+    },
+    {
+      "p": 3,
+      "h": 2,
+      "n": 2,
+      "characters_and_types": 36,
+      "support_terms": 324,
+      "missing_sign_rejected": 0
+    },
+    {
+      "p": 3,
+      "h": 1,
+      "n": 3,
+      "characters_and_types": 12,
+      "support_terms": 108,
+      "missing_sign_rejected": 0
+    },
+    {
+      "p": 3,
+      "h": 2,
+      "n": 3,
+      "characters_and_types": 36,
+      "support_terms": 2916,
+      "missing_sign_rejected": 0
+    },
+    {
+      "p": 3,
+      "h": 1,
+      "n": 4,
+      "characters_and_types": 12,
+      "support_terms": 324,
+      "missing_sign_rejected": 0
+    },
+    {
+      "p": 5,
+      "h": 1,
+      "n": 2,
+      "characters_and_types": 80,
+      "support_terms": 400,
+      "missing_sign_rejected": 64
+    },
+    {
+      "p": 5,
+      "h": 1,
+      "n": 3,
+      "characters_and_types": 80,
+      "support_terms": 2000,
+      "missing_sign_rejected": 0
+    }
+  ],
+  "scalar_examples": [
+    {
+      "ranks": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "torsions": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tested": 262144,
+      "valid": 64
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        4
+      ],
+      "torsions": [
+        1,
+        2,
+        2
+      ],
+      "tested": 64,
+      "valid": 2
+    },
+    {
+      "ranks": [
+        1,
+        3,
+        9
+      ],
+      "torsions": [
+        1,
+        1,
+        1
+      ],
+      "tested": 729,
+      "valid": 27
+    }
+  ]
+}

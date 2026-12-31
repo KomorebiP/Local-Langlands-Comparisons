@@ -1,0 +1,38 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'SwanTwo.displacement' depends on axioms: [propext, Quot.sound]
+'SwanTwo.exceptionalConductor' depends on axioms: [propext, Quot.sound]
+'SwanTwo.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.unique' depends on axioms: [propext, Quot.sound]
+'SwanTwo.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanTwo.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwanFive.twoSided' depends on axioms: [propext, Quot.sound]
+'SwanFive.power' depends on axioms: [propext, Quot.sound]
+'SwanFive.cubicInverse' depends on axioms: [propext, Quot.sound]
+'SwanFive.separate' depends on axioms: [propext, Quot.sound]
+'SwanFive.centeredTwist' depends on axioms: [propext, Quot.sound]
+'Fourier.swan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reverseOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.commonChoice' depends on axioms: [propext, Quot.sound]
+'Fourier.liftRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+SwanTwo: 128 constants, 82 theorem constants
+SwanFive: 27 constants, 20 theorem constants
+Fourier: 20 constants, 20 theorem constants
+External dependencies: 267. Axioms: [Quot.sound, Classical.choice, propext]
+Kernel replay passed for 175 constants including 122 theorem constants.
+matrices.py passed 256 cosets, 2048 generator products, two parity signs, T^8 and GJ phase verified.
+illustrations.py passed Verified both sign grids, 128 summands, 120 permutations per case, 98 families and 504 centered rows.
+four/chain.py passed 
+four/octic.py passed 
+five/compare.py --companion companion/supplement/swan-five.csv passed 16 families, 16 distinct cubic signatures, 112 pair quotients verified.
+six/induced.py passed 48 Fourier-line records, 192 full-Swan quartic phases, 48 distinct minimal types.
+six/drop.py passed 22 induced contact records, 88 quartic comparisons, exact Gaussian sums.
+six/quadratic.py passed All 28 distinct torsion-one signatures and 112 contact expressions agree.
+six/joint.py passed 28 distinct joint signatures, 112 contact entries. Independent of archived tables.
+six/joint22.py passed 22 distinct joint signatures, 88 contact entries. Independent of archived tables.
+six/check.py passed 98 orbits, 392 normalized entries, 504 distinct seven-test records
+Tectonic build passed without box or reference warnings.

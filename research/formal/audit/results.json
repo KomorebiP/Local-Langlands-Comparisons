@@ -1,0 +1,115 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "modules": {
+    "ArithmeticCuts": {
+      "sha256": "ccc5d291eb614719b194152c5370ca37c98f903eb6b98efc6628d2ace8948ddc",
+      "explicit_theorems": 19,
+      "named_reports": 19
+    },
+    "Moments": {
+      "sha256": "8c10a157686e1ff93a2cdd90758b72ccfffabe907b46cafc271c1dab67d9b09d",
+      "explicit_theorems": 8,
+      "named_reports": 3
+    },
+    "Reconstruction": {
+      "sha256": "7db01791294d4cb1b160c0f0cc8c2052d8da79097f81acbb2b76cfa6d7639a82",
+      "explicit_theorems": 16,
+      "named_reports": 6
+    },
+    "Middle": {
+      "sha256": "4ae9910ad5e350f252b7517b48f661016b02243f47d2fb89cafcdc1a687b0764",
+      "explicit_theorems": 21,
+      "named_reports": 21
+    },
+    "Transfer": {
+      "sha256": "fd0dee27e01aefddf06fb911ad1fdac21bb78a67282b075880fb62f683cf0aa5",
+      "explicit_theorems": 19,
+      "named_reports": 14
+    },
+    "Contact": {
+      "sha256": "b2a40858ea0e40f0877d4453ad0e66265854020d4f21123783a392105e8e5f22",
+      "explicit_theorems": 21,
+      "named_reports": 8
+    },
+    "Multiplicity": {
+      "sha256": "16bbf225844916db571c488b9bfa0e6d8c49e790e2643b38de003bc49419497c",
+      "explicit_theorems": 9,
+      "named_reports": 9
+    },
+    "Digit": {
+      "sha256": "e1b66d148973a75edba655478c5d4cda2709f30d9715d1671e60a432ea94b00b",
+      "explicit_theorems": 6,
+      "named_reports": 5
+    },
+    "ReverseSum": {
+      "sha256": "2af5f03973f5ac665e9310044c9c463b3c9126bfb4ea470e5cfb85a1f1b95f86",
+      "explicit_theorems": 10,
+      "named_reports": 9
+    },
+    "Quarter": {
+      "sha256": "0ff5601b1c26347919bce3be498ac2e535fb8e76b214b8c43a49043aca8eb0be",
+      "explicit_theorems": 10,
+      "named_reports": 10
+    },
+    "High": {
+      "sha256": "e9389d4c7a4220764557f1f3ca39d97101d6383dbc496442a9233b3aaaf2132f",
+      "explicit_theorems": 5,
+      "named_reports": 5
+    },
+    "Defect": {
+      "sha256": "5390248b4e1b3ecb20d54d59b6b6084aadbad654dd743ff576da5547a36f2165",
+      "explicit_theorems": 7,
+      "named_reports": 7
+    },
+    "Scalar": {
+      "sha256": "621037c27e2cbfab2ffd7abe1a8341ecbd610e37d4451834acd7459d133dc85d",
+      "explicit_theorems": 4,
+      "named_reports": 4
+    },
+    "Generation": {
+      "sha256": "f99dcdfca62641c56ec22c042cafb86c072c6edbc1bafaf12fdcb74d0e598ebf",
+      "explicit_theorems": 7,
+      "named_reports": 0
+    },
+    "ProbeWords": {
+      "sha256": "e54c31b14bde76119e1e914001cffc0590c0056fc03a6d14cbe7e3d9006a5246",
+      "explicit_theorems": 9,
+      "named_reports": 0
+    },
+    "LongProbes": {
+      "sha256": "23946c9db4c40f45694d906132f5932882fcb8e7918b9aa4b17331d2e970852d",
+      "explicit_theorems": 13,
+      "named_reports": 4
+    },
+    "Fifth": {
+      "sha256": "676718e5aabb01132139a3521e516722b6c1069e182ef3d05c21bb115c34160f",
+      "explicit_theorems": 4,
+      "named_reports": 4
+    },
+    "OrbitLift": {
+      "sha256": "ee838be52330f0b868254696f13e54ee19e1070fef11f2308e204dd05359c282",
+      "explicit_theorems": 14,
+      "named_reports": 14
+    }
+  },
+  "explicit_theorems": 202,
+  "named_reports": 142,
+  "status": "compiled and replayed",
+  "checker_sha256": "4476cbcccadffb8c7c501de60e992744dfa91d19c7b3133029cb83c52cd69089",
+  "support_sha256": {
+    "ReciprocalCuts.lean": "feb6262098fa20fc3027fb9c8fc4c14fb8f7654334b2f8abdb83753799eeabc2",
+    "lakefile.toml": "0d8b76891d432b4e88241580ca7387169107fc5a6de8a269ce287eff036bcd05",
+    "lean-toolchain": "b95237892fa7ebd207117de3e47fed3fea518f5c52a5bd9c0534d853052ab128"
+  },
+  "constants": 1060,
+  "theorem_constants": 651,
+  "omitted_companions": [
+    "Komorebi.Transfer.total._unsafe_rec",
+    "LocalContact.orbitProduct._unsafe_rec",
+    "LocalContact.power._unsafe_rec",
+    "LocalMoments.mass._unsafe_rec",
+    "LocalMoments.total._unsafe_rec",
+    "LocalMoments.word._unsafe_rec",
+    "UAI5.parity._unsafe_rec"
+  ]
+}

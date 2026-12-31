@@ -1,0 +1,4 @@
+PASS 256 multiplication matrices and residue conjugate calculations.
+PASS 131072 polarizations and 512 shifted sums, both fourth-root choices.
+PASS full matrix sums in sizes 1 to 4, both fourth-root choices.
+All complex arithmetic here has integral real and imaginary parts of magnitude below 2^53.

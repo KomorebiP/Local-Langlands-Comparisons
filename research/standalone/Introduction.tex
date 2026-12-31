@@ -1,0 +1,130 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.04in,top=.88in,bottom=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Local Langlands comparisons for general linear groups},pdfauthor={Komorebi P.},hidelinks}
+\definecolor{ink}{RGB}{25,60,92}
+\definecolor{sea}{RGB}{0,104,101}
+\definecolor{soft}{RGB}{74,90,103}
+\definecolor{rust}{RGB}{144,62,31}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\kicker}[1]{\textcolor{sea}{\footnotesize\sffamily\bfseries #1}}
+\newcommand{\head}[1]{{\color{ink}\large\bfseries #1}\par\smallskip}
+\newcommand{\entry}[4]{\noindent\makebox[.075\linewidth][l]{\textcolor{sea}{\textbf{#1}}}%
+\begin{minipage}[t]{.82\linewidth}\raggedright\leavevmode
+{\color{ink}\bfseries #2}\par\vspace{1.8pt}{\small #3}\end{minipage}%
+\makebox[.105\linewidth][r]{\small\textcolor{soft}{#4}}\par}
+\newcommand{\ruleline}{\par\vspace{5pt}{\color{ink!50}\hrule height .5pt}\par}
+\newcommand{\pagefoot}[1]{\vfill\ruleline\vspace{6pt}\textcolor{soft}{\footnotesize Komorebi P.\hfill 30 December 2026\hfill #1}}
+\begin{document}
+\kicker{COLLECTED PREPRINTS}\hfill{\small\textcolor{soft}{30 December 2026}}
+\ruleline
+\vspace{21pt}
+{\color{ink}\fontsize{28}{32}\selectfont\bfseries
+Local Langlands comparisons\\[2pt]for general linear groups\par}
+\vspace{9pt}
+{\large\itshape Reciprocal cuts, rank change and binary ramification\par}
+\vspace{14pt}
+{\large Komorebi P.\par}
+\vspace{22pt}
+\head{One partner for every test}
+Let $X$ be an irreducible complex Weil representation of rank $n$.
+Suppose we already have partners $\Pi(Y)$ for the smaller tests.
+Can we construct a single supercuspidal $\Pi(X)$ by local methods
+so that, for every such $Y$ of rank at most $\lfloor n/2\rfloor$,
+\[
+\begin{aligned}
+ L(s,X\otimes Y)&=L(s,\Pi(X)\times\Pi(Y)),\\
+ \varepsilon(s,X\otimes Y,\psi)&=\varepsilon(s,\Pi(X)\times\Pi(Y),\psi)?
+\end{aligned}
+\]
+We seek both identities with the same choice of $\Pi(X)$, preserving
+the determinant as central character and respecting unramified twists.
+The four papers give conditional constructions in specified ranges.
+The general local construction remains open in this program.
+\vspace{19pt}
+
+\kicker{CONTENTS}\hfill{\small\textcolor{soft}{Length}}
+\ruleline\vspace{10pt}
+\entry{I}{Reciprocal cuts and joint moments}{How the relative slopes constrain the factors and which correlations between tests survive averaging.}{88 pp.}
+\vspace{15pt}
+\entry{II}{Normalized twists of local constants}{Transfer between characteristics and a complementary calculation for the same rank-eight families.}{49 pp.}
+\vspace{15pt}
+\entry{III}{Rank-eight comparisons and a Fourier identity}{The lower Swan conductors and the normalization after one Fourier transform on the Weil side.}{21 pp.}
+\vspace{15pt}
+\entry{IV}{A split rank change at unequal slopes}{Changing the base prime, reducing odd rank to two, and recovering the level-one polynomial from two readings.}{12 pp.}
+\vspace{15pt}
+\entry{A}{Local Langlands in 21 figures}{A visual guide to Papers I and II. Each paper also has its own bookmarks for the figures.}{21 pp.}
+\pagefoot{i}
+\newpage
+\kicker{READER'S GUIDE}\hfill{\small\textcolor{soft}{Local Langlands comparisons}}
+\ruleline\vspace{14pt}
+\head{How the results fit together}
+Papers III and IV refine the hypotheses in the earlier papers. We retain
+each paper's own page and theorem numbers. In the comparisons below,
+the residue field has two elements. A family is an orbit under
+unramified twists.
+\vspace{12pt}
+
+\head{Rank eight at Swan conductor eight}
+Paper I, Corollary 19.1, gives $9{,}033$ nonscalar and $102$ scalar
+families under its local inputs. Paper III first adds the comparisons
+at lower Swan two and five. Its final step uses the accompanying
+local calculations at four and six.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\foreach \x/\a/\b/\c in {0/{9{,}135}/{I, Cor.\ 19.1}/ink,5.05/{9{,}156}/{III, Cor.\ 1.2}/sea,10.10/{9{,}324}/{III, Prop.\ 7.1}/rust}{
+ \node[text=\c,font=\Large] at (\x,0) {$\a$};
+ \node[text=\c,font=\small] at (\x,-.61) {\b};
+}
+\draw[->,thick,sea] (.87,0)--node[above,font=\small]{$+5+16$}(4.18,0);
+\draw[->,thick,rust] (5.92,0)--node[above,font=\small]{$+(73-3)+98$}(9.23,0);
+\end{tikzpicture}
+\end{center}
+Three of the $73$ families already occur in the first count.
+Paper II deals with the same population. The final result is
+conditional on the prescribed lower correspondences and local
+inputs, including the type realizations and flag integrals. It
+allows all test conductors in ranks one through four.
+\vspace{13pt}
+
+\head{A rank change and a second reading}
+For coprime rank $n$ and Swan conductor $0<v<n$, Paper IV,
+Theorem 1.1, changes the base prime on a split field line over the
+binary Laurent series field. A correction to the character preserves
+the normalized comparison at unequal slopes. In the odd-rank
+application the new rank is two.
+\[
+   (n,v)\ \xrightarrow{\quad u=t\beta\quad}\ (n-v,v),
+   \qquad (9,7)\longmapsto(2,7).
+\]
+In Paper IV, Theorem 5.2 and Corollary 6.2 treat odd $n\ge5$ and
+$v=n-2$ in both characteristics. They require the stated quadratic
+comparison, compatible lower systems through half rank and the
+local formulas. At rank nine this gives $64$ families at Swan seven,
+separate from the rank-eight count.
+
+\medskip
+Paper IV, Theorem 7.1, reads the level-one polynomial at $0$ and
+$1$ using a quadratic twist. Corollary 7.2 removes the extra
+polynomial assumption both here and in the $h=1$ plus construction
+of Paper I. The lower systems remain inputs.
+\vspace{13pt}
+
+\head{A convention across papers}
+For principal units, $G_j$ in Paper I retains terms through degree $j$.
+Paper II uses $G_s$ for truncation modulo $T^s$. Thus the same
+group has index $s=j+1$ in Paper II.
+\vspace{13pt}
+
+\head{Verification and review}
+Lean verifies selected finite arguments, interpolation and conditional
+implications. The analytic, representation-theoretic and geometric
+proofs require mathematical review. We used AI assistance in research,
+drafting, formalization and internal review. These preprints have
+not undergone independent human peer review.
+\pagefoot{ii}
+\end{document}

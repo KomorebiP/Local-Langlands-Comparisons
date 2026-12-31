@@ -1,0 +1,68 @@
+\stephead{A cubic example}
+Take $i=d=1$ and $v=\zeta^2$. Then $(a,b,j)=(1,0,3)$,
+$U=\zeta^3$ and $\xi(1+u)=v^{-1}$. By the norm formula the
+exponents of $\zeta$ on the odd generators are
+\[
+\begin{array}{c|ccc}
+ &1+w&1+w^3&1+w^5\\ \hline
+ \rho      &6&2&0\\
+ \eta\rho  &7&6&4
+\end{array}
+\]
+Squaring determines the remaining digits. For a unit
+$f=1+\sum_{\ell=1}^{6} f_\ell w^\ell$ the summand for $\chi$
+is $(-1)^{f_6}\chi(f)^{-1}$. For $\rho$ the columns at $j=0,4$
+in Figure~\ref{fig:five-sum} contribute $20-12=8$ copies of $1$.
+Pairing each $\zeta^j$ with $\zeta^{j+4}$ in the same way gives
+\[
+ \begin{aligned}
+  \textstyle\sum_f (-1)^{f_6}\rho(f)^{-1}
+    &=(20-12)+(12-20)\zeta^2=8(1-\zeta^2),\\
+  \textstyle\sum_f (-1)^{f_6}(\eta\rho)(f)^{-1}
+    &=(12-4)\zeta+(12-4)\zeta^3=8(\zeta+\zeta^3).
+ \end{aligned}
+\]
+Equal conductors give the same positive normalization. Dividing recovers \eqref{eq:five-cube},
+\[
+ q_v=\frac{8(\zeta+\zeta^3)}{8(1-\zeta^2)}
+             =\zeta^3=U^{-1}v^{-1}.
+\]
+
+\begin{figure}[htbp]
+\centering
+\input{five/Histogram}
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+ \node[ink] at (3.1,1.99) {Multiplicity of $\zeta^j$ in each sum};
+ \draw[guide!60] (-.46,0)--(6.61,0);
+ \foreach \x/\a/\b in \gausspairs{
+   \pgfmathsetmacro{\u}{.88*\x}
+   \fill[ink!88] (\u-.30,0) rectangle (\u-.02,.061*\a);
+   \fill[sea!90] (\u+.02,0) rectangle (\u+.30,.061*\b);
+   \ifnum\a>0 \node[font=\scriptsize,ink,inner sep=0pt] at (\u-.16,.061*\a+.165) {$\a$};\fi
+   \node[font=\scriptsize,sea,inner sep=0pt] at (\u+.16,.061*\b+.165) {$\b$};
+   \node[guide,font=\footnotesize] at (\u,-.28) {$\x$};
+ }
+ \node[guide] at (-.61,-.28) {$j$};
+ \fill[ink] (1.30,-.94) rectangle ++(.28,.22);
+ \node[anchor=west] at (1.70,-.83) {$\rho$};
+ \fill[sea] (3.39,-.94) rectangle ++(.28,.22);
+ \node[anchor=west] at (3.79,-.83) {$\eta\rho$};
+ \draw[guide!35] (7.15,-1.32)--(7.15,2.1);
+ \begin{scope}[shift={(9.83,.20)}]
+  \node[ink] at (0,1.79) {Phase of the sum};
+  \draw[guide!50] (0,0) circle (1.09);
+  \draw[guide!45] (-1.28,0)--(1.28,0) (0,-1.28)--(0,1.29);
+  \foreach \j in {0,...,7}\fill[guide] (45*\j:1.09) circle (1.15pt);
+  \draw[ink,->,line width=1.1pt] (0,0)--(-45:1.09);
+  \draw[sea,->,line width=1.1pt] (0,0)--(90:1.09);
+  \draw[->,rust] (-45:.63) arc(-45:90:.63);
+  \node[rust,anchor=west] at (1.14,.55) {$3\pi/4$};
+  \node[sea,anchor=east] at (-.07,1.16) {$\zeta^2$};
+  \node[ink,anchor=west] at (.82,-.91) {$\zeta^{-1}$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Each color accounts for all $64$ units modulo $w^7$.
+Subtracting the counts four columns apart cancels opposite roots.
+The two remaining sums differ in argument by $3\pi/4$.}
+\label{fig:five-sum}
+\end{figure}

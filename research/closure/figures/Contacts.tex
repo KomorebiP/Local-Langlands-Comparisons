@@ -1,0 +1,35 @@
+\begin{figure}[htbp]
+\centering
+\input{figures/Patterns}
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+ \node[text=guide] at (39,23) {Torsion};
+ \node[text=guide] at (146,23) {Four pair Swans};
+ \node[text=guide] at (237,23) {Families};
+ \node[text=guide] at (338,23) {Centered rows};
+ \draw[guide!55,line width=.4pt] (0,12)--(412,12) (0,-69)--(412,-69);
+ \foreach \y/\t/\mult in {-27/2/4,-102/1/8}{
+   \node[text=ink] at (37,\y+8) {Order $\t$};
+   \node[text=guide,font=\footnotesize] at (37,\y-7) {$\mult$ per family};
+ }
+ \foreach \i/\tor/\aa/\bb/\cc/\dd/\fam/\lifts in \patternrows{
+   \pgfmathsetmacro{\y}{-18*\i-(\i>3 ? 12 : 0)}
+   \foreach \x/\v in {104/\aa,132/\bb,160/\cc,188/\dd}{
+     \ifodd\v\relax
+       \draw[fill=rust!10,draw=rust] (\x-12,\y-7) rectangle (\x+12,\y+7);
+       \node[rust] at (\x,\y) {$\mathbf{\v}$};
+     \else
+       \fill[ink!7] (\x-12,\y-7) rectangle (\x+12,\y+7);
+       \node[ink] at (\x,\y) {$\v$};
+     \fi
+   }
+   \node at (237,\y) {$\fam$};
+   \fill[sea!85] (273,\y-3.5) rectangle (273+.55*\lifts,\y+3.5);
+   \node[anchor=east] at (411,\y) {$\lifts$};
+ }
+\end{tikzpicture}
+\caption{The $98$ families at Swan six, grouped by the four quartic
+pair Swans. We sort the entries only for display. We compare the
+rows with their probe labels intact. Each outlined odd entry gives
+a phase that separates two lifts with the same standard root.}
+\label{fig:contacts}
+\end{figure}

@@ -1,0 +1,51 @@
+\begin{figure}[htbp]
+\centering
+\input{five/Permutations}
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+\node[ink] at (1.2,.85) {Cyclic offsets};
+\begin{scope}[x=.57cm,y=-.57cm]
+\foreach \i in {0,...,4}{
+  \node[guide,font=\footnotesize] at (\i,-.84) {$\i$};
+  \node[guide,font=\footnotesize] at (-.88,\i) {$\i$};
+  \foreach \j in {0,...,4}{
+    \pgfmathtruncatemacro{\dgt}{mod(\j-\i+5,5)}
+    \ifnum\dgt=3
+       \node[guide!60] at (\j,\i) {$\cdot$};
+    \else
+       \ifnum\dgt=2 \def\ton{sea}\else
+       \ifnum\dgt=4 \def\ton{rust}\else\def\ton{ink}\fi\fi
+       \fill[\ton!10] (\j-.47,\i-.47) rectangle (\j+.47,\i+.47);
+       \node[\ton] at (\j,\i) {$\dgt$};
+    \fi
+  }
+}
+\end{scope}
+\draw[guide!50] (3.31,.48)--(3.31,-2.55);
+\node[ink] at (7.94,.85) {Permutation counts and their parities};
+\foreach \x/\txt/\tone in {4.08/a/sea,4.98/b/rust,6.30/N_5/ink,7.65/N_{10}/ink,9.50/{[w_0]}/ink,11.17/{[w_0^2]}/ink}{
+   \node[\tone] at (\x,.27) {$\txt$};
+}
+\draw[guide!60] (3.75,-.02)--(11.85,-.02);
+\draw[guide!50,->] (8.27,.27)--(8.87,.27);
+\foreach \aa/\bb/\lo/\hi [count=\row from 0] in \offsetcounts{
+  \pgfmathtruncatemacro{\p}{mod(\lo,2)}
+  \pgfmathtruncatemacro{\q}{mod(\hi,2)}
+  \begin{scope}[shift={(0,{-0.39-.58*\row})}]
+    \node[sea] at (4.08,0) {$\aa$};
+    \node[rust] at (4.98,0) {$\bb$};
+    \node at (6.30,0) {$\lo$};
+    \node at (7.65,0) {$\hi$};
+    \node[ink] at (9.50,0) {$\p$};
+    \node[ink] at (11.17,0) {$\q$};
+  \end{scope}
+}
+\draw[guide!45] (3.75,-2.45)--(11.85,-2.45);
+\node[anchor=west,font=\footnotesize] at (-.57,-3.05)
+ {Offsets $0,1$ are always allowed.\quad \textcolor{sea}{Allow $2$ if $a=1$.}\quad
+  \textcolor{rust}{Allow $4$ if $b=1$.}};
+\end{tikzpicture}
+\caption{The cubic weak cut. Choose one allowed entry in each row
+and column. We write $N_h$ for the number of choices with total
+offset $h$. The last two columns give the coefficients of
+$\det(1+w_0^2 B)$ in the residue field.}\label{fig:five-offsets}
+\end{figure}

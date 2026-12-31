@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "claim_id": "UAI4-6",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "python",
+    "-B",
+    "even_check.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.14"
+      }
+    ],
+    "hardware": "Windows-11-10.0.26300-SP0"
+  },
+  "mathematics": {
+    "assertion_tested": "Exact sums on the binary middle layer, Euler ratios, reciprocal reconstruction and rank inequalities. Fail at the first discrepancy.",
+    "coefficient_domain": "Integers, binary polynomials and exact cyclotomic exponent counts.",
+    "conventions": "T(v)^-1 for positive Fourier. Degree d polynomials with low bit as constant term. The w=2 half-level Euler quotient is only a finite identity.",
+    "inputs": [
+      "Odd cycles 3,5,7,9. All primitive binary characters at w=2,4,6,8,10 and all lower primitive characters at half these w. All binary irreducibles of degrees 2..16. Reverse row with h=2..12, s=2..23, all ranks up to half and all interior deeper Swans."
+    ],
+    "bounds": {
+      "cycle_max": 9,
+      "w_max": 10,
+      "degree_max": 16,
+      "h_max": 12,
+      "s_max": 23
+    },
+    "non_claims": [
+      "These checks do not prove the representation-theoretic or sheaf-theoretic comparisons."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-30T18:07:09.020459+00:00",
+    "runtime_seconds": 5.922,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 60.0,
+    "max_output_bytes": 1048576,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": null
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "check.py",
+    "even_check.py"
+  ],
+  "input_artifacts": [
+    {
+      "path": "check.py",
+      "sha256": "95ceb394790bfe0d1577f501e08ad87cb069698b73bf81365e8229a9cc8c6cce",
+      "sha256_after": "95ceb394790bfe0d1577f501e08ad87cb069698b73bf81365e8229a9cc8c6cce"
+    },
+    {
+      "path": "even_check.py",
+      "sha256": "edab958eda37ba2909bc7b88d49c2b320a36a11ca473b3475e885da8474f0ab3",
+      "sha256_after": "edab958eda37ba2909bc7b88d49c2b320a36a11ca473b3475e885da8474f0ab3"
+    }
+  ],
+  "output_directory": "even-verification",
+  "declared_results": [],
+  "outputs": [
+    {
+      "path": "even-verification/stdout.txt",
+      "sha256": "7307166b31ae723a63650152f402c68bec8190675aac22d1b70e592075c6aab3",
+      "kind": "log"
+    },
+    {
+      "path": "even-verification/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions."
+  ]
+}

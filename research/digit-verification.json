@@ -1,0 +1,80 @@
+{
+  "operator_cases": 6,
+  "intertwining_checks": 72,
+  "cubic_probes": {
+    "linear": 3,
+    "quadratic": 6,
+    "generated": 64
+  },
+  "tame_orbits": 60,
+  "odd_formula": {
+    "1": 9,
+    "3": 144
+  },
+  "two_grade_Fourier": [
+    {
+      "constant": 1,
+      "linear": 2,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "constant": 1,
+      "linear": 3,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "constant": 2,
+      "linear": 1,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "constant": 2,
+      "linear": 2,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "constant": 3,
+      "linear": 1,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "constant": 3,
+      "linear": 3,
+      "overlap_numerator": 16,
+      "reverse_numerators": [
+        64,
+        64,
+        64
+      ]
+    }
+  ],
+  "regular": 90,
+  "repeated": 18,
+  "through_section_13": 321,
+  "carried_to_section_14": 27
+}

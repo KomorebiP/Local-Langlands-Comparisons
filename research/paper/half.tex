@@ -1,0 +1,343 @@
+\section{Equal residual halves}\label{sec:half}
+
+We retain the binary field, normalization and lower comparisons of
+Section~\ref{sec:odd}. We describe a residual row by its matrix
+partner over $E$ under the rank-four input, so we need no arithmetic
+criterion for identifying its minimal stratum.
+
+\begin{theorem}\label{thm:half}
+There are two further collections of rank-eight, Swan-eight families
+with the quadratic digit for which the comparison through rank four
+holds. The following descriptions are over $E$, after removing $\xi$.
+\begin{enumerate}
+\item The residual quartic has a minimal coefficient $C$ of valuation
+$-1/2$ with $a=\overline{tC^2}$ of degree two over $k_E$.
+This gives $90$ inertial families.
+\item The residual parameter is $\rho\otimes\tau$ with $\rho$ an
+irreducible quadratic of Swan one and $\tau$ tame irreducible of rank two.
+This gives $18$ inertial families.
+\end{enumerate}
+\end{theorem}
+
+\subsection{The two grades}
+Write $P_\alpha(B)$ for evaluation of the polynomial of the
+degree-two predecessor $Z$. Write $P_B$ for the polynomial of $B$ over $E$,
+$Q_B=P_B P_B^\sigma$ for its ground polynomial and $\Theta_B$ for
+the field character of the interior type $I$.
+Write $B=\alpha+C$, $v(C)=-1/2$, and suppose $tC^2$ has residue of degree two over $k_E$. The residue of $x^2/t$ with $x=t^2 P_\alpha(B)$ is the same, since the residue of $t(\alpha-\alpha^\sigma)$ is one. Denote it by $a\in k'=\mathbf F_{16}$. Put $K=E[C]$. The valuation and residue bounds give ramification index two and residue degree two for $K/E$, so $x$ is a prime. The interior simple character again has a one-dimensional extension $\Theta_B$ since $C$ is minimal of index one over $E$ on this chain. In the ground group the only weak quotient is the semilinear grade $1/2$.
+
+Use the two grade spaces $X_0=X_1=k'$ over $k_E$, identified by $x$, and periodicity by $t$. They have ordered basis $1,a$. Multiplication by $x$ on grades is the identity from grade zero to the half grade and multiplication by $a$ in the reverse direction, with the prime factor understood. The ground block flag indexed by $1,x,x^2,x^3$ has graded order
+
+\[
+                  1_0,\quad 1_1,\quad a_0,\quad a_1 .
+\]
+
+Here every displayed coordinate represents a ground pair of powers, as in Section~\ref{odd:1}. Put $M=M_2(k_E)$ and let $M_c$ be the matrix of multiplication by $c\in k'$. For the two grade directions denote by $n(u),m(v)$ the normalized weak lifts with semilinear symbols $u:X_0\to X_1$ and $v:X_1\to X_0$, where the latter carries the factor $t$. More precisely the symbols mean $u\sigma,v\sigma$ with $\sigma$ applied coordinatewise. The normalization for a lift $V$ of shift at least $1/2$ is
+
+\[
+       T_B(V)=\psi_F(-\operatorname{tr}_F BV)\,\Lambda_F(1+V).
+\]
+
+For a specified grade this is independent of the lift, since a change of shift $>1/2$ acts by the strict trace character and all cross products have shift $>1$. Its multiplication law is the sign $\psi_F(\operatorname{tr} B V V')$ times the lift of the sum. Thus it agrees with the pure semilinear operators of Section~\ref{odd:1}, and on either individual direction the cocycle is trivial. Their commutator is
+
+\[
+          (-1)^{[v,u]},\qquad [v,u]=\operatorname{Tr}_{4/2}
+                                       \operatorname{tr}(v u^\sigma).
+\]
+
+Use the model $\mathbf C[M]$ with $n(u)$ translating by $u$ and $m(v)|w\rangle=(-1)^{[v,w]}|w\rangle$. The marked vector is the normalized indicator of $L=k_E E_{12}\subset M$. Indeed in the order displayed above the allowed upper $u$ map only $a_0$ to $1_1$. The upper $v$ span the annihilator of $L$ under this pairing. Each allowed elementary upper symbol has an upper lift in the ground powers flag of shift $1/2$, by taking the corresponding single off-diagonal block in the ordered pairs of powers with that initial symbol. Its normalized operator fixes the marked vector because the normalizing trace removes the upper character exactly. These translations and modulations specify the asserted line. The analogous quadratic column has marked vector $|0\rangle$, by the same argument with one coordinate in each grade.
+
+On a residue lift $c$ use $\Theta_B(c)$ times the permutation $w\mapsto M_c w(M_c^\sigma)^{-1}$. It has determinant one after the scalar is removed, by odd order. On $x$ take $\eta\Theta_B(x)$ times the Fourier operator
+
+\[
+ P|u\rangle=|M|^{-1/2}\sum_{w\in M}(-1)^{[M_a u,w]}|w\rangle.
+\]
+
+This conjugates $n(u)$ to $m(M_a u)$ and $m(v)$ to $n(v(M_a^\sigma)^{-1})$. Its square is precisely the residue permutation for $a$. The Fourier operator commutes with all the displayed residue permutations by the trace pairing and $M_cM_a=M_aM_c$. Thus $\eta=\pm1$ gives the two prime choices with the required center, using the scalar $\Theta_B(t)$ as before. As usual the action on $J^1$ is already prescribed. The conjugation identities on its weak generators and invariance of the strict character verify the extension.
+
+
+Here $\Lambda_F$ denotes the ground action of the type for
+$X(I)$, obtained by compact induction with these operators.
+Take $\eta=+1$. For later use also take the residual quadratic
+case with $a\in k_E^\times$, $M=M_1(k_E)$ and $L=0$. Its prime
+sign is $\eta=-1$ as in (D2). The respective Fourier overlaps on
+the marked vector are positive. Indeed the transform of the
+indicator of $L$ is proportional by a positive real number to the
+indicator of the annihilator of $M_aL$. Both contain zero.
+The graded independence of the two valuation classes and of $1,a$
+in each class in the quartic case gives the powers presentation
+of \cite[Proposition 6.6 and p.~37]{R}. Principal characters are
+chosen by the strict recursion of Section~\ref{odd:1}.
+
+\subsection{The reverse integral at the meeting}
+
+An issue in reducing the integral to the semilinear symbols is that
+a linear increment of shift exactly $1/2$ can have a quadratic
+determinant contribution. All weak degrees here are at least
+$1/2$, since $1/4$ is off the half-integral grid. After removal of
+the two linear traces the contribution of an $E$-linear increment
+$D$ at that grade is $\psi_E(\alpha e_2(D))$, with $e_2$ the second
+elementary coefficient. Indeed the scalar predecessor acts through
+$\xi\circ\det_E$, terms of degree at least three have valuation
+$>1$, and the perturbation is linear. One can compute this in the
+actual $E$ coordinates, since the power-block and field models agree
+on grades and changes of degree $>1/2$ cancel in the normalization.
+The cross cocycle with a semilinear direction is trivial by the
+vanishing trace of a semilinear operator. The two linear increments
+in the graph are products in opposite orders, since the initial map
+of $L'$ is $k_E$-linear. Their $e_2$ coefficients agree by the
+rectangular determinant identity. The second action is inverted,
+so they cancel. Terms of higher shift are already removed with the
+traces. This proves that the remaining average is the uniform one
+on the semilinear symbols.
+
+Against the predecessor $Z$ there is just the direction into the
+second grade of the row. The graded projection to block zero kills
+this direction. The reverse average after removing the scalar is the
+overlap with the average of translations in that direction. It is
+positive on the indicator, since the translations are permutations
+and include the identity. The forward translation is $P_\alpha(B)=x/t^2$.
+For a residual row of rank $d=2l$ with $l=1,2$, the reverse field
+reading $Q_B(\alpha)$ has valuation $-3l$. Thus the sign from the
+predecessor is $(-1)^l$, cancelling precisely the chosen sign on
+$x$. The same monic trace and field calculations as in (D4) prove
+(D3), also with the tame changes of $Z$.
+
+
+For the comparison with a wild test call the quadratic column $A=\alpha+C'$ with $b=\overline{t(C')^2}\in k_E^\times$. The separation is $1/2$ by the distinct graded relations. Since $a$ has degree two and $b$ degree one, the row translation $T=Q_A(B)$ has valuation $-3$ and $t^3 T$ has residue $a+b$. The column translation $S=Q_B(A)$ has valuation $-6$ and $t^6 S$ has residue the norm of $a+b$ down to $k_E$. These follow by multiplying the matching factors of shift $-1/2$ and the other factors of shift $-1$. Thus each field operator is a permutation in the displayed model times its interior character, including its prime-power scalar. A principal factor is scalar and a ground prime acts by the interior value.
+
+For clarity we compute the sign of the full reverse integral. Its remaining symbols are the two semilinear directions $v=(u,w)$ from the rank-one grades $Y_0,Y_1$ of the column to $X_1,X_0$, respectively, with $u,w$ column vectors over $k_E$. The map $L'$ in (7.11) has degree zero and its graded action on each grade is the row $H=(1,b)$. Indeed it evaluates the first two powers blocks at the column, and $x^2/t$ evaluates to residue $b$. In particular its initial map is linear over $k_E$.
+
+Normalize the two weak lifts in the reverse formula by the corresponding full traces as above, keeping the inverse on the second factor. The graph phase is then removed exactly by
+
+\[
+ \operatorname{tr}_F(BvL')-\operatorname{tr}_F(A L'v)
+         =\operatorname{tr}_F((L'B-A L')v).
+\]
+
+The second weak action is evaluated between $|0\rangle$ and $|0\rangle$ after removing the scalar of $S$, because its permutation fixes zero. It vanishes unless $Hu=0$, and then equals one. Indeed in that case only the $m$ direction remains. On the row side the two normalized symbols are $u H^\sigma,w H^\sigma$. Their product in the order $n$ then $m$ has no additional cocycle when $Hu=0$, since the product matrix $uH^\sigma (wH^\sigma)^\sigma=u(H^\sigma w^\sigma)H$ has trace $(Hw)^\sigma Hu=0$. With the prescribed initial vector $\Lambda_F(T)e$ for the marked indicator $e$, the row coefficient after removing the scalar is
+
+\[
+             \langle n(uH^\sigma)m(wH^\sigma)\,P_T e,e\rangle ,
+\]
+
+where $P_T$ is a permutation. For each $u$ with $Hu=0$, sum over $w$ first. The sum of the modulations is a positive multiple of a coordinate projection by orthogonality. The remaining vectors are nonnegative indicators and the translations are permutations. Every resulting summand is nonnegative, and $u=0$ contributes positively since both indicators contain the origin. All strict cosets have equal positive measure. Thus the reverse phase is exactly $\Theta_B(T)\Theta_A(S)^{-1}$ apart from the frame. No quadratic Gauss sign is left.
+
+Here one can compute the integer numerator exactly. Use counting
+measure and give both indicators weight one on their support.
+Write $a^2+q_0a+p_0=0$ and set
+\[
+ D=M_{a+b}=\begin{pmatrix} b&p_0\\1&q_0+b\end{pmatrix},
+ \qquad d_0=\det D,\qquad k(r)=\binom{br}{r}.
+\]
+The determinant is nonzero by irreducibility. We have $HD=(0,d_0)$
+and $De_1=k(1)$. Thus
+\[
+ D(s d_0^2 E_{12})=k(s) H^\sigma D^\sigma,\qquad
+ P_T L=\{k(s)H^\sigma:s\in k_E\},
+\]
+where the second formula uses the permutation of coordinates.
+Every $u$ with $Hu=0$ is $k(r)$ for one $r$. The translated point
+$k(s)H^\sigma+k(r)H^\sigma$ lies in $L$ precisely for $s=r$, by
+its first column. The modulation on that point before translation
+is one for every $w$, since $H^\sigma k(s)^\sigma=0$. Hence the
+numerator is $4\cdot 4^2=64$. This is a count of the surviving terms
+in the finite model. The measure and vector normalizations in the
+integral are positive.
+
+% visual:start reverse-support
+In Figure~\ref{fig:reverse-support} we first impose $s=r$.
+Since $H^\sigma k(s)^\sigma=0$, all sixteen choices of
+$w=(w_1,w_2)^{\mathsf t}$ then give the same sign.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \x/\name in {0/{Translation},244/{Modulation}}{
+    \begin{scope}[shift={(\x,0)}]
+      \node[ink] at (44,119) {\name};
+      \draw[guide!55,line width=.4pt,step=22pt] (0,0) grid (88,88);
+      \foreach \i/\v in {0/0,1/1,2/\omega,3/{\omega^2}}{
+        \node at (11+22*\i,98) {$\v$};
+        \node at (-13,77-22*\i) {$\v$};
+      }
+    \end{scope}
+  }
+  \draw[guide!80,line width=.45pt] (-27,110)--(-3,90) (217,110)--(241,90);
+  \node[ink] at (-22,94) {$r$};
+  \node[ink] at (-7,105) {$s$};
+  \node[ink] at (220,94) {$w_1$};
+  \node[ink] at (238,105) {$w_2$};
+  \foreach \i in {0,...,3}{
+    \foreach \j in {0,...,3}{
+      \ifnum\i=\j
+        \fill[sea] (22*\i,66-22*\j) rectangle ++(22,22);
+        \node[white] at (11+22*\i,77-22*\j) {$16$};
+      \else
+        \node[guide!85] at (11+22*\i,77-22*\j) {$0$};
+      \fi
+      \fill[sea!9] (244.5+22*\i,66.5-22*\j) rectangle ++(21,21);
+      \node[sea] at (255+22*\i,77-22*\j) {$+1$};
+    }
+  }
+  \draw[rust,line width=1.05pt] (65,-1) rectangle (89,23);
+  \draw[rust] (89,11)--(99,11)--(119,46);
+  \draw[rust,->] (119,46)--(205,46);
+  \node[above,rust] at (160,49) {$r=s=\omega^2$};
+  \node[below,ink] at (163,38) {$4^2$ choices of $w$};
+  \node[ink] at (44,-14) {Sum over $w$};
+  \node[ink] at (288,-14) {One diagonal entry};
+\end{tikzpicture}
+\caption{The reverse numerator at equal residual halves.
+Write $k_E=\{0,1,\omega,\omega^2\}$ with $\omega^2+\omega+1=0$.
+Each diagonal entry on the left is the sum of the sixteen signs
+on the right. With unit indicator weights the total is $64$.}
+\label{fig:reverse-support}
+\end{figure}
+\flushbottom
+% visual:end reverse-support
+
+The two interior calculations have trivial weak rectangles modulo strict ones at the scalar cuts $1/2$ and $1$, because the first has only half-integral shifts and the second only integral shifts. Their translation characters multiply to the corresponding ground ones by $Q_B=P_B P_B^\sigma$ and its analogue for $A$. The two frame characters multiply to the ground frame by trace transitivity as in Section~\ref{odd:2}. This proves (D1) for the indicated equal-level pair. The tame residual tests follow from the detector and the same multiplicity argument as in Section~\ref{odd:5}.
+
+The same calculation covers a residual quadratic against another
+residual quadratic with $a\ne b$. Use $l=1$, $H=(1)$ and $L=0$.
+Both translations now have ground valuation $-3$ and leading unit
+$a+b$. Both permutations preserve zero. The reverse sum has $u=0$
+and a positive contribution for every $w$. Thus (D1) holds in this
+case too. In all disjoint cases the shifted conductor agrees with the
+sum of the interior exponents after converting $q_E=q_F^2$, since
+each ground resultant is the product over the two embeddings of the
+two component resultants. This converts the central comparisons to
+comparisons of the full functions.
+
+\subsection{Completion of the first collection}
+
+For the quartic of the first collection the remaining tests follow
+as in Section~\ref{sec:odd}, with the following checks. At level one
+against a character or a regular orbit of degree three or four, the
+row translation has integral base valuation. After removing the
+prime power the operator is a permutation times its interior field
+character. Its marked overlap is positive since both indicators contain
+zero. At this meeting all terminal grades are integral. Thus the same
+strict graph evaluations, including (D6) and (D8), apply.
+The cubic calculation has the easier cutoff $\lfloor 2/(4-2)\rfloor=1$.
+For lower levels the fourth-power polynomial is unchanged. For higher
+levels the comparison in (D9) only needs $v(C)>-1$ and the tame
+interior determinant. The quadratic digit tests of tame residual type
+follow from the detector and the replacement in Section~\ref{odd:5}.
+This exhausts the list. The center restricts from the interior as in (D2). An unramified
+character of $E$ of prime value $z_0$ acts on $x$ by $z_0^2$,
+also the action of either ground twist of prime value a square
+root of $z_0$ since $f(K/F)=4$.
+The extension is equivariant for unramified twists and injective by the fixed realization argument in
+Section~\ref{odd:1} and the assembly following Section~\ref{odd:8}.
+
+Here are details of the count. At index one the interior simple
+character is the trace character on $1+\mathfrak P$ for the radical
+of the period-two chain. It only sees the degree $-1/2$ symbol.
+The two successive grade maps are invertible. Choosing bases makes
+the first identity and the second a companion of the minimal
+polynomial of $a$. Conjugacy is exactly the Frobenius orbit of $a$,
+since the two-step product determines the second matrix up to
+similarity. Changing the starting grade gives a similar product.
+These symbols are realized by a prime of a totally ramified
+quadratic over the unramified quadratic of $E$, with its square
+divided by $t$ of prescribed unit residue. For example take a root
+of $Y^2+tY-t\widetilde a$ and divide by $t$ to obtain $C$.
+The minimal-stratum intertwining and maximal type classification
+of \cite[Sections 4, 6 and 16]{R} therefore give
+$(16-4)/2=6$ classes. Each has $15$ extensions on residue units,
+since the multiplicity is one and $J^1=H^1$ in the interior.
+The free prime value is absorbed by an unramified twist. The
+rank-four correspondence over $E$ gives $90$ arithmetic families,
+all of Swan two. Their interior unramified stabilizers have order
+two by the ramification index.
+
+\subsection{The repeated class}
+
+We first show an additional one-copy comparison over $F$. Take a
+rank-four ground row obtained from a quadratic $\rho$ of Swan one
+over $E$ as in Section~\ref{odd:7}. Then this ground row compares
+with \emph{all} lower-system rows of ranks at most four.
+
+For ranks three and four below level one, the polynomial of the
+first row is now $(1+T+T^2)^2$. To compute the lower character on $1+T+T^2$,
+apply the endpoint law to that lower row against the
+degree-two detector itself, and divide by the matched standard
+and determinant twists. These comparisons are available in ranks
+three by two and four by two. Its square is therefore known too.
+The same reasoning handles a scalar digit by moving the twist.
+Higher tests use (D9), and regular cubic and quartic digits use
+the same strict graph comparisons, now needing at most ranks
+two by three over $E$. A quadratic digit with tame remainder uses
+(D7), and distinct residual quadratic symbols were treated above.
+
+It remains to compare two residual quadratics of the same symbol.
+The index-one description just used, now with $k'=k_E$, makes
+the simple characters conjugate on the same field $K/E$. The
+extensions differ by a tame line $\mu$ pulled back by $N_{K/E}$,
+since the norm preserves prime valuation and squares the residue
+units. Thus the two interior rows are $I$ and $I\mu$, and the ground
+field actions differ by this same character of $K^\times$ by (D2).
+On arithmetic rows the interior parameters are $\xi\rho$ and
+$\xi\rho\mu$ by the rank-two twist property.
+
+Apply \cite[Theorem 16.2]{R} over $F$ and $E$, in multiplicity one
+in both slots. The depth-zero pair gives the same line
+$\mu^{-1}\circ N_{K/E}$ on $K$, since the common field operator
+and common scalar cancel. Both exterior signs are one, since
+$\det\rho$ and $\mu$ are tame and $\xi(-1)^2=1$. If $g$ is the
+minimal polynomial of $B$ over $E$, the last coefficient
+functionals are related by
+\[
+ \ell_F(y)=\Tr_{E/F}\ell_E(y/G),\qquad G=g^\sigma(B).
+\]
+Indeed one lifts a representative on the first component after
+division by $g^\sigma$, multiplies by $g^\sigma$ and adds the
+conjugate term. This is also \cite[(21.10)]{R}. Here
+$t^2G\equiv1$ modulo the prime of $K$. The ground factor divided
+by the matched interior one is therefore
+\[
+                 q_E^{4(1/2-s)}\mu(t)^{-4}.
+\]
+This follows by scaling the additive character on $K$ by $G^{-1}$,
+whose $K$-valuation is four. The Euler factors agree. On the
+arithmetic side the other embedding contributes
+$\gamma_E(\lambda\rho\otimes(\rho^\sigma\mu^\sigma)^\vee)$.
+By Proposition~\ref{prop:mixed} this has exactly the displayed value. In fact the two $G_1$ characters occur squared, $W(\lambda)^4=1$,
+and the two determinant readings of $\rho$ cancel. The matched pair
+over $E$ uses the supplied two-by-two comparison. This proves the
+additional one-copy assertion, including the self-pair.
+
+Now apply the multiplicity argument of Section~\ref{sec:mult} to
+this particular orbit of full degree four. We specify the replacements
+for all uses of its degree bound. The stabilizer is $W_E$ since the
+two leading digits are distinct and $\rho$ is irreducible on wild
+inertia by the coprime Swan conductor. The field $K/E$ is totally
+ramified quadratic. The one-copy partner and all tame changes are
+given by (D2) and Section~\ref{odd:7}. The class is exhausted at
+rank four by these changes. The norm is bijective on residue units
+and preserves prime valuations. Thus any other lower partner lies
+off this class by lower injectivity. Every one-copy comparison needed
+for the disjoint replacement is supplied by the preceding paragraphs.
+The three rank-four comparisons needed for interpolation on this
+orbit are exactly the common-symbol comparisons just proved. Formula
+\textup{(I)} of Section~\ref{sec:mult} now works with $d=2$, $D=E$
+and $r=4$. This proves the required comparison at multiplicity two
+against every test through four.
+
+Finally $\rho$ has $4-1=3$ possible wild classes, indexed by its
+nonzero return $a$. Each exhausts a tame twisting family by the
+norm argument. For each class the regular degree-two tame labels
+number $(16-4)/2=6$, giving $18$ families. They have interior
+unramified stabilizer order two. To distinguish these families from
+the preceding $90$, test the interior over $E$ against the quadratic
+of the prescribed class. There is a Swan drop on the repeated class
+by the common wild constituent. In the first collection every such
+quadratic has coprime initial relation with the given return, so
+there is no drop by the split conductor formula and the lower
+four-by-two comparison. On the ground side the two resulting endo-classes have different
+degrees, eight in the first collection and four in the second.
+Their shifted exponent against $Z$ is $2(4+2)=12$, separating
+them from the tame and odd collections. This proves
+Theorem~\ref{thm:half}.

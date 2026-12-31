@@ -1,0 +1,713 @@
+\section{Quadratic digits with a wild quartic residual}\label{quarticres}
+
+For the last leading orbit the unramified field is $K=F_2$,
+with residue field $k=\F_4$ and nonidentity automorphism $\sigma$.
+Fix $d\in k$ with $d^2+d+1=0$, and set $\beta=[d]/t$ and
+$\rho=\xi_d$. Write
+\[
+ X=\Ind_{K/F}(\rho R),\qquad \dim R=4,\qquad
+ a=\Sw_K R\in\{1,2,3\},\quad \delta=\det R .
+\]
+We take $R$ irreducible. Its determinant is tame and
+$\det X=\delta|_{F^\times}$. The digit already distinguishes
+the two conjugates, so choosing $d$ once leaves no further
+quotient by $\sigma$ on $R$.
+
+\subsection{A comparison with three coefficients}
+Use the same smaller maps as before, in particular the comparison
+of a quartic against every test through rank two over $K$.
+Write $S$ for the ordinary interior parameter of the partner of
+$R$, with repetitions in its characteristic polynomial, and
+$\theta$ for its action on simultaneous field principal units.
+Set
+\[
+ P_S(Z)=Z^4+\sum_{j=1}^4 c_j Z^{4-j},\qquad
+ h_j=\overline{t^{j-1}c_j},\qquad
+ J_4(k)=(1+Tk[T])\bmod T^4 .
+\]
+All $h_j$ are defined since $v(c_j)\ge-\lfloor ja/4\rfloor$.
+For $f\in J_4(k)$ let $p_i(f)$ be the coefficient of $T^i$ in
+$Tf'/f$. Define
+\begin{equation}\label{quarticH}
+ H_R(f)=\theta(\widetilde f(tS))^{-1}
+               \epsilon_k\left(\sum_{j=2}^4 h_jp_{j-1}(f)\right).
+\end{equation}
+A lift error in a positive coefficient has shift $>1$. A discarded
+power of degree at least four has shift $\ge4-a>a/4$.
+The strict trace character kills these errors, so the first
+factor is well defined and multiplicative. The second is a
+character by the logarithmic derivative.
+
+For comparison put $U=\Ind_{K/F}\rho$, $U'=\Ind_{K/F}(\rho\delta)$.
+We use $3U\oplus U'$ and the corresponding generic product as
+references. For a test of rank $m\le4$ and level $y\le1$ let
+$P(Z)=\prod_i(Z+b_i)$ be its binary digit polynomial as in
+Section~\ref{wildsection}, using $Z^m$ below one. When $P(d)\ne0$
+set
+\[
+                  f_P=\frac{P(d+T)}{P(d)}
+                      =\prod_i(1+T/(d+b_i))\pmod {T^4}.
+\]
+Here and below all assertions about local factors use the local
+inputs of Sections~\ref{norminputs} and \ref{wildsection}. We use
+also the arithmetic Fourier and transfer arguments and the
+lower-rank class calculations specified in \cite{QuarticNotes}.
+The proof of the arithmetic step is expanded in
+\texttt{S82-arithmetic}, including the dyadic higher tests.
+
+\begin{proposition}\label{quarticarith}
+For any such quartic $R$,
+\begin{equation}\label{quarticratio}
+ \frac{\W_F(X\otimes Y)}
+ {\W_F(U\otimes Y)^3\W_F(U'\otimes Y)}
+    =\begin{cases}
+        1 & y>1,\\
+        H_R(f_P) & y\le1,\ P(d)\ne0 .
+      \end{cases}
+\end{equation}
+At coincidence write $Y=\Ind_{K/F}(\rho Q)$, where $Q$ has
+rank $r=m/2\le2$ and level below one. Then the actual factor is
+\begin{equation}\label{quarticmackey}
+ \W_F(X\otimes Y)
+     =\W_K(R\otimes Q)\,\W_K(R\otimes \xi_1 Q^\sigma).
+\end{equation}
+In particular, the first factor in \eqref{quarticmackey} is a
+quartic tested against rank at most two.
+\end{proposition}
+
+\begin{proof}
+Dimension-zero induction gives the left side of
+\eqref{quarticratio} as $\W_K(V\rho Y_K)$ with $V=R-3-\delta$.
+On a positive pure-level argument one can replace $V$ by
+$(R\mu^{-1}-4)\mu$ for a tame fourth root $\mu$ of $\delta$.
+Indeed the difference is tame of rank zero and trivial determinant.
+For $a=1$ strict twisting applies throughout. For $a=2$ it
+applies above one. At one the argument of \eqref{wildend} removes
+each lower residual in a digit sector. In the tame induction case
+of odd index $e$ the constituents may now have dimension four.
+The same computation gives the sign $\psi(E_2(S_*)/C)$, with
+$E_2$ the second elementary coefficient of the sum of the
+companions and $C$ a linearizer of valuation $-e$. To see this
+use the scalar cut $e$, where the weak group is strict.
+The forward shift $e/2$ gives trivial trace since
+$v(\operatorname{tr} S_*^2)>-e$. In the reverse determinant the
+trace cancels the monic phase and all terms of degree at least
+three disappear. Only the last digit of the high line occurs.
+This proves independence of the lower residual. For the unramified
+digit fields over $K$ the only possible degrees are one, two and
+three. In degree three use odd restriction as in \eqref{wildend}.
+In degree two use the quadratic detector calculation below.
+
+For $a=3$ the determinant-one row has Swan one below its rank.
+We apply the local Fourier transform calculation of
+\cite{QuarticNotes} over $k$. At level one the correction is a
+character on the inverse leading polynomial of the test, and above
+one it is trivial. The nonbinary tame normalization is important.
+For the canonical extension of the inverse Fourier line the only
+possible nonconstant tame determinant at the other puncture is
+the transform of its tame character there. The output has trivial
+determinant on inertia at infinity. Since a tame geometric
+character of the affine line is trivial, the Kummer character of
+the input must be trivial too. This is the argument of
+\texttt{S7q-upper}, \S2, using \cite[Th.\ 13]{Katz}.
+At level one in mixed characteristic apply Theorem~\ref{transfer}
+to the rank-zero difference times the lower residual in each
+digit sector. Both are below the length-one cutoff. We may choose
+finite-image lifts of the irreducible residuals first. Indeed the
+terms on the two sides of each difference have equal dimensions
+and, after twisting by the nonzero digit, equal Swan conductors.
+The unramified changes therefore cancel.
+
+For higher levels length two suffices when $v_K(2)\ge2$, together
+with strict twisting for $y>3/2$. At absolute ramification index
+one, integrality leaves $5/4,4/3,3/2$. At $4/3$ use line induction
+from a tame cubic. At $3/2$ central induction gives line terms at
+transformed index $\Psi(3/2)$. Their inducing fields must be wild
+by integrality. A positive jump below $3/2$ gives
+$2\Psi(3/4)<\Psi(3/2)$. At $5/4$ the test is a wild irreducible
+quartic. We use the block and primitive projective calculations
+of \texttt{S7q-upper}, \S\S4--6, with the reductions over
+$\F_4$ in \texttt{S82-arithmetic}, \S3. In particular the
+two-block case has a ramified quadratic field of jump one and
+moves the test to $3/2$ over a field admitting length two.
+The primitive calculation uses the odd tame orders three and
+five and the single projective jump. These are inputs to the
+higher-level assertion. They do not use a quartic-by-quartic
+correspondence.
+
+To identify the character, take the three line probes and one
+unramified quadratic probe with respective inverse digit polynomials
+\[
+            1+T,\qquad 1+dT,\qquad 1+d^2T,\qquad 1+T+dT^2 .
+\]
+The last is irreducible since $X^2+X+d$ has no root in $k$.
+By the smaller comparisons, the scalar-cut calculation of
+\texttt{S7-upper}, \S3, gives \eqref{quarticH} on these probes.
+The determinant term cancels against the adjusted fourth line.
+The coefficient bounds above suffice also on the repeated
+companion, taking diagonal actions after the full polynomial.
+These probes generate $J_4(k)$. The first two and their squares
+give both coefficients through degree two. The product of the
+three line probes is $1+T^3$, and the first times the square
+of the second times the fourth gives $1+dT^3$ modulo $T^4$.
+For $a=2$ the line computation already shows that only the
+linear coefficient is needed. The degree-two calibration in this
+case applies to every regular quadratic detector by the same
+rank-two comparison. Finally \eqref{quarticmackey} follows from
+Mackey decomposition, since $d+d^\sigma=1$ and each induction
+constant has even exponent.
+\end{proof}
+
+\subsection{The disjoint split calculation}
+For a full interior take $A=\beta+S$ on its $K$-space viewed
+over $F$. The residue of $tA$ recovers $[d]$, so $F[A]=K[S]$.
+The following are the specific properties of the extended type
+needed in this calculation.
+\begin{enumerate}
+\item On $K^\times$ the initial Whittaker row transforms by $\delta$.
+\item On simultaneous principal field units $g$ its scalar is
+$\theta(g)\rho(\det_K g)$, with determinant on the full interior.
+\end{enumerate}
+We separate these two properties from the more delicate calculation
+at the common digit. They follow from the extension described
+below. The argument also works in interior rank two, with two
+reference copies and $c_3=c_4=0$.
+
+\begin{proposition}\label{quarticsplit}
+Under the two properties above the split correction to the
+determinant-adjusted reference is \eqref{quarticratio}.
+\end{proposition}
+\begin{proof}
+Use a tame residual reference of rank four over $K$ with determinant
+$\delta$. A character of $\F_{256}^\times$ extending the prescribed
+residue character can be chosen regular over $k$, since there are
+$85$ extensions and at most $15$ characters fixed under
+sixteenth powers. Take prime value $-\delta(t)$.
+For interior rank two there are five extensions over $\F_{16}$
+of which only one is fixed. The replacement calculation of
+Corollary~\ref{combined} and \cite{Supplement} gives the
+reference product. Its initial simultaneous field action is
+$\delta$, by the even multiplicity.
+
+Write $D$ for the dual test companion, $B=P_D$. The comparison
+with the repeated reference uses the same powers-frame calculation
+as Section~\ref{wildsection}. At cut one all weights are integral,
+so the strict phases cancel the graph pointwise. Above one the
+last-column difference has shift at least $-1$ by
+\eqref{lastshift}. Lower elimination and \eqref{weakcomp}
+therefore cancel the change of graph on the entire weak rectangle.
+In the forward translation the scalar $B(\beta)$ cancels. Write
+\[
+       g=B(\beta+S)/B(\beta)=1+\sum_{i\ge1} u_i S^i .
+\]
+For $y>1$, $v(u_i)\ge\lceil iy\rceil$ and every increment
+has shift $>1$, killing both principal characters. In the reverse
+translation the quotient is
+\begin{equation}\label{quarticreverse}
+       \prod_{\nu=1,\sigma}
+        \left(1+\sum_{j=1}^4 c_j^\nu(D-\beta^\nu)^{-j}\right).
+\end{equation}
+The terms have shift $\ge1+j(y-1)$. All but the first are
+invisible against $D$, as are products of two increments.
+The $j=1$ term gives precisely the trace canceled by the monic
+change, since $D(D-\beta^\nu)^{-1}$ is one modulo positive
+shift. The increments stay strict through a weak factor since
+commutators increase the shift. This proves the higher assertion.
+
+For $y\le1$ off coincidence we have $v(u_i)\ge i$ and
+$g=\widetilde f_P(tS)$ to the precision of the two actions.
+For the norm, factor $B$ into roots $\lambda_i$ over a splitting
+field. Directly,
+\[
+  \det_K g=\prod_i
+            \left(1+\sum_{j=1}^4 c_j(\lambda_i-\beta)^{-j}\right).
+\]
+Each summand has valuation at least one. Reducing after division
+by $t$ gives the first principal coefficient
+$\sum_{i,j} h_j/(d+b_i)^j$. This computation avoids lifting
+the individual roots from their residues. The reverse quotient
+\eqref{quarticreverse} is strict. Its trace against $D$ gives
+the sign of $\sum_{i,j} b_i h_j/(d+b_i)^j$, by taking the
+matrix trace of each rational function, including on repeated
+grades. The monic phase contributes $m h_1$ inside the trace.
+Consequently the exponent of the combined residue sign is
+\begin{equation}\label{quartictrace}
+ d\sum_{i,j}\frac{h_j}{(d+b_i)^j}
+ +\sum_{i,j}\frac{b_i h_j}{(d+b_i)^j}+m h_1
+       =\sum_{j=2}^4 h_j p_{j-1}(f_P).
+\end{equation}
+The forward $\theta$ action supplies the remaining factor in
+\eqref{quarticH}. This proves the proposition.
+\end{proof}
+
+\subsection{Reading the disjoint correction over the ground field}
+The same three coefficients can be recovered from binary data.
+For the four polynomials $Z,Z+1,Z^3+Z+1,Z^3+Z^2+1$ the triples
+of coefficients of $f_P$ are respectively
+\[
+          (d^2,0,0),\quad(d,0,0),\quad
+          (1,1,d^2),\quad(1,1,d).
+\]
+These generate the group. The first two span the first coefficient,
+and their squares span the second. The quotient of the last two
+has only the cubic coefficient $1$. For the other cubic direction,
+multiply the first three and clear the resulting quadratic
+coefficient by the squares. The cubic coefficient remains $d^2$.
+In each case the first two exponents may range from zero to three
+and the last two from zero to one, giving $64$ distinct products.
+The two cubics can be realized by regular unramified line inductions.
+With $\delta(t)=1$, the fourth power of the standard value gives
+$\delta([d])^{-1}$ since $J_4(k)$ has exponent four and
+$\psi_K(4\beta)=1$. This fixes the reference for these probes.
+The probes determine the correction on disjoint tests. They
+need not distinguish interiors having the same character.
+
+\subsection{An extended type for the full interiors}\label{fullinterior}
+We give the argument for the matching digit. The detailed
+powers-frame and projector checks are in
+\texttt{S82-coincident}, \S\S1--5. First assume that the interior
+has a full parameter field $L=K[S]$ of degree four. There are
+four possibilities, with $e,f$ denoting ramification index and
+residue degree over $K$. The last line uses a minimal quadratic
+approximation $w$ and its polynomial $Q_w$ over $K$.
+\[
+\begin{array}{cccl}
+ a&e&f& \text{interior basis}\\
+ \hline
+ 1&4&1&1,S,S^2,S^3\\
+ 3&4&1&1,S,S^2,S^3\\
+ 2&2&2&1,S,S^2,S^3\\
+ 2&4&1&1,S,Q_w(S),S Q_w(S)
+\end{array}
+\]
+The weights in the first three rows are $-ja/4$, $0\le j<4$.
+In the last they are $0,-1/2,-3/4,-5/4$. We use here the
+second-layer classification of \cite{QuarticNotes} over $K$.
+
+Write $\mathfrak a_s$ for shifts at least $s$ and
+$\mathfrak a_{s+}$ for shifts strictly greater than $s$.
+Let $H_K,J_K$ be the interior positive groups. The ground groups
+and strict character are
+\[
+\begin{aligned}
+ H&=H_K(1+\mathfrak a_{1/2+}),&
+ J&=J_K(1+\mathfrak a_{1/2}),\\
+ \theta_A|_{H_K}&=\theta_R(\rho\circ\det_K),&
+ \theta_A(1+v)&=\psi_F(\operatorname{tr}_F Av)
+                   \quad(v\in\mathfrak a_{1/2+}).
+\end{aligned}
+\]
+Indeed every ground map is a sum of a $K$-linear map and a
+$\sigma$-semilinear map. Commutation with $\beta$ on the latter
+lowers the shift by exactly one. All interior changes have
+smaller depth, so after the first cut the recursion is the
+interior one, twisted on the centralizer by $\rho\circ\det_K$.
+
+Normalize the operators at shift $1/2$ by removing the linear
+trace of $A$ as in Section~\ref{wildsection}. Their multiplication
+law on the grade has multiplier
+$\psi_F(\operatorname{tr}_F\beta v v')$. The linear part acts by
+the second determinant term, trivial on triangular shears.
+The semilinear part pairs opposite residue layers a half-step
+apart. Its commutator on each pair of directions is the sign of
+\[
+             \Tr_{k/\F_2}\big((d-d^\sigma)
+                               \operatorname{tr}(b c^\sigma)\big).
+\]
+The pairing is perfect. Mixed terms have trace zero. The interior
+positive group commutes with these normalized semilinear operators,
+since it acts trivially on the grade. This gives the tensor of the
+twisted interior action and the representation by translations
+and sign multiplication in the new directions.
+
+For a field translation use the intertwiner $I$ given by a
+permutation of coordinates and the positively normalized Fourier
+transform when the two directions interchange. To verify that these
+intertwiners multiply, choose one full direction per pair and
+take its unit fixed vector. The possible choices give products of
+delta functions at zero and normalized constant functions.
+They have positive pairwise overlaps, so specifying one phase
+fixes them all. This proves the group law. In a total order of
+the coordinates the upper directions in one slot and the other
+are annihilators. Their fixed vector is a normalized subspace
+indicator. Its translates under $I$ are again nonnegative subspace
+indicators, with strictly positive overlap, since all contain zero.
+
+Write $\Lambda_R$ for the interior extension and use on $L^\times$
+\begin{equation}\label{quarticextension}
+   \Lambda(a_0)=(-1)^{v_K(N a_0)}\rho(N a_0)
+                     \Lambda_R(a_0)\otimes I(a_0),
+       \qquad N=\norm{L/K}.
+\end{equation}
+This agrees on the intersection $U_L^1$, since $I$ is trivial
+there. Compactly induce from $L^\times J$. The center is
+$\delta|_{F^\times}$. In the powers frame, replace successive
+pairs by the monic blocks $P_\beta(A)^j(1,A)$, where
+\[
+             P_\beta(A)=S(\beta-\beta^\sigma+S).
+\]
+Their leading identifications are the interior powers with the
+scaling $(\beta-\beta^\sigma)^j$. In the last row first use
+$P_{\beta+w}(A)$ and then the two inner pairs. Its leading
+identification is $Q_w(S)(\beta-\beta^\sigma)^2$ with relative
+error of shift at least $1/2$. The upper semilinear shears thus
+give the upper fixed row, tensored with the interior Whittaker row.
+The strict-intersection calculation in \texttt{S82-coincident},
+\S2, checks this also for the interior quarter grade.
+In particular $K^\times$ acts on this row by $\delta$.
+The sign and $\rho$ in \eqref{quarticextension} are trivial on
+fourth powers. The two hypotheses of Proposition~\ref{quarticsplit}
+follow.
+
+\subsection{Comparison at the matching digit}\label{matchedquarter}
+Put $V=Q^\vee$ and write $D=\beta+C$ for the dualized test
+parameter, with $C=0$ for a tame line. First take $V$ a line
+or a quadratic of Swan one. Use \eqref{quarticextension} for
+the test as well. For a line this is the usual unramified sign.
+For a quadratic the same construction has interior rank two.
+For clarity, the comparison that identifies this latter choice
+with the supplied rank-four test can be made before using it.
+Against a matching line induction the two translations have
+valuations $-3/2,-3$. The opposite fixed-line calculation of
+Section~\ref{wildsection} now has one nonidentity conjugate.
+The half-grade in the first reverse reading is lower, the second
+reading is strict, and both signs in \eqref{quarticextension}
+have odd exponent. They cancel. Factoring the two polynomials
+over $K$ gives the matching and crossed factors over $K$,
+with the same monic phase as below. Against every other test
+through rank two use Proposition~\ref{quarticsplit} in interior
+rank two, with \eqref{wildend} for the arithmetic identity.
+This gives the prescribed partner by local converse in rank four.
+In particular this check permits the choice $C=w$ in a close
+meeting.
+
+\begin{lemma}\label{graphquartic}
+With these normalizations the ground split phase equals the
+product of the two split phases over $K$ in
+\eqref{quarticmackey}. The Swan conductor is
+$2(4r+\Sw_K(R\otimes Q))$.
+\end{lemma}
+\begin{proof}
+Write $Q_A,Q_D$ for the polynomials over $K$, retaining the
+scalar twists in both factors. The ground translations are
+\[
+ T=P_D(A)=Q_D(A)Q_D^\sigma(A),\qquad
+ B=P_A(D)=Q_A(D)Q_A^\sigma(D).
+\]
+Thus the two translations factor into the aligned and crossed
+translations, transporting the second crossed one by $\sigma$.
+The two $K$-determinants have the same valuation by the resultant,
+so the two signs in \eqref{quarticextension} cancel.
+The crossed translations are scalar powers of
+$\pm(\beta-\beta^\sigma)$ times principal units on their
+respective fields. Their interior actions are scalar. The monic
+phases multiply by trace transitivity. The crossed graph over
+$K$ is strict at one. The linear and semilinear rectangles over
+$F$ are orthogonal for the trace pairing. On the former the
+volume exponent over $K$ is the aligned pair Swan. On the latter
+the opposite half bounds have total width one on each of $4r$
+entries. This proves the conductor assertion by
+\cite[(7.6)]{UedaR} and the residue degree two.
+
+We detail the remaining phase comparison, since the determinant
+of a translation alone does not fix it. Let $L'$ send the powers
+of $A$ to the corresponding powers of $D$ as in
+\cite[(7.11)]{UedaR}. Use the current monic blocks at separation.
+Except at the last quadratic approximation the interior cut $b$
+is the larger interior level. The defect $DL'-L'A$ has shift
+at least $-b$ by monic division, hence so does $[\beta,L']$,
+by subtracting the interior multiplications. Thus $L'$ is linear
+on grades, and the shears satisfy the bimodule bound at the
+actual predecessor. This use of the commutator avoids requiring
+the change of frame itself to lie in $J$.
+
+For $b=1/2,3/4$ the weak rectangles start at shift at least
+$1/2$ and the interior bound $b/2$ is strict by the respective
+grids. Put $p=xL'$ and $q=L'x$ for the reverse variable $x$.
+Choose the lower fixed vectors in the new factors. After removing
+linear traces, each first reading has phase
+$\psi_F(-\operatorname{tr}_F\beta p_+p_-)$, where the subscripts
+mean the upper and lower parts on the half grade. This follows
+by upper before lower elimination. The same reading applies
+to the second row before inversion because the second translation
+preserves its directions. Indeed for a quadratic test the
+valuation is $-4-4b$, an integer. A line has no half grade.
+
+For moving weights, upper elimination gives the Whittaker
+multiplier. The strictly lower moving entries gain at least
+$1/4$ on returning to the initial cut and give only a linear
+trace there. The unchanged diagonal blocks retain their half
+grades. In the fourth row of the interior table use the ordered
+$Q_w$-blocks also at $1/2$, since the change back to ordinary
+powers may act on grades. On block lower triangular intersections
+the second determinant term is the sum of the terms of the
+unchanged diagonal blocks. This is the strict character agreement
+needed in \cite[(7.4)]{UedaR}. The detailed elimination and
+projector check is in \texttt{S82-coincident}, \S4.
+
+After inversion on the second side, the quadratic inverse term
+changes the order of the two portions. The graph cancels the
+linear phases. The remaining multiplier is
+\[
+        \psi_F\big(\operatorname{tr}_F\beta
+                        (-p_+p_-+q_-q_+)\big).
+\]
+The linear contribution cancels by cyclicity, equivalently by
+$\det(1+xL')=\det(1+L'x)$. Mixed traces vanish. Every surviving
+semilinear product uses one source column from each of two
+opposite layers, since $L'$ preserves layers on grades.
+The sum is positive. Indeed summing in one variable of the
+resulting bilinear form gives zero or the full cardinality,
+and the other variable can be zero. All overlaps at the forward
+translations are positive in the new factors.
+
+At $b=1/4$ linear increments can start at $1/4$. For Swan one
+against a line the ground reduction differs from the interior
+projection to the constant coefficient by shift at least $3/4$.
+The resulting error has shift at least one and its linear term
+cancels. The semilinear half grade maps the first coordinate
+to the third and fixes the lower vector. There is no half
+grade on the line.
+
+The other quarter cut is over $\beta+w$ in the last row.
+Here the two reductions differ by shift at least $1/2$,
+by the preceding block comparison. Write $x=x_0+x_1$ with
+linear and semilinear shifts at least $1/4,1/2$. The increment
+error has shift at least $3/4$. After removal of the linear
+trace the only possible error product cycles onto the test,
+where $L'_Kx_0$ has shift at least $1/2$ by the half-integral
+grid. Its trace against $\beta$ is trivial since
+$3/4+1/2>1$. With $L'_K$ in place of $L'$ the linear part
+is the full interior integral, including its weak action.
+Terms with just one semilinear factor have zero trace, and
+two with a further positive increment are too deep. On the half
+grade $x_1$ reaches only the first quadratic block.
+Now $B$ has valuation $-4-3/2$ since the aligned pair Swan
+is three. This reverses the second directions. Use the upper
+vector in the second slot. After inversion the second term
+is $+\operatorname{tr}_F\beta q_+q_-$ and cancels the first
+one pointwise on that block. This proves the phase comparison
+also at the closer meeting.
+\end{proof}
+
+If the test interior is tame of rank two, replace it by the
+two line tests with interiors $\id,\det Q$ by the disjoint-class
+calculation of \cite[Lemma 18.17 and Proposition 18.19]{UedaR}.
+The wild interior of $X$ is nontrivial, whereas on this test
+only the digit remains on wild inertia. Hence this use of
+replacement is disjoint even at a matching digit. This completes
+the full-interior calculation.
+
+\subsection{The eighteen repeated interiors}\label{repeat18}
+Here $R=D_0\otimes\tau$ with $D_0$ a quadratic of Swan one
+over $K$ and $\tau$ a regular tame induction of rank two.
+Fix a lift $D_0$ for each of the three affine digits.
+Put $\eta=\rho D_0$ and
+\[
+        Z=\Ind_{K/F}\eta,\qquad
+        Z'=\Ind_{K/F}(\eta\det\tau).
+\]
+There are six regular pairs of residue characters per digit,
+since fourth powers on the fifteen labels fix three.
+Use the one-copy extended type just identified in rank four.
+On the repeated type take the prescription of
+\cite[(21.1)--(21.2)]{UedaR} with wild dimension two and
+multiplicity two. Explicitly the residue label is the norm
+lift of the one-copy label times the square of the residue
+character defining $\tau$. The field scalar is the square of
+the one-copy scalar times $(\det\tau)\circ\norm{L_0/K}$,
+where $L_0$ is the quadratic parameter field over $K$ for
+$D_0$. We measure these scalars relative to the operators $T_1$
+and $T_2$ of \cite[pp.~153--154]{UedaR}, respectively for one and
+two copies. The quadratic residue correction is trivial here.
+A tame change of $D_0$ acts on \eqref{quarticextension} by
+the corresponding field norm, so the prescriptions agree for
+different presentations. The center follows by transfer.
+
+For a disjoint wild orbit the replacement argument reduces the
+claim to the two factors for $Z,Z'$. On the arithmetic side the
+tame difference $\tau-\id-\det\tau$ has rank zero and trivial
+determinant. On the split side the two simultaneous field actions
+multiply to the specified repeated action, so the quotient
+character of \cite[Proposition 18.18(iii)]{UedaR} is trivial.
+The needed one-copy comparisons off the leading orbit are exactly
+the interior rank-two version of Proposition~\ref{quarticsplit}
+and \eqref{wildend}. Here a degree-four test digit over $\F_2$
+can give degree-two sectors over $k$. After lower residual removal
+use the regular quadratic detector over $K$ in each such sector.
+This is a rank-two against rank-two comparison by
+\cite[Th.\ 25.2.21]{UedaQ}. The split scalar cut one gives
+the trace of the reciprocal by \eqref{wildsign}, so no extraction
+from an even unramified power is needed.
+At a matching digit the tame test interior
+reduces to lines as above. A wild quadratic test interior on a
+different affine digit meets at $1/2$ over $K$. The ordinary
+half-cut proof of Lemma~\ref{graphquartic} applies with two
+coordinates on each side. The graded quadratics are coprime,
+the second translation has valuation $-2-2(1/2)=-3$,
+and there is no moving weight. The two remaining interior
+comparisons are quadratic against quadratic, supplied by
+\cite[Th.\ 25.2.21]{UedaQ}. This accounts also for the altered
+one-copy factor.
+
+On the same wild orbit the test has precisely one copy and
+the same quadratic affine label up to a tame twist. Conversely
+that label gives the same class on both sides, by the minimal
+quadratic classification and the one-copy identification above.
+Use the common-orbit calculation of
+\cite[Th.\ 16.2, \S21]{UedaR} with multiplicities $(2,1)$,
+as in \cite{QuarticNotes}. We specify the degree dependence.
+In the proof of Proposition 21.8 we may take $D=N=K$ in that
+paper's notation since $K/F$ is unramified Galois. Over $K$ the
+lift with parameter $\beta+C$, where $C$ is the interior parameter
+for $D_0$, twists the interior type by $\rho\circ\det_K$.
+The adjoint calculation uses $\eta$ with
+its dual and tame twists over $K$. The other component uses
+$\eta$ and the conjugate line of wild dimension two. Both
+comparisons have ranks $(2,2)$. Proposition 21.5 and the
+finite calculation of \S21.7 take multiplicities two and one.
+The common normalization cancels after dualizing the second
+factor. The remaining residue substitution is squaring,
+which preserves the binary trace. The prime values agree by
+residue degree one of $L_0/K$, and Proposition 21.9 supplies
+the additive rescaling. This uses the indicated proof with
+these inputs, without invoking the rank-bounded conclusion
+of Theorem 21.2 in degree eight. In particular there is no
+disjoint replacement across the common orbit.
+
+\subsection{Scope and separation of lifts}
+\begin{theorem}\label{allquartic}
+Under the indicated smaller comparisons, Fourier and transfer
+results, and the type and integral calculations used above, the
+proposed partner for each of the $288$ families has the required
+pair factors against all irreducible tests through rank four,
+of arbitrary conductor.
+\end{theorem}
+\begin{proof}
+For full interiors use Propositions~\ref{quarticarith}
+and \ref{quarticsplit} and Lemma~\ref{graphquartic}, with
+the smaller comparisons over $K$. For the repeated cases use
+Section~\ref{repeat18}. The pair Euler factors are one by
+unequal ranks. The disjoint pair Swan conductors are $8m$
+at or below level one and $8my$ above it. At coincidence
+they are given by Lemma~\ref{graphquartic}, also by Mackey
+decomposition for the repeated cases. This restores the full
+epsilon functions by shifts and the matched centers.
+\end{proof}
+
+The following table gives the independent count and a test for
+the unramified ambiguity. Write $t_R$ for the number of unramified
+self-twists of $R$. It doubles under induction because the digit
+has degree two. There are $4/t_R$ centered lifts per family.
+The line column uses a matching orbit with tame line interior.
+The last column gives the pair Swan at a matching orbit with
+quadratic Swan-one interior, taking the contact label when one
+exists.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Interior & Families & Lifts & Line & Quadratic\\
+\midrule
+Swan one & 9 & 36 & 10 & 24\\
+Swan two, $t_R=1$ & 27 & 108 & 12 & 22\\
+Swan two, repeated & 18 & 36 & 12 & 20\\
+Swan two, full with $t_R=2$ & 90 & 180 & 12 & 24\\
+Swan three & 144 & 576 & 14 & 28\\
+\midrule
+Total & 288 & 936 &&\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed the odd Swan counts are $3^2$ and $3^2\cdot4^2$.
+At Swan two the torsion-one count is $3^2(4-1)$.
+The pairs upstairs consist of a nonzero digit and a tame
+character over $\F_{16}$. Fourth powers on the digit and the
+dual action on the character give $(225-9)/2=108$ regular
+pairs. Of these $3(15-3)/2=18$ have descended digit.
+For the remaining $90$ the contact label cannot descend.
+These are the counts of \cite{QuarticNotes}. For the Swan-three
+row the finite labels consist of the three tame determinants and
+the $4^3-4^2=48$ primitive characters of $J_4(k)$. Indeed, after
+the determinant normalization, the inverse Fourier line has Swan
+three and trivial tame part, as in \texttt{S82-arithmetic},
+\S\S2--3. Its restriction to principal units therefore determines
+it up to unramified twist. Invertibility of the transform and the
+count $144=3\cdot48$ give the labels.
+
+A centered shift of prime value $\zeta_8^i$ changes a phase by
+$\zeta_8^{i\,\Sw}$. The line separates all lifts except on the
+second row. On that row the contact test has residual pair Swan
+three and hence ground exponent $2(8+3)=22$. This distinguishes
+all four shifts. This calculation gives ratios relative to an
+initial lift. The absolute matching factor uses
+\eqref{quarticmackey} and the two interior comparisons.
+
+% visual:start contact-phases
+
+For the $27$ families with $t_R=1$ at Swan two, we plot the
+phase ratios for the four lifts in Figure~\ref{fig:contact-phases}.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \foreach \a in {0,160}{
+    \begin{scope}[shift={(\a,0)}]
+      \draw[guide!55,thin] (-32,0) -- (32,0) (0,-32) -- (0,32);
+      \draw[ink] (0,0) circle[radius=32pt];
+    \end{scope}
+  }
+  \node[text=ink] at (0,61) {Line test};
+  \node[text=ink] at (160,61) {Contact test};
+  \node at (0,-62) {$\zeta_8^{12j}=(-1)^j$};
+  \node at (160,-62) {$\zeta_8^{22j}=\zeta_4^{-j}$};
+  \draw[rust,line width=1pt,-{Stealth[length=5pt]}]
+    (0:32pt) arc[start angle=0,end angle=164,radius=32pt];
+  \foreach \a/\lab/\pos in {0/{0,2}/right,180/{1,3}/left}{
+    \fill[rust] (\a:32pt) circle[radius=3pt];
+    \node[\pos=4pt] at (\a:32pt) {$\lab$};
+  }
+  \begin{scope}[shift={(160,0)}]
+    \draw[sea,line width=1pt,-{Stealth[length=5pt]}]
+      (0:32pt) arc[start angle=0,end angle=-74,radius=32pt];
+    \foreach \a/\lab/\pos in {0/0/right,270/1/below,180/2/left,90/3/above}{
+      \fill[sea] (\a:32pt) circle[radius=3pt];
+      \node[\pos=4pt] at (\a:32pt) {$\lab$};
+    }
+  \end{scope}
+\end{tikzpicture}
+\caption{For shifts of prime value $\zeta_8^j$, the line test
+records only the parity of $j$. The contact test reaches all
+four phases in clockwise order, starting at $1$ on the right.}
+\label{fig:contact-phases}
+\end{figure}
+% visual:end contact-phases
+\subsection{The conditional rank-eight comparison}
+\begin{corollary}\label{inventory}
+Let $F$ have residue field $\F_2$ and assume the hypotheses of
+Section~\ref{dependencies}. For each irreducible $X$ of $W_F$ of
+rank eight and Swan conductor eight, the construction gives a
+supercuspidal $\Pi_X$ of $\GL_8(F)$ with central character $\det X$.
+The same $\Pi_X$ works for every irreducible $Y$ of $W_F$ of rank
+one through four, with no restriction on its conductor. For every
+nontrivial additive character $\psi$ of $F$ we have
+\begin{align*}
+ L(s,X\otimes Y)&=L(s,\Pi_X\times\Pi_Y)=1,\\
+ \eps(s,X\otimes Y,\psi)&=\eps(s,\Pi_X\times\Pi_Y,\psi).
+\end{align*}
+\end{corollary}
+\begin{proof}
+For the $291$ scalar families apply Proposition~\ref{twist} to the
+earlier partners. The $60$ quadratic-digit families with tame
+residual use the replacement and common-orbit comparisons in
+\cite{Supplement}. Corollary~\ref{combined} gives the other
+$360+7,650$ tame residual families. For the wild residuals use
+Theorems~\ref{wildcomparison} and \ref{allquartic}, respectively
+for $675$ and $288$ families. By Table~\ref{counts} this exhausts
+the $9,324$ families. In each case the construction fixes the
+partner before choosing the test. The matched conductors and
+centers give the same unramified shift and additive change laws.
+Thus the unitary comparisons yield the stated identities.
+\end{proof}
+
+This result concerns a single rank and Swan conductor. The
+prime-power hypotheses in \cite[Th.~B]{UedaR} require comparisons
+in further degrees and over further fields.

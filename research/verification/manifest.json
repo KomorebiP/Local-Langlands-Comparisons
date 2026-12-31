@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "claim_id": "UAI3",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "python",
+    "-B",
+    "check.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.14"
+      }
+    ],
+    "hardware": "Windows-11-10.0.26300-SP0"
+  },
+  "mathematics": {
+    "assertion_tested": "Check primitive-character orthogonality for every binary truncated unit through w=9 odd, all leading Euler sums at those lengths, high digit and reciprocal traces in rank hw+1 for h=1..6, and scalar flag quotient via independent Tate sums for Q3 and Q5 at adjacent levels.",
+    "coefficient_domain": "Exact integers, rational numbers and roots of unity as exponent vectors modulo a prime power reduced using its cyclotomic polynomial.",
+    "conventions": "Principal units modulo T^(w+1); psi(x)=exp(2 pi i x/p) for rationals with p-power denominators. Rank one beta,delta use the dual column.",
+    "inputs": [
+      "Binary w=1,3,5,7,9 and h=1..6; all wild principal Q_p character pairs with trivial tame and uniformizer parts for (p,b,y)=(3,1,2),(3,2,3),(5,1,2)."
+    ],
+    "bounds": {
+      "w_max": 9,
+      "h_max": 6
+    },
+    "non_claims": [
+      "No exhaustive local Langlands certification or check of the general type classification or sheaf-theoretic comparison."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-30T17:53:30.466546+00:00",
+    "runtime_seconds": 0.421,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 60.0,
+    "max_output_bytes": 1048576,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": null
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "check.py"
+  ],
+  "input_artifacts": [
+    {
+      "path": "check.py",
+      "sha256": "95ceb394790bfe0d1577f501e08ad87cb069698b73bf81365e8229a9cc8c6cce",
+      "sha256_after": "95ceb394790bfe0d1577f501e08ad87cb069698b73bf81365e8229a9cc8c6cce"
+    }
+  ],
+  "output_directory": "verification",
+  "declared_results": [],
+  "outputs": [
+    {
+      "path": "verification/stdout.txt",
+      "sha256": "e0f160b20ce637a8986c5fd4d579a1521b7e6e70cf01b5363d2e7db69f84993f",
+      "kind": "log"
+    },
+    {
+      "path": "verification/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions."
+  ]
+}

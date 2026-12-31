@@ -1,0 +1,222 @@
+\section{The rank-eight comparison at Swan eight}\label{sec:assembly8}
+
+\begin{proof}[Proof of Theorem~\ref{thm:nonscalar}]
+Use the decomposition of Section~\ref{sec:boundary}. Fix one
+representative of each Frobenius orbit of nonzero digits and
+a line realizing it. If the orbit has length $d$, the row is
+$\ind_{F_d/F}(\xi U)$ with $U$ irreducible of dimension $8/d$
+and level below one. Conversely, different conjugate digit
+spaces have disjoint last characters. This gives irreducibility
+of the induction and recovers the specified inducing summand.
+Unramified characters restrict surjectively to $F_d$, so this
+description is valid for inertial classes as well.
+
+The possibilities with $d>1$ now separate as follows. For $d=2$
+use Theorem~\ref{thm:quarter} with the preceding three comparisons
+there. For $d=4,8$ use Theorems~\ref{thm:four} and
+\ref{thm:regular}, with the removal of the test restriction in
+Theorem~\ref{thm:short}. All these arguments are made against
+the same prescribed partners. The strict and equal-level formulas
+use the second test dualized when denoted by $\Gamma$.
+The lower maps respect duals, so all ordinary factors follow.
+The rank-one test gives the standard factor and Swan conductor.
+Different leading orbits remain disjoint on the split side by
+their coprime initial relations at one and \cite[Lemma 7.2]{R}.
+In particular no comparison of two newly constructed rank-eight
+rows has been used.
+\end{proof}
+
+Here are the counts from \cite[Section 3]{Orbits} and the
+construction. The last column counts inertial classes, allowing
+the prime value to vary by unramified twisting.
+\begin{center}
+\begin{tabular}{crlr}
+\toprule
+Orbit length & Orbits & Residual counts per orbit & Families\\
+\midrule
+$2$ & $1$ & $60+9+(90+18+27)+144$ & $348$\\
+$4$ & $3$ & $120+225$ & $1035$\\
+$8$ & $30$ & $255$ & $7650$\\
+\midrule
+\multicolumn{3}{l}{Nonscalar leading digit} & $9033$\\
+$1$ & $1$ & $30+1+5+4+73+16+98+64$ & $291$\\
+\midrule
+\multicolumn{3}{l}{All leading digits} & $9324$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{corollary}\label{cor:scalar}
+With the inputs of Theorem~\ref{thm:nonscalar} and the local
+inputs of Sections~\ref{sec:assembly} and \ref{sec:mult},
+one can include $102$ scalar families in the same comparison.
+This gives $9135$ of the $9324$ inertial families.
+\end{corollary}
+
+\begin{proof}
+Let $\lambda$ be the ground break-one character with prime
+value one. The scalar digit must be $1$. Twisting by
+$\lambda^{-1}$ removes it and gives a row of Swan conductor
+below eight. Conversely every such lower row acquires precisely
+this digit under the forward twist. The eight summands in the
+last orbit of the table count these lower rows in order of
+increasing Swan conductor.
+
+First take the $30$ tame families by Theorem~\ref{thm:mult} in
+full degree one. For Swan one and three use
+Theorem~\ref{thm:rows} with $8=7\cdot1+1=3\cdot3-1$.
+For Swan seven use the $h=1$ plus argument of
+Section~\ref{sec:assembly}. Its regular leading-orbit condition
+through four holds here. Rank one uses reciprocity, ranks two
+and three use Sections~\ref{odd:7} and \ref{odd:8}, and rank
+four uses the unramified quartic identification in
+Section~\ref{odd:7}. These three positive Swan conductors
+contribute $1+4+64$ families.
+
+There are also three families at Swan four. Choose a rank-two
+row $U$ of Swan one over $F$. There is one such inertial
+family by the coprime count. The full wild degree cannot
+be one, since a line has integral break. Nor can its wild
+constituents be two conjugate lines. Their stabilizer field
+would be unramified quadratic in residue characteristic two,
+and the extending line would still have break $1/2$.
+Thus $U$ is irreducible on wild inertia. Apply
+Theorem~\ref{thm:mult} with $D=F$, $r=2$ and tame multiplicity
+four. This uses the one-copy quadratic comparison, including
+the quadratic self-pair. The tensor $U\otimes\tau$ has
+break $1/2$ and Swan four. The regular residue characters
+for $\tau$ give $(16-4)/4=3$ orbits. In exponent notation
+modulo $15$ their representatives are $1,3,7$ under doubling.
+The construction separates them and commutes with the prime
+changes. All these lower assignments have disjoint images
+across different conductors by their rank-one comparisons.
+
+For a lower row $V$ with partner $\pi_V$ assign
+$\pi_V\otimes(\lambda\circ\det)$ to $V\lambda$.
+The central character gains $\lambda^8$. Moving the twist
+to the test gives the required comparison at every conductor.
+The prescribed lower maps commute with character twists by
+\cite[Theorem I.1]{Q} in rank four and by character tests and
+local converse in ranks two and three. The inverse twist
+recovers the lower assignment on each side. On a nonscalar
+row it translates the digit by one without making it zero,
+so the Swan conductor stays eight. The rank-one test with
+$\lambda^{-1}$ gives the same separation on the split side.
+This proves injectivity on the union, with
+$9033+30+1+4+64+3=9135$.
+\end{proof}
+
+\begin{corollary}\label{cor:eight}
+It suffices to supply compatible rank-eight assignments below
+Swan eight on the families counted below.
+\[
+\begin{array}{c|rrrr|r}
+\text{Swan before twisting}&2&4&5&6&\text{Total}\\ \hline
+\text{Families still required}&5&70&16&98&189
+\end{array}
+\]
+Here compatibility includes injectivity on the enlarged domain,
+unramified equivariance, centers and the ordinary pair comparisons
+against the same tests of ranks through four at all conductors.
+\end{corollary}
+\begin{proof}
+The Swan-four count is $73-3$. The remaining counts follow
+from the table. The same twist argument applies to their union
+with the lower rows already constructed.
+\end{proof}
+
+% visual:start scalar
+Figure~\ref{fig:scalar} separates the two contributions to the
+scalar digit. In particular, counting the whole Swan-four layer
+among the additional families would count three of them twice.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=2.13pt,y=17pt]
+\node[text=ink,anchor=east] at (-4,1.02) {Swan};
+\node[text=ink,anchor=west] at (0,1.02) {Inertial families};
+\foreach \k in {0,25,50,75,100}{
+ \draw[guide!26] (\k,.51)--(\k,-7.55);
+ \node[below,guide] at (\k,-7.57) {$\k$};}
+\foreach \s/\a/\b/\lab in {0/30/0/30,1/1/0/1,2/0/5/5,3/4/0/4,4/3/70/{3+70},5/0/16/16,6/0/98/98,7/64/0/64}{
+  \node at (-12,-\s) {$\s$};
+  \ifnum\a>0\relax
+   \fill[sea] (0,{.3-\s}) rectangle (\a,{-.3-\s});\fi
+  \ifnum\b>0\relax
+   \draw[draw=rust,pattern=north east lines,pattern color=rust] (\a,{.3-\s}) rectangle ({\a+\b},{-.3-\s});\fi
+  \node[right=1.5pt] at ({\a+\b},-\s) {$\lab$};
+}
+\draw[guide!70] (-23,.58)--(110,.58);
+\begin{scope}[shift={(119,0)},x=1pt,y=1pt]
+\fill[sea] (0,-9) rectangle (15,1);
+\node[anchor=west] at (22,-4) {Covered here};
+\node[anchor=west,text=sea] at (22,-21) {$102$};
+\draw[draw=rust,pattern=north east lines,pattern color=rust] (0,-54) rectangle (15,-44);
+\node[anchor=west] at (22,-49) {Additional inputs};
+\node[anchor=west,text=rust] at (22,-66) {$189$};
+\draw[guide!55] (0,-85)--(110,-85);
+\node[anchor=west] at (0,-102) {Scalar total};
+\node[anchor=west,text=ink] at (0,-119) {$102+189=291$};
+\end{scope}
+\end{tikzpicture}
+\caption{The $291$ scalar families by Swan conductor before twisting.
+Solid bars give the $102$ families in Corollary~\ref{cor:scalar}.
+Hatching marks the $189$ remaining families in
+Corollary~\ref{cor:eight}. The $73$ families at Swan four split
+as $3+70$. Bar lengths use the same scale in all eight rows.}\label{fig:scalar}
+\end{figure}
+
+\flushbottom
+% visual:end scalar
+\begin{corollary}[Conditional bounded comparison]\label{cor:bound}
+In addition to the preceding inputs, assume the rank-eight
+comparison statements at Swan $2,4,5,6$ specified in
+\cite{Layers}, with tests of every conductor through rank four.
+Then there is a bijection at rank eight, Swan eight, for all
+$9324$ inertial families with the comparisons of
+Theorem~\ref{thm:nonscalar}. If one also takes the proposed
+system through seven of \cite{Seven}, the finite table
+$C_F(8,8)$ of \cite{Bound} follows.
+\end{corollary}
+
+\begin{proof}
+The four statements give the centers, unramified equivariance
+and comparisons against the lower maps of
+Theorem~\ref{thm:nonscalar}. The choice of those maps is forced
+by induction from reciprocity and local converse, since the
+lower comparisons already include the half-rank tests. The
+rank-eight assignments agree on any common domain. Indeed both
+images then have the same center and the same gamma factors
+against every split supercuspidal of rank at most four, since
+the lower maps are onto. Multiplicativity and \cite{JL} give
+equality. In particular we may take the whole Swan-four map
+of \cite{Layers} without changing the three families above.
+Distinct Swan conductors separate the other domains. Thus
+Corollary~\ref{cor:eight} applies.
+
+For surjectivity use the split count of \cite[Section 1]{Count}.
+For self-twist orders $1,2,4,8$ the four orbit counts at Swan
+eight are respectively
+\[
+  128-8,\qquad \frac{9(64-4)-6}{2},\qquad
+  \frac{225(16-1)-9(4-1)}{4},\qquad
+  \frac{255^2-15^2}{8}.
+\]
+They sum to $9324$. Equivariance maps each orbit onto a whole
+orbit. Injectivity separates the images of distinct orbits,
+so the finite count proves surjectivity. The same count at
+Swan $0,1,3,7$ gives $30,1,4,64$, respectively. This also
+gives surjectivity below eight together with the assumed
+bijections at the other four conductors.
+
+Finally normalize determinant and center to one at the prime
+and restrict both slots to Swan at most eight. The rank-eight
+row comparisons supply exactly the new pairs with second rank
+at most four. The smaller ranks and their pairs come from
+\cite{Seven}. Additive covariance permits the common character
+of \cite{Bound} since the determinants match.
+\end{proof}
+
+Only the last finite-table conclusion uses the maps in ranks
+five through seven. Corollary~\ref{cor:bound} records a deduction
+from the four earlier rank-eight statements. It leaves the
+proofs of those statements for separate verification.

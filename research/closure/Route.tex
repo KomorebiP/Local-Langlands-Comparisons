@@ -1,0 +1,28 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+\node[text=guide,anchor=east] at (-.35,0) {Original};
+\node[text=guide,anchor=east] at (-.35,-1.63) {Transformed};
+\foreach \x/\lab/\tone in {1/{X\ (8,6)}/ink,4.4/{Y\ (4,3)}/sea,8.25/{X\otimes Y}/rust}{
+ \node[text=\tone] at (\x,0) {$\lab$};
+}
+\node[text=ink] at (1,-1.63) {$V\ (2,6)$};
+\node[text=sea] at (4.4,-1.63) {$\chi\ (1,3)$};
+\node[text=rust] at (8.25,-1.63) {$V\chi$};
+\foreach \x/\y in {1/ink,4.4/sea}{
+ \draw[->,\y] (\x,-.29)--(\x,-1.34);
+ \node[anchor=west,text=\y] at (\x+.1,-.82) {$\FT$};
+}
+\foreach \y in {0,-1.63}{
+ \node at (2.7,\y) {$\otimes$};
+ \draw[->,guide] (5.46,\y)--(7.03,\y);
+}
+\draw[<->,rust] (8.25,-.29)--(8.25,-1.34);
+\node[anchor=west,text=rust,align=left,font=\footnotesize] at (8.41,-.82)
+ {Swan\\$18+k\leftrightarrow k$};
+\end{tikzpicture}
+\caption{The two input ranks fall by their Swan conductors.
+Pairs in parentheses give rank and Swan. The right arrow compares
+numbers by the virtual recursion. It asserts no tensor compatibility
+of the Fourier functor.}\label{fig:reduce}
+\end{figure}

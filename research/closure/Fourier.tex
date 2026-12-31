@@ -1,0 +1,217 @@
+\section{A one-step identity on the Weil side}\label{sec:uniform}
+We now give a uniform calculation that explains why the same
+centering works for several tests, including those at which the
+tensor Swan drops. In this section let $F=\F_2((t))$, $t=1/x$.
+Use the constant-coefficient additive sign in each local variable.
+We use $\ph$ to discard positive real factors. All local transforms
+are the actual $(\infty,0)$ transforms in the conventions of
+\cite[\S 3]{RC}. We distinguish them from their unramified
+normalizations.
+
+\begin{theorem}\label{th:uniform}
+Let $X$ be a centered irreducible Weil row of rank $n$ and Swan
+$v$, with $0<v<n$. Put $a=n-v$. Write its transform as
+$V\nu$, where $V$ has determinant one on the new prime $u$
+and $\nu$ is unramified. Set $s_X=-\ph\nu(u)$. Then
+\begin{equation}\label{eq:single}
+          W(X)=s_X^{-a},\qquad W(V)=s_X^{-n}.
+\end{equation}
+In particular $W(X)^n=W(V)^a$. For another such row $Y$ of
+rank $r\ne n$ and Swan $w$, write $c=r-w$, $U\mu$ and
+$s_Y=-\ph\mu(u)$ in the same notation. Put $k=\Sw(V\otimes U)$.
+Then
+\begin{equation}\label{eq:double}
+ \begin{aligned}
+ \Sw(X\otimes Y)&=vw+k,\\
+ W(X\otimes Y)&=W(V\otimes U)\,s_X^{k-aw}s_Y^{k-cv}.
+ \end{aligned}
+\end{equation}
+No inequality between $v/n$ and $w/r$ is required.
+\end{theorem}
+
+We keep track of the two unramified factors separately. Each
+transform preserves the Swan conductor and subtracts it from
+the rank.
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Input & $(\rk,\Sw)$ & Actual transform & New $(\rk,\Sw)$ & Prime normalization\\
+\midrule
+$X$ & $(n,v)$ & $V\nu$ & $(n-v,v)=(a,v)$ & $\det V(u)=1$\\
+$Y$ & $(r,w)$ & $U\mu$ & $(r-w,w)=(c,w)$ & $\det U(u)=1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The determinants of $V$ and $U$ may be ramified. Their prescribed prime values
+allow several choices. The identities hold with the same choice
+used throughout. This is an arithmetic calculation. An application
+to split factors still requires a corresponding evaluation on
+supercuspidals.
+
+\subsection{The prime phase}
+Take the canonical extension of $X$ to the punctured $x$-line
+and the tame comparison $T$ matching it at zero as in
+\cite[\S 3]{RC}. All compact determinants below use extension
+by zero. We write
+\[
+ D(B)=\det(\Fr\mid R\Gamma_c(B))^{-1}
+\]
+and use $e_{dx}$ for the geometric local factor for extension
+by zero, as there. The determinant of $X-T$ is trivial.
+
+\stephead{The tame comparison}
+For the tame local transform $T'$ we have
+\[
+ \det T'(u)
+   =\frac{D(T\otimes\mathcal L_\psi(x))}{D(T)}
+   =\frac{e_{dx}(T_\infty\otimes\mathcal L_\psi(x))}
+          {e_{dx}(T_\infty)}.
+\]
+Indeed the shifted transform of $T$ is lisse on the punctured
+line and tame at both ends by stationary phase \cite{KatzL}.
+Its determinant is constant since the residue field is binary.
+At one it gives the numerator, while the stalk at zero gives
+the denominator by the local exact sequence. The product
+formula gives the second equality, as the kernel at zero has
+trivial value.
+
+The numerator on the right has phase one. Its
+rank and Swan both equal $n$, so the geometric sign is positive.
+Tame replacement by $n$ trivial lines is valid by the determinant
+condition and \cite[Theorem 4.6]{DH}. The digit-one line has
+prime value one by reciprocity and standard root one by its
+two-term Tate sum. The differential change costs no phase.
+
+\stephead{The wild contribution}
+Apply the same local exact sequence to the transform of $X-T$.
+Its generic determinant at $u$ equals one by the Fourier recursion
+of \cite[\S 3]{RC}. Its stalk determinant at zero is
+$D(X-T)=e_{dx}(X)/e_{dx}(T_\infty)$. Hence
+\[
+ \det(V\nu)(u)=\frac{\det T'(u)\,e_{dx}(T_\infty)}{e_{dx}(X)},
+ \qquad
+ \ph\det(V\nu)(u)=(-1)^{n+v}W(X)^{-1}.
+\]
+In the last step we used \cite[Theorems 1.8 and 1.9]{Gui} and
+the absence of inertia invariants at the wild end.
+The differential $dx=-t^{-2}dt$ gives no determinant correction
+after centering. The two signs agree because $n+v\equiv a\pmod 2$.
+With our choice of prime normalization this reads
+\[
+    (-s_X)^a=\ph\det(V\nu)(u)=(-1)^a W(X)^{-1}.
+\]
+This proves the first equality in \eqref{eq:single}.
+
+\subsection{Reversing the two inputs}
+Apply the virtual Fourier recursion to $(X-T)\otimes Y$.
+There are no finite correction points away from zero since
+$w/r<1$. The tame output term in the first slot has virtual
+rank $-a$ and determinant $\nu(u)^{-a}$ on the prime.
+The virtual Swans therefore give
+\[
+  \Sw(X\otimes Y)-nw=k-aw
+   \quad\Longrightarrow\quad
+   \Sw(X\otimes Y)=k+(n-a)w=k+vw.
+\]
+Both virtual ranks are zero. The positive terms have no inertia
+invariants. For the original pair this follows from unequal
+ranks. For the transformed pair an invariant would require
+both $a=c$ and $v=w$, forcing $n=r$. Indeed $V$ and $U^\vee$
+would then share an inertia constituent. Irreducible Weil rows
+sharing such a constituent are unramified translates by cyclic
+extension from its stabilizer.
+
+All tame corrections
+are tensored with wild rows. The geometric signs therefore
+cancel by the virtual Swan equality, and the two virtual
+determinants have trivial prime values.
+
+\stephead{Separating the two contributions}
+Write $\sigma=\ph(\nu(u)\mu(u))=s_Xs_Y$. After removing the
+unramified part, the tame comparison differs from the requisite
+trivial copies by a rank-zero term of determinant one.
+Thus the tame determinant law and the unramified shift formula give
+\[
+   \underbrace{W(U)^{-a}\,\sigma^{-aw}}_{\text{tame correction}}
+     \cdot
+   \underbrace{W(V\otimes U)\,\sigma^k}_{\text{positive term}}
+      =\frac{W(V\otimes U)}{W(U)^a}\,\sigma^{k-aw}.
+\]
+Keeping all prime phases in the recursion gives
+\begin{equation}\label{eq:orders}
+ \frac{W(X\otimes Y)}{W(Y)^n}
+       =\frac{W(V\otimes U)}{W(U)^a}(s_Xs_Y)^{k-aw}.
+\end{equation}
+The Fourier kernels agree in characteristic two. Interchanging
+the inputs gives a second expression for the same root,
+\[
+ \begin{aligned}
+ W(X\otimes Y)&=W(Y)^n\,\frac{\textcolor{ink}{W(V\otimes U)}}{W(U)^a}
+                            \,\sigma^{k-aw},\\
+             &=W(X)^r\,\frac{\textcolor{ink}{W(V\otimes U)}}{W(V)^c}
+                            \,\sigma^{k-cv}.
+ \end{aligned}
+\]
+The common tensor root cancels, and the exponent difference
+$(k-aw)-(k-cv)=cv-aw$ is independent of $k$. We obtain
+\[
+       W(X)^r=W(Y)^n\,\frac{W(V)^c}{W(U)^a}
+                    (s_Xs_Y)^{cv-aw}.
+\]
+
+\stephead{A test with rank-one transform}
+Choose an auxiliary centered $Y$ with $r>n$,
+$w=r-1$ and $c=1$. Such a row is obtained by inverse transform
+from a line of Swan $w$. The plus case of \cite[\S 8]{RC}
+with $h=1$ gives $W(Y)^r=W(U)$, since its label is the inverse
+principal character of $U$ and its leading-coefficient formula
+is the Tate sum with $U(u)=1$. Equivalently one can take $r$
+even and use only the odd Swan case of that formula.
+
+Here $cv-aw=v-a(r-1)=n-ar$ and $W(Y)=s_Y^{-1}$.
+Substitution eliminates $s_Y$,
+\[
+ \begin{aligned}
+ s_X^{-ar}
+    &= W(V)\,s_X^{n-ar}\,
+       \underbrace{s_Y^{-n+ar}\,s_Y^{n-ar}}_{1}\\
+    &= W(V)\,s_X^{n-ar}.
+ \end{aligned}
+\]
+This proves the second equality in \eqref{eq:single}. Substituting
+\eqref{eq:single} for $Y,U$ in \eqref{eq:orders} proves
+\eqref{eq:double} for any allowed $Y$, as claimed.
+
+\begin{corollary}\label{cor:contact}
+Take $n=8,v=6$ and $r=4,w=3$. Write $U=\chi$ with
+$\chi(u)=1$. For a common choice of $V$ there is one square
+root $\zeta^2=W(X)$ such that for all four centered quartic
+probes, one in each inertial class,
+\[
+ \Sw(X\otimes Y)=18+k,\qquad W(X)^4=W(V),\qquad
+ W(X\otimes Y)=W(V\chi)(-\zeta W(Y))^{6-k}.
+\]
+Here $k=\Sw(V\chi)$. The formulas also hold for the original
+rows in mixed characteristic after length-one transfer.
+\end{corollary}
+\begin{proof}
+We have $s_X^{-2}=W(X)$, $s_Y^{-1}=W(Y)$ and $aw=cv=6$.
+Take $\zeta=-s_X^{-1}$ in \eqref{eq:double}. We transfer only
+the original rows and their tensor, all of slopes below one~\cite{CI}.
+\end{proof}
+
+\input{Route}
+The common square root matters for odd $k$. Changing $V$ by
+the unramified sign replaces $\zeta$ by $-\zeta$. In the
+formula for the pair root the two signs cancel,
+\[
+ \underbrace{(-1)^k}_{\text{change in }W(V\chi)}
+ \ \underbrace{(-1)^{6-k}}_{\text{phase correction}}=1 .
+\]
+For example, at $k=3$ the pair Swan is $21$ and each factor
+changes sign. At $k=6$ the entire phase correction disappears.
+The accompanying notes give the quadratic evaluations
+for the $48+22$ induced families and the $28$ families of
+trivial unramified stabilizer, with all four probes retained.
+Corollary~\ref{cor:contact} does not identify the corresponding
+split integrals.

@@ -1,0 +1,17 @@
+{
+  "pivot_b": [
+    3,
+    512
+  ],
+  "subgroup_orders": {
+    "1": 8,
+    "2": 32,
+    "3": 256,
+    "4": 1024,
+    "5": 4096,
+    "6": 16384
+  },
+  "rank_five_sign_products": 4096,
+  "degree_two_index": 2,
+  "cubic_sign_exponent": 1
+}

@@ -1,0 +1,45 @@
+{
+  "family_formulas": {
+    "split_orbits": {
+      "1": 120,
+      "2": 267,
+      "4": 837,
+      "8": 8100
+    },
+    "centered": 11802,
+    "scalar_included": 102,
+    "combined": 9135,
+    "remaining_by_swan": {
+      "2": 5,
+      "4": 70,
+      "5": 16,
+      "6": 98
+    },
+    "quarter": 27,
+    "quadratic": 348,
+    "quartic": 1035,
+    "regular": 7650,
+    "scalar": 291,
+    "nonscalar": 9033,
+    "total": 9324
+  },
+  "matched_products": 432,
+  "moving_numerators": [
+    1,
+    16,
+    16,
+    1,
+    16,
+    16,
+    1,
+    16,
+    16
+  ],
+  "high_probe_group_sizes": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ]
+}

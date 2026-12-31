@@ -1,0 +1,564 @@
+\section{Transfer across the break one in mixed characteristic}
+\label{sec:tr-one}
+
+We now treat the case in which the ground field is unramified over
+\(\mathbf Q_p\).  Two different truncations enter the proof.  We move
+the representation of smaller slope by the equivalence at length one.
+For the other representation we first use induction from characters.
+An inducing field may itself have breaks above one, and its inducing
+character may be invisible in the truncated Weil group of that field.
+We give separate arguments for restriction to such a field and for
+twisting by such a character.
+
+\begin{theorem}\label{thm:tr-one}
+Let \(F\) be a local field of characteristic zero with finite residue
+field \(k\) of characteristic \(p\) and \(v_F(p)=1\).  Let \(X,Y\)
+be irreducible smooth complex Weil representations of ranks \(n,r\)
+and slopes \(b,y\), respectively.  If \(b<1<y\), then \(R(X,Y)=1\).
+In particular, for every nontrivial additive character \(\psi\),
+\begin{align*}
+ \varepsilon_F(s,X\otimes Y,\psi)
+ &=
+ \varepsilon_F(s,Y,\psi)^{n-1}
+ \varepsilon_F(s,(\det X)\otimes Y,\psi).
+\end{align*}
+\end{theorem}
+
+\subsection{Ramification and the precision of the comparison}
+
+We normalize each valuation \(v_K\) to have value group \(\mathbf Z\)
+on \(K^\times\), extending it without rescaling to algebraic elements.
+Write \(\Gamma_K\) for the absolute Galois group, \(W_K\) for the
+Weil group, \(I_K^u\) for the upper ramification groups, and
+\(U_K^i=1+\mathfrak p_K^i\) for \(i\ge1\).
+For a finite separable extension \(L/K\) let \(\phi_{L/K}\) be the
+Herbrand function and \(\Psi_{L/K}\) its inverse.  Our convention is
+\begin{equation}\label{eq:tr-upper}
+ I_K^u\cap\Gamma_L=I_L^{\Psi_{L/K}(u)},\qquad
+ u/e(L/K)\le\phi_{L/K}(u)\le u\quad(u\ge0).
+\end{equation}
+For the nonnormal case we use \cite[Appendix, \S A.4]{Deligne}
+and \cite[\S\S 2.1.3--2.1.4, especially (5)]{AV}.
+In particular, if \(L^{\rm ur}\) denotes the maximal unramified
+subextension of \(L/K\), \(\pi_L\) is a uniformizer and \(j=e(L/K)\),
+then
+\begin{equation}\label{eq:tr-contact}
+ j\phi_{L/K}(v)=
+ \sum_{\sigma}
+ \min\{v,v_L(\sigma\pi_L-\pi_L)-1\}.
+\end{equation}
+The sum runs over the embeddings of \(L\) fixing \(L^{\rm ur}\).
+Indeed the integrand in \(j\phi\) counts the embeddings in the lower
+ramification class of the identity.  Since
+\(\mathcal O_L=\mathcal O_{L^{\rm ur}}[\pi_L]\), this is the count
+of the indicated contacts at least as large as the integration variable.
+The identity has infinite contact.
+
+We say that \(L/K\) is allowed at length \(a\in\mathbf Z_{\ge1}\)
+if \(I_K^a\) fixes its normal closure.  Thus all its upper breaks
+are strictly below \(a\).  We use the triple
+\[
+ \operatorname{Tr}_a K=
+ \big(\mathcal O_K/\mathfrak p_K^a,\,
+       \mathfrak p_K/\mathfrak p_K^{a+1},\,\iota\big)
+\]
+with the map induced by inclusion.  The second entry is a free module
+of rank one over the first.  We recall the following features of
+\cite[Theorem 2.8 and \S\S 3.4--3.7]{Deligne}, in the form of
+\cite[\S\S 2.2.2--2.2.6 and Remark 2.2.1]{AV}
+and \cite[\S\S 2.3--2.11]{CI}.
+
+\begin{itemize}
+\item An isomorphism of triples of length \(a\) gives the equivalence
+on allowed extensions and the corresponding identification of filtered
+Weil quotients modulo \(I^a\), up to inner automorphism.  The identification
+preserves inertia and Frobenius.  Corresponding representations have
+the same root numbers for corresponding additive characters.
+\item For \(L/K\) allowed at \(a\), write
+\(\delta=v_L(\mathfrak D_{L/K})\).  Then
+\begin{equation}\label{eq:tr-last}
+ b_L=\Psi_{L/K}(a)=j(a+1)-\delta-1,\qquad
+ \Psi_{L/K}(v)=b_L+j(v-a)\quad(v\ge a).
+\end{equation}
+Here \(a\le b_L\le ja\).  The first formula is
+\cite[Remark 2.1.1]{AV}, and the slope of the inverse function is
+\(j\) once the lower equivalence classes are singletons.
+\item After matching the unramified parts, we can realize the partner
+of \(L\) using a matched Eisenstein polynomial.  In
+\(P(Z)=Z^j+\pi_K Q(Z)\) we match the coefficients of \(Q\) modulo
+\(\mathfrak p_{K^{\prime}}^a\), where \(K^{\prime}=L^{\rm ur}\),
+using corresponding base uniformizers.  We take a separable lift, as
+in \cite[\S 2.5]{CI}.  For \(j>1\) the coefficient of \(Z\) may
+be made nonzero by a sufficiently deep change.  This realizes the
+isomorphism of extension triples of length \(ja\) by matching the roots.
+In particular \(\pi_K/\pi_L^j\) matches to length \(ja\), by the
+identity \(\pi_K/\pi_L^j=-Q(\pi_L)^{-1}\).
+\item The compatible correspondence for restriction to \(W_L\)
+is the one at the reduced length \(b_L\).  For a Galois extension
+the actions agree on the triples of length \(b_L\).  This determines
+the image of a uniformizer modulo the ideal of exponent \(b_L+1\).
+We use this precision for the actions, even when the chosen extension
+triples have greater length.
+\end{itemize}
+
+In the third point the root description follows also by writing elements
+in the powers basis over \(K^{\prime}\).  In the coefficient ring of
+length \(ja\) the relation requires the nonleading coefficients modulo
+\(\mathfrak p_{K^{\prime}}^a\).  For the map on the prime modules
+one needs the unit \(-Q(\pi_L)^{-1}\) as well.  The latter uses the
+nonleading coefficients in the prime module of length \(a\).
+
+\subsection{An arbitrary inducing field}
+
+Fix a uniformizer \(t\) of \(F\) and put \(F_0=k((t_0))\), matching
+the length-one triples by \(t\leftrightarrow t_0\).
+Let \(E/F\) be any finite separable extension, \(e=e(E/F)\), \(u\)
+a uniformizer of \(E\), and \(F_d/F\) its maximal unramified
+subextension with residue field \(k_d\).  In Teichm\"uller representatives
+of \(k_d\) write
+\[
+ t=f(u),\qquad f(U)=\sum_{i\ge e}[a_i]U^i,\qquad a_e\ne0 .
+\]
+Choose \(M>2e\) prime to \(p\), and define an embedding of \(F_0\)
+in \(E_0=k_d((u_0))\) by
+\begin{equation}\label{eq:tr-model}
+ t_0=f_0(u_0),\qquad f_0(U)=\sum_{e\le i<2e}a_i U^i+U^M .
+\end{equation}
+The initial order gives ramification index \(e\), and the nonzero
+derivative gives separability.  The triples of \(E,E_0\) at length
+\(e\) match by \(u\leftrightarrow u_0\), since \(v_E(p)=e\).
+In particular their coefficient rings identify with
+\(k_d[U]/(U^e)\), and the ratio \(t/u^e\) matches \(t_0/u_0^e\)
+in these rings.
+
+\begin{lemma}\label{lem:tr-threshold}
+For the extension in \eqref{eq:tr-model},
+\(\Psi_{E/F}(1)=\Psi_{E_0/F_0}(1)\).
+\end{lemma}
+
+\begin{proof}
+Give \(Z\) Gauss valuation \(v>0\), with coefficients valued by
+\(v_E\), and denote the resulting valuation by \(w_v\).
+Weierstrass preparation over \(\mathcal O_{F_d}\) writes \(f(U)-t\)
+as a unit series times the Eisenstein polynomial of \(u\) over \(F_d\).
+The unit has valuation zero on substituting \(U=u(1+Z)\).  Factoring
+the polynomial and using \eqref{eq:tr-contact} gives
+\begin{align}
+ w_v\big(f(u(1+Z))-f(u)\big)
+ &= e+\sum_{\sigma|_{F_d}=1}
+       \min\{v,v_E(\sigma u-u)-1\}\notag\\
+ &=e+e\phi_{E/F}(v).                                      \label{eq:tr-gauss}
+\end{align}
+The same computation applies over \(F_0\).
+
+For \(j\ge1\) consider the coefficient of \(Z^j\).  In either field
+terms with \(i\ge2e\) have weighted valuation \(>2e\).  This also
+holds when \(p\mid\binom ij\), since \(i\ge e\), \(v_E(p)=e\)
+and \(jv>0\).  The other nonzero candidate terms for this coefficient
+have distinct valuations \(i\) before adding \(jv\).  Thus the two
+Gauss valuations agree whenever either is at most \(2e\), including
+equality.  By strict increase in \eqref{eq:tr-gauss} they reach \(2e\)
+at the same \(v\).  This proves the assertion without requiring the
+common value of \(\Psi(1)\) to be integral.
+\end{proof}
+
+% visual:start gauss
+Figure~\ref{fig:gauss} illustrates why we stop the comparison
+at the closed cutoff. Take $F=\mathbf Q_2$, $u^2=t=2$ and
+$t_0=u_0^2+u_0^5$ in \eqref{eq:tr-model}. In mixed characteristic
+the linear term $2u^2Z$ has weight $4+v$. In characteristic two
+the first linear term comes from $u_0^5 Z$ and has weight $5+v$.
+The quadratic term has weight $2+2v$ in both fields.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=55pt,y=14pt]
+\fill[sea!9] (0,2) rectangle (1,4);
+\foreach \y in {2,4,6,8,10}{
+ \draw[guide!30,thin] (0,\y)--(4.6,\y);
+ \node[left] at (0,\y) {$\y$};}
+\foreach \x in {1,2,3,4}{
+ \draw[guide!30,thin] (\x,1.4)--(\x,10);
+ \node[below] at (\x,1.4) {$\x$};}
+\draw[->] (0,1.4)--(4.8,1.4) node[right] {$v$};
+\draw[->] (0,1.4)--(0,10.65) node[right] {Gauss valuation};
+\draw[guide,dashed] (0,4)--(4.6,4);
+\draw[ink,line width=1.35pt] (0,2)--(2,6);
+\draw[ink,fill=white] (0,2) circle (1.9pt);
+\draw[rust,line width=1.2pt] (2,6)--(4.6,8.6)
+ node[right] {mixed, $4+v$};
+\draw[sea,line width=1.2pt,dash pattern=on 4pt off 2pt] (2,6)--(3,8)--(4.6,9.6)
+ node[right] {equal, $5+v$};
+\fill[ink] (1,4) circle (2.5pt);
+\fill[ink] (2,6) circle (1.7pt);
+\fill[sea] (3,8) circle (1.7pt);
+\node[right] at (4.6,4) {cutoff $2e$};
+\node[anchor=south east,text=ink] at (1.67,5.61) {$2+2v$};
+\draw[guide,thin] (1.08,3.91)--(1.4,3.04)--(1.7,3.04);
+\node[right] at (1.7,3.04) {$\Psi(1)=1$};
+\end{tikzpicture}
+\caption{Gauss valuations for $e=2$. Both minima reach $2e=4$ at $v=1$.
+They continue to agree until $v=2$ in this example. The choice
+of a separable perturbation can affect the graph above the cutoff.}\label{fig:gauss}
+\end{figure}
+
+% visual:end gauss
+\begin{proposition}\label{prop:tr-restrict}
+Let \(V\) be a finite-image representation of \(W_F/I_F^1\) and
+\(V_0\) its partner over \(F_0\).  Then \(V|_{W_E}\) and
+\(V_0|_{W_{E_0}}\) correspond for the indicated length-\(e\) triples.
+\end{proposition}
+
+\begin{proof}
+Choose a finite Galois extension \(K/F\) allowed at length one through
+which \(V\) factors.  Put
+\[
+ N=EK,\qquad d_K=e(K/F),\qquad D=e(N/F),\qquad j=D/d_K ,
+\]
+and identify \(H=\operatorname{Gal}(N/E)\) with its image in
+\(G=\operatorname{Gal}(K/F)\) by restriction.  By
+\eqref{eq:tr-upper}, \(I_E^e\) acts trivially on \(K\), so \(N/E\)
+is allowed at length \(e\).  Let \(K_0/F_0\) and \(N_0/E_0\) be
+the corresponding extensions at lengths one and \(e\), respectively.
+We will embed \(K_0\) in \(N_0\) compatibly with the two actions.
+
+First put \(b_K=\Psi_{K/F}(1)\), \(b_N=\Psi_{N/E}(e)\).
+For \(v>0\), restriction takes \(H^v\) into \(G^{v/e}\) by
+\eqref{eq:tr-upper} and the quotient rule.  Integrating gives
+\begin{equation}\label{eq:tr-precision}
+ b_N=\frac{D}{e}\int_0^e\frac{dv}{|H^v|}
+ \ \ge\ D\int_0^1\frac{dw}{|G^w|}
+ =j b_K .
+\end{equation}
+Thus the precision of the action on the prime module of \(N\) suffices
+for the comparison with \(K\).
+
+Realize both partners using matched Eisenstein polynomials, identifying
+the residue embeddings as in \(K\subset N\).  Let \(\alpha\) be the
+chosen prime of \(K\) of polynomial \(P(Z)=Z^{d_K}+t Q(Z)\) over
+its maximal unramified subfield, and \(P_0\) the matched polynomial.
+The coefficients of \(P_0\) lie in the unramified subfield of \(N_0\)
+picked out by the residue embedding over \(F_0\).  Choose corresponding
+primes \(\pi_N,\pi_{N_0}\).  In \(N_0\) take \(\widetilde\alpha\)
+of valuation \(j\) by matching the unit
+\(\alpha/\pi_N^j\) with \(\widetilde\alpha/\pi_{N_0}^j\) modulo
+the ideals of exponent \(D\).  We claim
+\begin{equation}\label{eq:tr-approx}
+ v_{N_0}(P_0(\widetilde\alpha))\ge2D .
+\end{equation}
+Divide \(P(\alpha)=0\) by \(\pi_N^D\).  The first term is the
+\(d_K\)-th power of the matched unit.  For the second use
+\[
+ \frac{t}{\pi_N^D}
+ =\frac{t}{u^e}\left(\frac{u}{\pi_N^{D/e}}\right)^e .
+\]
+The first factor matches to length \(e\) in \(E\), hence to length
+\(D\) in \(N\).  The second matches to length \(D\) by the extension
+of triples over \(E,E_0\).  The coefficients of \(Q\bmod t\)
+suffice in the divided equation since \(v_N(t)=D\).  Its transported
+value is therefore zero modulo the ideal of exponent \(D\), proving
+\eqref{eq:tr-approx}.
+
+There is a unique root \(\alpha_*\) of \(P_0\) satisfying
+\begin{equation}\label{eq:tr-root}
+ v_{N_0}(\widetilde\alpha-\alpha_*)\ge j(1+b_K).
+\end{equation}
+Indeed choose a closest root and temporarily divide \(v_{N_0}\) by
+\(j\), writing the result as \(w\).  Unless the approximation is
+already a root, put \(v=w(\widetilde\alpha-\alpha_*)-1\ge0\).
+For each other root \(\rho\),
+\[
+ w(\widetilde\alpha-\rho)
+ =\min\{1+v,w(\alpha_*-\rho)\}.
+\]
+If the two terms tie, equality follows from the choice of a closest
+root.  By \eqref{eq:tr-contact} the sum over all roots is
+\(d_K(1+\phi_{K_0/F_0}(v))\).  Equation \eqref{eq:tr-approx}
+implies \(v\ge\Psi_{K_0/F_0}(1)=b_K\).  Distinct roots have
+relative contact strictly below \(b_K\), since \(K_0/F_0\) is
+allowed at length one.  This proves uniqueness, and then
+\(\Gamma_{N_0}\) fixes \(\alpha_*\).  We embed \(K_0\) by sending
+its chosen prime to \(\alpha_*\).
+
+It remains to compare the two actions.  For \(\sigma\in H\) set
+\(\tau=\sigma|_K\), and denote their partners by \(\sigma_0,\tau_0\).
+Write \(\tau\alpha/\alpha\) modulo \(\mathfrak p_K^{b_K}\)
+as \(P_\tau(\alpha)\) with residue lifts for coefficients, and let
+\(P_{\tau,0}\) be the polynomial with corresponding coefficients.
+In \(N_0\) the two action comparisons give
+\begin{align*}
+ \frac{\tau_0\alpha_*}{\alpha_*}
+ &\equiv P_{\tau,0}(\alpha_*)\pmod{\mathfrak p_{N_0}^{jb_K}},\\
+ \frac{\sigma_0\widetilde\alpha}{\widetilde\alpha}
+ &\equiv P_{\tau,0}(\widetilde\alpha)\pmod{\mathfrak p_{N_0}^{jb_K}} .
+\end{align*}
+The first uses length \(b_K\) on the prime module of \(K\).
+For the second, write \(\alpha=\pi_N^j(\alpha/\pi_N^j)\).
+The action on this ratio needs the image of \(\pi_N\) to relative
+precision \(jb_K\) and the action on units modulo the same exponent.
+Both are supplied by \eqref{eq:tr-precision}.  Also \(b_K\le d_K\),
+so the original unit comparison to length \(D\) suffices.
+By \eqref{eq:tr-root} we can replace \(\widetilde\alpha\) in the
+second congruence by \(\alpha_*\).  The two automorphisms agree on
+the unramified part of \(K_0\) by their residue actions, so the two
+images of \(\alpha_*\) are roots of the same conjugate polynomial.
+Its strict contact bound forces equality.  This proves that restriction
+commutes with the quotient identifications, hence the proposition.
+\end{proof}
+
+\subsection{A character beyond the truncated quotient}
+
+We give the argument of \cite[\S\S 1--5]{Twists} for arbitrary
+residue characteristic.  Write \(W_K(D,\psi)\) for the phase of
+the central epsilon factor, extended multiplicatively to virtual
+representations.  The subscript on \(W_K\) with no arguments will
+still denote the Weil group.
+
+\begin{proposition}\label{prop:tr-twist}
+Let \(K\) have characteristic zero and finite residue field \(\kappa\)
+of characteristic \(p\).  Match it to \(K_0=\kappa((t_0))\)
+using primes \(t,t_0\) at length \(1\le a\le v_K(p)\).
+Let \(D,D_0\) be corresponding finite-image virtual representations
+of rank zero of the Weil quotients at \(a\).  Take corresponding
+additive characters \(\psi,\psi_0\) of conductor ideal the maximal
+ideal.  If \(\xi\) is a finite-order character of \(K^\times\)
+of break \(m\ge a\), choose \(\xi_0\) over \(K_0\) matching \(\xi\)
+on \(U^{m-a+1}/U^{m+1}\) under
+\[
+ 1+t^{m-a}z\ \longleftrightarrow\ 1+t_0^{m-a}z_0,\qquad
+ z\in\mathfrak p_K/\mathfrak p_K^{a+1}.
+\]
+Then
+\[
+ W_K(D\otimes\xi,\psi)=W_{K_0}(D_0\otimes\xi_0,\psi_0).
+\]
+\end{proposition}
+
+\begin{proof}
+The law on the prime module is \(z+z'+t^{m-a}zz'\), so the
+displayed identification is multiplicative.  The transported character
+extends to the finite unit quotient and then over the prime.  We take
+a finite-order extension.  Its break is \(m\) since it is nontrivial
+on the last layer.  The additive characters in the proposition agree
+on the corresponding quotients \(\mathfrak p^{1-a}/\mathfrak p\)
+by \cite[Definition 2.9]{CI}.
+
+\smallskip
+\noindent\emph{Reduction to induced differences.}
+Take a finite allowed Galois quotient containing the constituents
+of \(D\).  In its representation ring we can express \(D\) as
+an integral sum of
+\begin{equation}\label{eq:tr-summand}
+ \operatorname{Ind}_{W_A}^{W_K}(\lambda-\mathbf 1).
+\end{equation}
+Here \(A\) is intermediate in this same extension.  Indeed ordinary
+Brauer induction reduces the issue to permutation characters minus
+their degrees.  The finite Galois group is solvable by the wild,
+tame and residue filtrations.  For a transitive action we argue by
+induction on its degree, allowing all finite solvable groups.
+In an imprimitive action take a block of size \(l\) with stabilizer
+\(J\).  The augmentation character is the sum of the induction from
+\(J\) of the block augmentation character and \(l\) copies of the
+augmentation character on blocks.  Both actions have smaller degree.
+In the primitive case pass to the faithful quotient.  A minimal
+nontrivial normal subgroup is elementary abelian and transitive,
+hence regular.  Its nontrivial character spaces in the augmentation
+module are lines.  Each orbit of lines contributes the induction of
+a character of a line stabilizer.  Subtracting the induction of the
+trivial line from each leaves permutation characters of degrees
+strictly smaller than the original degree, with their dimensions
+subtracted.  This proves the assertion, the degree-one case being zero.
+
+\smallskip
+\noindent\emph{Data in an inducing field.}
+Fix a term \eqref{eq:tr-summand}.  Write \(j=e(A/K)\),
+\(\delta=v_A(\mathfrak D_{A/K})\), and put
+\[
+ b=\Psi_{A/K}(a)=j(a+1)-\delta-1,\quad
+ c=b+j(m-a),\quad i=c+1-b.
+\]
+Realize the corresponding \(A_0/K_0\) with matched Eisenstein
+coefficients as above.  The line \(\lambda\) factors through the
+quotient at \(b\) and corresponds to \(\lambda_0\) under the reduced
+top triples by \cite[\S 2.2.5 and Remark 2.2.1]{AV}.
+In particular the lines have equal values on matched units modulo
+\(U^b\) and on matched primes.  One can see this last assertion by
+applying \cite[Definition 2.9 and Proposition 2.11]{CI} to the
+line before and after scaling the additive character.  Matched units
+or uniformizers give corresponding scaled characters by the
+tensor-power description there, and the change law gives the two
+line values.  Since \(t/\pi_A^j\) matches to length \(ja\ge b\),
+this also matches the values at \(t,t_0\).
+
+Set \(\gamma=\xi\circ N_{A/K}\).  It has break \(c\) by
+\eqref{eq:tr-last}, since \(I_K^a\subset\Gamma_A\) and the
+last nontrivial action survives restriction.  The same is true of
+\(\lambda\gamma\) since \(\lambda\) has break strictly below \(b\).
+Projection and induction in dimension zero reduce the desired
+comparison to
+\[
+ \frac{W_A(\lambda\gamma,\psi_A)}{W_A(\gamma,\psi_A)},\qquad
+ \psi_A=\psi\circ\operatorname{Tr}_{A/K},
+\]
+and its partner.  The conductor ideal of \(\psi_A\) has exponent
+\(j-\delta\).  As \(j-\delta-(c+1)=-jm\), the finite Tate sum for
+either line \(\rho\) has the form
+\[
+ S(\rho)=\sum_{V\in\mathcal O_A^\times/U_A^{c+1}}
+           \rho(V)^{-1}\psi_A(t^{-m}V).
+\]
+The exterior ratio is \(\lambda(t^m)\), already matched.  The
+positive normalizations agree.
+
+\smallskip
+\noindent\emph{The extra digit of norm and trace.}
+For \(z\in\mathfrak p_A/\mathfrak p_A^{b+1}\) and a unit \(V\)
+modulo \(U_A^b\), we claim that both
+\begin{equation}\label{eq:tr-two-values}
+ \gamma(1+t^{m-a}z),\qquad
+ \psi\big(t^{-a}\operatorname{Tr}_{A/K}(Vz)\big)
+\end{equation}
+agree with their partners.  The first is well defined since
+\(j(m-a)+b+1=c+1\).  For the second,
+\(\operatorname{Tr}_{A/K}(\mathfrak p_A^{b+1})
+\subset\mathfrak p_K^{a+1}\) by the different formula, since
+\(b+1=j(a+1)-\delta\).  The trace of \(Vz\) belongs to
+\(\mathfrak p_K\).
+
+We can thus take lifts matched on the full top triples of length \(ja\).
+First work over the maximal unramified part of \(A/K\).
+In the powers basis of \(\pi_A\) the constant coefficient of \(z\)
+belongs to the maximal ideal and is matched in the prime module
+of length \(a\).  The remaining coefficients of \(z\) and all
+coefficients of \(V\) are matched in the ring of length \(a\).
+Every positive elementary symmetric function of multiplication by
+\(z\), as well as the trace of multiplication by \(Vz\), is an
+integral polynomial in these coefficients and the nonleading
+Eisenstein coefficients.  Setting the latter and the constant
+coefficient of \(z\) to zero gives multiplication by a multiple
+of the variable in the truncated polynomial algebra.  The matrices
+are then strictly triangular, so the indicated polynomials vanish
+identically under this specialization.  Each monomial therefore
+contains a factor from the matched prime module.  It follows that
+these quantities agree in that module, through the ideal of exponent
+\(a+1\), since the other factors need only length \(a\).
+
+Unramified trace and the product of the conjugate norm polynomials
+preserve this assertion.  It proves the additive comparison in
+\eqref{eq:tr-two-values}.  For the multiplicative one expand
+\(N_{A/K}(1+t^{m-a}z)\).  Each elementary sum of order \(l\ge1\)
+has the additional factor \(t^{l(m-a)}\).  After extracting
+\(t^{m-a}\) from the increment, the remaining sum lies in the
+matched prime module of length \(a\).  This proves the first
+comparison by the hypothesis on \(\xi_0\).
+
+\smallskip
+\noindent\emph{Cancellation in the sums.}
+Let \(L=\max(i,b)\), \(r'=\min(i,b)\), so \(L+r'=c+1\).
+On \(U_A^L\) the two lines agree and their value is additive in
+the increment, since \(2L\ge c+1\).  Averaging either sum on this
+subgroup retains precisely the terms satisfying
+\[
+ \gamma(1+z')=\psi_A(t^{-m}Vz')
+ \qquad (z'\in\mathfrak p_A^L).
+\]
+The pairing of \(\mathcal O_A/\mathfrak p_A^{r'}\) with
+\(\mathfrak p_A^L/\mathfrak p_A^{c+1}\) is perfect by the additive
+conductor.  Thus the condition picks one residue class of \(V\)
+modulo \(\mathfrak p_A^{r'}\), a unit by the break of \(\gamma\).
+It is the same class under transfer by \eqref{eq:tr-two-values},
+since \(L\ge i\) and \(r'\le b\).
+
+If \(r'=b\), the remaining factor \(\lambda(V)^{-1}\) is constant
+on that class.  Otherwise \(r'=i<b\).  Choose a representative
+\(V_*\) matched to length \(b\) and write the survivors as
+\(V_*(1+t^{m-a}z)\) with \(z\) ranging over the prime module
+of length \(b\).  The factor
+\(\gamma(V_*)^{-1}\psi_A(t^{-m}V_*)\) cancels within each ratio.
+The remaining terms agree by \eqref{eq:tr-two-values} and the
+comparison of \(\lambda\) on units, including \(1+t^{m-a}z\)
+modulo \(U_A^b\).  The Tate sums are nonzero.  This proves the
+proposition, including \(m=a\).
+\end{proof}
+
+\subsection{Induction from the last ramification group}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tr-one}]
+Put \(V=X-(n-1)\mathbf1-\det X\).  It has rank zero and trivial
+determinant.  All its constituents have slopes below one, and
+\(\det X\) is tame by Hasse--Arf.  The unequal slopes imply that
+the tensor products with \(Y\) have no inertia invariants and their
+conductors depend only on the two ranks and \(y\).  In particular
+\(V\otimes Y\) has virtual conductor zero.  Both unramified twist
+parameters cancel in the ratio, by the unramified twist formula
+and \(\det(X\otimes\nu)=(\det X)\nu^n\) for a character \(\nu\).
+We can thus assume finite image.  Indeed a power of Frobenius centralizes
+the finite inertia image and acts by a scalar on an irreducible
+representation.  An unramified twist can remove this scalar.
+Take \(X_0\) corresponding to \(X\) at length one and define
+\(V_0=X_0-(n-1)\mathbf1-\det X_0\).
+
+In a finite quotient realizing \(Y\) faithfully, the image of
+\(I_F^y\) is the last nontrivial ramification group.  It is abelian
+normal and acts without fixed vectors.  We use the Brauer variant
+of \cite[\S\S 2.3 and 4.5]{DH} to express \(Y\) as an integral
+combination of inductions of lines \(\chi\) from fields \(E/F\)
+for which the inducing subgroup contains this last group and
+\(\chi\) is nontrivial on it.  To see the last requirement directly,
+take a nontrivial weight of the abelian group and pass to its
+stabilizer.  Apply ordinary Brauer induction to the weight space
+and project each term to that weight.  For a line induced from a
+subgroup \(J\), this projection is zero unless the line agrees with
+the weight on the intersection.  In the latter case the two
+characters define a line on the product of \(J\) with the abelian
+group, since the weight is invariant under \(J\).  Induction of
+this line gives the projected term.  Inducing back to the whole
+group gives the required expression.
+
+Fix one term.  Write \(m\) for the break of its line.  By
+\eqref{eq:tr-upper} and Lemma~\ref{lem:tr-threshold},
+\begin{equation}\label{eq:tr-high-line}
+ m=\Psi_{E/F}(y)>\Psi_{E/F}(1)=\Psi_{E_0/F_0}(1).
+\end{equation}
+Indeed \(I_F^y\) is contained in the inducing subgroup and acts
+nontrivially on the line, whereas every higher group acts trivially.
+Here \(m\) is integral by Hasse--Arf.  Use the model
+\eqref{eq:tr-model} for this \(E\).  Proposition~\ref{prop:tr-restrict}
+identifies \(V_E=V|_{W_E}\) with
+\((V_0)_{E_0}=V_0|_{W_{E_0}}\) at length \(e=e(E/F)=v_E(p)\).
+If \(m<e\), use the ordinary comparison of roots
+\cite[Propositions 2.7 and 2.11]{CI}, taking the corresponding
+line \(\chi_0\) of the same break.  If \(m\ge e\), use
+Proposition~\ref{prop:tr-twist} at \(a=e\), again obtaining
+a line \(\chi_0\) of break \(m\).
+
+Both virtual products have rank zero and trivial determinant.
+We may therefore use corresponding additive characters for this
+comparison, and then use the separate trace pullbacks for induction.
+By \eqref{eq:tr-high-line} the restricted constituents have break
+strictly below that of the twisting line on each side.  The two
+virtual conductors vanish.  The equality of root numbers thus gives
+equality of the entire epsilon factors.
+
+\raggedbottom
+The strict inequality \(\Psi_{E_0/F_0}(1)<m\) and continuity now let us choose \(z>1\) with \(\Psi_{E_0/F_0}(z)<m\).
+In the restriction of \(\operatorname{Ind}_{W_{E_0}}^{W_{F_0}}\chi_0\)
+to the normal subgroup \(I_{F_0}^z\), every Mackey summand has
+zero invariants.  Indeed the intersection with the inducing subgroup
+is \(I_{E_0}^{\Psi_{E_0/F_0}(z)}\), on which \(\chi_0\) is nontrivial,
+and the other intersections give the conjugate tests.  All irreducible
+constituents of this induction consequently have slope greater than
+one.  Applying the equal-characteristic case proved earlier to each
+of them gives, by projection and induction in dimension zero,
+\begin{align*}
+ \varepsilon_F\bigl(V\otimes\operatorname{Ind}_{W_E}^{W_F}\chi\bigr)
+ &=\varepsilon_E(V_E\otimes\chi)\\
+ &=\varepsilon_{E_0}((V_0)_{E_0}\otimes\chi_0)\\
+ &=\varepsilon_{F_0}\bigl(V_0\otimes
+                  \operatorname{Ind}_{W_{E_0}}^{W_{F_0}}\chi_0\bigr)\\
+ &=1 .
+\end{align*}
+\flushbottom
+Here we suppressed the common complex argument and the indicated
+additive characters.  Multiplicativity over the Brauer expression
+proves the theorem.
+\end{proof}

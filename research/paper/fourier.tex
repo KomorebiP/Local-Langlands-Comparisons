@@ -1,0 +1,68 @@
+\section{A Fourier comparison with zero virtual rank}\label{sec:FT}
+
+For the arithmetic part of Theorem~\ref{thm:cut} with $2b<y$, tensor
+$X-(n-1)\one-\det X$ by $Y$ and use \cite[Theorem 4.6]{DH}.
+This virtual row has dimension zero and determinant one. The strict inequality is essential in that invocation.
+
+For the reciprocal assertion first let $F=k((t))$, $t=1/x$. Use finite-image representatives, geometric Frobenius, an auxiliary $\ell\ne p$ and a fixed complex realization. Put
+\[
+ D(B)=\det(\Fr\mid R\Gamma_c(\mathbb A^1_{\bar k},B))^{-1},\qquad
+ e_\omega(V)=\eps_s(j_!V,\omega)(\Fr)
+\]
+in the convention of \cite[Sections 1.3--1.10]{Guignard}. The symbol $s$ here belongs to the geometric factor. We take the compact Fourier transforms $\FT_\pm$ with kernels $\mathcal L_{\psi_k}(\pm xu)$ and shift $[1]$, using the residue character and its trace pullbacks. We work in the Grothendieck group, using alternating stalk ranks. On the affine $x$-line, extend the given local representations by Katz's canonical extension on the punctured line, tame at zero, and then by zero \cite{Katz}. We use the same letters for these extensions.
+
+\begin{lemma}\label{lem:rec}
+Let $0<b<1$ and $y>0$. Choose a tame comparison $T$ matching the whole local representation of $X$ at $x=0$. Write
+\[
+ E=X-T,\quad Z=(X_\infty-T_\infty)\otimes Y_\infty,\quad
+ C=\FT_+ E,\quad B=\FT_-Y,\quad
+ Z'=C_{\eta_0}\otimes\FT_-^{\infty,0}(Y_\infty).
+\]
+Here $\eta_0$ is the generic point of the local trait at $u=0$. For a finite point $P$ put
+$a_P(B)=\rk B_{\eta_P}+\Sw B_{\eta_P}-\rk B_{\bar P}$. Then
+\begin{equation}\label{eq:recursion}
+ e_{dx}(Z)=q^{-\Sw Z} e_{du}(Z')
+      \prod_{P\in|\mathbb G_m|}\det(\Fr_P\mid C_{\bar P})^{a_P(B)},
+ \qquad \Sw Z'=\Sw Z .
+\end{equation}
+The virtual system $C$ on $\mathbb G_m$ has rank zero and zero local class at infinity. Its determinant has value one on the prime $u$ at zero.
+\end{lemma}
+
+\begin{proof}
+The comparison $T$ is obtained by canonical extension from zero with tame behavior at infinity. The line $\det E$ is tame at both punctures by Hasse--Arf and locally trivial at zero. Hence it is trivial, since after removing the constant part a tame line on the punctured projective line is determined by either inertia character.
+
+Integrating the kernel $\mathcal L_{\psi_k}((x-x')u)$ over $u$ gives the diagonal with $(-1)[-2]$. The two shifts cancel the cohomological shift. Consequently
+\[
+ D(C\otimes B)=q^{\Sw Z}D(E\otimes Y)
+              =q^{\Sw Z}e_{dx}(Z).
+\]
+The first exponent follows from the Euler characteristic $-\Sw Z$, the second equality from the product formula in virtual rank zero. Fourier inversion gives zero compact cohomology for $C$ in the Grothendieck group because $E_{\bar0}=0$.
+
+By stationary phase \cite[Theorems 2--4 and 7]{KLaumon}, $C$ is virtually lisse on the punctured output line. There is no infinity-to-infinity contribution, and the contributions from zero cancel. This proves the assertion at infinity, including rank zero. The product and Euler formulas now give local factor one and $a_0(C)=0$ at zero. Reciprocity on $u$ gives the prime assertion for $\det C$.
+
+At zero the local exact sequence of \cite[Theorem 10]{KLaumon} gives
+\[
+ [B]=[\operatorname{const} B_{\bar0}]
+       +[j_!\FT_-^{\infty,0}(Y_\infty)].
+\]
+The constant part contributes one against $C$ by the lisse twist law and $a_0(C)=0$. At every other finite point that law gives precisely the determinant in \eqref{eq:recursion}. No permutation sign remains on passage to a closed point, since the tensor there has conductor exponent zero. Applying the Euler formula to the same comparison gives the Swan equality. This proves the lemma.
+\end{proof}
+
+\subsection{Reading the recursion}
+
+When $y<1$, the new irreducible wild terms $X',Y'$ have respective ranks $n(1-b),r(1-y)$, the same Swans, and levels $b'=b/(1-b)$ and $y'=y/(1-y)$ by \cite[Theorems 10--13]{KLaumon}. More precisely $C_{\eta_0}=X'+U$, with $U$ virtual tame of rank $-\rk X'$. If $b'<1$, $\det C$ is trivial by the tame line argument at the opposite end. The discrepancy $U+T'_\infty$ for a new tame comparison of $X'$ has rank zero and determinant one, hence \cite[Theorem 4.6]{DH} removes it against $Y'$. The same argument initially replaces $T_\infty$ by $(n-1)\one+\det X$. A Fourier output may acquire a nonunitary unramified factor. An irreducible output has finite inertia by quasi-unipotence and irreducibility, and a Frobenius power acts by scalars. Removing an unramified twist does not affect the normalized unequal-level ratios.
+
+For $y\ne1$ there are no singularities of $B$ on $\mathbb G_m$. If $y>1$ it is lisse on the entire finite line. For $y\ge1$ the $\infty,0$ term of $Y$ vanishes. At $y=1$, after extending constants, put
+\[
+ Y_z=Y_\infty\otimes\mathcal L_{\psi_k}(-zx),\qquad
+ d_z=\dim(Y_z)_{<1}.
+\]
+The generic rank is $r$, the virtual stalk rank is $\Sw Y_z$, and the local Swan at $z$ is $\Sw((Y_z)_{<1})$ by translation and the local Fourier sequence. Hence $a_z(B)=d_z$, including punctual terms. At infinity the transform has only the tame contribution from zero. Its compact cohomology vanishes by inversion. The Euler formula gives $\sum_z d_z=r$ over geometric points. Distinct digits are distinct characters on the last ramification group, since a nonzero difference has break one. Their spaces are inertia stable and permuted by Frobenius. Irreducibility gives one orbit with common multiplicity.
+
+Now suppose $b<1/h<y$. The case $b=0$ was already treated. Each step subtracts one from the reciprocal slope until the deeper slope first reaches or exceeds one, in at most $h-1$ steps. All earlier resets have $b'<1$. If the deeper slope reaches one exactly, this happens at step $j\le h-2$ counting the initial pair as step zero. The determinant of $C$ at that step is still trivial. Thus the right side of \eqref{eq:recursion} is one at termination. All virtual Swan differences vanish by unequal levels. There are no inertia invariants and the comparison determinants are trivial, so passage to ordinary factors and changes of differential cost nothing. This proves the reciprocal assertion in equal characteristic.
+
+For mixed characteristic and $h\ge2$, the case $y\ge1$ already has $y>2b$. Otherwise transfer the original representations and their tensor and determinant expressions at length one \cite[Propositions 2.7 and 2.11]{CI}. If $h=1$ and $v_F(p)\ge2$, use length two for $y<2$, and strict separation for $y\ge2$. The truncated triples match using a residue section and a prime. The next section supplies the remaining case of Theorem~\ref{thm:cut}.
+
+\begin{remark}
+At equal levels we use only the Swan equality of Lemma~\ref{lem:rec}. In the conversion of geometric factors the Tate power and the determinant on inertia invariants can survive. For instance $X\otimes X^\vee$ contains a trivial line. The present argument does not discard those terms.
+\end{remark}

@@ -1,0 +1,140 @@
+\section{Changing the original ground field}\label{mixed}
+Let $F_*$ be any mixed-characteristic local field with binary
+residue field and prime $t_*$. Use a character of conductor ideal
+$\mathfrak p_{F_*}$. We continue to perform the rank change over
+$L=\F_2((u))$.
+
+\begin{lemma}\label{digits}
+For every original coprime model of Section 2 there is a model
+over $F_*$ with the same principal character on the truncated
+units, the same centered standard power and the same $H_X$.
+The families so obtained exhaust the bidegree over $F_*$.
+For two such models of unequal slopes below one, the normalized
+left side of \eqref{pair} is unchanged.
+\end{lemma}
+\begin{proof}
+Keep $e,h$ from \eqref{coordinates}. Lift $M$ coefficientwise
+by $0,1$. All integer powers of this unit are integral series.
+Prepare $x^n-t_* M(x)^h$ at $x=0$.
+Its distinguished polynomial is Eisenstein of degree $n$ since
+its constant coefficient has valuation one. Use a root $x$ and
+$\beta=x^{-v}M(x)^e$. We still have $x=t_*^e\beta^h$ and
+$M=t_*^v\beta^n$. The truncated rings through degree $v<n$
+are identified by $x$, since $2$ has order at least $n$.
+
+\step{Precision of the matrix}
+In the basis $1,x,\ldots,x^{n-1}$, the entry in position $(i,j)$
+of multiplication by $\beta$ has valuation at least
+\[
+                 m_{ij}=\left\lceil(j-v-i)/n\right\rceil .
+\]
+Its coefficient at this bound is the same in the two fields.
+Indeed expand $x^j\beta$ successively in the monomials
+$x^i t_*^m=x^{i+nm}M^{-hm}$ in order of increasing degree.
+The first $n$ degrees starting at $j-v$ use only the binary
+truncation modulo $x^n$ after dividing by $x^{j-v}$.
+They contain $i+nm_{ij}$ for each $i$. This also proves equality
+of constant trace residues for $\beta z$ with integral $z$ read
+through degree $v$, since $j-v\le j<j-v+n$. In particular the
+strict character on field units agrees.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=.9cm,y=.57cm,font=\small]
+ \node[anchor=east] at (-.65,0) {Row $i$};
+ \node[anchor=east] at (-.65,-1) {Power $m_{i3}$};
+ \node[anchor=east] at (-.65,-2) {$x$-degree};
+ \foreach \j/\i/\m/\d in {0/5/-1/-4,1/6/-1/-3,2/7/-1/-2,3/8/-1/-1,4/0/0/0,5/1/0/1,6/2/0/2,7/3/0/3,8/4/0/4}{
+    \ifnum\j<4 \def\tone{ink}\else\def\tone{sea}\fi
+    \fill[\tone!9] (\j-.46,-2.44) rectangle (\j+.46,.44);
+    \node[\tone] at (\j,0) {$\i$};
+    \node at (\j,-1) {$\m$};
+    \node[\tone] at (\j,-2) {$\d$};
+ }
+ \draw[rust,thick] (6.54,-2.44) rectangle (7.46,.44);
+ \draw[->,rust] (7,-3.05)--(7,-2.52);
+ \node[rust,anchor=east] at (6.95,-3.08) {Diagonal coefficient};
+\end{tikzpicture}
+\caption{The column $j=3$ at $(n,v)=(9,7)$. Each row occurs once
+in degrees $-4$ through $4$. A carry from the first digit has degree
+at least $5$, beyond the last entry.}
+\end{figure}
+
+In every principal minor of order $k$ the sum of entry bounds in
+a permutation is at least $\lceil-kv/n\rceil$, since the row and
+column indices cancel. Thus $[s^k]E_\beta$ has the same residue
+at this bound over both bases. The reciprocal polynomial divided
+by its constant term has the same property at $\lceil kv/n\rceil$
+by reversing coefficients.
+
+\step{Consequences}
+The field extensions of the strict character now correspond.
+The chain argument of Proposition~\ref{families} uses only the
+graded residual lines and the exact inverse coordinates, so applies
+over $F_*$ as well. Formula~\eqref{power} for the original rank
+uses only these trace residues, the unit $M$ and the middle-grade
+operators. The product law of the operators remains valid. The
+degree-$v$ cross term is integral on the diagonal and its residue
+is computed in the same binary grades. This proves the equality
+of standard powers. The endpoint formula involves just the
+indicated coefficient residues and the value on $f(t_*\beta)$,
+so gives the same $H_X$.
+
+Finally, in the two arguments of the unequal-level formula the
+increments of index $i\ge1$ have respective shifts at least
+\[
+ \lceil iw/r\rceil-iv/n>0,\qquad iw/r-\lfloor iv/n\rfloor>0 .
+\]
+Raising the coefficient valuation by one makes the increment
+invisible. At the indicated bound its value on the other line
+is given by the binary expression in $x,M$ from \eqref{coordinates},
+through degree $v$ or $w$ on that line. Negating the second
+parameter for the dual preserves the residues and inverts the
+character. The frame sign agrees by the trace calculation.
+\end{proof}
+
+\begin{corollary}\label{mixedresult}
+The conclusion of Theorem~\ref{two} holds over $F_*$ under the
+same hypotheses on its lower system, using the equal-characteristic
+quadratic correspondence over $L$, the length-one Weil comparison
+\cite[\S2]{CI} and the mixed-characteristic cuts and endpoint of
+\cite{Cuts}.
+\end{corollary}
+\begin{proof}
+Transfer only the original Weil rows of slope below one and
+their tensors at length one. Their determinants are unramified
+and their phases and conductors agree by the stated comparison.
+Use the endpoint in \cite{Cuts} for the level-one tests themselves,
+and its strict cut above level one. On the split side construct the
+original partner using Lemma~\ref{digits}. In particular the
+two uses of $H$ in Theorem~\ref{two}, on the large row and on
+the smaller tests, are valid with the same identifications.
+For $c=1$ the split test comes from a unique equal-characteristic
+family by Lemma~\ref{digits}. Its transformed line is determined
+by $H_Y$. This proves that case.
+
+For $c\ge2$ we need no lift of the smaller split row.
+In the forward argument use the polynomial $Z(T)$ from the proof
+of \eqref{recip} with the
+lifted parameter and $t_*$ in place of $t$, evaluated at $-t_*D$
+for the dual convention. Its coefficient of $T^j$ has valuation
+at least $-\lfloor 2j/n\rfloor$. Through degree $J$ its residue
+still agrees with $A$ by Lemma~\ref{digits} and the coefficient
+calculation in \eqref{recip}. Higher terms have valuation after
+evaluation at least
+\[
+ \frac{jc}{r}-\left\lfloor\frac{2j}{n}\right\rfloor
+  \quad\begin{cases}
+   >w/r,&J<j<n/2,\\
+   >1,&n/2<j<n,\\
+   >2,&j=n,
+  \end{cases}
+\]
+using $2r<n$ and $c\ge2$. Thus the character still reads the
+lift of $A(t_*D)$. The reverse strict inequality is unchanged.
+The traces in \eqref{recip} through degree $J$ follow by the same
+logarithmic differentiation over $F_*$ followed by reduction.
+All surviving traces are integral, so their signs are binary.
+This proves the endpoint expression $H_Y(A)$ without transferring
+the smaller split type.
+\end{proof}

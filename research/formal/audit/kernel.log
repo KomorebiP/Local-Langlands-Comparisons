@@ -1,0 +1,28 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+ArithmeticCuts: 88 constants, 87 theorem constants
+  Omitting compiler companion LocalMoments.total._unsafe_rec
+  Omitting compiler companion LocalMoments.mass._unsafe_rec
+  Omitting compiler companion LocalMoments.word._unsafe_rec
+Moments: 57 constants, 24 theorem constants
+  Omitting compiler companion UAI5.parity._unsafe_rec
+Reconstruction: 166 constants, 103 theorem constants
+Middle: 79 constants, 63 theorem constants
+  Omitting compiler companion Komorebi.Transfer.total._unsafe_rec
+Transfer: 147 constants, 76 theorem constants
+  Omitting compiler companion LocalContact.power._unsafe_rec
+  Omitting compiler companion LocalContact.orbitProduct._unsafe_rec
+Contact: 109 constants, 49 theorem constants
+Multiplicity: 63 constants, 26 theorem constants
+Digit: 45 constants, 15 theorem constants
+ReverseSum: 27 constants, 14 theorem constants
+Quarter: 27 constants, 19 theorem constants
+High: 45 constants, 18 theorem constants
+Defect: 12 constants, 12 theorem constants
+Scalar: 12 constants, 8 theorem constants
+Generation: 35 constants, 30 theorem constants
+ProbeWords: 14 constants, 13 theorem constants
+LongProbes: 81 constants, 60 theorem constants
+Fifth: 7 constants, 5 theorem constants
+OrbitLift: 46 constants, 29 theorem constants
+External dependencies: 524. Axioms: [Quot.sound, Classical.choice, propext]
+Kernel replay passed for 1060 constants including 651 theorem constants.

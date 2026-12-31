@@ -1,0 +1,6 @@
+name = "binaryLL"
+version = "1.0.0"
+defaultTargets = ["BinaryLL"]
+
+[[lean_lib]]
+name = "BinaryLL"

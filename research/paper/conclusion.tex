@@ -1,0 +1,70 @@
+\section{Scope and verification}\label{sec:scope}
+
+For clarity, here are the Swan conductors in the two families at ranks just above seven, including the additional $h=1$ case. This table assumes the proposed lower system of \cite{Seven}. It lists consequences of the formulas in this paper, including overlaps with earlier calculations.
+\begin{center}
+\begin{tabular}{cl@{\qquad}cl}
+\toprule
+Rank & Swan conductors & Rank & Swan conductors\\
+\midrule
+8 & $1,3,7$ &12& $1,11$\\
+9 & $1,2,4,5,8$ &13& $1,2,3,4,6,7,12$\\
+10& $1,3,9$ &14& $1,3,5,13$\\
+11& $1,2,3,4,5,6,10$ &15& $1,2,4,7,8,14$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each row of the table permits all conductors in the smaller slot. The table gives no exhaustion at those ranks. Uniqueness on a constructed stratum follows by applying \cite{JL} to the same test partners, using multiplicativity and the fixed center.
+
+Theorem~\ref{thm:cut} removes every pair separated by a strict reciprocal cut from the part of a comparison requiring simultaneous row data, once the relevant determinant twists are matched. Theorem~\ref{thm:moment} evaluates a surviving family. Proposition~\ref{prop:reverse} gives the same moment formula in the binary minus family with reciprocal polynomials. The calculation at rank eight and Swan eight requires
+different information. At a common leading digit the pair may
+have a Swan drop. The flag calculations in
+Sections~\ref{sec:odd}--\ref{sec:quarter} compare the phases
+across these drops. The variation at higher tests uses the
+small ranks of the tests to limit the response to five layers.
+
+For the all-rank question this last bound becomes
+$\lfloor v/(v-r)\rfloor\le r+1$ at test rank $r$ and
+Swan $v>r$. For $r\ge6$ and $1<y\le2$, Proposition~\ref{prop:long}
+reduces agreement to the indicated lower probes, using the
+degree bound $\lfloor r/2\rfloor$. At rank five and Swan six
+one further cubic suffices. For $y>2$ the strict inequality of Theorem~\ref{thm:cut} applies to a level-one row. The distinction between a growing
+set of probes and a fixed pair is essential.
+For example $G_7/G_7^2$ has order $16$, since squaring
+retains precisely the three even coefficients. Even adding
+one specified top element to two probes therefore cannot
+generate this quotient. This only limits that choice of
+probes. More generally a simultaneous construction needs
+the other shared levels, including larger Euclidean remainders,
+and compatible comparisons in arbitrary rank over the
+fields in question. The hypotheses of \cite{Half} and
+the prime-power hypotheses of \cite{R} remain separate
+sufficient routes to that goal.
+
+\subsection*{Formal scope}
+We used Lean 4.24.0 with its standard library. Eighteen modules contain 202 explicit theorem declarations, including private helpers. The check covers the finite character sum under listed duality hypotheses, the integer bounds for both rank families, the regular binary reconstruction under its comparison and separation inputs, the sign induction from trace congruences, and finite steps of the transfer proof. The last include comparison of minima through the closed cutoff, contact uniqueness and the two Tate cancellation cases. Two further modules prove the mixed-factor cancellation from the endpoint laws, the determinant interpolation, and agreement with a prescribed system from the common-class and disjoint identities, classification and converse. The eighth module checks a cubic generation argument, the four-point Fourier square and the detector exponents. The ninth proves the change of coordinates, the unique surviving point, its sign and the sum $64$ in the reduced finite model of Section~\ref{sec:half}. Three further modules check the quarter-cut and moving numerators $16,1,16$ in the specified models,
+the five-layer probe argument, and precision and multiplicativity
+for the phase transfer. The thirteenth module checks the three residue orbits at Swan four and the combination of the two assignments from the twist and separation laws. Four modules verify the
+binary generation argument, its two additional coefficients
+and the cubic correction at rank five. The last module deduces
+surjectivity from an equivariant injection and equal finite orbit
+counts, given the orbit labels, and checks the two counts at
+rank eight and Swan eight. The accompanying kernel audit replays the logical declarations and checks transitive axiom dependencies. The construction of the representations, the local analytic identities and the geometric comparison remain written arguments for review.
+
+For an independent finite check we computed the twisted operator powers at odd cycle lengths $3,5,7,9$ in the integral twisted algebra. The coefficient at zero is $2^{(n^2-1)/2}$, the coefficient at the all-ones vector is $-(-1)^{(n-1)/2}$ times that value, and all others vanish. We also evaluated the leading Euler sums for all binary primitive characters through Swan ten and the even middle quotients against all primitive half-length characters. These two calculations use exact cyclotomic reduction. For Section~\ref{sec:odd} we checked the six small return operators and all $72$ conjugation relations. For Section~\ref{sec:half} we checked the Fourier square on the $256$ coordinates for each of the six quadratic returns and evaluated the unnormalized reverse sums for all three $b$'s. Each of the eighteen sums was $64$, counting the two indicator functions with weight one and summing over both vectors without division. At the quarter cut all $432$ transverse products gave
+$1/4$. In the moving calculation the two normalized averages
+were both $1/16$.
+
+We also checked a line example at the short mixed-characteristic
+endpoint. On $\mathbf Q_2$ take the unit character modulo eight
+with values $-1$ at $3,5$ and use the additive argument $V/4$
+with $\psi(x)=\exp(2\pi i\{x/2\}_2)$. Over $\F_2((t))$ take the
+line trivial on the prime and on the third principal group,
+with value $i$ at $1+t$, and the argument $V/t^2$ with the
+constant-coefficient character. We computed the full unit sums
+in $\mathbf Z[\zeta_8]$ over each unramified extension of degree
+one through four. For all $30$ digit choices including zero,
+the normalized quotients agreed. If the product over the digit
+and its Frobenius conjugates with repetitions is
+$1+uT+vT^2$ modulo $T^3$, the common value is $i^{u+2v}$.
+The denominators themselves can differ. These computations
+check individual finite steps in the proofs.

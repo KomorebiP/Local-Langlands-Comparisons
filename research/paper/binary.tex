@@ -1,0 +1,376 @@
+\section{The reverse boundary character}\label{sec:reverse}
+
+Assume from now on that $k=\F_2$. Fix $h\ge2$. Let $X$ have rank
+$hd$ and level $1/h$, and let $f$ be its polynomial of
+Section~\ref{sec:boundary}. Write
+\[
+ g(T)=T^d f(1/T),\qquad r=hv-c,\qquad 0<c<v,\qquad J=\lfloor v/c\rfloor .
+\]
+Both $f$ and $g$ have constant term one. We allow $f$ to be a power of
+an irreducible polynomial. Let $Y$ have rank $r$ and Swan conductor $v$,
+so that $1/h<v/r<1/(h-1)$.
+
+\begin{proposition}\label{prop:reverse}
+On each side there is a character $K_Y$ of $G_J$, independent of $X$
+and invariant under unramified twists of $Y$, such that
+\begin{equation}\label{eq:reverse}
+                         R(X,Y)=K_Y(g).
+\end{equation}
+For $c=1$ write $v=s$. Then $Y\mapsto K_Y$ parametrizes the inertial
+classes of rank $hs-1$ and Swan conductor $s$ by the primitive characters
+of $G_s$.
+\end{proposition}
+
+\begin{proof}
+\emph{The split calculation.}
+We use $A,D$ in \eqref{eq:matrix} for $X,Y^\vee$, respectively, with
+$P_A(Z)=\sum_{j=0}^{hd}a_j Z^{hd-j}$, $a_0=1$, and
+$P_D(Z)=\sum_{j=0}^r d_j Z^j$. Write $\delta$ for the field parameter
+of $D$ and $\ell$ for its multiplicity. Put
+\[
+ y=v/r,\qquad x=t^{-1}\delta^{-h},\qquad
+ b_i=\overline{t^{-i}d_{hi-1}/d_0}\quad(1\le i\le J).
+\]
+The shift of $x$ is $c/r$. With $p_i(P)=[T^i](-TP'/P)$, we claim that
+\begin{equation}\label{eq:reverse-split}
+ K_Y(P)=\theta_\delta(\widetilde P(x))^\ell\,
+          \psi_k\!\left(-h\sum_{i=1}^J b_i p_i(P)\right).
+\end{equation}
+Here the lift has constant term one. A change of lift has shift at least
+$1+c/r>y$, and $(J+1)c/r>y$. Thus substitution gives a multiplicative
+map modulo the units invisible to the character. The $p_i$ are additive
+on products.
+
+To check the orientation, take $\lambda^h=t$ in a valued extension.
+Reduction of $\det(1-\lambda ZA)$ gives $g(Z^h)$. Indeed the terms
+away from multiples of $h$ disappear. The normalized polynomial of the
+dual used for $f$ takes the inverse scaled roots with a change of sign.
+The signs disappear on reduction and the two extreme coefficients
+reduce to one. The digits of $t\beta^h$ on the field lines of $A$
+are conjugates of a single residue element with equal multiplicities.
+Thus $g$ and $f$ each have only one irreducible factor up to repetition.
+Consequently
+\[
+ g(T)=\sum_{i=0}^d\overline{t^ia_{hi}}T^i,\qquad
+ \overline{t^i\operatorname{tr}(A^{hi})}=h p_i(g).
+\]
+The second identity follows by logarithmic differentiation before
+extracting coefficients, even when $2\mid h$.
+
+The center of $X$ is unramified. The factor $\omega_X(d_0^{-1})$
+cancels in \eqref{eq:ratio} since the valuation of $d_0$ is $-v$.
+The forward increment of index $j\ge1$ in \eqref{eq:matrix} has shift
+at least $\lceil jy\rceil-j/h\ge1/h$. Equality in this bound at $1/h$
+requires $j=hi-1$, with $\lceil(hi-1)y\rceil=i$ precisely for $ic\le v$.
+All these increments lie above half the first level. Their inverse
+trace character therefore gives the second factor of
+\eqref{eq:reverse-split}, including all copies in the trace.
+In the reverse unit, index $j=hi+a$ with $0\le a<h$ has shift at least
+\[
+                   jy-\lfloor j/h\rfloor=(ic+av)/r.
+\]
+Only $j=hi$ with $1\le i\le J$ and $j=1$ survive. The latter has
+shift at least $y$, so its cross terms with the others disappear.
+Its strict trace gives $\psi(ra_1)$ and cancels the factor
+$\psi(-ra_1)$. The remaining unit is $\widetilde g(x)$ to the
+required precision. This proves \eqref{eq:reverse-split}.
+
+\emph{Split parametrization.}
+Suppose $v=s$, $c=1$. Coprimality of $s$ and $r=hs-1$ forces one
+totally ramified field line of degree $r$. Now $x$ is a field prime
+and $b_s=1$. At $1+T^s$ the strict field trace reads
+$\Tr_{F(\delta)/F}(t^{-s}\delta^{-r})$, which reduces to $r$
+since the argument is a unit of residue one. The logarithmic term
+contributes $hs$ modulo two. Thus the value is $(-1)^{hs-r}=-1$.
+
+For existence set $l=\lfloor s/2\rfloor+1$ and choose $A_0(T)$
+with constant term one, degree at most $s-l$, and coefficients lifted
+by zero and one. We take the dual model
+\begin{equation}\label{eq:reverse-model}
+ P_D(Z)=Z^r A_0(t^{-1}Z^{-h})-t^{-s}+t^N Z,\qquad N>rs+r .
+\end{equation}
+Every intermediate point lies strictly above the Newton segment.
+Its relatively prime height and length give irreducibility, and the
+nonzero linear term gives separability. The parameter is minimal.
+As in the forward construction we extend the strict trace on the
+$l$th principal field units to all principal units, use the
+multiplicity-one type of \cite[\S6 and Local input 16.1]{R},
+and dualize. With $l\le i\le s$ we obtain
+\begin{equation}\label{eq:reverse-high}
+ b_i=[T^{s-i}]\overline A_0,\qquad
+ K_Y(1+T^i)=(-1)^{b_i}.
+\end{equation}
+Indeed $P_D(Z)/d_0=\det(1-ZD^{-1})$ has its nonconstant terms, apart
+from the perturbation, at indices at least $hl-1>r/2$.
+Newton's identity at $hi-1$ gives
+\[
+ \overline{t^{-i}\Tr_{F(\delta)/F}(\delta^{1-hi})}=-(hi-1)b_i .
+\]
+Each nonlinear term requires the perturbation and vanishes at this
+precision. The logarithmic contribution is $hi b_i$, proving
+\eqref{eq:reverse-high}.
+
+Since $s+1\le r$, substitution of $x$ identifies $G_s$ with the
+principal field units modulo the $(s+1)$st units. With $A_0$ fixed the
+$2^{l-1}$ extensions thus give every extension of the prescribed high
+values. Every primitive character occurs. Different characters are
+distinguished by \eqref{eq:reverse}, since regular boundary probes
+realize all irreducible reciprocal polynomials and these generate by
+factorization. The ratio is invariant under unramified twists by its
+conductor exponents. The $2^{s-1}$ resulting inertial classes exhaust
+the coprime count of \cite[\S1]{Count}.
+
+\emph{The arithmetic calculation.}
+We work first over $k((t))$. Apply \eqref{eq:recursion} $h-1$ times.
+After $j$ transforms the ranks are $(h-j)d$ and $(h-j)v-c$, with
+Swan conductors $d,v$. Both input levels at each step are below one.
+Until the final step the first output level is below one as well,
+so the tame comparison can be renewed. At the last step we retain it.
+In the output parameter $u$ this gives
+\[
+ R(X,Y)=\eps_{du}\big((X'+U)\otimes V\big),\qquad
+ \rk X'=d,\quad \rk U=-d,\quad \rk V=v-c .
+\]
+Here $X'$ has slope one, $U$ is virtually tame and $V$ has slope
+$\alpha=v/(v-c)>1$. The virtual tensor has zero Swan and no invariant
+terms, so the Tate factor and conductor sign disappear.
+Also $\det(X'+U)(u)=1$ by reciprocity on the output coordinate,
+since the comparison determinant is trivial at the other end.
+
+Write $x=1/u$. Let $z$ be a digit of orbit length $a$, of multiplicity
+$e=d/a$, and put $E=k_a((u))$ with $[k_a:k]=a$. The slope-one sectors
+defining $f$ give
+\[
+ X'=\ind_{W_E}^{W_{k((u))}}(A_z\otimes P),\qquad
+ A_z=\mathcal L_{\psi_k}(zx),\qquad
+ g(T)=g_z(T)^e,\quad g_z(T)=\prod_{i=0}^{a-1}(1-z^{2^i}T).
+\]
+Indeed the sectors on which the break drops after twisting by
+$A_z^{-1}$ are disjoint for distinct digits. Their sum is stable and
+exhausts $X'$ by irreducibility. The stabilizer of one sector is $W_E$.
+Removing $A_z$ there gives an irreducible $P$ of rank $e$ and break
+below one. Its determinant $\lambda$ is tame by Hasse--Arf.
+
+Put $V_E=V|_{W_E}$. Against every constituent of $V_E A_z$ we can
+replace $P$ by $P_0=(e-1)\one+\lambda$ by Theorem~\ref{thm:cut}
+at the cut $1$. For tame $P$ this also follows from
+\cite[Theorem 4.6]{DH}. The difference has dimension zero, so induction
+introduces no constant. This step allows the repeated orbit to have a
+wild residual representation. Next $U+\ind_{W_E}^{W_{k((u))}}P_0$
+is tame of rank zero with trivial determinant. On units this uses
+$k^\times=1$. On $u$ it follows from $\det(X'+U)(u)=1$ and the
+determinant of induction in rank zero, since $A_z(u)=1$ by reciprocity
+on the $x$-line. Hence this tame term contributes one by
+\cite[Theorem 4.6]{DH}.
+
+There remains a possible interaction of $\lambda$ with $A_z$.
+Apply \cite[Theorem 4.9]{DH} to $A_z-\one$ and $\lambda-\one$
+against $V_E$. The two gaps sum to at least
+$(\alpha-1)+\alpha>\alpha$. Thus their product contributes one,
+including at $\alpha=2$. Using trace pullback of $du$ gives
+\begin{equation}\label{eq:reverse-line}
+ R(X,Y)=\left(\frac{\eps_{du}(V_E A_z)}{\eps_{du}(V_E)}\right)^e .
+\end{equation}
+
+Extend $V$ canonically on the punctured $x$-line, tame at zero, and
+then by zero. Write $B$ for its shifted Fourier transform on the
+$b$-line, $L=\det B$, and $T=1/b$ at infinity. By lissity and
+stationary phase \cite[2--9]{KLaumon}, $B$ is lisse on the finite
+line of rank $v$. Every twist by a linear Artin--Schreier character keeps slope $\alpha>1$ at
+infinity, so compact cohomology is concentrated in degree one of
+dimension $v$. At infinity the tame contribution has rank $v-c$ and
+the wild contribution has rank $c$ and slope
+$\alpha/(\alpha-1)=v/c$. It follows that
+\begin{equation}\label{eq:reverse-det}
+            K_Y=\left(L_{\infty}|_{1+Tk[[T]]}\right)^{-1}
+\end{equation}
+factors through $G_J$ by Hasse--Arf.
+
+Let $P_z$ be the closed point of $z$ on the $b$-line. The product
+formula over $k_a$ gives
+\[
+ \frac{L(\Fr_{P_z})}{L(\Fr_0)^a}
+      =\frac{\eps_{dx}(V_E A_z)}{\eps_{dx}(V_E)}
+      =\frac{\eps_{du}(V_E A_z)}{\eps_{du}(V_E)} .
+\]
+Indeed the local classes at zero agree, the conductors at infinity
+agree, and the shift takes the inverse compact determinant
+\cite[1.8--1.9]{Guignard}. Changing $du$ to $dx=-u^{-2}du$ costs
+$A_z(-u^{-2})^{v-c}=1$. The divisor of $g_z(1/b)$ is
+$P_z-a(0)$ and its value at infinity is one. Reciprocity gives
+$K_Y(g_z)$ for the displayed quotient. Equation~\eqref{eq:reverse-line}
+now gives \eqref{eq:reverse} with the full multiplicity.
+
+When $c=1$ the wild contribution at infinity is a line of slope $s$.
+Its inverse principal character determines it up to unramified twist,
+since $k^\times=1$. Starting from any primitive character we extend its
+inverse to such a line, invert the local $(\infty,\infty)$ transform,
+then invert the $h-1$ local $(\infty,0)$ transforms. The local
+equivalences \cite[8 and 13]{KLaumon} give irreducible rows of ranks
+$s-1,2s-1,\ldots,hs-1$ and Swan $s$. Their unramified ambiguity
+includes the inversion Tate twist. This proves the parametrization.
+
+In mixed characteristic we use the length-one equivalence
+\cite[Propositions 2.7 and 2.11]{CI} on the original pair. Its two slopes are
+strictly below one, as are the breaks needed for its tensor and
+determinant expressions. This transports the ratios and the
+parametrization without transporting any transformed high-break row.
+\end{proof}
+
+\section{Determination of the binary boundary polynomial}\label{sec:detection}
+
+We first give two generation arguments for $G_s$. The second uses
+irreducibles of one prescribed degree because the ranks at which
+reverse characters can be compared are constrained on both sides.
+
+\begin{lemma}\label{lem:binary-generation}
+For $b\ge1$ the polynomials of degree at most $b$ with constant term
+one generate $G_{2b}$. For every $s\ge2$ the irreducible polynomials of
+degree $2s$ over $\F_2$ generate $G_s$, as do their reciprocals.
+\end{lemma}
+
+\begin{proof}
+For $b<j\le2b$ the unit
+\[
+             \frac{(1+T^b)(1+T^{j-b})}{1+T^b+T^{j-b}}
+\]
+has first nonconstant term $T^j$. Together with $1+T^i$ for $i\le b$
+these units allow successive correction of all coefficients.
+
+For the second assertion put $m=2s$, $Q=2^m$ and
+$B=\lfloor\log_2 s\rfloor+1\le s$. If the stated subgroup is proper,
+some nonzero homomorphism $G_s\to\F_2$ kills it, since $G_s$ is a
+finite abelian $2$-group. The odd coordinates $p_j$ through $s$ form
+a basis of these homomorphisms. Indeed the evaluation matrix on
+$1+T^i$ of odd index is triangular with diagonal one, and the squares
+are precisely the polynomials with only even powers. This gives the
+required dimension.
+
+There would consequently be a nonzero polynomial
+$P(Z)=\sum_{j\le s,\ j\ {\rm odd}} b_jZ^j$ over $\F_2$ with
+$\Tr_{\F_Q/\F_2}P(z)=0$ for every element $z$ of degree $m$.
+Here we used $p_j(\prod_{i=0}^{m-1}(1-z^{2^i}T))=\Tr_{\F_Q/\F_2}(z^j)$.
+Represent the trace by the polynomial obtained by reducing each
+positive exponent $j2^i$ modulo $Q-1$, for $0\le i<m$. These exponents
+are distinct after reduction. They are cyclic rotations of $m$-bit
+words supported in the low $B$ positions with bit zero present.
+A rotation by $1\le i\le m-B$ misses bit zero. A larger rotation sends
+bit zero outside the low $B$ positions since $B\le m/2$.
+Applying this test to the relative rotation proves distinctness.
+Every rotated word has at most $B$ ones. Hence the polynomial is
+nonzero and its degree is at most
+$(2^B-1)2^{m-B}=Q-2^{m-B}$. No exponent reduces to zero, so the
+polynomial also represents the trace at zero.
+
+The trace vanishes automatically at every element of even relative
+degree. All remaining elements of smaller absolute degree lie in the
+union of $\F_{2^{m/p}}$ over odd primes $p\mid m$. If there are $t$
+such primes, $3^t\le s$ and $3t\le3^t$ give $t\le s/3$.
+The union therefore has size at most
+\[
+                (s/3)2^{2s/3}<2^s\le2^{m-B},
+\]
+where the strict inequality uses $x<2^x$ at $x=s/3$.
+The polynomial has more roots than its degree, a contradiction.
+Reciprocation permutes the irreducibles of this degree.
+\end{proof}
+
+\raggedbottom
+\begin{proposition}\label{prop:detection}
+Suppose bijections through rank $N$ satisfy the lower comparison
+requirements of Theorem~\ref{thm:rows}. For every $h\ge2$ and every
+$d$ with $hd\le N$, matched rows of rank $hd$ and level $1/h$ have
+the same polynomial $f$.
+\end{proposition}
+
+\begin{proof}
+Both definitions give a power of one irreducible polynomial. We call
+a row regular if that power is one. We first record a test for a common factor. If two boundary rows have ranks
+$hd,ha$ with $a<d$, their pair Swan conductor is strictly below $hda$
+exactly when their polynomials have a common irreducible factor.
+
+On the arithmetic side apply the Swan identity of
+\eqref{eq:recursion} at equal slopes $h-1$ times. After $j$ steps the
+difference
+\[
+            \Sw(X_j\otimes Z_j)-(h-j)da
+\]
+is unchanged. The tame remainder has virtual rank minus the new
+first rank, and the second Swan conductor stays $a$. At slope one
+the top linear characters cancel on a tensor sector precisely for
+equal digits, since the residue characteristic is two. This is
+equivalent to a drop. Only Swan conductors are used at equal levels.
+In mixed characteristic the original tensor transfers at length one.
+
+On the split side take the scalar predecessor at $1/h$ and dualize
+one entry for the distance formula. Negation does not change the
+residue digits. The initial homogeneous generator has degree $-1/h$.
+Its powers of distinct exponents modulo $h$ lie in distinct degrees
+modulo the ground value group. Thus its minimal graded relation is
+determined by the minimal residue polynomial of its $h$th power
+multiplied by $t$. Equality of these relations is exactly equality of
+the irreducible factors, since inversion of the digit is common to
+both rows. A common relation forces distance strictly below $1/h$
+by \cite[Lemma 6.11]{R}. Conversely, at distance below $1/h$ transfer
+the two truncations to a common principal chain and conjugate them as
+in \cite[Proposition 6.10]{R}. They agree on the group at $1/h$.
+There the scalar predecessor gives the linear trace pairing, which
+is perfect between the opposite graded pieces by matrix units in a
+chain basis. Thus the initial actions are conjugate and their minimal
+graded relations agree. The distance is at most the common level.
+The normalized conductor function is strictly increasing and equals
+the identity from this level on by \cite[(5.1) and \S5.1]{R}.
+The unequal ranks exclude a diagonal correction. This proves the test.
+
+We now induct on $d$. For $d=1$ the polynomial is $1+T$. For each
+proper divisor $a$ of $d$, use all regular degree-$a$ tests.
+Their polynomials are already identified, and $2ha\le hd$.
+A drop determines the irreducible factor and hence its multiplicity
+by total degree. If no drop occurs, both rows are regular.
+
+For a regular row with $d>1$ put $m=\lfloor(d-1)/2\rfloor$.
+For each $1\le j\le m$ use a matched pair of rank $hj+1$ and Swan
+$j$. This is permitted because $2(hj+1)\le hd$.
+The two primitive forward characters $H$ of that pair agree.
+Indeed for $a\le\lfloor j/2\rfloor$ we can test them against every
+regular degree-$a$ polynomial by \eqref{eq:forward}, since
+$2ha\le hj+1$ and $a<d$. The polynomials are identified by induction.
+The quotient of the two forward characters therefore kills every constant-one polynomial of
+degree at most $\lfloor j/2\rfloor$ by factorization. For odd $j$
+the quotient also kills the last subgroup by primitivity over $\F_2$,
+so it descends to $G_{j-1}$. This handles $j=1$ directly.
+For $j\ge2$ the first assertion of Lemma~\ref{lem:binary-generation}
+makes the quotient trivial on $G_{2\lfloor j/2\rfloor}$. All ratios here and below can be read
+from the assumed factors since the shallower center is unramified.
+
+Each common character now reads the coefficient of $T^j$ in $f$
+once the preceding coefficients agree. A discrepancy would give a
+quotient $1+T^j$ in $G_j$, whose value is $-1$. This determines the
+first $m$ coefficients after the constant term. Since $f(1)=1$ for
+an irreducible of degree greater than one, this settles degrees two
+and three.
+
+At degree four the unique irreducible with linear coefficient zero
+is $1+T^3+T^4$. Indeed its cubic coefficient must be one to avoid a
+square, and the quadratic coefficient is then zero by $f(1)=1$.
+The resulting polynomial has neither a linear factor nor the factor
+$1+T+T^2$. Thus this regular row is already matched at the polynomial
+level. Its reciprocal reduces to $1+T$ in $G_2$, a generator of the
+cyclic group of order four. Using this one row in \eqref{eq:reverse}
+shows that both $K_Y$ agree for every matched rank-$2h-1$, Swan-two
+pair, since $2(2h-1)\le4h$. These primitive characters are faithful on
+$G_2$. They read the first two coefficients after the constant term of
+$g$ on the other quartics, completing degree four.
+
+For $d\ge5$ the same argument supplies the first two coefficients of
+$g$. For $3\le s\le m$ every regular polynomial of degree $2s<d$
+is already matched. Test any matched rank-$hs-1$, Swan-$s$ pair
+against all these polynomials. The ranks satisfy $2(hs-1)\le 2hs$.
+By \eqref{eq:reverse} and Lemma~\ref{lem:binary-generation} the two
+reverse characters coincide on $G_s$. A primitive one reads the next
+coefficient of $g$ by the same quotient argument, now using
+$2(hs-1)\le hd$. This determines the last $m$ internal coefficients
+of $f$. In odd degree all coefficients are known. In even degree
+$f(1)=1$ gives the sole missing middle coefficient.
+
+\end{proof}

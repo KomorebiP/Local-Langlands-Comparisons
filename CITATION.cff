@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the collection or the individual paper you used. See publication/References.bib for all five entries."
+title: "Local Langlands comparisons for general linear groups"
+type: software
+authors:
+  - name: "Komorebi P."
+version: "1.0.0"
+date-released: 2026-12-30
+url: "https://github.com/KomorebiP/Local-Langlands-Comparisons"
+repository-code: "https://github.com/KomorebiP/Local-Langlands-Comparisons"
+preferred-citation:
+  type: unpublished
+  title: "Local Langlands comparisons for general linear groups"
+  authors:
+    - name: "Komorebi P."
+  year: 2026
+  month: 12
+  url: "https://github.com/KomorebiP/Local-Langlands-Comparisons/releases/tag/v1.0.0"
+  notes: "Collected preprints. Reciprocal cuts, rank change and binary ramification. 193 pages."

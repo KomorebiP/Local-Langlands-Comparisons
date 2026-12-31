@@ -1,0 +1,198 @@
+\section{The two factors at a quadratic digit}\label{sec:contact}
+
+Take $F$ with binary residue field and put $E=F_2$, here denoting the unramified quadratic extension of $F$. Let $\sigma$ generate its Galois group. Suppose both arithmetic rows have level one with the same digit orbit of length two, in ranks eight and four. This is one of the cases isolated in \cite{Orbits}. We first compute the two arithmetic factors. Section~\ref{sec:odd} treats the corresponding matrix calculation for odd residual Swan conductor. Write the factors as functions of the complex variable and use the trace character over $E$.
+
+\begin{proposition}
+After choosing conjugates and a break-one line $\xi$ of one of the two digits, write
+\[
+ X=\ind_{E/F}(\xi U),\qquad Y=\ind_{E/F}(\xi^{-1} V),\qquad
+         \rk U=4,\quad \rk V=2 .
+\]
+Both $U,V$ are irreducible of level below one. Put $P=U\otimes V^\sigma$ and $\lambda=\xi/\xi^\sigma$. Then
+\begin{align}
+ \gamma_F(X\otimes Y)&=\lambda_{E/F}(\psi)^{16}
+        \gamma_E(U\otimes V)\,\gamma_E(\lambda P),\label{eq:contact}\\
+ \frac{\gamma_E(\lambda P)}
+      {\gamma_E(\lambda)^7\gamma_E(\lambda\det P)}
+   &=\prod_{D\subset P} H_{D,1}(1+T).\label{eq:contact-other}
+\end{align}
+The product runs over irreducible summands counted with multiplicities and the character of a tame summand is trivial. In \eqref{eq:contact} the induction constant has sixteenth power one. If the two residual levels sum to less than one then
+\[
+ \gamma_E(\lambda P)=
+ \gamma_E(\lambda U)^2\gamma_E(\lambda V^\sigma)^4
+ \gamma_E(\lambda)^{-8}.
+\]
+\end{proposition}
+
+\begin{proof}
+The representations arise from the digit spaces of Section~\ref{sec:boundary}, choosing the same digit in the two rows. In residue characteristic two inversion preserves the leading additive digit. Restriction of the second induction to $E$ has its two conjugate summands. The projection formula gives the sum of the inductions of $U\otimes V$ and $\lambda P$. Induction of Euler factors and the epsilon induction rule give \eqref{eq:contact}, since both inducing ranks are eight. The square of the induction constant for an unramified quadratic extension is one by the functional equation and the unramified permutation determinant.
+
+The leading digit of $\lambda$ is $z+z^2=1$ for $z\in\F_4\setminus\F_2$. All summands of $P$ have level below one. Their determinants are tame. For tame lines $\chi$ the quotient $\gamma_E(\lambda\chi)/\gamma_E(\lambda)$ is multiplicative in $\chi$ by \cite[Theorem 4.6]{DH}, using the virtual difference $(\chi_1-1)(\chi_2-1)$. Thus the determinant factors combine in \eqref{eq:forward}, giving \eqref{eq:contact-other}. Finally apply \cite[Theorem 4.9]{DH} to the two rank-zero differences $U-4$ and $V^\sigma-2$ against $\lambda$. The strict sum condition is exactly the required gap inequality. All Euler factors in this last comparison are one.
+\end{proof}
+
+
+\subsection{Removing the residual sum restriction}
+
+In fact the last factorization holds over the whole residual range.
+This matters at $3/4$ and $1/2$, where the strict sum argument cannot
+apply. Here and below we use equality of meromorphic functions.
+
+\begin{proposition}\label{prop:mixed}
+Let $L$ be a line of break one over any of the local fields considered
+above. Let $U,B$ be irreducible rows of ranks $u,b$ and of levels
+strictly below one. On the arithmetic side
+\begin{equation}\label{eq:mixed}
+ \gamma(LUB)\,\gamma(L)^{ub}
+    =\gamma(LU)^b\gamma(LB)^u .
+\end{equation}
+The same formula holds on the split side with $LUB$ interpreted
+as the pair of $U$ with the determinant twist $LB$. In particular the
+arithmetic epsilon factor of $L(U-u)(B-b)$ is one.
+\end{proposition}
+\begin{proof}
+Write $\chi,\rho$ for the two determinants or centers. They are tame.
+For tame lines $\mu$ put $d(\mu)=\gamma(L\mu)/\gamma(L)$.
+This is multiplicative by the Tate sum or \cite[Theorem 4.6]{DH}
+on two virtual tame differences. Let $f$ be the linear polynomial of
+$L$. The polynomial of $LB$ is $f^b$. Indeed $B$ is trivial on the
+last group at one. In split coordinates the twist imposes the scalar
+leading symbol on all $b$ positions, since the determinant is linear
+on increments strictly beyond the half index and the other coefficient
+has smaller level. The dual test convention is the same in $f$ and $f^b$.
+Tame twists preserve these polynomials.
+
+Apply the endpoint law to $B$ against $L\chi$ and $L$. The two
+evaluations of $H_{B,1}$ cancel. This gives
+\[
+ \frac{\gamma(LB\chi)}{\gamma(LB)}
+ =d(\chi)^{b-1}\frac{d(\chi\rho)}{d(\rho)}
+ =d(\chi)^b.
+\]
+Now compare $U$ against $LB$ and against $L$. Multiplicativity of
+$H_{U,1}$ gives
+\[
+ \frac{\gamma(LUB)}{\gamma(LB)^u}
+ =d(\chi)^b H_{U,1}(f^b)
+ =\left(\frac{\gamma(LU)}{\gamma(L)^u}\right)^b .
+\]
+All Euler factors here are one. The same proof applies when one row
+is tame, using its trivial endpoint character.
+\end{proof}
+
+For \eqref{eq:contact} take $L=\lambda$, $B=V^\sigma$, and use
+$\xi(t)=1$. The digit is one. In the conductor-two Tate sum,
+summing over the first principal coefficient at a fixed residue
+representative $w$ gives zero unless $\bar w=1$. Thus $d(\mu)=\mu(t)$
+for tame $\mu$. Also $\lambda^\sigma=\lambda^{-1}$ and
+$\lambda(-1)=1$, so $W(\lambda)^2=1$ by the functional equation.
+Consequently
+\[
+ \gamma_E(z,\lambda P)=
+ q_E^{8(1/2-z)}\det U(t)^2\det V(t)^4
+ \begin{cases}
+  1,&\Sw U\le 2,\\
+  H_{U,1}(1+T^2),&\Sw U=3 .
+ \end{cases}
+\]
+Indeed $H_{B,1}$ factors through $G_1$ and the same is true for
+$H_{U,1}$ at Swan at most two. At Swan three its square on $1+T$
+is its value on $1+T^2$ in $G_3$. This is a sign and depends only
+on $U$. In the split quartic model of Swan three, its value is
+$\psi_{k_E}(\overline{t^2 a_3})$. The logarithmic derivative vanishes,
+$t^2\beta^2$ has shift $1/2>3/8$, and Newton's identity gives
+$\overline{t^2\Tr(A^3)}=\overline{t^2a_3}$ by the valuation bounds.
+
+% visual:start residual-square
+In Figure~\ref{fig:residual-square} we compare the strict sum condition
+with \eqref{eq:mixed} at the levels $a$ of $U$ and $\beta$ of $B$.
+For $\beta=1/2$ the strict inequality fails at quartic Swan
+conductors two and three.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1pt,y=1pt]
+  \fill[sea!11] (0,0)--(100,0)--(0,100)--cycle;
+  \fill[rust!9] (0,100)--(100,100)--(100,0)--cycle;
+  \draw[guide,densely dashed] (0,100)--(100,100)--(100,0);
+  \draw[ink,->] (0,0)--(115,0) node[right] {$a$};
+  \draw[ink,->] (0,0)--(0,115) node[above] {$\beta$};
+  \draw[ink,line width=.8pt] (0,100)--(100,0);
+  \node[sea] at (30,21) {$a+\beta<1$};
+  \node[rust] at (71,81) {$a+\beta>1$};
+  \draw[guide,densely dotted] (0,50)--(100,50);
+  \node[below left] at (0,0) {$0$};
+  \node[left] at (0,100) {$1$};
+  \node[left] at (0,50) {$1/2$};
+  \node[below] at (100,0) {$1$};
+  \fill[sea] (25,50) circle (2.6);
+  \fill[ink] (47.5,47.5) rectangle ++(5,5);
+  \fill[rust] (75,53.6)--(78.6,50)--(75,46.4)--(71.4,50)--cycle;
+  \draw[guide,->] (107,50)--(140,50);
+  \begin{scope}[shift={(162,0)}]
+    \node[ink] at (100,112) {Quartic $U$ against quadratic $B$ at $\beta=1/2$};
+    \foreach \i in {1,2,3} {
+      \draw[guide!55,densely dotted] (50*\i,13)--(50*\i,85);
+      \node at (50*\i,93) {$\i$};
+    }
+    \node[anchor=east] at (-10,93) {$\Sw U$};
+    \node at (0,93) {$0$};
+    \draw[sea,line width=1.3pt] (0,66)--(100,66);
+    \fill[sea] (0,66) circle (2);
+    \draw[sea,fill=white,line width=1pt] (100,66) circle (2.6);
+    \node[above,sea,fill=white] at (50,67) {Strict sum};
+    \draw[ink,line width=1.3pt] (0,37)--(200,37);
+    \fill[ink] (0,37) circle (2);
+    \draw[ink,fill=white,line width=1pt] (200,37) circle (2.6);
+    \node[above,ink,fill=white] at (100,38) {Endpoint law};
+    \fill[sea] (50,13) circle (2.6);
+    \fill[ink] (97.5,10.5) rectangle ++(5,5);
+    \fill[rust] (150,16.6)--(153.6,13)--(150,9.4)--(146.4,13)--cycle;
+    \node[left] at (-10,0) {$a$};
+    \foreach \i/\s in {0/0,1/{1/4},2/{1/2},3/{3/4},4/1}
+      \node at (50*\i,0) {$\s$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The diagonal $a+\beta=1$ bounds the strict sum argument.
+The endpoint law covers the entire square $0\le a,\beta<1$.
+For $L=\lambda$ the diamond marks the case with the extra factor
+$H_{U,1}(1+T^2)$.}
+\label{fig:residual-square}
+\end{figure}
+\raggedbottom
+% visual:end residual-square
+
+\begin{corollary}\label{cor:larger}
+Let $L$ be an irreducible Weil row of level $y>0$, and let $U,B$ be irreducible Weil rows of ranks $u,b$, respectively.
+If the levels of $U,B$ are $a,\beta$ with
+$a<1/h\le y$, $\beta<y$ for some positive integer $h$, then
+$\eps(L(U-u)(B-b))=1$.
+\end{corollary}
+\begin{proof}
+The character $\chi=\det U$ is tame. The differences $\chi-1$ and
+$B-b$ have gaps with sum at least $y+(y-\beta)>y$ against $L$.
+By \cite[Theorem 4.9]{DH} this gives
+$\gamma(LB\chi)/\gamma(LB)=(\gamma(L\chi)/\gamma(L))^b$.
+By multiplicativity it remains to show $R(U,LB)=R(U,L)^b$.
+All summands $D$ of $LB$ have level $y$. If $1/h<y$ both sides
+are one by Theorem~\ref{thm:cut}. At equality we claim
+$\prod_D f_D=f_L^b$, with multiplicities, for the transformed
+polynomials in Section~\ref{sec:boundary}.
+
+At $h=1$ restriction to the last positive group gives this directly.
+For $h>1$ use $\operatorname{Hom}(L^\vee\otimes D,B)\ne0$. It gives
+a strict Swan drop from $y\dim L\dim D$ since every break is at most
+$y$ and the quotient has smaller break. There is likewise a drop
+for $L^\vee\otimes L$. Use length-one transfer if needed. Apply the
+equal-level Swan identity in Lemma~\ref{lem:rec} with the same first
+row $L^\vee$ in both comparisons. The drop persists under a step:
+for rows $A,C$ of equal level $x<1$ the virtual Swan on the left is
+$\Sw(AC)-\dim A\,\Sw C$, and on the right it is
+$\Sw(A'C')-\dim A'\,\Sw C'$ since the remainder of the first
+transform is tame of rank $-\dim A'$. No epsilon comparison at equal
+levels is used. After $h-1$ steps the level is one. A drop there means
+that opposite digits meet. Since each row has one orbit of digits,
+each transformed $D$ has the same digit orbit as the transformed
+$L$, with possibly different multiplicity. Its polynomial has degree
+$\dim D/h$. Summing degrees proves the claim, and the endpoint
+character proves the identity.
+\end{proof}

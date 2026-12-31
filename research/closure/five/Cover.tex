@@ -1,0 +1,28 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+\foreach \x/\txt in {0/{Original rows},4.15/{Fourier variable $u$},8.25/{Cubic cover $w^3=u$}}{
+  \node[text=guide] at (\x,0) {\txt};
+}
+\draw[guide!45] (-1.45,-.32)--(11.96,-.32);
+\node[text=ink] at (0,-.94) {$X\ (8,5)$};
+\node[text=ink] at (4.15,-.94) {$V\ (3,5)$};
+\node[text=ink] at (8.25,-.94) {$\eta\ (1,5)$};
+\draw[ink,->] (3.30,-.94)--node[above] {$\FT^{-1}$}(.94,-.94);
+\draw[ink,->] (7.36,-.94)--node[above] {$\ind_{w/u}$}(5.02,-.94);
+\node[text=sea] at (0,-2.22) {$Y\ (s+1,s)$};
+\node[text=sea] at (4.15,-2.22) {$\xi\ (1,s)$};
+\node[text=sea] at (8.25,-2.22) {$\rho\ (1,3s)$};
+\draw[sea,->] (1.22,-2.22)--node[above] {$\FT$}(3.31,-2.22);
+\draw[sea,->] (5,-2.22)--node[above] {$\xi\circ N_{w/u}$}(7.30,-2.22);
+\draw[guide!75] (9.30,-.94)--(9.62,-.94)--(9.62,-2.22)--(9.30,-2.22);
+\draw[rust,->] (9.62,-1.58)--(10.22,-1.58);
+\node[align=center,text=rust] at (11.15,-1.58) {$\eta\rho$\\Swan $3s$};
+\end{tikzpicture}
+\caption{For the two interior levels, $s=2,3$. Pairs give rank
+and Swan conductor. Read the top row from right to left to
+construct $X$ up to unramified twist. In the lower row the test
+$Y$ transforms to a line $\xi$, whose pullback is $\rho$.
+Since $3s>5$, twisting $\rho$ by $\eta$ preserves its Swan
+conductor.}\label{fig:five-cover}
+\end{figure}

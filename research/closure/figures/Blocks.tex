@@ -1,0 +1,31 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[plate,x=1cm,y=1cm]
+ \node[anchor=east,text=guide] at (-.42,.39) {Paired};
+ \node[anchor=east,text=guide] at (-.42,-2.44) {Collected};
+ \foreach \i in {0,...,7}{
+   \pgfmathtruncatemacro{\j}{int(\i/2)}
+   \pgfmathtruncatemacro{\k}{mod(\i,2)}
+   \pgfmathtruncatemacro{\slot}{\j+4*\k}
+   \ifnum\k=0 \def\tone{ink}\def\lit{x}\else\def\tone{sea}\def\lit{y}\fi
+   \pgfmathsetmacro{\a}{1.27*\i}
+   \pgfmathsetmacro{\b}{1.27*\slot}
+   \draw[white,line width=2.6pt] (\a,0)..controls (\a,-.79) and (\b,-1.25)..(\b,-2.05);
+   \draw[->,\tone] (\a,0)..controls (\a,-.79) and (\b,-1.25)..(\b,-2.05);
+   \node[text=\tone] at (\a,.39) {$\lit_{\the\numexpr\j+1\relax}$};
+   \node[text=\tone] at (\b,-2.44) {$\lit_{\the\numexpr\j+1\relax}$};
+ }
+ \foreach \j in {0,1,2,3}{
+  \draw[guide] (2.54*\j-.47,.63)--++(0,.14)--++(2.21,0)--++(0,-.14);
+ }
+ \foreach \start/\tone/\desc in {-.47/ink/{first coordinates},4.61/sea/{second coordinates}}{
+  \draw[\tone] (\start,-2.7)--++(0,-.13)--++(4.75,0)--++(0,.13);
+  \node[text=\tone] at (\start+2.375,-3.19) {\desc};
+ }
+ \draw[rust,line width=.9pt] (4.445,-2.7)--(4.445,-2.15);
+\end{tikzpicture}
+\caption{Regrouping the entries of four two-dimensional blocks.
+After the permutation the middle Whittaker entry joins $x_4$ to
+$y_1$. It is the $(4,1)$ entry of the upper right block in the
+collected coordinates.}\label{fig:blocks}
+\end{figure}
