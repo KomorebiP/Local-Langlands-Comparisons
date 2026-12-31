@@ -1,0 +1,928 @@
+{
+  "regular_gauss": {
+    "1": [
+      4,
+      -4,
+      -2,
+      2,
+      -4,
+      2,
+      0,
+      -2
+    ],
+    "3": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "7": [
+      -2,
+      4,
+      2,
+      -2,
+      4,
+      -2,
+      0,
+      2
+    ]
+  },
+  "shells": {
+    "Z/4": {
+      "elliptic": {
+        "direct_by_i": [
+          [
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "dual_by_i": [
+          [
+            0,
+            32,
+            0,
+            32
+          ],
+          [
+            0,
+            64,
+            0,
+            64
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "direct_differences": [
+          16,
+          0,
+          0
+        ],
+        "dual_differences": [
+          0,
+          0,
+          -64
+        ]
+      },
+      "scalar": [
+        {
+          "e": 0,
+          "direct": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "dual_integral_H": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "dual_pole_H": [
+            0,
+            32,
+            0,
+            0
+          ],
+          "dual_supported": 96
+        },
+        {
+          "e": 1,
+          "direct": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "dual_integral_H": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "dual_pole_H": [
+            0,
+            32,
+            0,
+            0
+          ],
+          "dual_supported": 96
+        }
+      ]
+    },
+    "F2[t]/t^2": {
+      "elliptic": {
+        "direct_by_i": [
+          [
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "dual_by_i": [
+          [
+            0,
+            32,
+            0,
+            32
+          ],
+          [
+            0,
+            64,
+            0,
+            64
+          ],
+          [
+            0,
+            64,
+            0,
+            0
+          ]
+        ],
+        "direct_differences": [
+          16,
+          0,
+          0
+        ],
+        "dual_differences": [
+          0,
+          0,
+          64
+        ]
+      },
+      "scalar": [
+        {
+          "e": 0,
+          "direct": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "dual_integral_H": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "dual_pole_H": [
+            0,
+            32,
+            0,
+            0
+          ],
+          "dual_supported": 96
+        },
+        {
+          "e": 1,
+          "direct": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "dual_integral_H": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "dual_pole_H": [
+            0,
+            32,
+            0,
+            0
+          ],
+          "dual_supported": 96
+        }
+      ]
+    }
+  },
+  "coverage": {
+    "direct-level-one": 20,
+    "direct-equal": 8,
+    "quartic": 28,
+    "quartic-orientation": 1
+  },
+  "arithmetic_targets": [
+    {
+      "row": "L1",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L1",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L1",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L1",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L1",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L3",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L3",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L3",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L3",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L3",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L7",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L7",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L7",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L7",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "L7",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 0,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "X",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 1,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "X",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 1,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "X",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 1,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "X",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 1,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "X",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 1,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-level-one"
+    },
+    {
+      "row": "B*",
+      "test": "T",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B*",
+      "test": "D",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 10,
+      "exponent": 2,
+      "phase_index_mod_24": 12,
+      "root": "-1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B*",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B*",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B*",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B*",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B*",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "quartic"
+    },
+    {
+      "row": "B0",
+      "test": "T",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B0",
+      "test": "D",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B0",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B0",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B0",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 12,
+      "root": "-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B0",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 4,
+      "root": "-zeta3^-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B0",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 20,
+      "root": "-zeta3",
+      "proof": "quartic"
+    },
+    {
+      "row": "B1",
+      "test": "T",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B1",
+      "test": "D",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B1",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B1",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B1",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 12,
+      "root": "-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B1",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 4,
+      "root": "-zeta3^-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B1",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 20,
+      "root": "-zeta3",
+      "proof": "quartic"
+    },
+    {
+      "row": "B2",
+      "test": "T",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B2",
+      "test": "D",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "direct-equal"
+    },
+    {
+      "row": "B2",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B2",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B2",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 12,
+      "root": "-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B2",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 4,
+      "root": "-zeta3^-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "B2",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 20,
+      "root": "-zeta3",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "T",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 12,
+      "exponent": 4,
+      "phase_index_mod_24": 12,
+      "root": "-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "D",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 11,
+      "exponent": 3,
+      "phase_index_mod_24": 9,
+      "root": "zeta8^3",
+      "proof": "quartic-orientation"
+    },
+    {
+      "row": "P",
+      "test": "1",
+      "rank_test": 1,
+      "swan_row": 2,
+      "swan_test": 0,
+      "conductor": 6,
+      "exponent": 2,
+      "phase_index_mod_24": 18,
+      "root": "-i",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "chi",
+      "rank_test": 1,
+      "swan_row": 2,
+      "swan_test": 1,
+      "conductor": 8,
+      "exponent": 4,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "Dchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "Tchi",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "S0",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 0,
+      "root": "1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "S1",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 16,
+      "root": "zeta3^-1",
+      "proof": "quartic"
+    },
+    {
+      "row": "P",
+      "test": "S2",
+      "rank_test": 2,
+      "swan_row": 2,
+      "swan_test": 2,
+      "conductor": 16,
+      "exponent": 8,
+      "phase_index_mod_24": 8,
+      "root": "zeta3",
+      "proof": "quartic"
+    }
+  ]
+}

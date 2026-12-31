@@ -1,0 +1,133 @@
+\section{An arithmetic calculation on 212 octic families}\label{sec:monomial-local}
+
+We now evaluate the eleven tests on a collection of explicitly induced octics. The computation uses finite rings, traces, determinants and sums in $\mathbf Z[\zeta_{16}]$. The two sides of each equality are evaluated separately. The argument does not use the global comparison in the subsequent sections.
+
+\begin{theorem}\label{thm:certified}
+For each octic in the $212$ unramified families of Table~\ref{tab:inducing}, the eleven line identities in Theorem~\ref{thm:eleven} hold. Together with the preceding arithmetic results this proves the desired sign comparisons for those families. On the remaining $44$ families at most $174$ comparisons suffice.
+\end{theorem}
+
+\subsection{Input fields}
+For a row of the table put $P(T)=1+\sum_{i\in I}T^i$, let $g$ be the least odd index in $I$, and put
+\[
+             L=F(b),\qquad b^8=-2P(b).
+\]
+We take all lines $\alpha$ of break $9-g$ with $\alpha(b)=1$ and form $X'=\Ind_{L/F}\alpha$. We center $X'$ by an unramified twist. In the calculations we can do so by removing the prime determinant power.
+
+\begin{table}[ht]
+\centering\small
+\caption{The columns count inducing lines and newly distinguished unramified octic families in the order of evaluation. The last column uses the four measured probe values.}\label{tab:inducing}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$I$ & Last permutation break & $9-g$ & Lines & New families\\
+\midrule
+$1$ & $1/7$ & 8 & 128 & 128\\
+$3$ & $3/7$ & 6 & 32 & 32\\
+$2,3$ & $1/2$ & 6 & 32 & 16\\
+$2,3,4$ & $1/2$ & 6 & 32 & 16\\
+$5$ & $5/7$ & 4 & 8 & 8\\
+$4,5$ & $5/7$ & 4 & 8 & 8\\
+$7$ & $1$ & 2 & 2 & 1\\
+$4,7$ & $1$ & 2 & 2 & 2\\
+$6,7$ & $1$ & 2 & 2 & 0\\
+$4,6,7$ & $1$ & 2 & 2 & 1\\
+\midrule
+Total & & & 248 & 212\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here are details verifying the breaks. For $f(Z)=Z^8+2P(Z)$, the coefficient of $Z^i$ in $f(b+Z)$, $i>0$, has valuation
+\[
+ v_i=\min_{j\in I\cup\{8\},\ j\ge i}
+ \left(j-i+8\left(v_2\binom ji+{\bf1}_{j\ne8}\right)\right)
+\]
+in $L$. There is no tie because the residues modulo eight are distinct. Thus $v_1=7+g$ is the different exponent and
+$\kappa=\max_{i\ge2}(v_1-v_i)/(i-1)$ is the largest contact between $b$ and a distinct conjugate, by the Newton polygon. The last permutation break is $(v_1+\kappa)/8-1$. To recall the latter formula, pass to the Galois closure over the maximal unramified base. For a nontrivial coset of the stabilizer, evaluation of its prime polynomial gives the average of the ramification numbers in that coset as the contact of the conjugate primes downstairs. Indeed for a top prime $z$ take its Eisenstein polynomial over the field fixed by the stabilizer and evaluate at $\sigma z$. Comparing with the conjugate polynomial, the constant coefficient, a prime of the fixed field, gives the least valuation, since the higher coefficient differences are multiplied by positive powers of $z$. Factoring the polynomial gives the sum over the coset. At the final lower index $\ell$ a coset attaining that index therefore has contact $1+\varphi_H(\ell)$, where $H$ is the inertia stabilizer and $\varphi_H$ its Herbrand function. This is the largest contact, by the lower filtration on the cosets. It is $1+\Psi_{L/F}(t)$ at the last upper permutation break $t$. On the last affine segment $\Psi_{L/F}(s)=8(s+1)-1-v_1$, giving the stated formula.
+
+In particular $\Psi_{L/F}(9/8)=9-g$ strictly beyond the last permutation break. Every constituent of $X'$ has slope $9/8$ by restriction to the last acting upper group. Swan integrality forces irreducibility. There are $2^{8-g}$ choices of the unit character. For this enumeration one can use the binary polynomial units through degree $9-g$. Carries in positive degrees first cost nine or more, and $2\equiv b^8\bmod b^9$.
+
+\subsection{Permutation contribution}
+Write $Q=\Ind_{L/F}\one$, and let $Y$ be the induction from $K$ of the line $\gamma$ in a column of Theorem~\ref{thm:eleven}. The fields $K,L$ are linearly disjoint, since $K$ is unramified or totally ramified cubic. Put $C=KL$ and write subscripts for restriction. The projection formula gives
+\[
+ \frac{W_F(X'Y)}{W_F(QY)}
+          =\frac{W_C(\alpha_C\gamma_C)}{W_C(\gamma_C)} .
+\]
+All trace characters are taken from $\psi_F(x)=\exp(2\pi i\{x/2\}_2)$, where braces denote the dyadic fractional part. The center of the virtual difference is the restriction of $\alpha$ to $F^\times$. For $w=\Sw(Y)$ the normalized reading of the centered octic is consequently
+\begin{equation}\label{eq:raw}
+ \underbrace{\alpha(2)^{-w}\frac{W_C(\alpha_C\gamma_C)}{W_C(\gamma_C)}}_{\text{raw reading}}
+ \cdot\underbrace{\frac{W_F(QY)}{W_F(Y)^8(\det Q)(2)^w}}_{\text{permutation contribution}} .
+\end{equation}
+We have $\alpha(2)=\alpha(-1/P(b))$. Below permutation break one the second factor is one by stability across level one, after removing the unramified determinant. This uses the arithmetic restriction theorem of \cite{E}.
+
+At permutation break one write $P=1+c_4T^4+c_6T^6+T^7$. The weak digits of $Q$, counted with the zero digit, are the eight solutions of
+\[
+                     d^8+c_6d^4+c_4d^2+d=0 .
+\]
+Indeed over unramified constants the norm of $1+b[z]$ has first digit
+$z^8+c_4z^4+c_6z^2+z$. The trace annihilator equation, raised to the eighth power, is the displayed equation. The restriction of a weak digit line has break at most one since $\Psi_{L/F}(1)=1$. Its value on $b$ is one since $N(b)=2$. Frobenius reciprocity now supplies eight distinct lines over unramified constants containing the roots. Each has multiplicity one, and the action of Frobenius on the corresponding weight spaces gives the usual digit inductions up to unramified twists. On normalizing the prime determinants these twists cancel. Thus the permutation contribution is the product of the centered digit factors for
+\[
+          P_Q(T)=\prod_d(1+dT)=1+c_6T^4+c_4T^6+T^7.
+\]
+Here we evaluate even the higher degree digit products directly, without a rank-seven correspondence.
+
+\subsection{Raw sums and label recovery}
+We give the details needed to reproduce \eqref{eq:raw}. For an unramified column use the polynomial $p$ specified by its binary mask, lifted with coefficients zero and one. In the unramified ring let $S$ be its root. Choose the line trivial on the prime and residue roots with
+\[
+             \gamma(1+2u)=i^{\operatorname{Tr}(S(u-u^2))}.
+\]
+The exponent is additive modulo four for the law $u+v+2uv$, and the leading digit is $\bar S$. For a cubic column take $\gamma(\pi)=\gamma(1+\pi^3)=\gamma(1+\pi^6)=1$, $\gamma(1+\pi)=\zeta_8^j$ with $j$ as listed in Theorem~\ref{thm:eleven}, and $\gamma(1+\pi^5)=-1$ exactly at break five.
+
+Write $z=b$ in the unramified case and $z^3=b$ in the cubic case. Set $e=8,G=g$ or $e=24,G=3g$, respectively. Then $z^e=-2P(z^{e/8})$ and the absolute different exponent is $e+G-1$. If the line upstairs has break $m$ the Tate multiplier is $z^{-m-G}$. In the unramified high tests $m=16-g$. In the cubic tests of break $j$ we have $m=8j-3g$ by the tame change of index and the last affine segment. The exterior factor of the quotient is one since the norm of $z$ to $L$ is $b$ in the cubic case and $b^{[K:F]}$ otherwise.
+
+For the four label probes use unramified fields of degrees $1,2,3,3$ and weak digits the inverse roots of their indicated polynomials. Divide the sum for $\alpha_C$ times the weak pullback by the sum for $\alpha_C$. Both have break $m=9-g$. In fact the weak pullback has break at most $\Psi_{L/F}(1)=8-g$. The exterior weak value is one. Unramified restriction and induction cancel the standard phases and permutation signs as in Arithmetic (4), giving precisely the four readings. We recover $H$ by the four-probe table of Split and hence $A_H$.
+
+In all these sums, put $l=\lfloor m/2\rfloor+1$ and $r=m+1-l$. For the line $\rho$ on $C$, find the unique unit class $v\bmod U^r$ satisfying
+\[
+       \rho(1+s)=\psi_C(z^{-m-G}vs)\qquad (s\in\mathfrak p_C^l).
+\]
+Testing the additive basis of each grade from $m$ down to $l$ determines one residue digit at a time. Evaluate
+$\rho(u)^{-1}\psi_C(z^{-m-G}u)$ on the lifts of $v$ modulo $U^l$ and sum. This is the Tate sum with the common positive factor removed. There are one or $|k_C|$ terms. The quotient is found by exact shifts of the integral basis of $\mathbf Z[\zeta_{16}]$. The script checks uniqueness of the stationary digits and the squared length of the vector of coefficients.
+
+For clarity we record how the two norm calculations are implemented.
+\begin{itemize}
+\item In the unramified case, for the generator $1+S^i b^j$, compute the norm down either side by the elementary symmetric functions of the $i$th powers of the conjugates of $S$, or the $j$th powers of the conjugates of $b$. Newton identities compute these over the integers. A coefficient unit has eighth-power norm to the unramified field, hence is killed by the line there.
+\item In the cubic case the norm of $1+z^j$ to $L$ is $1+b^j$ for $3\nmid j$, and $(1+b^{j/3})^3$ otherwise. To the cubic field compute the determinant on $1,z,\ldots,z^7$ using $z^8=-\pi P(z^3)^{1/3}$. The cube root with constant one exists by recursive division by three. Each substitution gains a power of $\pi$. Modulo $8=\pi^9$ we discard monomials $\pi^i z^j$ for $8i+j\ge72$. This exceeds the needed precision modulo $\pi^7$.
+\end{itemize}
+The additive traces are Newton power sums, with negative powers obtained from the same monic equation divided by powers of $z$.
+
+\subsection{Independent lower calculation}
+For the unramified test with residue size $q$ put
+$u_S=(S^{q-1}-1)/2$. Write $A=1+a_1T+a_2T^2+\cdots$. The exponent of the product $J_Y(A)$ modulo sixteen is
+\begin{equation}\label{eq:lowerline}
+       8a_1\operatorname{Tr}(u_S)
+          -4(a_1-2a_2)\operatorname{Tr}(S^{-1}).
+\end{equation}
+Indeed in the conductor-three Tate sum the stationary class is $S(1+2u)$. After removal of its constant phase the summand is $i^{\operatorname{Tr}(Su^2)}$. A weak digit $d$ adds its value on $S$ and the linear sign on $u$. Complete the square by translation by $d/S$ with any integral lift of $d$. The extra power of $i$ is $-\operatorname{Tr}(d^2/S)$. The weak value on $S$ is the sign with exponent $\operatorname{Tr}(d u_S)$ modulo two. After summing through the residue orbits, the sum of the lifted squares modulo four is $a_1-2a_2$ by elementary symmetric functions. This computation in the tensor product of the two unramified rings handles common residue subfields as well. Both sides of the unramified induction signs have even test break.
+
+For the cubic test, factor $A$ into digit orbits. For a factor of degree $n$ take the unramified degree-$n$ extension of $R$ and divide the weakly twisted Tate sum there by the untwisted one. The induction sign $(-1)^{(n-1)j}$ cancels the centering sign of the digit probe. In the two sums use units $1+\pi u+\pi^2 v$ with lifted residue coefficients. Orthogonality over $U^3$ fixes the constant coefficient one. At break four it fixes $\bar u=d$ and leaves $\bar v$ free, where $d$ is the twisting digit, zero for the untwisted sum. At break five it gives $\bar u=j_0+1$ modulo two and $\bar v=d$, where $\gamma(1+\pi)=\zeta_8^{j_0}$. These equations follow by evaluating the three grades starting at $1+\pi^3$, using $(1+\pi)^4\equiv1+\pi^4+\pi^5\bmod\pi^6$. The weak digit reads $\bar u^3+\bar u\bar v$ by the tame norm. Compute the other character by the unramified norm, the determinant of multiplication modulo $4$. The additive exponent modulo sixteen is $12\operatorname{Tr}(u)$ at break four and $12\operatorname{Tr}(v)$ at break five.
+
+\begin{proof}[Proof of Theorem~\ref{thm:certified}]
+The script \file{monomial.py} forms the ten fields in the indicated order and enumerates all $248$ inducing characters. It computes the four readings and the raw quotients. Independently \file{lower\_values.py} computes the digit products, once with $P_Q$ if required and once with $A_H$. In each of the $248\cdot11=2{,}728$ comparisons the sum of the raw and permutation exponents equals the exponent for $A_H$ modulo sixteen. The readings give $212$ distinct labels. Dropping the permutation term fails in eight comparisons, all with last permutation break one. The result uses the corrected values throughout.
+
+Applying Theorem~\ref{thm:eleven} and deleting these labels from the simultaneous comparison list leaves $119$ unramified line entries and $21+34$ cubic entries. They occupy $17$ representative octic rows. This gives the upper bound $174$. The table \file{after\_tate.csv} retains the fixed rows. Section~\ref{sec:fixed-local} treats those rows arithmetically.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+\fill[sea] (0,44) rectangle (286.2,63);
+\fill[rust] (286.2,44) rectangle (345.6,63);
+\node[white] at (143,53) {$212$ families evaluated};
+\node[white] at (316,53) {$44$};
+\node[anchor=west,ink] at (0,77) {Octic families before symmetry reduction};
+\fill[ink] (0,0) rectangle (236.36,18);
+\fill[sea] (236.36,0) rectangle (278.07,18);
+\fill[rust] (278.07,0) rectangle (345.6,18);
+\node[white] at (118,9) {$119$};
+\node[white] at (257,9) {$21$};
+\node[white] at (312,9) {$34$};
+\node[anchor=west,ink] at (0,31) {Comparisons before quadratic induction};
+\end{tikzpicture}
+\caption{The lower bar counts unramified lines, cubic lines of break four and cubic lines of break five, in that order. The bars have different denominators. Section~\ref{sec:fixed-local} removes a further $60$ comparisons.}
+\end{figure}
+

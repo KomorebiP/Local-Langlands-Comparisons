@@ -1,0 +1,125 @@
+\section{Finding the inducing fields}\label{sec:struct}
+We work over $F=\Q_2$. In this section and the next we settle the $114$ identities by a uniform calculation of the product in Section~\ref{sec:fixed-local}. We use the equal-characteristic formulas of Arithmetic, including their geometric inputs. No comparison of globally induced automorphic representations enters this argument.
+
+\begin{theorem}\label{thm:structure}
+For the $32$ remaining families with $A=1+T^2+cT^4$ we have
+\[
+ X=\Ind_{B/F}V,\qquad b^4=-2(1+b),\quad B=F(b),\quad
+ \dim V=2,\quad \Sw_B V=7.
+\]
+For the other six, over an odd unramified extension $T/F$ there is a weakly ramified field $M/T$ of degree eight and a line $\alpha$ of break two with $X|_T=\Ind_{M/T}\alpha$.
+\end{theorem}
+
+\subsection{The primitive alternative}
+Consider the first $32$. Their restrictions have no ramified quadratic self-twist over any unramified extension. Thus for the finite linear wild image $G$, a tame-invariant central involution of its projective image is impossible. Indeed extend the constants until Frobenius fixes it too. Its lifts span a sign line under conjugation since their squares are scalar. This produces a quadratic self-twist nontrivial on wild inertia by irreducibility of the wild action.
+
+Suppose $X$ primitive, admitting no nontrivial transitive direct sum decomposition. Every characteristic abelian subgroup of $G$ is central by its weight spaces. Thus $G$ has class two by the penultimate lower central term argument of Section~\ref{sec:four-local}. Commutators have exponent dividing eight by determinants. Fourth powers therefore commute and generate a central subgroup, so commutators have exponent dividing four. Repeating with squares gives
+\[
+                     P=G/Z(G)\simeq\F_2^6
+\]
+with its perfect alternating commutator form. The character vanishes off the center, so $|P|=8^2$. Every Weil-stable subspace of $P$ is nondegenerate. Otherwise its radical lifts to a noncentral abelian normal subgroup, again giving a decomposition.
+
+The cyclic tame action on $P$ has odd order $e$ and no fixed vectors. After a tame extension of index $e$ and sufficiently large unramified extension the projective image is exactly $P$. Indeed its projective centralizer is $P$ by the commutator pairing, as in Section~\ref{sec:four-local}. Call the resulting field $E$. The positive jumps of this projective quotient are integers by its elementary abelian characters. They are strictly below $9e/8$ since the last group acts by scalars on the original octic. Each jump is odd by squaring units below $2e$, and none is divisible by $e$. In fact the tame action on leading characters is by the $j$th power of a primitive $e$th root at jump $j$, up to inversion. It is semisimple and fixed-point-free also on subquotients.
+
+Split the ramification filtration of $P$ by orthogonal complements. Its groups are Weil-stable by normality and tame scaling. In each nondegenerate piece choose a Lagrangian and let $H$ be their sum. Let $L/E$ be the degree-eight subfield fixed by $H$ in the projective extension. The weight spaces give an inducing line $\chi$ over $L$. Write $j$ for the last projective jump, $\ell=\Psi_{L/E}(j)$, and $b'$ for the break of $\chi$. The quotient $P/H$ retains each jump with half the dimension of its graded piece. Thus
+\[
+                   b'=\ell+9e-8j.
+\]
+Choose an element $g$ in the last group of $\operatorname{Gal}(L/E)$ pairing nontrivially with the last component of $H$. Its lower index is $\ell$. The commutator description gives $\operatorname{br}(\chi^g/\chi)=\ell$ because the last group on restriction to $L$ is the intersection with $H$.
+
+In fact $b'=2\ell$. The lower bound follows from $g(u)/u\in U_L^{2\ell}$ for $u\in U_L^\ell$. For the reverse suppose $k=b'-\ell>\ell$. Then $k=9e-8j$ is odd. Write $g(z)/z\equiv 1+Cz^\ell\bmod z^{\ell+1}$ on a prime of $L$, with $C$ a unit. For residue lifts $d$ fixed by $g$ we have
+\[
+            \frac{g(1+dz^k)}{1+dz^k}\equiv1+Cd z^{b'}\pmod {z^{b'+1}}.
+\]
+Varying $d$ contradicts the break $\ell$ of the quotient character. We conclude
+\begin{equation}\label{eq:parity}
+                 9e=8j+\ell .
+\end{equation}
+A single jump gives $\ell=j=e$, excluded above. With several jumps $j<e$, since $\ell>j$. The pieces have dimensions two or four. A plane has tame order three. In dimension four we have two such planes as tame modules or a self-dual irreducible of order five, by Section~\ref{sec:four-local}. For $e=3$ only jump one is available. For $e=15$ the plane has jump five and the four-space jump three or nine, since the order on a grade $i$ is $e/\gcd(e,i)$. The respective final lower indices are $3+4(5-3)=11$ and $5+2(9-5)=13$. Neither satisfies \eqref{eq:parity}. This rules out primitivity.
+
+\subsection{The block field}
+Choose a system with the fewest blocks. The permutation action is primitive and solvable. Its minimal normal subgroup is elementary abelian and regular, since its orbits are blocks and an abelian transitive group acts regularly. Its centralizer in the permutation group equals itself. The wild image is transitive by wild irreducibility. It contains the regular subgroup, since otherwise the two normal subgroups would commute with trivial intersection. Its center contains a nontrivial normal subgroup inside that regular group and therefore contains the whole regular group. Hence the wild image is the translation group itself.
+
+The linear action on that group is irreducible. The tame fixed space is Frobenius stable. If it is the whole space, after extending constants the permutation action consists of translations. Their nontrivial sign characters are self-twists of the induction, impossible here. Thus there are four blocks with tame order three, or eight with tame order seven. Indeed the only other nontrivial odd possibility in dimension three has a fixed vector. In either case the permutation extension has one positive jump by irreducibility. For $r$ blocks the jump is $j/(r-1)$ with $j$ odd and not divisible by $r-1$, by the same leading-character argument as above. It is strictly below $9/8$ since the last scalar group fixes the blocks.
+
+For $r=8$ this leaves $j=1,3,5$. The field of one block has different exponent $7+j$ and the seven other conjugates of a prime have contact $1+j/7$ in the field valuation. Indeed they are equivalent under the point stabilizer since the tame group has order seven, and their contacts sum to the different exponent. In its Eisenstein polynomial the first odd index with coefficient of valuation one is $j$, by differentiation. For $j=3,5$ the coefficient of degree two cannot have valuation one. Otherwise the second coefficient after translating to the prime has valuation eight by the distinct residues of the terms, whereas the root contacts give a lower bound $6(1+j/7)>8$.
+
+We may thus replace the equation by one of the four equations of Section~\ref{sec:monomial-local} with $I=\{1\},\{3\},\{5\},\{4,5\}$. Indeed at a root of the new equation the old polynomial has valuation at least $8+j+1$. Subtracting the old different leaves at least two, strictly past the contact $1+j/7$. The nearest-root argument of Mixed identifies the fields. The inducing break is $9-j$, so all these line inductions have already been removed. For $r=4$ necessarily $j=1$, and the same argument gives $B$ as in Section~\ref{sec:four-local}. The inducing slope is $4(9/8)-1=7/2$. This proves the first assertion of Theorem~\ref{thm:structure}.
+
+Here are the three quadratic steps if one wants the individual quotients. Take $T=R T_3$, the compositum of the tame cubic and the unramified cubic. Put $y=\pi^2 u$ with $u^3-\pi^5u-1=0$ and $\bar u=1$. Then $y^3-8y-4=0$. Adjoin $s$ with $s^2=y$, then $b$ with
+\[
+             b^2-sb+(y+2/s)/2=0.
+\]
+The conjugate factor gives $b^4+2b+2$. Both steps have degree two since $[BT:T]=4$. The last step can be taken already over $E=BR$, before the unramified cubic extension. Write $z^3=b$ in $E$. Its absolute ramification index is twelve. Use
+\begin{equation}\label{eq:last-step}
+ v^2-v=z^{-j}+\sum_{\substack{0<i<j\\i\ \mathrm{odd}}}c_i z^{-i}+c_0,
+ \qquad c_i\in\F_2,\qquad j\in\{3,7,9\},
+\end{equation}
+using $0,1$ as lifts. Take the compositum with $T$ for the tower over $T$.
+
+To see completeness, if $V$ is imprimitive it is induced over a quadratic field of break one or three by the slope and squaring bounds. After tame restriction the break is three or nine. Otherwise its projective wild group is a four-group by the class-two argument in dimension two. The tame action has order one or three. It cannot be one. Indeed after unramified extension the projective quotient would then have a single jump $j'$ (a proper stable line already yields imprimitivity). Taking a Lagrangian line, the inducing break would be $7-j'$. The argument of \eqref{eq:parity} with $k=7-2j'$ odd gives $7-j'=2j'$, impossible. For tame order three pass to $E$. The Frobenius action on the four-group normalizes the original three-cycle and inverts it, so fixes a nonzero vector. This gives a quadratic self-twist over $E$. The single jump $j$ now satisfies $21-j=2j$ by the same argument over unramified constants, giving seven. An extra unramified sign on the self-twist does not affect the jump.
+
+For fixed $j$ the equations \eqref{eq:last-step} are distinct and exhaustive. For right side $a$ the square class is $1+4a$. Its first positive grade is the odd number $24-j<24$, impossible for a square at that grade. The break is $j$, since $z^{(j+1)/2}v$ is a prime whose conjugate differs by an element of valuation $j+1$ in the quadratic field. Taking ratios gives the same nonsquare argument at the highest differing polar term. A difference in the constant alone gives the unramified quadratic class by reduction of the corresponding Artin--Schreier equation. There are $2^{(j+1)/2}$ choices, the full count by the odd unit grades through $j$ and the two prime signs. The last inducing line has break $21-j$. It is the character on either eigenspace of the intertwiner. The product proof uses $V$ directly.
+
+\subsection{Translations for the other six}
+For these labels $H(g_2)=-1$ and $H(g_4)=1$. Write $H(g_3)=(-1)^k$, $H(g_5)=(-1)^h$. Over equal characteristic, in the Fourier variable $v=1/u$ let $\chi_j$ be the sign of the residue of $v^j\,d\log f$ on a unit $f$, using the absolute trace. On $g_r$ for odd $r$ this sign over the binary field is negative exactly for $r\mid j$. Thus removing $\chi_9\chi_3^{k+1}\chi_5^h$ leaves a character of break two with sign $-1$ at $g_2$. The correction of Mixed (M2) affects only the first grade.
+
+As in Section~\ref{sec:translations}, translate $v$ by $d$ over unramified constants. On $1+zu+\cdots$ the break-two factor changes by $(-1)^{\operatorname{Tr}(zd)}$. The logarithmic factors contribute the cross terms from $(v+d)^{1+2^a}$. Indeed logarithmic differentiation of the norm gives the trace, and the residue for $v^{2^a}$ is the $2^a$th power of that for $v$, by factoring the unit into linear factors to the required order. The constant term of the translating polynomial contributes zero. Invariance on units is therefore equivalent to
+\[
+ d+(k+1)(d^2+d^{1/2})+h(d^4+d^{1/4})+d^8+d^{1/8}=0 .
+\]
+After raising to the eighth power the operator is $p(\Phi)$ for $\Phi d=d^2$,
+\[
+ p(Z)=1+hZ+(k+1)Z^2+Z^3+(k+1)Z^4+hZ^5+Z^6 .
+\]
+Its kernel is six-dimensional, by separability of the additive polynomial of degree $64$. For $(k,h)=(0,0),(1,0),(1,1)$ the polynomials are respectively $\Phi_3\Phi_5,\Phi_9,\Phi_3^3$, now using subscripts for cyclotomic polynomials modulo two. They divide $Z^{4n}-1$ for $n=15,9,3$, respectively. Take $T=T_n$.
+
+The $64$ intertwiner lines on inertia exhaust the endomorphism space by their distinct characters. They transport on the common quotient of Mixed and are all weak. Consequently projective inertia is elementary abelian of order $64$. Indeed its conjugation representation is faithful and the six independent signs map inertia onto the dual of the digit space. The commutator pairing is perfect by Schur's lemma. Frobenius over $T$ acts on it with two-power order. Choose an invariant Lagrangian by successively taking a fixed line and its perpendicular quotient. The inverse image gives eight distinct weights, permuted simply transitively by the quotient translation group. These assertions follow also by conjugating one weight using the perfect pairing. Its stabilizer in the Weil group defines the field $M$, of degree eight with one jump one. The character on the weight line is $\alpha$, of break $1+8(9/8-1)=2$. This proves Theorem~\ref{thm:structure}. A Frobenius-stable complete flag on the quotient translation group exists by the same fixed-vector argument. Taking the subgroups for this flag together with a lift fixing the weight gives the three quadratic steps.
+
+
+\subsection{Equations and precision for the weak field}\label{sec:weak-equation}
+Use the auxiliary field of Mixed. First work with $\F_q$ containing the six-dimensional digit space and with $f$ a multiple of $n$. Write $u^q-u=-1/2$ as in Mixed. The translations fixing a chosen weight form a codimension-three space $H\subset\F_q$ stable under the $2^n$th power. A lift fixing the weight and inducing the $n$th Frobenius acts as $\sigma_c\Phi^n$ on the auxiliary field, for some $c\in\F_q$, where $\Phi$ fixes $u$. Put
+\[
+ L_H(Z)=\prod_{a\in H}(Z+a),\quad
+ Q(Z)=\prod_{w\in L_H(\F_q)}(Z+w)=Z^8+A'Z^4+B'Z^2+C'Z .
+\]
+Both polynomials are additive, by successively adjoining one binary generator to the kernel. Their coefficients lie in $\F_{2^n}$, $C'\ne0$, and $Q\circ L_H=Z^q-Z$. In a further finite residue extension choose $\delta^{2^n}+\delta=L_H(c)$ and put $d=Q(\delta)\in\F_{2^n}$. This extra constant extension permits any unramified part of the projective action. We can take its degree sufficiently divisible that the action factors through the compositum, since the inertia kernel already suffices. Over equal characteristic put
+\[
+ b_0^{-1}=L_H(u_0)+\delta,\qquad Q(b_0^{-1})=-1/t_0+d.
+\]
+The stabilizer is exactly the specified subgroup, by translation and Frobenius. For intermediate fields use the larger translation subspaces of the flag in the same equations.
+
+In mixed characteristic take the reciprocal of the nearby root of
+\[
+ \widetilde Q(b^{-1})=-1/2+[d],
+\]
+where coefficients in the additive polynomial are lifted multiplicatively. Indeed insert $w=[\delta]+\sum_i[l_i]u^{2^i}$ for $L_H(Z)=\sum_i l_i Z^{2^i}$. In the valuation with $v(2)=1$ the error has valuation at least $1/4$. Pure terms below degree $q$ with mismatched coefficients have degrees at most $q/2$ and coefficients divisible by two. Among cross terms of the eighth power with coefficient valuation one, the pattern is $4+4$ and the degree at most $3q/4$. All other terms satisfy the same bound or better. In the translated equation the coefficients are integral and the derivative a unit. Hensel lifting gives $v(b^{-1}-w)\ge1/4$. The stabilizer agrees by reduction of differences of the inverse roots. Hence this is the desired field $M$. With $z_K=1/u$ the units $b/z_K^{q/8}$ agree with their equal-characteristic partners to relative precision $3/8$ in ground valuation.
+
+The line $\alpha$ matches the line $\alpha_0$ on the corresponding weight of the unadjusted transport of $X$ at length three over $M$. Here is the precision check. In the common Galois extension of Mixed let $D'$ denote its ramification index over $M$. The prime comparison just proved is to exponent $3D'$ on top. Matching the Eisenstein equation over $M$ at length three therefore gives residual valuation at least $4D'$ on the corresponding prime, by division by its $D'$th power as in Mixed \S4. The last upper break over $M$ is two and
+$\Psi_{K/M}(3)=1+q/4<1+q/2$
+with the unramified enlargement understood. Both actions thus agree through the lower index at three, strictly after the last contact. The ordinary transfer identifies the same actions on the common quotient. This proves the line comparison, including Frobenius. The induced permutation representation also corresponds as a permutation of the weight spaces.
+
+
+\subsection{Selecting data from a label alone}
+The proof above starts with $X$. We record how to specify inducing data from a row without an oracle for $X$. We give finite searches, with no efficiency assertion. Unramified twists may be suppressed until the final centering.
+
+In the quartic branch take the fields $E(v)$ of \eqref{eq:last-step} over $R$ and enumerate the characters on the units modulo grade $22-j$, nontrivial on grade $21-j$, extended by one on the prime just specified. Induce to $F$ and take the irreducible constituents of dimension eight and Swan nine. The search has $4,16,32$ last fields in the three rows and $2^{20-j}$ lines per last field, before redundancies. The unramified cubic base change then gives the tower used in the product table.
+
+In the weak branch one may enumerate all three-dimensional invariant subspaces of the six-dimensional digit space, using their trace annihilators for $H$. Take a finite field containing the roots of the additive polynomial, with degree divisible by $n$, and allow all $d\in\F_{2^n}$ in the displayed equation. Indeed the digit space and the trace pairing determine the geometric permutation field, and the constant term allows all translations of Frobenius as above. For each field use all lines of break two trivial on the chosen prime, including all residue characters. Induce to $F$ and take its irreducible octic constituents of Swan nine. The prime normalization loses no unramified family, since every unramified character of the inducing field extends unramified to $F$.
+
+In both searches evaluate just the four probe readings by induction and the ordinary local constants of the candidates. Over each unramified probe base apply Brauer induction to the restricted octic on a finite quotient, after an unramified normalization if needed. Tensor the resulting expression by $\xi_d-\mathbf{1}$ and use the projection formula. Each summand is induced from a difference of two lines of virtual rank zero. The induction constants therefore cancel in the quotient, leaving line sums as in Arithmetic. Keep the specified label. Existence follows from the tower construction, and separation identifies the unramified family. In either branch the retained octic restricts to the indicated induction over the odd base by reciprocity and irreducibility on wild inertia. The product proof uses the compatible transported choice of weight field. No choice among multiple realizations can change the centered normalized product by the projection formula. The proof below avoids running these searches on individual labels.
+
+
+\subsection{Reproducible equation lists}
+The list \file{quartic\_fields.csv} gives the $52$ right sides of \eqref{eq:last-step}, including the inducing breaks and counts of prime-normalized lines. The list \file{weak\_fields.csv} gives the coefficients of $Q$ and invariant flags before choosing the constant $d$. We explain why the latter can be computed in a smaller field than the auxiliary field used in the proof.
+
+For a candidate three-space $D$ of digits, form
+\[
+ \prod_{r\in D}(Z+r)=Z^8+s_4 Z^4+s_2 Z^2+s_1 Z.
+\]
+Then $(C')^8=1/s_1$, $(B')^4=s_4/s_1$, $(A')^2=s_2/s_1$. Indeed over the constants of the auxiliary field the trace annihilator of $H$ is $D$. The polynomial $\sum_{i=0}^{f-1}(r Z)^{2^i}$ for $r\in D$ is invariant by $H$ and so factors through $L_H$. To see this, divide by the monic invariant polynomial $L_H$ successively. Each invariant remainder of degree less than $|H|$ is constant, by its values on $H$. The factor is additive by surjectivity over the algebraic closure, hence is of the form $h_r(Z)=l_1Z+l_2Z^2+l_4Z^4$. Now $h_r^2+h_r=r Q$ gives
+\[
+ l_1=r C',\quad l_2=r B'+l_1^2,\quad l_4=r A'+l_2^2,\quad l_4^2=r .
+\]
+Elimination gives the asserted coefficients. In particular they depend only on $D$ and are fixed by $\Phi^n$. In the three cases it suffices to use fields of degrees $15,9,12$, respectively. The script \file{equations.py} checks each of the $1,395$ three-spaces in each six-space, retaining $1,395$, $1,395$ and $15$, respectively. It verifies the four displayed identities for every digit in each retained space. A flag of digits gives the flag of translation subgroups by annihilators in reverse order. The lists include redundant candidates. Invariance alone does not test isotropy for the commutator pairing.
+

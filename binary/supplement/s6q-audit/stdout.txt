@@ -1,0 +1,13 @@
+Verified binary commutator and residue symbols, including quartic coefficients.
+Family-test pairs per choice of c: {2: 192, 3: 192}
+72 centered entries and all 72 Frobenius mates verified.
+34 entries and 34 Frobenius mates verified, all centered shifts.
+64 mixed evaluations, both inducing character choices.
+48 mixed drop comparisons, both tower choices.
+Matched torsion-two comparisons by calculation: [('exchanged-opposite', 12), ('exchanged-same', 12), ('leading', 192), ('nonbinary', 48), ('repeated', 16)]
+By pair Swan: [(18, 4), (20, 16), (22, 68), (24, 192)]
+All Frobenius mates agree. The six tied triples separate.
+70/70 induced families, 280/392 normalized expressions. 112 torsion-one expressions open.
+Best fixed probe counts with I and all four conductors: [17, 44, 59, 67, 70]
+All four quartics alone: 64. All unequal plus either quartic group: 68.
+Both lookup directions: 64 classes in one probe, 216 in two, given W.

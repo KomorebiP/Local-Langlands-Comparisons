@@ -1,0 +1,236 @@
+\section{Quartics of nonintegral level above the boundary}\label{sec:four-local}
+
+We continue with $F=\Q_2$. The arguments below concern the arithmetic
+quotient. For a finite extension $E/F$ write $D_E=D|_{W_E}$. A tame
+extension $T/F$ of odd degree can be used to prove that a sign is one.
+Indeed, for $U$ of slope $y>9/8$, the product of $D$ and
+$\Ind_{W_T}^{W_F}\one-[T:F]\one$ has trivial epsilon factor against
+$U$ by \cite[Th.~4.9]{DH}, since $9/8+0<y$. Hence
+\begin{equation}\label{eq:tame-four}
+ W_T(D_T\otimes U|_{W_T})=W_F(D\otimes U)^{[T:F]} .
+\end{equation}
+The trace character in induction may be changed freely because of the
+virtual dimension and determinant. We use odd degrees for this descent.
+Unramified extensions used just to measure breaks may have either parity.
+
+\begin{proposition}\label{prop:four-local}
+Let $V$ be an irreducible quartic over $F$ of slope
+$y=3/2,7/4$ or $9/4$. For a line $\eta$ of break at most two, allowing
+the trivial line, we have
+\[
+                 W_F(D\otimes V\eta)=1 .
+\]
+The same holds for $y=5/4$ when $\eta$ has break two.
+\end{proposition}
+
+\subsection{The reduction to a primitive action}
+Write $y'$ for the slope of $V\eta$, so $y'\ge y$. We may first make
+finite-image twists. For $y=5/4$ and $\eta$ of break two we use the
+partition in Sections~\ref{sec:translations} and~\ref{sec:oddquartic}.
+In the even case the degree-one, three or five self-twist remains a
+self-twist after tensoring by $\eta$. The quadratic induction argument
+of Proposition~\ref{prop:quadratic-twist} applies with an inducing
+representation of rank two and slope three, using the arbitrary-rank
+descent of Signs \S1. In the odd case the inducing line on $B$ now has
+break seven, so Corollary~\ref{cor:quartichigh} applies.
+
+For the rest of the proof $y\in\{3/2,7/4,9/4\}$. If $V$ is reducible
+on inertia, its unramified induction degree divides both rank and Swan.
+Only degree two at $y=3/2$ is possible. This is the assertion of
+Proposition~\ref{prop:quadratic-twist} over $T_2$. Otherwise the wild
+action is irreducible by the same odd-orbit argument as for rank two.
+Its last group acts by scalars. Indeed the last group centralizes wild
+inertia.
+
+Any invariant system of two blocks gives induction from a ramified
+quadratic extension of break strictly below $y$, since the last group
+acts by scalars. For break one use the argument over a weak quadratic
+from Signs \S5. For break two we must have $y=9/4$. Over that
+quadratic extension $D$ has breaks at most $9/8$ while the inducing
+representation has slope $5/2$. Strict twisting \cite[Th.~4.6]{DH}
+gives the desired identity. The same reasoning works if a two-block
+system appears after odd unramified extension, using
+\eqref{eq:tame-four}.
+
+Next suppose there is a system of four lines but no system of two
+blocks. The permutation action is primitive of degree four, so its
+solvable transitive image is $A_4$ or $S_4$. Its normal transitive wild
+subgroup is the regular four-group. The tame inertia quotient has
+order one or three because it is cyclic of odd order. If inertia is
+the four-group alone, the full image is $A_4$, since $S_4$ modulo
+the four-group is noncyclic.
+
+There is just one positive permutation jump, since the four-group has
+no proper nonzero invariant subgroup. When inertia is the four-group,
+unramified degree three supplies quadratic subfields of that break, so
+the two-block argument applies. With tame inertia of order three the
+jump has the form $j/3$, with $3\nmid j$. Indeed over a tame cubic and
+sufficient unramified constants the nonzero characters have distinct
+leading digits and tame inertia permutes them nontrivially. The integer
+$j$ is odd below six by squaring units. It is at most six for a
+quadratic character over a field of absolute ramification index three,
+since units of depth greater than six are squares. Thus $j=1$ or $5$.
+
+At jump $1/3$ the quartic line field has different exponent four by
+the permutation conductor. It is isomorphic to the field $B$ of
+Section~\ref{sec:oddquartic}. To see this, the minimal Eisenstein
+polynomial of a prime $s$ has linear coefficient of valuation one by
+differentiation. Thus $s^4+2(1+s)$ has valuation at least six in the
+extension valuation. The nearest root has contact at least two by
+subtracting the different exponent four, strictly past the maximum
+distinct-root contact $4/3$. The resulting field inclusion is an
+equality. The inducing break is $4y'-1\ge5$, so
+Corollary~\ref{cor:quartichigh} applies.
+
+At jump $5/3$ we have $y>5/3$. The inducing break is $4y'-5$ and the
+low breaks are at most $9/8$. For $y'\ge2$ strict twisting applies.
+The remaining case $y'=7/4$ is Proposition~\ref{prop:later}.
+
+\subsection{The projective wild group}
+Suppose now there is no nontrivial system of imprimitivity.
+Let $G$ be the finite linear wild image. Any noncentral characteristic
+abelian subgroup would give a system of imprimitivity by its weight
+spaces. Thus $G$ has nilpotence class two, since in class $c\ge3$ the
+term $\gamma_{c-1}(G)$ in the lower central series is abelian,
+characteristic and noncentral. Commutators are scalar fourth roots of
+unity by determinants. Squares commute with one another and hence
+generate a central subgroup. Consequently
+\[
+      P=G/Z(G)\simeq\F_2^4
+\]
+with its perfect alternating commutator pairing. Indeed the character
+vanishes off the center by conjugation, so orthogonality gives
+$|P|=4^2$. The commutator form is perfect by the definition of the
+center and takes values in the signs since squares are central.
+
+If tame inertia fixes a nonzero subspace pointwise in $P$, the fixed
+space is Frobenius stable. After taking an odd power of Frobenius its
+action has two-power order and fixes a nonzero vector. A lift of this
+projective vector is an intertwiner for a ramified quadratic
+self-twist over the resulting odd unramified extension: conjugation
+preserves its line, its square is scalar, and the perfect pairing
+detects a nontrivial sign on wild inertia. Its two eigenspaces give
+the preceding two-block argument.
+
+Otherwise the odd cyclic tame action on $P$ has order $e=3$ or $5$.
+In fact the nontrivial irreducibles of dimension two have order three,
+dimension three would leave a fixed line, and a four-dimensional
+irreducible must be self-dual, forcing order five rather than fifteen.
+The projective centralizer of $P$ is $P$ itself: a centralizer acts
+by a character on the lifts, the character is realized by the
+commutator pairing, and Schur's lemma handles the remaining linear
+centralizer. After a tame extension by $t^{1/e}$, projective inertia
+is therefore $P$. Take an unramified extension of odd degree killing
+the odd part of the order of the remaining residue action. Write
+$T$ for this tame extension of $F$. It has odd degree. The projective
+image over $T$ is a two-group normalizing $P$.
+
+There is an invariant Lagrangian in $P$ for this two-group: take a
+fixed vector and then a fixed line in its perpendicular modulo that
+vector. The inverse image of a Lagrangian in $G$ is abelian, and
+its weight spaces are four lines permuted transitively by $P$, by
+the perfect pairing. Thus over $T$ we have a totally ramified
+quartic line field $B'/T$ and an inducing line $\chi$ for $V|_{W_T}$.
+After a further unramified extension to remove all projective residue
+action, this becomes the biquadratic field fixed by the Lagrangian.
+Such an enlargement preserves each break and the Herbrand function.
+For a Galois element $g$ of this biquadratic field, the quotient
+$\chi^g/\chi$ on wild inertia is the commutator character on the
+Lagrangian paired with the corresponding coset of $g$ in $P$.
+All subsequent arguments measuring jumps may use this enlargement,
+and any Lagrangian when only an impossibility is to be established.
+
+\subsection{Bounding a single jump}
+Suppose $P$ has a single jump $j$ over the tame field, and put
+$\tau=ey$. This upper jump is a positive integer, by the character
+description over unramified constants. As in the permutation case
+above, $j$ is odd, $j<2e$ and $e\nmid j$. Indeed a grade of index
+divisible by $e$ carries trivial tame action, impossible for a
+nonzero graded quotient of this fixed-point-free semisimple action.
+The projective quotient kills the last scalar group, so $j<\tau$.
+The field $B'$ and the extension over it cut out by the Lagrangian
+both have the one jump $j$ over unramified constants. In particular
+\[
+        b=\operatorname{br}(\chi)=4\tau-3j,\qquad
+        \operatorname{br}(\chi^g/\chi)=j\quad(g\ne1).
+\]
+Since $g(u)/u\in U_{B'}^{2j}$ for $u\in U_{B'}^j$, this forces
+$b\ge2j$.
+
+We give an upper bound as well. If $M/N$ is ramified quadratic of
+jump $j$ with involution $g$, and a character $\rho$ of $M^\times$
+satisfies $\operatorname{br}(\rho^g/\rho)\le k$ for a nonnegative
+integer $k$, then $\rho$ agrees with the norm pullback of a character
+of $N^\times$ on $U_M^{j+k+1}$. Indeed a norm-one element of this
+subgroup is $g(v)/v$ by Hilbert 90. Write $v=a+b'\pi$ with
+$a,b'\in N$ and $\pi$ a prime of $M$. Unless $b'=0$,
+\[
+ v_M(g(v)/v-1)=j+v_M(b'\pi)-v_M(v).
+\]
+Thus $a$ dominates and $v/a\in U_M^{k+1}$. This proves triviality
+of $\rho$ on the norm kernel there. The character of the norm image
+extends to $N^\times$ by divisibility of $\mathbf C^\times$ and
+openness of the norm image of the unit subgroup.
+
+Apply this observation to a quadratic intermediate field
+$B'/A'/T$ after the unramified enlargement. Both quadratic steps have
+jump $j$. There is a character $\mu$ on $A'$ with
+$\chi=(\mu\circ N_{B'/A'})\gamma$ for $\operatorname{br}(\gamma)\le2j$.
+For the nontrivial $h$ of $A'/T$, the pullback of $\mu^h/\mu$ has
+break at most $2j$, by lifting $h$ to $B'$ and taking the quotient.
+Thus $\operatorname{br}(\mu^h/\mu)\le3j/2$ by the quadratic
+Herbrand function. The observation a second time shows that $\mu$
+agrees with a pullback from $T$ above $j+\lfloor3j/2\rfloor$.
+After restriction to $B'$, $\chi$ therefore agrees with a
+pullback from $T$ above $4j$. If $b>4j$, the break $b$ must be
+$4a-3j$ for an integral break $a$ over $T$. This would make
+$\tau=a$, impossible because $e$ is odd and $y$ is nonintegral.
+Together the bounds give
+\[
+                    5j\le4ey\le7j.
+\]
+
+The following are all surviving possibilities, using also that $j$
+is odd and $e\nmid j$.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$e$ & $y=3/2$ & $y=7/4$ & $y=9/4$\\
+\midrule
+$3$ & none & none & $5$\\
+$5$ & none & $7$ & $7,9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In each instance $9e/8<j\le b/2$. Return to the odd-degree
+field $T$ and its invariant Lagrangian. The low breaks over $B'$
+are at most $9e/8$ since the first permutation jump is later.
+Twisting the inducing line by $\eta|_{B'}$ gives break
+$4ey'-3j\ge b$. Strict twisting over $B'$ and induction in dimension
+zero now give one. Equation~\eqref{eq:tame-four} and the square
+identity finish the descent.
+
+\subsection{Two distinct jumps}
+For $e=5$ the tame action is irreducible, so there is only one jump.
+For $e=3$ every nonzero graded piece has dimension at least two.
+The same character argument excludes multiples of three and even
+jumps, so the only possible pair is $1,5$. In particular $\tau>5$.
+The last ramification plane $A$ of $P$ is invariant under the
+original Weil group. If it is isotropic then it is an invariant
+Lagrangian, giving a four-line system already over $F$, contrary to
+our primitive case. Thus $P=A\perp A^\perp$ with two nondegenerate
+planes.
+
+Over the unramified enlargement choose a Lagrangian spanned by one
+line in each plane. Its biquadratic field has upper jumps $1,5$,
+hence lower jumps $1,9$. A nontrivial element $g$ in the last
+permutation group pairs nontrivially with the line in $A$. The
+quotient $\chi^g/\chi$ has break nine over the biquadratic field,
+since the last group on restriction is the intersection with $A$
+and $\Psi_{B'/T}(5)=9$. As before this forces the inducing break
+to be at least eighteen. But
+\[
+          \Psi_{B'/T}(\tau)=9+4(\tau-5)=4\tau-11\le16.
+\]
+This contradiction excludes two jumps and completes the proof of
+Proposition~\ref{prop:four-local}.

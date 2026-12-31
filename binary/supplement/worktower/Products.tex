@@ -1,0 +1,161 @@
+\section{The product identities on the last two sets of labels}\label{sec:products}
+
+\begin{theorem}\label{thm:final-local}
+For each of the $114$ representatives of \file{remaining.csv} the four line quotients in Section~\ref{sec:fixed-local}, with multiplicities $1,1,2,4$, have product $J_Y(A)^{[T:F]}$ on the tower of Theorem~\ref{thm:structure}. Thus $\mathcal R(Y)=1$ in all eleven columns for every octic. In particular Theorem~\ref{thm:eleven} completes the arithmetic sign comparison without the global comparison in the following sections.
+\end{theorem}
+
+We compute the product before expanding the three inductions separately. This keeps the permutation contribution and makes the calculation independent of the choice of eigenline.
+
+\subsection{Matching the ground columns}
+For an unramified column of break two take the equal-characteristic line with the same leading digit $S$, allowing any extension on the lower grades. For a cubic column write $j$ for the exponent on $1+\pi$ in eighth roots. Use $R_0=F_0(\pi_0)$ with $\pi_0^3=t_0$. Retain the signs on $1+\pi^3$ and $1+\pi^5$ from Section~\ref{sec:monomial-local} and use
+\[
+ j_0=j+2\pmod 8\quad\text{at break four},\qquad
+ j_0=j+1\pmod 8\quad\text{at break five}.
+\]
+All inducing characters can be taken trivial on the prime and residue lifts. The cubic lines match on $U^2/U^5$ and $U^3/U^6$, respectively. Indeed
+$(1+\pi)^2\equiv(1+\pi^2)(1+\pi^4)$ and
+$(1+\pi)^4\equiv(1+\pi^4)(1+\pi^5)$ modulo $\pi^6$. In equal characteristic the cross terms disappear. Denote the test induced to $F_0$ by $Y_0$.
+
+\begin{lemma}\label{lem:digit-change}
+For every column, $J_Y(g_2)=H_{Y_0}(g_2)$ and $J_Y(g_4)=H_{Y_0}(g_4)$. More generally, over any unramified base the normalized product for a permutation of weak lines with digits forming a three-dimensional binary space agrees with the corresponding equal-characteristic product, provided the prime determinants agree and the Frobenius permutations correspond.
+\end{lemma}
+\begin{proof}
+For the permutation assertion, take each orbit of digits by unramified induction. The induction and prime phases cancel between characteristics. In detail, for an orbit of length $r$ the representation is induced from a weak digit times an unramified line. Its prime determinant is $(-1)^{r-1}$ times the prime value of that line. In the normalized product with the test, these determinants occur to the test Swan power by unramified induction. The remaining factors are the weak twist quotients on each orbit field. We calculate their changes.
+
+For a break-two line with leading digit $S$ over a common residue extension, the stationary units have the form $[S](1+t u)$ with $t$ the ground prime there. After removing the constant factor, the phase $q(u)$ on the residue field has
+\[
+       q(u+v)=q(u)q(v)(-1)^{\operatorname{Tr}(Suv)}.
+\]
+Indeed one can use integral lifts in the stationary sum since the high digit cancels the additive change on the second grade. Multiplication of the two units gives the displayed cross term. A weak digit $d$ therefore contributes the inverse of $q(d/S)$ times its value on $[S]$, which is one. The square of this contribution is $(-1)^{\operatorname{Tr}(d^2/S)}$ in both characteristics.
+
+For clarity the comparison of these refinements commutes with taking residue traces. Over an unramified extension of the field of $S$, the norm on $1+t u$ has first two coefficients $\operatorname{Tr}(u)$ and the second elementary symmetric function of its conjugates. The latter gives the same sign in both characteristics and the additive linear terms use the trace. Thus the ratio $q/q_0$ is a linear sign evaluated on the relative trace. If the original two unramified fields intersect, apply this on every component of their tensor product. Equivalently multiply the norm over the digit orbit in that tensor product and then take the trace over the field of $S$. The sum of all arguments $d/S$ over the digit space is zero, so the product of these signs is one.
+
+For a cubic column work over an unramified extension with residue field $l$. Write $x,y\in l$ and take representatives
+\[
+                   (1+[x]\pi)(1+[y]\pi^2).
+\]
+On $U^3$ the two characters have matching signs at grades three through the break. The weak twist of digit $d$ adds the linear sign at grade three. Orthogonality in the Tate sum with multiplier $\pi^{-m}$ at break $m$ gives
+\[
+ \begin{array}{c|cc}
+ m&x&y\\ \hline
+ 4&d&\text{arbitrary}\\
+ 5&j+1\bmod 2&d
+ \end{array}
+\]
+in both characteristics. Indeed multiplication by $1+\pi^3 w$ pairs successively with the coefficients of degrees $m-3,m-4,\ldots,0$ of the representative. The trace to the unramified field kills powers of $\pi$ not divisible by three. On these product representatives the weak factor is $(-1)^{\operatorname{Tr}(d x^3)}$ by taking the tame norm.
+
+At break four the $y$ factors agree. Put $D=\operatorname{Tr}([x])$ in the unramified ring, with trace to $\Q_2$. In the norm of $1+[x]\pi$ the coefficient of $\pi$ is $D$. Extract $1+D\pi$ first. The remaining factors are matched from grade two since their coefficients are needed only modulo two. Writing $D=s+2h$ modulo four with $s=0,1$, the mixed character divided by the equal one on the extracted factor is $i^{-s}(-1)^h=i^{-D}$ by the choice of $j_0$ and the carry to grade four. This cancels the extra additive phase $i^{3D}$ in the inverse-character Tate summand. Thus the quotients agree.
+
+At break five the $x$ factor is constant across twists. In the norm of $1+[y]\pi^2$ extract $1+D\pi^2$ with $D=\operatorname{Tr}([y])$. The higher factors match. The character ratio on the extracted factor is
+$i^{-D}(-1)^{(j+1)s}$ by the square formula above and the carry to grade five. After the additive cancellation this leaves only $(-1)^{(j+1)\operatorname{Tr}(d)}$, using the residue trace. This sign disappears on squaring and on multiplication over the digit space since its sum is zero. These arguments prove both assertions, using Arithmetic (3) on the equal-characteristic side.
+\end{proof}
+
+All remaining labels have $A=1+aT^2+cT^4$. Modulo $T^5$ this is $g_2^a g_4^c$, but the actual product in mixed characteristic also needs checking when $a=c=1$. In that case $A=(1+T+T^2)^2$. For the eleven columns the sums of Section~\ref{sec:monomial-local} give
+\[
+                J_Y(1+T^2+T^4)=J_Y(g_2)J_Y(g_4).
+\]
+The exponents of the right side modulo sixteen are $8,8,8,0,8,0,8$ for the seven line columns and $12,4,8,0$ for the four cubic columns. The script \file{verify\_tower.py} checks the equality independently of the octic. The transformed tests have slopes at most four, so we obtain
+\begin{equation}\label{eq:lower-match}
+                        J_Y(A)=H_{Y_0}(A).
+\end{equation}
+
+\subsection{Norm precision in the two inducing fields}
+Use $b$ for the prime of $B$ or $M$ in the respective branch. After passing to a test line, extend the constants for an unramified test or use $z^3=b$ for a cubic test. In the latter case $z$ can be chosen in the compositum with the tame cubic. Indeed with $r=4,8$ respectively the equation is $b^r=-2P(b)$ where
+\[
+ P(b)=1+b\quad\text{or}\quad
+ P(b)=\frac{1+[A']b^4+[B']b^6+[C']b^7}{1-2[d]} .
+\]
+The unit has residue one and $(3,r)=1$. Taking its principal cube root gives $z^r=-\pi P(z^3)^{1/3}$, which also specifies the choice if there are cube roots of unity. In the unramified case set $z=b$. The same conventions apply in equal characteristic.
+
+The following table uses the test break upstairs, denoted by $m$, and the largest low break $x$. The two pulled-back test lines agree on $U^a/U^{m+1}$. The column $L$ is the length used for normalized transfer.
+\begin{center}
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Field & column & $m$ & $x$ & $a$ & $L$\\
+\midrule
+$B$ & unramified & $7$ & $7/2$ & 4 & 4\\
+$B$ & cubic four & $13$ & $21/2$ & 5 & 12\\
+$B$ & cubic five & $17$ & $21/2$ & 12 & 12\\
+\midrule
+$M$ & unramified & $9$ & $2$ & 7 & 3\\
+$M$ & cubic four & $11$ & $6$ & 5 & 7\\
+$M$ & cubic five & $19$ & $6$ & 13 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+The breaks follow from the final affine segments $4s-1$ and $8s-7$, multiplying the different corrections by three in the cubic case. In both branches the test break is strictly past the final permutation break. In particular these formulas apply to every unramified component.
+
+We justify the assertion about norms. Write $p=2$ or $\pi$ for the prime downstairs. In the multiplication matrix on $1,z,\ldots,z^{r-1}$ reduce by $z^r=-pG(z)$, with $G=P$ or $P(z^3)^{1/3}$. Work first in formal power series in $p$, replacing $2$ in the denominator $1-2[d]$ by $p$ or $p^3$ as appropriate. Coefficients of the other series are integral over the unramified ring, since the cube root is expanded around one by division by three. Every substitution raises the power of $p$ and never lowers the weight with $p$ of weight $r$ and $z$ of weight one. Thus a determinant term using $i$ increments from grade at least $a$ has weight at least $ia$, since row and column offsets cancel. Modulo two these formal coefficients are precisely the equal-characteristic coefficients.
+
+In the quartic branch the nonconstant terms therefore begin at ground grades $2,2,3$ in the three rows, with the sole possible exception of the grade-one trace for $a=4$. Its coefficient is a multiple of four, by reducing $b^4=-2(1+b)$ and taking the trace modulo the next grade. Hence this term contributes nothing modulo $2^3$ at that grade of the formal expansion. In the weak branch the respective required starting grades are again $2,2,3$. For the two cubic rows the possible lower terms are traces in degrees $5$ through $8$ at ground grade one or $13$ through $16$ at grade two. Since $P(z^3)$ has no positive power below twelve, the diagonal term at those grades occurs only for degrees eight and sixteen respectively and has multiplicity eight. The same argument in the unramified row uses degrees seven and eight and the absence of terms of degrees one through three in $P$. These exceptional terms vanish at the required precision. In particular the possible carries from the denominator cause no ambiguity.
+
+From the stated starting grades, coefficients modulo two suffice through the last ground grades $2,4,5$ respectively, since $2=p$ or $p^3$. This proves norm agreement on the indicated subgroups, including when the residue field is enlarged. The chosen ground lines match there.
+
+\subsection{The quartic product}
+Take $V_0$ by length-four transfer of $V$ over $B$. Set $X_*=\Ind_{B_0/F_0}V_0$, irreducible by its pure slope $9/8$. We can arrange $\lambda(2)=1$ for $\lambda=\det V$ by an unramified twist. Its break is at most three. Thus $\lambda|_{F^\times}=1$, and $\lambda_0(t_0)=1$ too since $2=-b^4/(1+b)$ and $\lambda(-1)=1$. The inductions are centered. Their four readings coincide. Indeed pull a weak probe back to $B$ after extending constants. The norm formula on units modulo $4$ matches the equal-characteristic formula modulo $t_0^2$ since every nonconstant term contains a ground prime. The value on $b$ is one by its norm. The weak pullback has break at most three. The twisted quotient for $V$ transfers at length four since both slots are below four and the determinant of their difference is trivial. Inducing the quotient gives the reading of $X$ with the unramified sign convention of Arithmetic (4). Consequently $A_{X_*}=A_X$.
+
+Use the virtual class $V-\lambda-\one$. It has determinant one. Over the test compositum its low data match at length $L$ in the table, by unramified extension or by Arithmetic \S5 with the exact prime expansion $b=z^3$. Apply \cite[Theorem~1.1]{I} to the test line at length $L$. When $a>m-L+1$ first match the last $L$ grades with an auxiliary line in equal characteristic. Its ratio to the desired line has break at most $s=a-1$, by the norm calculation. For $(m,s)=(13,4),(17,11)$ we have
+\[
+             3s\le2m,\qquad 2x+s<2m.
+\]
+Hence Theorem~\ref{thm:shift} removes the ratio. Unramified parts cancel by zero virtual Swan. Induction in dimension zero gives
+\[
+ W_B((V-\lambda-\one)Y|_B)
+       =W_{B_0}((V_0-\lambda_0-\one)Y_0|_{B_0}).
+\]
+
+It remains to restore $\lambda+\one$. Write $Q_B=\Ind_{B/F}\one$. The contribution of $2(Q_B-4\one)$ is one by strict twisting since its determinant is trivial and its highest break is $1/3$. For $\lambda$ of break at most two, $\Ind(\lambda-\one)$ has determinant one and all breaks below one. Stability across level one as in Mixed \S6 gives contribution one. If $\lambda$ has break three, remove the restricted binary weak line, which has break three by the last affine segment. Applying the same stability to the resulting lower class against $Y\xi$ gives the contribution of $4(\xi-\one)$, since $Q_B-4\one$ has unramified determinant and the two high tests have the same Swan. More explicitly $\Ind(\lambda/\xi|_B)-4\one$ and $Q_B-4\one$ have the same unramified determinant, and their determinant powers cancel. This gives $J_Y(g_4)$ and the same argument gives $H_{Y_0}(g_4)$ in equal characteristic. The lemma identifies them. We have proved
+\[
+ \frac{W_F(XY)}{W_F(Y)^8}
+       =\frac{W_{F_0}(X_*Y_0)}{W_{F_0}(Y_0)^8}
+       =H_{Y_0}(A_X)=J_Y(A_X).
+\]
+The second equality is Arithmetic (6). This treats $84$ of the $114$ representatives.
+
+
+\subsection{The weak product}
+Use the simultaneous transport and the line comparison of Section~\ref{sec:weak-equation}. For this branch we compare $\alpha-\one$ itself, whose determinant need not be trivial. We must track the additive character. On $M$ the different exponent is $14$ and the absolute ramification index is eight. On the tame cubic over it these numbers are $44$ and $24$. Multiply the trace character by $b^{-7}$ or $z^{-21}$ respectively to obtain conductor ideal the maximal ideal. These characters match at lengths three and seven, respectively.
+
+To verify the last assertion, take the power sums of $w=1/b$ over the unramified field. On the indicated additive quotients we need only exponents $7,8,9$, since the cubic trace kills all powers of $z$ whose exponents are not multiples of three and contributes a factor three on the others. By Newton's identities the power sums of $w$ at $1,2,3,4,5,6$ vanish modulo two. The seventh reduces to $C'$, the eighth to zero since the only nonintegral coefficient in the polynomial occurs multiplied by eight, and the ninth to zero since the first power sum vanishes exactly. These are the equal-characteristic residues too. Multiplying by unramified coefficients and taking the residue trace proves the assertion.
+
+The low lines match at the lengths used in the last three rows of the table by length-three transfer and the exact tame expansion $b=z^3$ (length nine suffices before truncation). In those rows $a=m-L+1$. Thus the normalized twist theorem applies immediately to the difference with the trivial line. Undoing the additive scaling contributes identical factors by the matched values of $\alpha$ and $\alpha_0$ on the prime, using the norm of $z$ in the cubic case. By projection, with $Q_M=\Ind_{M/T}\one$,
+\[
+ \frac{W_T(X|_T\,Y|_T)}{W_T(Q_M\,Y|_T)}
+ =
+ \frac{W_{T_0}(X_0|_{T_0}\,Y_0|_{T_0})}
+      {W_{T_0}(Q_{M_0}\,Y_0|_{T_0})}.
+\]
+Here $T_0$ denotes the unramified extension of $F_0$ with the residue field of $T$. We use the unadjusted transport, so that its weight is precisely $\alpha_0$. The permutation modules have the same prime determinant by the corresponding actions, and their digits form the three-dimensional space dual to the quotient translations. The product lemma therefore restores both permutation terms. The prime determinant of $X_0$ is one by Mixed and $A_{X_0}=A_X$. The unramified power law for the normalized quotients and \eqref{eq:lower-match} now give
+\[
+        \left(\frac{W_F(XY)}{W_F(Y)^8}\right)^n
+             =H_{Y_0}(A_X)^n=J_Y(A_X)^n .
+\]
+This proves the desired product for the other $30$ representatives.
+
+\begin{proof}[Conclusion of Theorem~\ref{thm:final-local}]
+The four-quotient identity of Section~\ref{sec:fixed-local} expresses the normalized product over the tower base. On the first branch the identity over $F$ passes to $T$ by \eqref{eq:tame-four} applied both to $D$ and to $S_X-8\one$. On the second branch we just proved it over $T$. In both cases the original discrepancy is a sign by Signs and the extension degree is odd. Thus it is one. By simultaneous symmetry this covers all $418$ remaining pairs. The earlier $218$ families and Theorem~\ref{thm:eleven} give the assertion for all tests through rank four.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+\fill[ink] (0,70) rectangle (252,89);
+\fill[sea] (252,70) rectangle (342,89);
+\node[white] at (126,79) {$84$ quartic comparisons};
+\node[white] at (297,79) {$30$ weak};
+\node[anchor=west,ink] at (0,102) {The last $114$ representatives};
+\node[ink] at (82,54) {$32$ families};
+\node[sea] at (260,54) {$6$ families};
+\node[ink] at (82,39) {$B/F$ of different exponent $4$};
+\node[sea] at (260,39) {$M/T$ of different exponent $14$};
+\draw[ink,->] (82,29)--(143,14);
+\draw[sea,->] (260,29)--(199,14);
+\node at (171,5) {$\mathcal R(Y)=1$};
+\end{tikzpicture}
+\caption{Two calculations of the same four-quotient product. The upper bar counts simultaneous orbits. The family counts below it precede symmetry reduction.}
+\end{figure}
+
+\subsection{Scope of the arithmetic proof}
+The construction and comparison of Theorem~\ref{main} now follow from the direct assembly with every sign supplied above. We retain the global proof as an independent route. The arithmetic proof uses the geometric product formula in Arithmetic, normalized local transfer, the lower pair results and the split calculation. We do not assert a derivation of those inputs solely from local field theory. The calculation is uniform on the two branches. The file \file{tower.csv} records which argument applies and the product it implies. Its entries are consequences of the proof and do not represent separate evaluations of $114$ octic Gauss sums.
+

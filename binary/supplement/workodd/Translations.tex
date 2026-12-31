@@ -1,0 +1,65 @@
+\subsection{An additional local calculation at the quartic boundary}\label{sec:translations}
+Before invoking the global comparison we can recover some extra signs by an odd unramified restriction. This calculation also gives an obstruction to extending the same self-twist argument to every quartic.
+
+Use Signs \S2 with the auxiliary degree $f=60$ and the unadjusted transport of an irreducible quartic $Y$ of Swan five to $Y_0$. The local Fourier transform of $Y_0$ at infinity is a line of break five. Write $K'$ for the inverse of its unit character, in the parameter $u=1/v$ of Arithmetic. The units modulo $u^6$ have independent generators $g_1,g_3,g_5$ of orders $8,2,2$. Write
+\[
+ K'(g_1)=\zeta_8^h,\qquad K'(g_3)=(-1)^k,\qquad K'(g_5)=-1
+ \quad (h\bmod 8,\ k\bmod 2).
+\]
+
+\begin{proposition}\label{prop:local}
+If $h$ is even, the quartic comparison
+$\mathcal R(Y)=H(g_4)J_Y(g_4)$ follows from the transport and induction arguments of Signs without the monomial comparison below. For $h$ odd, no nonzero translation of the Fourier coordinate preserves the geometric line over any finite residue extension.
+\end{proposition}
+\begin{proof}
+Over $l=\F_{2^n}$ the inverse unit character becomes $K'\circ N$ by unramified restriction, where $N$ is the coefficient-field norm. Tensoring $Y_0$ with the line of digit $d\in l$ translates $v$ to $v+d$. Indeed multiplication of the Fourier kernel by the linear character replaces $xv$ by $x(v+d)$, and the summand of slope above one in the germ at infinity comes entirely from the local transform at infinity. Translation preserves this summand. The possible tame contribution from zero does not enter. Thus a self-twist up to an unramified character is equivalent to invariance on units under
+\[
+ \tau_d(u)=u/(1+du).
+\]
+There are no further residue-unit conditions since the norm takes residue units into $\F_2^\times$.
+
+For $b\in l$, the quotient of the translated $1+b u^3$ by itself is $1+bd u^4$ modulo $u^6$. Its norm has character value $(-1)^{h\operatorname{Tr}(bd)}$. This excludes every $d\ne0$ for odd $h$ by nondegeneracy of the trace. For even $h$ the cubic generators impose no condition, and the degree-five generators are unchanged.
+
+On $1+b u$ put $p=bd$, $s=b+d$. The quotient is
+\[
+ \frac{1+s u}{1+s u+p u^2}
+   \equiv 1+p u^2+ps u^3+p(s^2+p)u^4+ps^3 u^5 \pmod{u^6}.
+\]
+For even $h$ set $\lambda=h/2\bmod 2$. After taking the norm, the exponent of $-1$ is
+\[
+ \operatorname{Tr}\big(\lambda p+kps+ps^3+p^2s\big)
+ =\operatorname{Tr}\big(b(\lambda d+k(d^{1/2}+d^2)+d^{1/4}+d^4)\big).
+\]
+Indeed removing the degree-two and degree-three factors of the norm from its fifth coefficient replaces the cross terms from distinct conjugates by the diagonal term $\operatorname{Tr}(p^2s)$. The degree-four factor is killed by $K'$, and $ps^3+p^2s=db^4+d^4b$. The units just tested generate by successive grades and squaring.
+
+Hence a nonzero solution makes the coefficient of $b$ vanish. For $\lambda=0$ take $d=1$. For $\lambda=1$ raising the coefficient equation to the fourth power gives
+\[
+ d+d^4+d^{16}+k(d^2+d^8)=0.
+\]
+For $k=0$ take a nonzero trace-zero element of $\F_8$, and for $k=1$ one of $\F_{32}$. In the first field $d^{16}=d^2$, and in the second field the equation is precisely the trace condition. The resulting degrees are all odd.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Character & $k$ & Degree used & Nonzero solutions there\\
+\midrule
+$h=0,4$ & either & $1$ & $1$\\
+$h=2,6$ & $0$ & $3$ & $3$\\
+$h=2,6$ & $1$ & $5$ & $15$\\
+$h$ odd & either & any & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We explain why this symmetry decides the desired sign. Both quartics restrict irreducibly to the indicated unramified field $T_n$ or its equal-characteristic counterpart, since inertia acts irreducibly by coprimality of four and five. Squaring the self-twist shows that its unramified part is a sign. The matching of the weak subgroups in Mixed \S\S2--3 carries this quadratic self-twist to $Y|_{T_n}$. Write the latter as the induction of a rank-two representation $\alpha$ of slope $3/2$ from the corresponding ramified quadratic field $B/T_n$. The matched subgroup gives the corresponding summand $\alpha_0$ on the other side.
+
+For clarity, if the unramified sign is negative, use the modification of Signs \S5 over $T_n$ with $u_d$ in place of $u_1$. The equation is $v^2-v=-[d]/2+[a]$ with $\operatorname{Tr}(a)=1$. Starting at $u_d+[b']$, where $(b')^2-b'=a$, gives error of valuation at least $q/2$ in the auxiliary field, with $q=2^{60}$. The derivative is a unit. The added residue term matches exactly and the error after multiplication by $z^{q/2}$ has valuation at least $q$. Thus the precision in (M3) is preserved. The comparison of Signs \S2 over $B$ identifies the ordinary transferred summand with $\alpha_0$ up to unramified twist, with the same possible interchange of the two conjugate summands on restriction. Either conjugate induces back to the same quartic.
+
+Apply induction in dimension zero to $D$ of Signs \S1 and use length-two transfer over $B$. The unramified ambiguity disappears since the product of $D|_B$ with the high summand has rank and Swan zero, its low breaks being at most $5/4$. Applying the same argument to $4(\xi-\one)$ gives
+\[
+ \mathcal R(Y)^n=W_{F_0}(D_0Y_0)^n,\qquad
+ J_Y(g_4)^n=K'(g_4)^n .
+\]
+Here restriction to $T_n$ raises the two virtual root numbers to the $n$th power by (Q2). Arithmetic (6) and (M2) identify the first right side with $(H(g_4)K'(g_4))^n$. Thus the discrepancy has $n$th power one. It has square one by (Q1), so is one. This proves the asserted extra comparison. The obstruction for odd $h$ concerns only translation invariance.
+\end{proof}

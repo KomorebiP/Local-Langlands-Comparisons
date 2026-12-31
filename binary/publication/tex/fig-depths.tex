@@ -1,0 +1,36 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+% E=K, a=b=3. Each rectangle is a single ideal quotient.
+\foreach \y/\m/\r/\l/\n/\leftlab/\rightlab/\num in
+ {53/4/2/3/5/j/b/2,0/6/3/4/7/b/j/4}{
+  \begin{scope}[shift={(0,\y)}]
+   \node[anchor=east] at (36,0) {$m=\m$};
+   \begin{scope}[shift={(48,0)},x=29pt]
+    \fill[tide] (0,-8) rectangle (\r,8);
+    \fill[pale] (\r,-8) rectangle (\l,8);
+    \fill[marine] (\l,-8) rectangle (\n,8);
+    \foreach \i in {1,...,\n} \draw[white,line width=1pt] (\i,-8)--(\i,-3.5) (\i,3.5)--(\i,8);
+
+    \draw[stroke] (0,-8) rectangle (\n,8);
+    \foreach \i in {0,\r,\l,\n} \draw[stroke] (\i,8)--(\i,11);
+    \node at (0,17) {$0$};
+    \node at (\r,17) {$\leftlab{=}\r$};
+    \node at (\l,17) {$\rightlab{=}\l$};
+    \node at (\n,17) {$c+1{=}\n$};
+    \node[text=marine] at (.5*\r,0) {$v$};
+    \node[text=white] at ({(\l+\n)/2},0) {$s$};
+    \draw[<->,tealfig,line width=.8pt] (.5*\r,-11)
+      .. controls + (0,-13) and +(0,-13) .. ({(\l+\n)/2},-11);
+   \end{scope}
+   \node[anchor=west] at (274,4) {$\num$ classes};
+   \node[anchor=west,text=tealfig] at (274,-6) {one survives};
+  \end{scope}
+}
+\end{tikzpicture}
+\caption{The two depths for $E=K$, $a=b=3$ and binary residue field.
+Each cell is one valuation step. The arrows pair the first $r$ steps
+with the last $r$ by the additive character. Above, $r=j$ and we
+cancel a common phase. Below, $r=b$ and $\lambda$ is constant on the
+surviving unit class.}\label{fig:depths}
+\end{figure}

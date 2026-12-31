@@ -1,0 +1,89 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools,booktabs,microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{RGB}{19,65,89}
+\definecolor{sea}{RGB}{0,101,98}
+\definecolor{rust}{RGB}{153,54,25}
+\usepackage[colorlinks,allcolors=ink,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Four probes at Swan nine in binary rank eight},pdfauthor={Komorebi P.}}
+\newtheorem{theorem}{Theorem}[section]
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\GL}{GL}
+\newcommand{\F}{\mathbf F}
+\newcommand{\file}[1]{\texttt{#1}}
+\emergencystretch=2em
+\allowdisplaybreaks
+\title[Four probes at Swan nine]{Four probes at Swan nine in binary rank eight}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 11S37, 11F80. Secondary 11F70, 14F20}
+\begin{document}
+\begin{abstract}
+We construct the first twist-minimal layer above slope one in rank eight over local fields with two residue elements. Four level-one tests and the standard root distinguish all $256$ unramified families and their $2,048$ prime-normalized members. For the full pair comparison through rank four we give a direct argument in equal characteristic and at absolute ramification index at least two. The exceptional quartic test contributes a fourth root of unity. Over $\mathbf Q_2$ the same construction gives the comparison through level one and determines the squares of the higher factors. We isolate the remaining signs in a finite range.
+\end{abstract}
+\maketitle
+
+\section{The comparison problem}
+Let $F$ have residue field $\F_2$. We work with irreducible complex Weil representations with open kernel on inertia and supercuspidal representations of general linear groups. We use geometric reciprocity, a uniformizer $t$, a character of conductor ideal $(t)$ and the phase $W$ of the central epsilon factor. We fix determinant or central character at $t$ to be one when we center a representation. The prime condition leaves the values on units free. The level is the Swan exponent divided by rank.
+
+We use the lower correspondence $C$ in ranks through four with full pair compatibility, including $(4,4)$. The desired comparison for $X$ of rank eight and Swan nine is
+\begin{equation*}
+ \gamma(s,\Pi_X\times C(Y),\psi)=\gamma(s,X\otimes Y,\psi)
+ \qquad(1\le\dim Y\le4).
+\end{equation*}
+The original two slopes cannot agree. In particular both Euler factors are trivial, and the pair Swan is $\max(9\dim Y,8\Sw(Y))$. We seek a proof that constructs $\Pi_X$ without using the established rank-eight correspondence. We make explicit any use of the latter for identification.
+
+\begin{theorem}\label{main}
+There is a bijection $X\mapsto\Pi_X$ between the two rank-eight, Swan-nine sets. It preserves determinants as central characters, commutes with unramified twisting and satisfies the comparison for tests of level at most one. One standard root and four further phases of ranks $1,2,3,3$ determine a centered entry. The direct proof gives all test levels if $F$ has characteristic two or $v_F(2)\ge2$. Over $\mathbf Q_2$ it gives the squares of all pair factors and the factors themselves outside $1<\Sw(Y)/\dim Y\le9/4$. For this last field at most $9,180$ signs suffice to finish the direct argument.
+\end{theorem}
+
+The depth restriction in our earlier binary comparison was on the
+least Swan obtainable by twisting. Since $9/8$ is nonintegral, no line
+can lower it. Also the order of the unramified stabilizer divides both
+eight and nine by the determinant and standard unramified twist law.
+Thus this entire layer lies beyond that earlier domain.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+\fill[ink!8] (0,36) rectangle (150,77);
+\fill[rust!9] (151,36) rectangle (232,77);
+\fill[sea!9] (233,36) rectangle (355,77);
+\node[ink] at (75,65) {Lower tests};
+\node[ink] at (75,49) {$H_X(f_Y)$};
+\node[rust] at (191,65) {Quartic};
+\node[rust] at (191,49) {$H_X(g_4)J_Y(g_4)$};
+\node[sea] at (294,65) {Higher tests};
+\node[sea] at (294,49) {$J_Y(A)$};
+\draw[ink,-{Stealth[length=4pt]}] (0,29)--(355,29);
+\foreach \x/\l in {110/1,191/{5/4},258/{4/3},330/{9/4}} {
+ \draw[ink](\x,26)--(\x,32);\node[below] at (\x,25){$\l$};}
+\fill[rust] (191,29) circle (2pt);
+\fill[ink] (150,29) circle (2pt);
+\node[below,ink] at (150,25) {$9/8$};
+\node[anchor=west,ink] at (0,14) {Test level};
+\end{tikzpicture}
+\caption{The first test above the octic slope is the quartic of Swan five. The middle term multiplies the higher-test reading. The scale is schematic.}
+\end{figure}
+
+\subsection{Guide to the proof}
+We call the five parts below Arithmetic, Split, Higher, Mixed and Signs.
+A reference such as Arithmetic \S4 means the fourth subsection of that
+part. We retain the equation tags of the companion notes.
+Arithmetic uses the Fourier transform from infinity to infinity.
+Split realizes the same label by compact induction.
+Higher compares the reverse integrals and computes the exceptional
+factor. Mixed recovers the level-one labels over $\mathbf Q_2$ by
+simultaneously comparing weakly ramified extensions. Signs treats the
+remaining high tests over this field. The short names Upper, SixSplit,
+Smaller, Restriction and Induction refer to the earlier proofs in the
+accompanying archive, indexed in its guide. For the local inputs
+see \cite{R} and \cite{D,E}. The Fourier and transfer arguments
+use \cite{Ka,K,L,CI,AV,Del,I}, and the numerical and induction
+arguments use \cite{Hen,BHK,DH,JL} as specified below.
+
+\input{Proofs}
+\input{Conclusion}
+\input{References}
+\end{document}

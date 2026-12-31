@@ -1,0 +1,52 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading,anchor=west] at (-6,20) {Test rank};
+\node[heading] at (170,20) {Level $y=w/m$};
+\foreach \x/\s in {0/1,66/{5/4},88/{4/3},132/{3/2},176/{5/3},198/{7/4},264/2}{
+  \draw[fine,densely dotted] (49+\x,2)--(49+\x,-84);
+  \node at (49+\x,9) {$\s$};
+}
+\foreach \m in {1,...,4}{
+ \node at (14,11-22*\m) {$m=\m$};
+ \draw[fine] (49,11-22*\m)--(313,11-22*\m);
+ \draw[draw=slate,fill=white,line width=.55pt] (49,11-22*\m) circle (2.6pt);
+ \foreach \i in {1,...,\m}{
+  \pgfmathtruncatemacro{\hh}{floor((\m+\i)/\i)}
+  \ifnum\hh=5
+    \node[chip,fill=rust] at (49+264*\i/\m,11-22*\m) {$\hh$};
+    \draw[markstroke] (49+264*\i/\m,11-22*\m) circle (8.6pt);
+  \else
+    \node[chip] at (49+264*\i/\m,11-22*\m) {$\hh$};
+  \fi
+ }
+}
+\draw[markstroke,->] (126,-77)--(143,-77);
+\node[anchor=west,text=rust,fill=white] at (147,-77) {$(4,5)$};
+
+\draw[fine] (-4,-99)--(324,-99);
+\node[heading,anchor=east] at (44,-113) {Mask};
+\foreach \i in {0,...,8}{
+  \node[note] at (64+20*\i,-113) {$\i$};
+  \ifnum\i<5 \def\block{tide}\else\ifnum\i=5 \def\block{shell}\else\def\block{pale}\fi\fi
+  \foreach \j/\mask in {0/283,1/379}{
+   \pgfmathtruncatemacro{\dig}{mod(floor(\mask/(2^\i)),2)}
+   \fill[\block] (55+20*\i,-135-16*\j) rectangle (73+20*\i,-120-16*\j);
+   \node at (64+20*\i,-127.5-16*\j) {$\dig$};
+  }
+}
+\node[anchor=east] at (44,-127.5) {$283$};
+\node[anchor=east] at (44,-143.5) {$379$};
+\draw[markstroke] (155,-151) rectangle (173,-120);
+\draw[draw=tealfig,line width=.7pt] (55,-154)--(55,-157)--(153,-157)--(153,-154);
+\node[anchor=west,heading] at (246,-113) {At $(4,5)$};
+\node[anchor=west] at (246,-127.5) {$H_F(P_{283})$};
+\node[anchor=west,text=rust] at (246,-143.5) {$-H_F(P_{283})$};
+\end{tikzpicture}
+\caption{How many coefficients suffice at the upper cut?
+A filled point represents an integral Swan conductor $m<w\le2m$.
+Its numeral is $h=\lfloor w/(w-m)\rfloor$. Open circles mark the
+excluded level one. The lower rows list coefficients by
+degree. Only $(4,5)$ detects the first difference, at degree five
+(Section~\ref{readout}).}\label{fig:levels}
+\end{figure}

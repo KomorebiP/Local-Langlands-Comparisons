@@ -1,0 +1,567 @@
+\section{Identification by unramified induction}\label{identification}
+
+We now prove a comparison by a second method. We use the established
+complex local Langlands correspondence $\mathcal L_B$ over a local
+field $B$, including in rank eight. We use its compatibility with
+reciprocity, central characters, twists, contragredients, pair factors
+and cyclic unramified induction. See \cite{Carayol} for the local
+theorem in the two characteristics and
+\cite[pp.~7--8, \S\S6, 9]{Effective} for the induction convention.
+In particular this argument does not give an independent proof of
+local Langlands. Its purpose is to identify specified compact
+inductions, including their unramified scalars.
+
+\begin{theorem}[Identification of the rank-eight partners]\label{identified}
+Let $F$ have residue field $\F_2$. For an irreducible complex Weil
+representation $X$ of rank eight and Swan conductor eight use the
+following rule.
+\begin{enumerate}
+\item For the scalar digit use Proposition~\ref{twist} with the finite
+matching rule of Lemma~\ref{boundedscalar} below.
+\item For a non-scalar digit and tame residual use the unramified line
+type of \texttt{S8-outer}, \S1, recalled below.
+\item For the two wild residual cases use \eqref{wildext},
+\eqref{quarticextension} and the repeated prescription of
+Section~\ref{repeat18}, with the established interior partners.
+\end{enumerate}
+Then $\Pi_X\simeq\mathcal L_F(X)$. In particular the identities in
+Corollary~\ref{inventory} hold for all $9,324$ families with
+$\Pi_Y=\mathcal L_F(Y)$, without the hypotheses of
+Section~\ref{dependencies}. The assignment is fixed before choosing
+$Y$ and is compatible with unramified twists.
+\end{theorem}
+
+The finite rule in (1) is the rule of \texttt{Swan-bound}, \S4,
+used here for the input below level one. We distinguish this
+statement from verifying all abbreviated labels and individual
+entries of earlier tables. Likewise, agreement of the final pair
+factors does not, by itself, verify every intermediate integral
+identity in Sections~\ref{octic}--\ref{quarticres}.
+
+\subsection{Digits and counts}
+We give the enumeration to avoid assuming exhaustiveness. After an
+unramified twist we can work in a finite quotient. At the last
+positive upper break one the last group is elementary abelian
+and central in wild inertia, by the lower ramification commutator
+bound. Its restriction to an irreducible wild constituent is a
+nontrivial scalar character. The stabilizer of this constituent
+cuts out a tame extension $B/F$, of ramification index $a$ and
+residue degree $b$. Over $B$ the last index is $a$.
+There are at most $2^b$ invariant characters of this last group,
+including the trivial one. Indeed, at the last lower index $i$,
+the coefficient of degree $i+1$ in the change of a prime embeds the
+group in the additive residue field upstairs. A Frobenius lift acts
+as $x\mapsto c x^{2^b}$ for some $c\ne0$, with at most $2^b$
+fixed points. Its dual has the same fixed-space dimension.
+
+Enlarge the finite quotient first to include the break-one lines
+of $F_b$ and their conjugates. This preserves the last upper break
+and the bound just proved. The $2^b-1$ nonzero digits of $F_b$
+give distinct nontrivial invariant characters over $B$, since
+each difference has break $a$ after tame restriction. They exhaust
+the possibilities. Thus the last characters form one Frobenius
+orbit of length $f$ and inertia preserves each sector. By Clifford
+theory a chosen sector induces $X$, and canceling its digit gives
+\[
+ X=\Ind_{K/F}(\rho R),\qquad K=F_f,\quad \rho=\xi_d,\qquad
+ \dim R=8/f,\quad \operatorname{level}(R)<1 .
+\]
+Conversely distinct conjugate digits ensure irreducibility. Over
+an extension splitting all the residue digits, distinct digits
+still have distinct restrictions to the last group, so the
+stabilizer is exactly $W_K$. Unramified twists on $K$ all extend
+to $F$ by taking roots of their prime values.
+
+For residue cardinality $q$ let $T_q(n,j)$ count, up to unramified
+twist, the irreducible-inertia entries of rank $n$ and Swan $j$.
+The cumulative count of \cite[Th.~1.3]{HenNum} is $(q-1)q^j$
+over ranks $d\mid n$ with Swan at most $dj/n$.
+Taking the difference at $j$ and $j-1$, then inverting the divisor
+sum, gives
+\[
+ T_q(n,j)=(q-1)^2
+ \sum_{h\mid\gcd(n,j)}\mu(h)q^{j/h-1}\quad(j>0),\qquad
+ T_q(n,0)=(q-1)\id_{n=1}.
+\]
+Here $\mu$ is the arithmetic M\"obius function. A representation
+of self-twist order $u$ has an orbit of $u$ inertia constituents.
+Each extends to its stabilizer by a Frobenius intertwiner, uniquely
+up to unramified twist. Thus for $u\mid\gcd(n,j)$ the family count is
+\[
+ M_q(n,j,u)=\frac1u\sum_{b\mid u}\mu(u/b)\,
+                       T_{q^b}(n/u,j/u).
+\]
+Indeed over the degree-$b$ field a fixed inertia constituent
+extends precisely when fixed by the $b$th power of Frobenius.
+Inversion counts orbits of exact length $u$. In particular, summing
+over $u$ at each $0\le j<n$ gives
+\[
+\begin{array}{ccl}
+ q&n&\text{counts in increasing order of }j\\ \hline
+ 2&8&30,\ 1,\ 5,\ 4,\ 73,\ 16,\ 98,\ 64\\
+ 4&4&60,\ 9,\ 135,\ 144\\
+ 16&2&120,\ 225\\
+ 256&1&255 .
+\end{array}
+\]
+Multiplication by the numbers $1,1,3,30$ of digit orbits gives
+Table~\ref{counts}.
+
+\subsection{The scalar input and the smaller assignments}
+\begin{lemma}\label{boundedscalar}
+For an irreducible rank-eight input $Z$ of Swan $j<8$ fix its
+determinant and match it to a supercuspidal of that central
+character and Swan by equality of the pair gamma functions against
+centered irreducible tests $Y$ with
+\[
+ 1\le r=\dim Y\le4,\qquad
+ \Sw(Y)\le \lfloor rj/4\rfloor .
+\]
+Centering the tests here means $(\det Y)(t)=1$, retaining every
+possible restriction of the determinant to the units. On the
+split side use $\mathcal L_F(Y)$. There is exactly one match.
+\end{lemma}
+\begin{proof}
+Existence follows from the established correspondence. The lists
+are finite by the counts just proved, applied also to the smaller
+ranks. A fixed prime value of the determinant gives at most the
+rank many twists in a family. Unramified change of variable restores
+all translates of the tests. For uniqueness let $Z'$ be the inverse
+image of another match. For a test above the bound the single break
+of $Y$ is strictly greater than twice $j/8$. Apply
+\cite[Th.~4.6]{DH} to $Y$ and $Z-Z'$. The latter has dimension
+zero and trivial determinant. This gives equality of the epsilon
+values. Both tensor products have the break of $Y$ and the same
+dimension, so the equality holds as a function. The Euler factors
+are one by unequal ranks. Thus the two split candidates agree on
+every supercuspidal test through rank four. They coincide by
+\cite[Th.~1.3 and the reduction on p.~2]{JL}, after a common
+unramified shift to unitary central character.
+\end{proof}
+
+One test per unramified family suffices. In fact the counts from
+the two inversions give the following sizes for a fixed list
+working for every $j<8$.
+\[
+\begin{array}{crlr}
+ r & \text{largest Swan} & \text{families by Swan, starting at zero}
+       & \text{total}\\ \hline
+ 1&1&1,1&2\\
+ 2&3&1,1,5,4&11\\
+ 3&5&2,1,2,19,8,16&48\\
+ 4&7&3,1,5,4,73,16,98,64&264
+\end{array}
+\]
+Thus $325$ columns suffice. Restricting to the bound for each $j$
+gives $7,8,15,21,119,135,245,325$ columns, respectively.
+We make no minimality claim for these lists.
+\figlink{budget} shows the contribution from rank four.
+
+\input{fig-budget.tex}
+
+For $j=4,6$ the four bounds are respectively $(1,2,3,4)$
+and $(1,3,4,6)$. The endpoints are retained. The same argument
+works recursively at rank $n>1$ with $r\le n/2$ and bound
+$\lfloor 2rj/n\rfloor$, starting with reciprocity. Thus selection
+itself only calls for finite lists of local factors. Existence
+in this proof uses the established correspondence.
+Twisting the selected match by the binary line of break one gives
+the required scalar partner by Proposition~\ref{twist}.
+
+The smaller assignments used for the ordinary pairs can equally be
+taken from \cite[Ths.~I.1 and 25.2.21]{UedaQ} in their indicated
+ranges. Indeed, starting with reciprocity, equality with
+$\mathcal L$ follows by induction on the rank using the same
+half-rank converse theorem and matching centers. A dualized
+second slot is changed back by duality. This applies over each
+auxiliary field separately. We use the unrestricted classical maps
+below, so no assertion in the proof depends on extending a
+rank-bounded comparison beyond its range.
+
+\subsection{The induction formula}
+Here is the particular form of Bushnell--Henniart induction that
+we need. Let $B$ be a ground field, $P_0$ a parameter field of a
+maximal simple character, $T$ its maximal tame subfield over $B$,
+and assume $T/B$ unramified. Let $e=[P_0:T]$ be a power of two,
+$m$ the multiplicity, $E/T$ unramified of degree $m$, $P=P_0E$
+and $D=[E:B]$. The rank is $eD$. Thus $T,E$ here are respectively
+$E_0,K$ of \cite[\S5.4]{Effective}. Write $J_B$ for the extended
+group, $J_B^0$ for the compact group and $J_B^1$ for its positive
+subgroup. The intersections with the $E$-centralizer and the
+restriction of the simple character are those of
+\cite[(2.3.1)--(2.3.3)]{Effective}.
+
+Choose a full Heisenberg extension $\kappa_B$ with $t$ acting
+trivially and determinant one on the residue roots $\mu_E$.
+Its lift $\kappa_{E,B}$ is specified by the same normalizations and
+the trace identity \cite[(5.6.1)]{Effective}
+\begin{equation}\label{glaub}
+ \operatorname{tr}\kappa_{E,B}(g)=
+ \epsilon_B^0\operatorname{tr}\kappa_B(\zeta g)
+ \qquad (g\in {}_2J_E(t)).
+\end{equation}
+Here $\zeta$ generates $\mu_E$, $\epsilon_B^0$ is a constant sign,
+and the second sign character in that formula is trivial in residue
+characteristic two by \cite[\S5.4]{Effective}. The group on the
+left is generated by $J_E^1$ and a prime $h$ of $P_0$ satisfying
+$h^e/t\in U_{P_0}^1$. Such a prime exists by bijectivity of the
+$e$th power on the residue units.
+
+If the upper type is $\chi\odot\kappa_{E,B}$ with tame $\chi$
+of $E^\times$ regular over $T$, the induced type is
+\begin{equation}\label{bhind}
+ \lambda^J_{\mu\chi}\otimes\kappa_B,\qquad
+ \mu|_{\Ocal_E^\times}=1,\qquad
+ \mu(t)=(-1)^{e(D-1)} .
+\end{equation}
+Indeed, apply \cite[\S\S5.7--5.8, 9.1--9.2, (9.6.5)]{Effective}.
+For even $D$ the prime correction there is a primitive $D$th root
+raised to $eD(D-1)/2$. For $D=1$ induction is the identity.
+These are all the degrees needed here. For $\chi'=\mu\chi$ the
+finite Green label of $\lambda^J_{\chi'}$ is
+$\overline{\chi'}^{\,e}$ on $k_E^\times$, and its scalar on
+$y\in P_0^\times$ is $\chi'(\norm{P_0/T}y)$, by
+\cite[\S\S3.5--3.6]{Effective}. In particular the sign in the
+finite regular elliptic character formula is not an additional
+prime correction.
+
+\subsection{The tame residuals}
+Take $f>1$, $T=K=F_f$, $P_0=K$, $E=F_8$ and $m=8/f$.
+Write $X=\Ind_{E/F}((\rho\circ\norm{E/K})\tau)$ for a tame
+line $\tau$ with regular residue label over $k_K$. On $K^m$ the
+period-one stratum at $\beta=[d]/t$ has both positive groups
+$1+tM_8(\Ocal_F)$, with character
+$1+v\mapsto\psi_F(\operatorname{tr}_F\beta v)$. Extend by
+$\rho\circ\det_K$ on $\GL_m(\Ocal_K)$ and by one on $t$.
+The characters agree on the intersection by determinant
+linearization. This is a full extension. Indeed, a full extension
+exists, and the difference is a character of the extended quotient.
+On $\GL_m(k_K)$ it factors through determinant since $|k_K|\ge4$,
+and such changes preserve fullness \cite[\S\S3.1--3.2]{Effective}.
+The lift to $E$ is the line $\rho\circ\norm{E/K}$ by its principal
+units and normalized residue and prime values. In \eqref{bhind}
+we have $e=1,D=8,\chi=\tau$. Thus the finite label is
+$\bar\tau$ and the central prime acts by $-\tau(t)$. This is
+precisely the type of \texttt{S8-outer}, including the cases
+$m>1$. It identifies all $8,070$ non-scalar tame families.
+
+\subsection{The extra half-grade in the wild cases}
+Take $K=F_f$ for $f=2,4$ and a wild interior $R$ of rank $8/f$
+and level below one. Use $\mathcal L_K(R)$ and then twist by
+$\rho\circ\det_K$. Write $P_0=K[S]$ for an interior parameter
+field, $T$ for its unramified part over $K$, and retain $P,E,e,m$
+as above. The maximal tame part of $P_0/F$ is $T$ since all
+degrees are powers of two. Put $r=[E:K]$. The period is $e$,
+and $er=8/f$. Integrality of the stratum index and positive
+interior level below one give $e>1$. Hence the triples $(f,r,e)$
+are
+\[
+                    (4,1,2),\qquad(2,1,4),\qquad(2,2,2).
+\]
+Here $r$ includes multiplicity. Write $k=k_K$ and $l=k_E$.
+
+For clarity we justify the comparison of the positive groups.
+Over $K$ adding $\beta=[d]/t$ to $S$ effects the determinant twist
+on the simple character. Indeed the scalar approximation contributes
+$\rho\circ\det_K$, linearized at shifts $>1/2$, and the remaining
+approximations are the interior ones. Over $F$ put $A=\beta+S$.
+The residue of $tA$ generates $k$, so $F[A]$ contains $K$ by
+lifting residue roots and equals $P_0$. On any nonidentity
+$K/F$-semilinear summand the commutator with $\beta$ lowers the
+shift by exactly one, whereas the commutator with $S$ lowers it
+by less than one. On the linear summand the commutator is that
+of $S$. Thus the defining sequence over $K$ with $\beta$ added
+has the same lower critical indices over $F$, preceded by the
+regular digit cut at one. More explicitly, to commute past a
+shift $-c$ for $0<c<1$ an integral off-linear component has to
+have shift $>1-c$ and so disappears on reduction modulo the
+radical. The test for the critical index on the remaining reduction
+is exactly the interior test. The same argument applies at every
+intermediate approximation, beginning with the minimal unramified
+coefficient $\beta$.
+
+In the strict and weak recursions of \cite[(6.2), pp.~23, 35]{UedaR}
+the first cut therefore contributes respectively the off-linear
+shifts $>1/2$ and $\ge1/2$. All subsequent cuts are smaller and
+all centralizers are $K$-linear, so these off-linear lattices are
+unchanged. With $\mathfrak a_s$ the ground shift filtration this gives
+\[
+ H_F^1=H_K^1(1+\mathfrak a_{1/2+}),\qquad
+ J_F^1=J_K^1(1+\mathfrak a_{1/2}).
+\]
+The common coefficient centralizer is $\GL_m(P_0)$, with the
+same compact order on both sides. Hence
+\[
+ J_F=P_0^\times\GL_m(\Ocal_{P_0})J_F^1=J_K J_F^1
+\]
+by \cite[(2.3.1), \S3.6]{Effective}. Thus the actions on $J_K$
+and $J_F^1$ determine the entire extended type.
+The restriction is the twisted interior character, and the strict
+high increments carry $\psi_F(\operatorname{tr}_F Av)$ by the
+successive character rule. This is also the unique extension in
+\cite[(2.3.3)]{Effective}. In particular the lifts to $E$ in the
+two calculations have the same simple character.
+
+At shift $1/2$ use the $e$ successive residue layers, identified
+with $l$ by $1,h,\ldots,h^{e-1}$ on the space $P$.
+The added directions join the layers in $e/2$ opposite pairs.
+In each direction use
+\[
+ V=\operatorname{End}_{\F_2}(l)/\operatorname{End}_{k}(l)
+   =\bigoplus_{\substack{0<i<fr\\ f\nmid i}}l\sigma^i,
+ \qquad \sigma(z)=z^2 .
+\]
+We use the displayed complement as representatives. On two
+opposite directions the pairing in binary exponents is
+\[
+ B(u,v)=\operatorname{tr}_{\F_2}((d u-u d)v),
+\]
+where the trace is that of a linear operator on $l$. It is perfect
+by the centralizer of $d$. Indeed multiplication of two normalized
+half-grade operators contributes the trace of $\beta$ times the
+product of their increments. Terms of order three have shift above
+one, and the interior contribution to the product has positive
+shift. Taking the commutator gives $B$. Mixed linear and off-linear
+terms have trace zero. On each direction alone the product of
+increments is zero. This recovers the translation and sign model
+of Sections~\ref{wildsection} and \ref{fullinterior}. Conjugation
+by $J_K^1$ preserves the off-linear summands and is trivial on the
+grade, with no trace correction since $A$ is linear. Consequently
+the Heisenberg representation is the tensor of the interior one
+and these new factors, one copy of $\C[V]$ per opposite pair.
+Indeed they realize the required central character, and their
+dimensions multiply to the square root of the full commutator
+quotient order.
+
+For the new factors let $I$ act by permutation of coordinates
+under layer-preserving elements and by the positive normalized
+Fourier transform for exchange of opposite directions. This is
+a genuine action of the extended interior group. On each pair the
+Fourier matrix is $|V|^{-1/2}((-1)^{B(u,v)})_{u,v}$.
+It squares to one by symmetry and nondegeneracy and interchanges
+the two dual permutation actions. The interior compact centralizer
+acts by the same change of basis on every layer, commuting with
+this transform, and $h$ rotates the layers with $h^e$ acting
+trivially. The positive group acts trivially. These rules respect
+the group relations and agree with the positive fixed-vector
+normalization in \eqref{wildext} and \eqref{quarticextension}.
+
+\begin{lemma}[Trace at a field prime]\label{tracesign}
+With $\zeta$ a generator of $\mu_E$,
+\[
+             \operatorname{tr} I(\zeta)=1,\qquad
+             \operatorname{tr} I(\zeta h)=(-1)^r .
+\]
+\end{lemma}
+\begin{proof}
+Conjugation by $\zeta$ has no nonzero fixed point in $V$.
+For the second trace the $e/2$ pairs are cyclically permuted
+and there is exactly one interchange on returning to the initial
+pair. The trace of a cyclic permutation with operators on its
+factors is the trace of their ordered product, by summing matrix
+entries around the cycle. Thus with $a=\bar\zeta^{\,e/2}$ the
+trace is
+\begin{equation}\label{tracesum}
+ |V|^{-1/2}\sum_{u\in V}(-1)^{B(u,a u a^{-1})}.
+\end{equation}
+Changing the direction of the permutation replaces $a$ by $a^{-1}$
+without changing the sum. The element $a$ still generates $l^\times$.
+
+Only opposite Frobenius indices pair. Indeed an operator
+$x\sigma^j$ has binary trace zero unless $fr\mid j$, as one sees
+by extending scalars to split $l$ into its embeddings. For $fr=4$
+the pair $u_1\sigma+u_3\sigma^3$ therefore gives the exponent
+\[
+ \Tr_{l/\F_2}\big((d+d^2)(a+a^{-1})u_1 u_3^2\big).
+\]
+The coefficient is nonzero. Summing in $u_1$ gives a contribution
+$16$ before normalization, or $+1$ afterwards. This is the whole
+sum when $(f,r)=(2,2)$.
+
+A self-paired index occurs exactly when $r=1$. Set $q=2^{fr/2}$
+and $b=a^q/a$. Its contribution for $u=x\sigma^{fr/2}$ has
+exponent
+\[
+ \Tr_{\F_q/\F_2}\big((d+d^q)(b+b^q)x^{q+1}\big).
+\]
+Both differences are nonzero. In particular $b$ has order $q+1$
+and does not belong to $\F_q^\times$. Each nonzero norm occurs
+$q+1$ times. The sum is therefore $1-(q+1)=-q$, of normalized
+value $-1$. This proves the two remaining cases, including $e=4$.
+\end{proof}
+
+The sign can also be read by counting terms in \eqref{tracesum}.
+If $N_+$ and $N_-$ count the two signs, their sum is $|V|$
+and their difference is $(-1)^r\sqrt{|V|}$. The counts in
+\figlink{sign} refer to this reduced sum, after the cyclic permutation.
+
+\input{fig-sign.tex}
+
+\subsection{Comparing the two lifts}
+\begin{proposition}\label{relative}
+On the extended interior group the unramified induction of the
+twisted interior has the same finite label as the twisted interior.
+Its action is the interior action tensored with $I$ and multiplied by
+\[
+                     y\longmapsto(-1)^{v_K(\det_K y)}.
+\]
+Here $\det_K$ is taken on the whole interior space, including all
+copies. This statement describes the inducing type before compact
+induction.
+\end{proposition}
+\begin{proof}
+Start with normalized full extensions over $F$ and $K$.
+We can choose them so that on $J_K$
+\[
+                  \kappa_F=\kappa_K\otimes I.
+\]
+In fact the right side implements the conjugation action on the
+\emph{full} Heisenberg representation of $J_F^1$ just described.
+The two actions on $J_K$ thus differ by a scalar character by
+Schur's lemma. It is trivial on $J_K^1$. On the compact quotient
+$\GL_m(k_T)$ the character factors through determinant, and the
+determinants of residue roots of $E$ exhaust $k_T^\times$ by the
+finite norm. On these roots both operators have determinant one,
+since $I$ acts by a permutation of odd order. The dimension is a
+power of two, so the character is trivial there. Correct the
+remaining value on $h$ by an unramified character of
+$J_F/J_F^0\simeq\Z$. This preserves the normalization at $t$,
+since both sides already agree there and $h^e/t$ is principal.
+
+Compare \eqref{glaub} over $F$ and over $K$ using the same $\zeta$.
+At $g=1$ the left sides are the same dimension, so
+Lemma~\ref{tracesign} gives equal signs $\epsilon_B^0$.
+At $g=h u$ with $u\in J_E^1$ it gives
+\[
+ \operatorname{tr}\kappa_{E,F}(h u)
+       =(-1)^r\operatorname{tr}\kappa_{E,K}(h u).
+\]
+When $E=K$ the second lift is the identity. The two upper
+extensions of the same Heisenberg representation differ by a
+character, trivial on residue roots by determinant normalization.
+Some trace on this coset is nonzero. Indeed the operators of
+$J_E^1$ span the entire matrix algebra by irreducibility, and
+the trace pairing with the invertible operator at $h$ cannot
+vanish on that algebra. Consequently the ratio is the unramified
+character taking $h$ to $(-1)^r$. This step does not require the
+trace at $h$ itself to be nonzero.
+
+Surjectivity in \cite[(5.8.2), (9.1.1)]{Effective} writes the
+twisted interior over $K$ as the induction of an upper type
+$\chi\odot\kappa_{E,K}$. The $E$-centralizer lies in the
+$K$-centralizer. Restriction in stages therefore yields the same
+simple character upstairs. Uniqueness in
+\cite[(2.3.3)]{Effective} puts its reverse lift on the prescribed
+ground class.
+The upper inducing representation is regular also over $F$.
+Over $K$ this is the regularity in the induction theorem, and
+outside $\Gal(E/K)$ its leading digit changes. Equivalently,
+the $E$-lifts of the interior class have the same stabilizer over
+$F$ and $K$, since restriction preserves the chosen digit and
+$d$ has degree $f$. By transitivity and compatibility with Weil
+induction we can use this same upper representation for the
+ground calculation. Both corrections $\mu$ in \eqref{bhind}
+are trivial since $e$ is even. To express the upper type using
+$\kappa_{E,F}$ instead of $\kappa_{E,K}$ multiply $\chi$ by
+the unramified line taking $t$ to $(-1)^r$. Indeed $P/E$ is
+totally ramified, so the norm of $h$ has valuation one.
+The finite label is unchanged, and on $h\in P_0^\times$ the
+scalar in \eqref{bhind} acquires $(-1)^r$ for the same reason
+over $T$. Since $v_K(\det_K h)=r$, this proves the assertion.
+\end{proof}
+
+\subsection{Checking the prescribed extensions}
+For one copy the determinant in Proposition~\ref{relative} is the
+field norm to $K$. For a quadratic interior the scalar on $S$
+is therefore $-\ell(S)\rho(-s)$, including the value at $-1$
+in mixed characteristic. This proves \eqref{wildext}. For
+a full quartic interior it gives \eqref{quarticextension} on
+every field element. Together with the positive-group description
+this identifies the extended types. The proof also applies to
+the rank-four one-copy test with $(f,r,e)=(2,1,2)$.
+
+The only case with $m>1$ has $f=e=m=2$ and $T=K$.
+Apply the ramification and tame parameter theorems of
+\cite[\S\S6.1--6.3]{Effective} to $R$ before the digit twist.
+Its wild constituent has stabilizer $W_K$ and dimension two,
+since the parameter field has degree two and tame part $K$.
+By \cite[\S\S1.3--1.4]{Effective} it extends to a quadratic $D_0$
+and $R=D_0\otimes\tau$ with $\tau$ tame irreducible of rank two.
+The break $1/2$ gives $\Sw D_0=1$. Conversely these data give
+the repeated case. There are three choices of the affine digit
+up to tame twist and $(15-3)/2=6$ regular tame pairs per digit.
+This recovers the eighteen cases of Section~\ref{repeat18}.
+Write $K=F_2$, $E=F_4$ and
+$\tau=\Ind_{E/K}\chi$ for a tame line $\chi$ with regular
+residue label. In the notation of \eqref{wildres}, applied to
+$D_0$, write $\delta_0=\det D_0$ and
+$x=[z^{-1/2}]S$. Thus $x^2t$ is principal and
+$\norm{P_0/K}x=-t^{-1}$. The restriction $(D_0)_E$ is
+irreducible since its break is $1/2$. Its coefficient $z_E$ is
+$z$. To see this, for any tame line $\nu$ on $E$ use the
+rank-zero determinant-one tame difference
+\[
+ \Ind_{E/K}\nu-\Ind_{E/K}\id-\nu|_{K^\times}+\id .
+\]
+Apply \cite[Th.~4.6]{DH} against $D_0$ and use induction in
+dimension zero. The tame twist quotients over $E$ and $K$ agree.
+By \eqref{wildres} applied on each side, all residue characters
+give the same value on $z_E$ and $z$. Moreover
+$\W_E((D_0)_E)=-\W_K(D_0)^2$ by quadratic unramified induction.
+The induction constant is squared in rank two and the other
+twist has shift exponent one. Thus
+$\ell_E(S)=-\ell(S)^2$, and also $\ell_E(x)=-\ell(x)^2$
+by the determinant on residue units.
+
+Over $K$ the repeated Swan-one coefficient has strict and weak
+positive groups equal, since the chain index is one. Its
+normalized extension is a line trivial on residue roots and
+with value one at $x$ before the determinant twist. To check
+the latter normalization, the field character is trivial on
+principal field units by \eqref{wildres}, and $x^2t$ is
+principal. The two possible signs on $x$ are interchanged by
+an unramified change of the extended type. Its lift over $E$
+has the same normalization by \eqref{glaub}. In
+\eqref{bhind} over $K$ the tame upper label before the twist
+therefore has residue square
+$(\bar\delta_0\circ\norm{k_E/k_K})\bar\chi^2$ by the center of
+$(D_0)_E$ and the square in \cite[\S3.6]{Effective}.
+Its field scalar at $x$ is
+$-\ell(x)^2\chi(t)^{-1}$ by the upper prime calculation.
+The additional twist by $\rho$ on two copies is trivial on
+simultaneous field elements. Proposition~\ref{relative} also
+introduces no sign there, since $r=2$.
+
+Use the freedom at a field prime in \cite[p.~88]{UedaR} to
+normalize $T_1(x)$ by the positive Fourier operator. On units
+$T_1$ agrees with the compact extension, including its principal
+character. The one-copy scalar at $x$ in this convention is
+$r_*(x)=-\ell(x)\rho(-t^{-1})$. Consequently
+\[
+ -\ell(x)^2\chi(t)^{-1}
+     =r_*(x)^2(\det\tau)(\norm{P_0/K}x).
+\]
+This is the repeated scalar in Section~\ref{repeat18}. To compare
+operator conventions, separate the four matrix positions of
+the two-copy slot. The diagonal positions pair with themselves
+and the two off-diagonal positions pair with one another. In
+the translation basis the upper copy rectangle fixes the tensor
+of a constant vector in one off-diagonal position and a delta
+vector at zero in the other. The paired Fourier operator fixes
+this normalized vector with positive sign and acts on the
+diagonals by the two one-copy operators. This is the normalization
+of \cite[Lemma 16.6]{UedaR}. The two intertwiners differ by a
+scalar, so agreement on that space suffices. The residue label
+computed above is precisely the norm lift times the squared tame
+label, and the displayed scalar and principal action complete
+the identification.
+
+\begin{proof}[Proof of Theorem~\ref{identified}]
+The finite selection and twist treat $291$ scalar families.
+The tame calculation treats $8,070$ families.
+Proposition~\ref{relative} and the extension checks treat all
+$675+288$ remaining families, including the repeated case.
+Each partner is therefore the established one. The asserted
+factor identities and unramified compatibility follow from its
+defining properties.
+\end{proof}

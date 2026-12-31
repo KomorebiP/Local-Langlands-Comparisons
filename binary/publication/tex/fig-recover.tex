@@ -1,0 +1,31 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading,anchor=west] at (0,16) {Measured data};
+\node[heading,anchor=west] at (137,16) {Computation};
+\node[heading,anchor=west] at (267,16) {Choices left};
+\draw[fine] (0,7)--(323,7);
+\foreach \y/\inlab/\outlab/\result in {
+  -9/{(32,28,32)}/{a=3,\quad h=14,\ g=13}/450,
+  -34/{\zeta_{15}^{\,8}}/{2j\equiv8\ \Rightarrow\ j=4}/30,
+  -59/{E_0-E_1=14-6}/{i\equiv 4-26\equiv8}/2,
+  -84/{E_0\equiv0\pmod2}/{r\equiv0-1\equiv1}/1}{
+ \node[anchor=west] at (0,\y) {$\inlab$};
+ \draw[->,stroke] (99,\y)--(126,\y);
+ \node[anchor=west] at (137,\y) {$\outlab$};
+ \node[anchor=east,text=tealfig] at (313,\y) {$\result$};
+}
+\foreach \y in {-21.5,-46.5,-71.5} \draw[fine,dotted] (0,\y)--(323,\y);
+\draw[fine] (0,-97)--(323,-97);
+\node at (65,-117) {$\displaystyle\sum_{\sigma\ne1}1/c_\sigma=u$};
+\draw[stroke,->] (113,-117)--(134,-117);
+\node at (166,-117) {$\Tr(u^9)=1$};
+\draw[stroke,->] (202,-117)--(222,-117);
+\node[text=rust] at (279,-117) {$(a,i,j,r)=(3,8,4,1)$};
+\end{tikzpicture}
+\caption{Recovering one of $1,350$ centered rows.
+The Swan drop locates the orbit. The squared line phase fixes
+$j$ and the difference of the matched exponents fixes $i$, both
+modulo $15$. The last bit uses the trace in \eqref{wildread}.
+We count choices after each indicated operation.}\label{fig:recover}
+\end{figure}

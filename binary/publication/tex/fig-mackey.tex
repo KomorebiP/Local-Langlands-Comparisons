@@ -1,0 +1,40 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading] at (49,26) {Digit sums};
+\foreach \i/\d in {0/d,1/{d^2}}{
+ \node at (25+46*\i,10) {$\d$};
+ \node at (-10,-16-34*\i) {$\d$};
+ \foreach \j in {0,1}{
+  \ifnum\i=\j
+   \fill[tide] (3+46*\i,-32-34*\j) rectangle (47+46*\i,-34*\j);
+   \node at (25+46*\i,-16-34*\j) {$0$};
+  \else
+   \fill[shell] (3+46*\i,-32-34*\j) rectangle (47+46*\i,-34*\j);
+   \node[text=rust] at (25+46*\i,-16-34*\j) {$1$};
+  \fi
+ }
+}
+\node[heading] at (177,26) {One term per orbit};
+\node[heading] at (288,26) {Swan over $K$};
+\draw[fine] (117,15)--(327,15);
+\fill[tealfig] (121,-6) circle (2.6pt);
+\node[anchor=west] at (132,-6) {Aligned};
+\node[anchor=west] at (132,-21) {$R\otimes Q$};
+\node at (287,-13) {$\Sw_K(R\otimes Q)$};
+\draw[fine,densely dotted] (117,-32)--(327,-32);
+\fill[rust] (118.6,-47.4) rectangle (123.4,-42.6);
+\node[anchor=west,text=rust] at (132,-45) {Crossed};
+\node[anchor=west] at (132,-60) {$R\otimes\xi_1 Q^\sigma$};
+\node at (287,-52) {$4r$};
+\foreach \x/\y in {25/-16,71/-50}
+ \fill[tealfig] (\x-13,\y+9) circle (2.2pt);
+\foreach \x/\y in {71/-16,25/-50}
+ \fill[rust] (\x-15,\y+7) rectangle (\x-11,\y+11);
+\end{tikzpicture}
+\caption{The two orbits at a matching quadratic digit.
+Rows and columns index the conjugates for $X$ and $Y$.
+Simultaneous Frobenius exchanges opposite cells.
+Since $d+d^2=1$, only the aligned term loses its leading digit.
+Induction multiplies the sum of the two Swan conductors by two.}\label{fig:mackey}
+\end{figure}

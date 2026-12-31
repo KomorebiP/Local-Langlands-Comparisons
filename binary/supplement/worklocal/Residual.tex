@@ -1,0 +1,64 @@
+\section{Reduction to eleven line tests}\label{sec:eleven}
+
+We keep the notation $T_n$ of Mixed and put $R=F(\pi)$ with $\pi^3=2$. For a field $K$ over $F$ write $r_K(\gamma)=W_K(D|_K\otimes\gamma)$. For $K=T_n$ this is the notation $r_n$ of Signs. When $K=R$ we use the factor on the induction to $F$ interchangeably by induction in dimension zero.
+
+\begin{theorem}\label{thm:eleven}
+To finish the direct arithmetic sign comparison for an octic $X$ it suffices to prove $r_K(\gamma)=1$ in the following eleven tests. No monomial automorphic comparison is needed for this implication.
+\begin{enumerate}
+\item Seven lines of break two over $T_n$ for $1\le n\le4$, one per Frobenius orbit of nonzero leading digits of exact degree $n$.
+\item Two lines of break four and two of break five over $R$. In terms of $a=1+\pi$, at break four use exponents $1,3$ modulo four for $\gamma(a)$ written as a power of $\zeta_8$. At break five use exponents $0,1$ modulo two.
+\end{enumerate}
+These comparisons suffice for every test of rank at most four, including the predicted correction at $(4,5)$.
+\end{theorem}
+
+\subsection{The cubic line groups}
+Modulo $U_R^7$ the units have generators
+\[
+ a=1+\pi,\qquad b=1+\pi^3,\qquad c=1+\pi^5,\qquad d=1+\pi^6
+\]
+of orders $8,2,2,2$. Indeed $a^2$ and $a^4$ have initial grades two and four, and the six grades occur once. For $b$ we have $b^2=9\in U_R^7$. We omit unramified factors, whose effects cancel on the virtual products. The pullback of the binary weak character has value $-1$ at $a$ and $b$, by their norms $3$ and $27$, and is trivial at $c,d$.
+
+A rank-three irreducible of Swan four or five is induced from a line of that break over $R$. The wild-weight argument in Section~\ref{sec:deepquartic} applies verbatim, including the assertion that the cubic field is isomorphic to $R$. By Signs \S7 we can multiply an inducing line by the binary weak pullback. By Theorem~\ref{thm:shift} we can also multiply by any line of break at most $1,3,4$ at respective breaks $4,5,6$. Indeed $D_R$ has largest break $27/8$ and trivial determinant. At four this leaves the two odd exponents on $a$ modulo four. At five the value at $c$ is $-1$, and only the parity at $a$ remains. At six the value at $d$ is $-1$, and only the sign at $c$ remains.
+
+\subsection{Removing the two break-six classes}
+Let $\eta$ be a ground line of break two. Its restriction $\eta_R$ has break six and value one on $c$ by the norm $1+2^5$. Tame restriction as in \eqref{eq:tame-four} gives
+\[
+                     r_R(\eta_R)=r_F(\eta)^3=r_F(\eta).
+\]
+We produce the second class using the quartic field $B'=F(s)$ defined by
+\[
+                        s^4+4s+2=0.
+\]
+Its different exponent is eight, and the three nonzero root differences have valuation $2/3$ in the ground valuation. Indeed they solve
+$Z^3+4sZ^2+6s^2Z+4s^3+4=0$, whose intermediate coefficients lie above the single Newton edge. The denominator three forces transitivity on the other roots over $B'$. Thus the permutation representation is $\one+\Sigma$ for an irreducible cubic of Swan five. Write $\Sigma=\Ind_{R/F}\lambda$ as above. Its inducing line has break five and value $-1$ at $c$. Since $\eta|_{B'}$ has break $4\cdot2-5=3$, Proposition~\ref{prop:later} gives
+\[
+         1=r_{B'}(\eta|_{B'})=r_F(\eta)\,r_R(\eta_R\lambda).
+\]
+Both break-six classes are thus decided by the same line sign over $F$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:eleven}]
+Start with the direct comparison through level one and the strict bound above $9/4$. In the intervening range, the rank-two tests of nonintegral slope are covered by Proposition~\ref{prop:quadratic-twist}. The nonintegral quartic tests are covered by Propositions~\ref{prop:quarticall} and \ref{prop:four-local}. The nonintegral cubics were just reduced to four lines. It remains to account for slope two.
+
+Use Signs \S7 to write such a test as induction from $T_n$ of a break-two digit line times a residual representation of smaller slope. Residual slope at most one gives a power of the line factor, leaving the seven digit orbits. A higher residual of rank two has Swan three and is covered by Proposition~\ref{prop:quadratic-twist}, also for $n=2$. For rank four we have $n=1$ and use Proposition~\ref{prop:four-local} with the break-two multiplier. A rank-three higher residual requires $n=1$ and gives precisely the break-six cubic calculation above. This exhausts the possible ranks.
+\end{proof}
+
+\subsection{Simultaneous symmetries and the residual list}
+We count also the fixed octic rows so as to avoid the automorphic induction comparison of Signs \S8. We retain only the equivariance in its first paragraph. This follows from recognition by the five readings through level one, moving the weak twist from the first to the second slot in the split and arithmetic factors, and the digit-twist invariance of Signs \S7. It uses the local split formulas, with the same lower-rank inputs as the original construction.
+
+Write the label as the five exponents of $\zeta_{16}$ on $g_1,g_3,g_5,g_7,g_9$. By Signs \S9 we can twist the octic by $\xi$, substituting $T/(1+T)$, and multiply all exponents by the same odd $u\bmod16$ if we also conjugate the test. This action on our test list is particularly small. A leading digit of a break-two line is unchanged by odd powers. At cubic break five only parity is retained. At cubic break four the two residues are multiplied by $u\bmod4$.
+
+\begin{table}[ht]
+\centering\small
+\caption{Sufficient comparisons after simultaneous conjugation. The first row includes the fixed octics. The second uses the separate induction result in Signs \S8.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Octics retained & Rows & Unramified & Cubic $4$ & Cubic $5$ & Total\\
+\midrule
+All & 46 & 322 & 72 & 92 & 486\\
+Nonfixed only & 34 & 238 & 56 & 68 & 362\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To reproduce the enumeration take the $256$ primitive characters, the seven irreducible binary polynomials of degrees one to four with constant one, and the four cubic exponents. For each unused pair mark the union of its eight odd powers and their octic twists. The script \file{check\_local.py} verifies disjointness and coverage of all $2{,}816$ pairs. It also enumerates the full cubic unit group in the ring with $\pi^3=2$ and checks the column reductions. The file \file{local\_cases.csv} lists representatives. The rows record proof obligations, without any assumed sign values. In particular the argument up to this point does not give a local proof for the whole list.
+

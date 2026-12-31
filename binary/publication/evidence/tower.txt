@@ -1,0 +1,8 @@
+PASS translation polynomials, transfer ranges, cubic line sums and digit products.
+PASS Counter({'quartic': 84, 'weak': 30}) Counter({'quartic': 352, 'weak': 66}) 11 representative rows. Values are targets of the two proofs.
+PASS tower manifest and Lean data.
+quartic last fields 52 line candidates with multiplicity 720896
+weak 0 0 field degree 15 modulus 32771 stable subspaces 1395
+weak 1 0 field degree 9 modulus 529 stable subspaces 1395
+weak 1 1 field degree 12 modulus 4179 stable subspaces 15
+PASS explicit equation lists, stable flags and additive polynomial checks.

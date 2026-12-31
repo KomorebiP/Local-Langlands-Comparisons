@@ -1,0 +1,33 @@
+\section*{Guide to the figures}\label{figguide}
+\begingroup
+\small
+\newcommand{\guideentry}[2]{%
+ \ref{fig:#1}&\hyperref[fig:#1]{#2}&\pageref{fig:#1}\\}
+\newcommand{\guidegroup}[1]{%
+ \addlinespace[4pt]\multicolumn{3}{@{}l}{\color{tealfig}\scshape #1}\\[2pt]}
+\renewcommand{\arraystretch}{1.20}
+\centering\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlr@{}}
+\toprule
+Figure & Question & Page\\
+\midrule
+\guidegroup{Transfer and finite characters}
+\guideentry{phases}{What survives a change of ground field?}
+\guideentry{depths}{Which unit class survives averaging?}
+\guideentry{walsh}{Why does only one polynomial contribute?}
+\guideentry{decoder}{What do the three probes leave undetermined?}
+\guidegroup{The upper interval and descent}
+\guideentry{gauss}{Where does the factor $2^{28}$ come from?}
+\guideentry{levels}{Which test can detect the fifth coefficient?}
+\guideentry{tower}{Why does a degree-five extension recover the phase?}
+\guidegroup{Wild residuals and matching digits}
+\guideentry{fixed}{How does the field operator exchange the fixed lines?}
+\guideentry{recover}{How do the readings select one of $1,350$ lifts?}
+\guideentry{mackey}{Which term loses its leading digit at coincidence?}
+\guideentry{layers}{Which matrix entries can have shift $1/2$?}
+\guideentry{lifts}{When does a line fail to separate the four shifts?}
+\guidegroup{Identification using the established correspondence}
+\guideentry{budget}{How large a list suffices for a scalar input?}
+\guideentry{sign}{Which Frobenius index changes the sign of the trace?}
+\bottomrule
+\end{tabular*}\par
+\endgroup

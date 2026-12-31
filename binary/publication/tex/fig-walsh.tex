@@ -1,0 +1,46 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading] at (85,23) {Free bits of $z$};
+\node[anchor=east,heading] at (8,9) {Row};
+\node[heading] at (175,9) {Sum};
+\foreach \i/\bits in {0/000,1/001,2/010,3/011,4/100,5/101,6/110,7/111}{
+ \node at (22+18*\i,9) {\scriptsize$\bits$};
+ \ifnum\i=4
+   \fill[shell] (-11,-14*\i-13) rectangle (191,-14*\i+1);
+   \node[anchor=east,text=rust] at (9,-14*\i-6) {$\bits$};
+   \node[text=rust] at (175,-14*\i-6) {$-8$};
+ \else
+   \node[anchor=east] at (9,-14*\i-6) {$\bits$};
+   \node[note] at (175,-14*\i-6) {$0$};
+ \fi
+}
+\foreach \i in {0,...,7}{
+ \foreach \j in {0,...,7}{
+   \pgfmathtruncatemacro{\bit}{mod(floor((\i<4?4+\i:\i-4)/4)*floor(\j/4)+mod(floor(\i/2),2)*mod(floor(\j/2),2)+mod(\i,2)*mod(\j,2),2)}
+   \begin{scope}[shift={(22+18*\j,-14*\i-6)}]
+    \ifnum\bit=1
+     \fill[tide] (-8.6,-6.6) rectangle (8.6,6.6);
+     \draw[tealfig,line width=.88pt] (-2.4,0)--(2.4,0) (0,-2.4)--(0,2.4);
+    \else
+     \ifnum\i=4 \def\shadecol{rust}\else\def\shadecol{marine}\fi
+     \fill[\shadecol] (-8.6,-6.6) rectangle (8.6,6.6);
+     \draw[white,line width=.88pt] (-2.4,0)--(2.4,0);
+    \fi
+   \end{scope}
+ }
+}
+\draw[fine] (201,12)--(201,-55) (201,-69)--(201,-109);
+\node[heading,anchor=west] at (211,1) {Degree seven};
+\node[anchor=west] at (211,-16) {$p\cdot z=1$ fixes $z_0$.};
+\node[heading,anchor=west] at (211,-41) {Surviving row};
+\draw[markstroke,->] (192,-62)--(208,-62);
+\node[anchor=west,text=rust] at (211,-62) {$P=A_H=1+T$};
+\node[anchor=west] at (211,-84) {All eight signs};
+\node[anchor=west] at (211,-96) {are negative.};
+\end{tikzpicture}
+\caption{A filtered Walsh sum for $h=4$ and $A_H=1+T$.
+Rows give $(p_1,p_2,p_3)$, columns give $(z_1,z_2,z_3)$, and each
+cell is $(-1)^{a\cdot z}$ after removing $H(P)$. The seven balanced
+rows vanish. Restoring the weight gives $-8H(1+T)$.}\label{fig:walsh}
+\end{figure}

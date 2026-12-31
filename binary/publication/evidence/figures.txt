@@ -1,0 +1,4 @@
+Figures 1-5 passed. Two depths, Walsh sums, eight accepted pairs and transpose weights.
+Figures 6-8 passed. Ten cuts, two irreducible masks, Frobenius order and fixed vector norm.
+Figures 9-12 passed. Quartic inverse, sector sums, four bases and 108 centered shifts.
+Figures 13-14 passed. All eight test budgets and three reduced sign multiplicities.

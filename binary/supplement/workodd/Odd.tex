@@ -1,0 +1,277 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools,booktabs,microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{RGB}{19,65,89}
+\definecolor{sea}{RGB}{0,101,98}
+\definecolor{rust}{RGB}{153,54,25}
+\usepackage[colorlinks,allcolors=ink,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Two odd inductions and the Swan-nine signs over Q2},pdfauthor={Komorebi P.}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Ind}{Ind}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\C}{\mathbf C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ord}{\operatorname{ord}}
+\renewcommand{\Re}{\operatorname{Re}}
+\emergencystretch=1.5em
+\allowdisplaybreaks
+\title[Two odd inductions and the Swan-nine signs]{Two odd inductions and the Swan-nine signs over $\Q_2$}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 11S37, 11F80. Secondary 11F70}
+\begin{document}
+\begin{abstract}
+We prove the remaining pair identities for the rank-eight construction of Swan nine over $\Q_2$. We use the global comparison of induced characters in Henniart's proof. We need it only for inductions of degrees divisible by five or seven. Their signed cuspidal supports have a unique common constituent. Two coprime powers then recover the full epsilon factor, including the fourth root at the quartic boundary. The standard root and four level-one tests identify this constituent with the explicit compact induction. The procedure for finding the compact induction remains local. The proof of comparison uses global input.
+\end{abstract}
+\maketitle
+
+\section{The missing sign}
+Let $F=\Q_2$, $t=2$, and fix an additive character $\psi$ of conductor ideal $(t)$. We use geometric reciprocity. Write $W$ for the phase of the epsilon factor at $s=1/2$. We call a representation centered if its determinant or central character takes value one at $t$. We use the correspondence $C$ through rank four, with its usual pair laws, as in \cite{N}. All Weil representations below are complex with open kernel on inertia.
+
+For irreducible $X$ of rank eight and Swan nine let $\Pi_X$ be the representation of $\GL_8(F)$ constructed in \cite{N}, Split and Mixed. Section~\ref{sec:identify} recalls the precise readings that select it. Our principal result is the following completion of the comparison in that paper.
+\begin{theorem}\label{main}
+For every such $X$, every irreducible Weil representation $Y$ of rank $1\le m\le4$, and every nontrivial additive character $\psi'$ of $F$,
+\begin{equation}\label{eq:target}
+ \gamma(s,\Pi_X\times C(Y),\psi')=\gamma(s,X\otimes Y,\psi').
+\end{equation}
+The two Euler factors are trivial and the epsilon factors agree as functions of $s$. In particular, every residual discrepancy of \cite{N}, Signs, is $+1$.
+\end{theorem}
+
+The direct proof of \cite{N} gives squares in the difficult interval
+$1<\Sw(Y)/m\le9/4$. It reduces the remaining comparisons to at most
+$34\cdot270=9{,}180$ signs. A product at two nearby tests is insensitive to simultaneous reversal of their signs. We use two products of odd length instead. Our proof does not require the bound or the preliminary square identity.
+
+\subsection{Scope of the input}
+We use a substantial part of Henniart's proof of the characteristic-zero correspondence \cite{H}. We specify it before the passage to positive classes in \cite[\S\S4.3--4.4]{Ca}. The same global method with unrestricted monomials already proves existence by ordinary Brauer induction. The point here is to extract a comparison from restricted induction degrees and attach it to the local formula. We neither assume an assigned rank-eight partner nor obtain a purely local proof of the sign identities. The auxiliary automorphic representations may have large rank, and their supports will contain rank-eight terms.
+
+\section{What we import from the global argument}\label{sec:global}
+We work with a finite list of representations at a time. Choose a common finite Galois extension $E/F$ and put $D=\operatorname{Gal}(E/F)$. A monomial in this section is
+\[
+ U_i=\Ind_{D_i}^{D}\chi_i,\qquad D_i\le D,\qquad \dim\chi_i=1,
+\]
+inflated to $W_F$. We allow reducibility and repeated occurrences. We recall carefully the portion of the global argument used for a finite list of these data.
+
+\subsection{Monomial comparison}
+Use Henniart's common global ground field for the fixed extension $E/F$, with a place completing to $F$. Globalize the inducing fields and characters as in \cite[\S\S4.2--4.3]{Ca}. For each occurrence this gives a global Weil induction and an automorphic induction with matching unramified parameters almost everywhere. At the specified place the Weil component is $U_i$. The automorphic component is an irreducible normalized parabolic induction of unitary supercuspidals, by the lemma in \cite[\S4.4]{Ca}. Write its support with multiplicities as $S_i$.
+
+We use the comparison of local pair gamma factors in the same section. It uses the two global functional equations and auxiliary highly ramified twists away from the specified place. This isolation of the place is part of the imported theorem. It applies to the chosen global objects in pairs and also with the second object replaced by its own contragredient. We take all the inducing data together at the outset. We do not choose new globalizations between comparisons.
+
+For clarity, let $\mathcal U$ be the free abelian group on the isomorphism classes of unitary supercuspidals of all positive ranks over $F$. The basis is orthonormal. Rank extends additively and central character multiplicatively. For $S,T\in\mathcal U$ use products of the factors of the individual pairs, with the product of the two multiplicities as exponent. Then
+\begin{align}
+ \operatorname{rk} S_i&=\dim U_i,\qquad \omega_{S_i}=\det U_i,\label{eq:centre}\\
+ L(s,S_i\times S_j)&=L(s,U_i\otimes U_j),\label{eq:L}\\
+ \eps(s,S_i\times S_j,\psi)&=\eps(s,U_i\otimes U_j,\psi).\label{eq:eps}
+\end{align}
+The last two equalities apply also with the second entries dualized.
+
+Here are details of the passage to these statements. The central characters agree with the determinants almost everywhere by the unramified identity. Their quotient is a global idele class character supported on at most finitely many places. Weak approximation and triviality on principal ideles force this quotient to be trivial. On the automorphic side we use multiplicativity for the unitary support. In the variable $Z=2^{-s}$ the inverse Euler polynomial has its roots on $|Z|=1$, on both sides. For the dual factor evaluated at $1-s$ they lie on $|Z|=1/2$. The epsilon factor is an invertible Laurent monomial. Hence the local gamma identity separates the two Euler polynomials, each normalized by constant term one in its own variable, and the epsilon factor. A unitary unramified twist on either entry simply translates $s$. These observations will let us use twists of the \emph{same} support without a compatibility assumption on auxiliary choices.
+
+\subsection{Pole orders}
+Write $\nu_z$ for the unramified character with $\nu_z(t)=z$, also used via determinant. For $|z|=1$ let $T_z$ denote its permutation of the basis of $\mathcal U$. For two integral combinations $M,N$ of our monomials write $v,w$ for the corresponding combinations of the $S_i$. We have
+\begin{equation}\label{eq:gram}
+ \langle v,T_z w\rangle
+   =\langle M,N\nu_z\rangle_{W_F}.
+\end{equation}
+Indeed take the pole order at zero in \eqref{eq:L} with the twisted second entry dualized, adding pole orders with signs. On the Weil side this counts intertwiners, extended bilinearly. On the other side a pair of unitary supercuspidals with the second dualized gives a simple pole precisely at equality of the two classes and otherwise contributes zero. This is the pole computation in \cite[\S4.5]{Ca}. It works for virtual sums even when zeros occur after division. We will use only selected values of this Gram matrix.
+
+
+\section{Two unramified inductions}
+Take a finite list of finite-image irreducibles $A$ of ranks
+$r\in\{1,2,3,4,8\}$. Enlarge $E$ to contain the fields they cut out and the unramified extensions $F_5,F_7$ of the indicated degrees. The unramified stabilizer of $A$ is contained in $\mu_r$ by determinants, where $\mu_j$ denotes the group of $j$th roots of unity. It therefore meets $\mu_{35}$ only in $1$.
+
+For $d=5,7$ use
+\begin{equation}\label{eq:ind}
+ M_d(A)=\Ind_{W_{F_d}}^{W_F}(A|_{W_{F_d}})
+      =\bigoplus_{a\in\mu_d} A\nu_a .
+\end{equation}
+The equality follows by tensoring $A$ with the regular representation of the cyclic quotient. Apply integral Brauer induction to the restriction over $\operatorname{Gal}(E/F_d)$. Induce each term back to $D$. Its degree is
+$d[\operatorname{Gal}(E/F_d):D_i]$, a multiple of $d$. This is why none of the required monomial degrees equals eight. Collect all terms for all rows and both degrees, then apply Section~\ref{sec:global} once. Write $v_d(A)$ for the signed sum in $\mathcal U$ attached to that expansion.
+
+\begin{lemma}\label{lem:extract}
+For each $A$ there is a unique common basis element $\pi_A$ in the two supports. It has rank $r$, and
+\[
+ v_5(A)=\sum_{a\in\mu_5} T_a\pi_A,\qquad
+ v_7(A)=\sum_{b\in\mu_7} T_b\pi_A.
+\]
+All displayed multiplicities are one.
+\end{lemma}
+\begin{proof}
+Suppress $A$ from the notation. For $z\in\mu_{35}$, \eqref{eq:gram} and \eqref{eq:ind} give
+\[
+ \langle v_d,T_z v_e\rangle
+  =\#\{(a,b)\in\mu_d\times\mu_e:a=zb\}.
+\]
+Indeed the quotient $a/(zb)$ is in $\mu_{35}$, so can stabilize $A$ only if it equals one. In particular
+\begin{equation}\label{eq:three}
+ \|v_d\|^2=d,\quad T_a v_d=v_d\quad(a\in\mu_d),\qquad
+ \langle v_5,v_7\rangle=1 .
+\end{equation}
+The middle identity follows by taking the norm of the difference. Translates of $v_5$ by distinct members of $\mu_7$ are orthogonal, and conversely.
+
+Choose a basis element $\pi$ with nonzero coefficient in both sums. If $\mu_7$ fixes $\pi$, its coefficient $c$ in $v_5$ contributes $(7c)^2\ge49$ to
+\[
+ \left\|\sum_{b\in\mu_7}T_b v_5\right\|^2=7\cdot5=35 .
+\]
+This is impossible. As seven is prime, the orbit of $\pi$ under $\mu_7$ has seven elements. Invariance of $v_7$ makes their coefficients identical nonzero integers. They exhaust the squared norm seven. Thus $v_7$ is exactly this orbit sum with a common sign, and positive total rank $7r$ forces sign $+1$ and $\operatorname{rk}\pi=r$.
+
+Now $\mu_5$ acts freely on $\pi$ by the central character, since $5\nmid r$. The same norm and rank argument applies to $v_5$. Finally the two positive sums have inner product one, so their intersection consists of $\pi$ alone.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+\foreach \i in {0,...,6}{
+ \foreach \j in {0,...,4}{
+  \fill[ink!15] (15*\i,15*\j) circle(2.6pt);
+ }}
+\foreach \i in {0,...,6} {\fill[sea] (15*\i,30) circle(3.1pt);}
+\foreach \j in {0,...,4} {\fill[ink] (45,15*\j) circle(3.1pt);}
+\fill[rust] (45,30) circle(4.1pt);
+\node[above,ink] at (45,65) {$v_5$};
+\node[right,sea] at (96,30) {$v_7$};
+\draw[rust] (48,27)--(74,6)--(100,6);
+\node[right,rust] at (100,6) {$\pi_A$};
+\draw[ink!35] (146,-7)--(146,82);
+\node[anchor=west,ink] at (163,69) {Seven orthogonal translates};
+\node[anchor=west] at (163,48) {Total squared norm \quad $7\cdot 5=35$};
+\node[anchor=west,rust] at (163,24) {A fixed nonzero coordinate};
+\node[anchor=west] at (163,3) {Contribution \hfill $\quad(7c)^2\ge49$};
+\end{tikzpicture}
+\caption{The $35$ twists after extraction. A column is a five-element orbit and a row a seven-element orbit. The inequality on the right is applied to the signed sums before any positivity is known.}
+\label{fig:grid}
+\end{figure}
+
+
+\section{Recovering the factors}
+\begin{proposition}\label{prop:pair}
+For the single finite list in Section~3, the constituents extracted in Lemma~\ref{lem:extract} satisfy
+\begin{align*}
+ \omega_{\pi_A}&=\det A,\\
+ \eps(s,\pi_A\times\pi_B,\psi)&=\eps(s,A\otimes B,\psi)
+\end{align*}
+for every pair in the list. If the ranks differ, their gamma factors agree as well.
+\end{proposition}
+\begin{proof}
+For either degree $d$ the product of all the members of $\mu_d$ is one. Consequently \eqref{eq:centre} applied to the signed expansion of $M_d(A)$ gives
+$\omega_{\pi_A}^d=(\det A)^d$. Taking the two coprime powers recovers the central character.
+
+Apply \eqref{eq:eps} with both signed expansions of the same degree $d$, one for $A$ and one for $B$. On the arithmetic side the product is
+\[
+ \prod_{a,b\in\mu_d}\eps(s,(A\otimes B)\nu_{ab},\psi)
+    =\eps(s,A\otimes B,\psi)^{d^2}.
+\]
+Indeed unramified twisting contributes $(ab)^k$ for a fixed integer $k$ depending on the pair and $\psi$, and $\prod_{a,b}ab=1$. On the automorphic side Lemma~\ref{lem:extract} and the same twist rule give the $d^2$th power of the factor for $\pi_A\times\pi_B$. The two twist exponents need not be identified in advance. Write $E$ for either single factor. It is a nonzero Laurent monomial and is recovered by
+\begin{equation}\label{eq:powers}
+ \boxed{\qquad E=\frac{(E^{25})^2}{E^{49}}.\qquad}
+\end{equation}
+Finally, for different ranks the two irreducibles cannot be dual up to unramified twist. Thus all relevant Euler factors, including the dual factors, are one.
+\end{proof}
+
+\subsection{Making the lower partners unambiguous}\label{sec:lower}
+The global field and supports may depend on the entire finite list. We must ensure that the $\pi_B$ used in the initial tests really are the prescribed $C(B)$. We give the finite enlargement argument since choosing a different list for every separating test could lose simultaneity.
+
+\begin{lemma}\label{lem:lower}
+Given finitely many finite-image irreducibles of ranks through four, we can enlarge the list by finitely many more such irreducibles so that every extraction for the enlarged list satisfies $\pi_B=C(B)$ for all the original lower entries. We may include any fixed finite collection of octics in the same comparison.
+\end{lemma}
+\begin{proof}
+Include the trivial line. Every rank-one entry is already determined by its central character. For $B$ of rank $r>1$, comparison with the trivial line fixes the standard conductor, by the exponent of the epsilon function at fixed rank and fixed $\psi$. Its central character is fixed too. There are finitely many supercuspidals of this rank, conductor and central character. Indeed the numerical theorem \cite[Ths.~1.2--1.3]{Hn} gives finitely many unramified families at bounded conductor, and fixing the prime value of the center leaves at most $r$ members per family.
+
+For each candidate different from $C(B)$ choose a distinguishing supercuspidal twist of rank at most $\lfloor r/2\rfloor$ by the local converse theorem \cite[Th.~1.3 and Conj.~1.2]{JL}. The candidates are unitary since their central character is unitary. We may center the distinguishing twist by an unramified character, which translates both gamma functions by the same amount. Take the inverse under the lower correspondence and add this test to the list. It has finite image. In fact some power of Frobenius centralizes the finite inertia image and acts by a scalar, which has finite order by the centered determinant.
+
+Repeat downwards in rank for the added tests. This terminates before choosing $E$. Now proceed upwards from rank one. The added tests of smaller rank have already been identified, so Proposition~\ref{prop:pair} and the pair laws for $C$ exclude each wrong candidate. This proves the assertion for the single enlarged list.
+\end{proof}
+
+\section{Identifying the explicit octic}\label{sec:identify}
+We recall the separation argument of \cite{N}, Split \S5. For a centered octic of Swan nine the standard root and four normalized readings distinguish all the split classes. Put
+\[
+ G=(1+T\F_2[T])\bmod T^{10},\qquad g_j=1+T^j.
+\]
+Use the four polynomials
+\[
+ g_1,\qquad a=1+T+T^2,\qquad b=1+T+T^3,\qquad c=1+T^2+T^3 .
+\]
+For $f$ in this list take a digit $d$ with $f=\prod_\sigma(1+d^\sigma T)$ over its Frobenius orbit, of length $m=\deg f$. Over the unramified degree-$m$ extension take the character trivial at $t$ and on residue roots, with value $(-1)^{\operatorname{Tr}(d\bar z)}$ at $1+tz$. Induce it to $F$ to obtain $P_f$. The orbits are regular, so these are irreducible. Write $\delta_f=(\det P_f)(t)=(-1)^{m-1}$.
+
+
+For centered $X$ put
+\begin{equation}\label{eq:read}
+ h_f=\frac{W(X\otimes P_f)}{W(X)^{\deg f}\delta_f^{\,9}} .
+\end{equation}
+In particular one divides by $-1$ at the quadratic probe. On the split side use the identical quotient with the octic and $C(P_f)$. By \cite{N}, Split (S2) and \S5, the split readings are the values $H(f)$ of a character of $G$ with $H(g_9)=-1$. Recall why they suffice. In $G$,
+\[
+ a g_1=g_3,\qquad bcg_1=g_7,\qquad b g_1^3g_3g_5=g_1^8 g_9 .
+\]
+These identities recover $H$ on $g_1,g_3,g_5,g_7,g_9$, whose cyclic factors have orders $16,4,2,2,2$. Their successive powers by two have distinct initial degrees exhausting $1,\ldots,9$. There are therefore $256$ primitive characters. The construction in Split gives eight distinct standard roots for each at fixed prime value. Its exhaustion argument, using \cite{Hn}, gives all $2{,}048$ centered split classes.
+
+In particular we can specify the algorithm by taking \eqref{eq:read}, $W(X)$ and the centered prime value, and returning the compact induction with these labels. To recall the field in the construction, set $H(g_{9-i})=(-1)^{a_i}$ for $0\le i\le4$ and $A_H=\sum_{i=0}^4 a_i T^i$. With an integral lift $A_*$ having constant term one, one uses a prime $x$ satisfying
+\[
+ x^8=t(-A_*(x)+x^7),\qquad \beta=(tx)^{-1},
+\]
+and selects the extension of the type by the standard root as in \cite{N}, Split \S5. The following proof also shows directly that the arithmetic readings occur in the split list. This way of establishing occurrence does not use the mixed-characteristic transport.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+First center both inputs. For the given $X,Y$ use the finite list consisting of $X,Y,\one$ and the four $P_f$, enlarged as in Lemma~\ref{lem:lower}. The latter lemma identifies all the lower partners in this list. Proposition~\ref{prop:pair} against the trivial line gives the standard root and the standard conductor $8+9=17$ for $\pi_X$. Its center is $\det X$. It is therefore one of the centered split classes just described. Applying the proposition to each $P_f$ gives exactly \eqref{eq:read} for this class. Uniqueness in the split list yields $\pi_X=\Pi_X$. The formula in \cite{N}, Mixed (M6), gives precisely these same four readings.
+
+Now apply Proposition~\ref{prop:pair} to $X,Y$ in that same list. The ranks are unequal. This gives \eqref{eq:target} for the chosen test. If we change $Y$, the auxiliary list may change but the five readings still select the same $\Pi_X$. Hence the assertion holds for every test.
+
+Centering any irreducible requires only an unramified twist. Undo these twists by shifting $s$, using the unramified equivariance of the two constructions. For a change of additive character the two determinant terms agree by
+\[
+ \det(X\otimes Y)=(\det X)^m(\det Y)^8
+     =\omega_{\Pi_X}^{\,m}\omega_{C(Y)}^{\,8}.
+\]
+The absolute-value terms agree by rank. This proves the assertion with all normalizations.
+\end{proof}
+
+\subsection{A second check on bijectivity}
+Over $\Q_2$ we can also prove injectivity without transporting the octics to equal characteristic. Take two centered octics $X,X'$ with identical readings, including the standard root. Include both in the same list. Their extracted constituents coincide by split separation, so the two five-element supports coincide. By \eqref{eq:gram},
+\[
+ \langle M_5(X),M_5(X')\rangle_{W_F}=5.
+\]
+Some constituent must be shared. Thus $X'\simeq X\nu_a$ with $a^5=1$. Centering gives $a^8=1$, hence $a=1$. The numerical count in \cite{Hn} now gives surjectivity on centered classes. Indeed there are $256$ families on each side, each with trivial unramified stabilizer and eight centered members. The standard root varies by $z^9$ on twisting the octic by $\nu_z$ for $|z|=1$, and \eqref{eq:read} is unchanged since the test slopes are lower. This also verifies independence of the choice of centering.
+
+\section{The quartic value and the scope of verification}
+For centered $X$ and unitary $Y$ put $w=\Sw(Y)$ and suppose $w>m$. Factor $A=A_H$ over the residue closure. For each orbit of factors $1+dT$ take the corresponding induced probe, now twisted to be centered. Let $L_A$ be their direct sum with multiplicities, allowing the empty sum. Define
+\[
+ J_Y(A)=\frac{W(L_A\otimes Y)}{W(Y)^{\deg A}},\qquad
+ J_Y(g_4)=J_Y(g_1)^4 .
+\]
+\begin{corollary}\label{cor:high}
+Over $\Q_2$ we have the unsquared identity
+\[
+ \frac{W(X\otimes Y)}{W(Y)^8 J_Y(A)}=
+ \begin{cases}
+ H(g_4)J_Y(g_4),&(m,w)=(4,5),\\
+ 1,&\text{otherwise}.
+ \end{cases}
+\]
+\end{corollary}
+\begin{proof}
+Theorem~\ref{main} transfers the left numerator to the explicit split octic. Apply \cite{N}, Higher (H1). The remaining lower factors agree by the pair laws through $(4,4)$.
+\end{proof}
+
+Thus the sign $+1$ concerns the quotient \emph{after} division by the predicted correction. For example, if the correction is $i$, both $i$ and $-i$ square to $-1$. They give opposite $25$th powers. Equation~\eqref{eq:powers} recovers the correct value without a square-root convention.
+
+\subsection{Verification boundary}
+The code in \texttt{BinaryLL.Odd} proves the integer coordinate bound, the norm of the sum of orthogonal translates, exclusion of a fixed nonzero coefficient, saturation by a constant orbit, positivity by rank, and cancellation from the two powers. Its inputs include the Gram identities and the relevant orbit data. The full companion has $402$ public theorems in $29$ modules. The separate finite check enumerates twists in $\mu_{35}$ and tests recovery on roots of unity. It never evaluates $9{,}180$ arithmetic pairs. The global comparison, the identification of local representations, and the underlying analytic and compact-induction arguments remain mathematical proofs outside Lean.
+
+\begin{thebibliography}{Hn}
+\bibitem{Ca} H.~Carayol,
+\href{https://www.numdam.org/article/SB_1998-1999__41__191_0.pdf\#page=20}{\emph{Preuve de la conjecture de Langlands locale pour $\GL_n$}} (travaux de Harris--Taylor et Henniart), S\'eminaire Bourbaki, exp.~857, Ast\'erisque \textbf{266} (2000), \S\S4.2--4.5.
+\bibitem{Hn} G.~Henniart,
+\href{https://www.numdam.org/article/ASENS_1988_4_21_4_497_0.pdf}{\emph{La conjecture de Langlands locale num\'erique pour $\GL(n)$}}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{21} (1988), 497--544.
+\bibitem{H} G.~Henniart,
+\href{https://doi.org/10.1007/s002220050012}{\emph{Une preuve simple des conjectures de Langlands pour $\GL(n)$ sur un corps $p$-adique}}, Invent. Math. \textbf{139} (2000), 439--455.
+\bibitem{JL} H.~Jacquet and B.~Liu,
+\href{https://arxiv.org/abs/1601.03656}{\emph{On the local converse theorem for $p$-adic $\GL_n$}}, Amer. J. Math. \textbf{140} (2018), 1399--1422.
+\bibitem{N} Komorebi P., \emph{Four probes at Swan nine in binary rank eight}, accompanying manuscript, December 2026. References to named parts use their internal subsection numbers.
+\end{thebibliography}
+\end{document}
+

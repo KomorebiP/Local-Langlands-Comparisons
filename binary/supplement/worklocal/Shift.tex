@@ -1,0 +1,82 @@
+\section{An extra range for twists of a high line}\label{sec:shift}
+We need a variation estimate when a low virtual factor has trivial determinant. We give the argument with explicit depths. The general question about the gamma filtration is \cite[Question~4.10]{DH}. We do not assume that conjecture.
+
+\begin{theorem}\label{thm:shift}
+Let $K$ be a nonarchimedean local field. Let $V$ be a virtual class of finite image, dimension zero and determinant one, with all breaks at most $x\ge0$. Let $\gamma,\theta$ be lines of respective positive integral breaks $m,s$. Suppose
+\[
+                 3s\le2m,\qquad 2x+s<2m .
+\]
+Then $W_K(V\gamma\theta)=W_K(V\gamma)$.
+\end{theorem}
+
+\begin{proof}
+Choose $A,C\in K^\times$ for a fixed additive character $\psi$ so that
+\[
+ \gamma(1+z)=\psi(Az)\quad(v_K(z)>m/2),\qquad
+ \theta(1+z)=\psi(Cz)\quad(v_K(z)>s/2).
+\]
+Such choices follow from additive duality on the last half of the unit filtration. Their valuations are $c_\psi-m-1,c_\psi-s-1$ when $\psi$ has conductor ideal $\mathfrak p_K^{c_\psi}$. Put $a=C/A$, of valuation $m-s$.
+
+Use integral induction of dimension-zero classes within the finite quotient cutting out $V$ as in the proof of \cite[Th.~1.1]{I}. Thus $V$ is an integral sum of terms $\Ind_{L/K}(\lambda-\one)$ inside this quotient. Recall the reduction. Apply Brauer induction to the trivial character, tensor with the given virtual class, and express each restriction on an elementary subgroup in terms of monomial irreducibles. Subtract their dimensions there. Each resulting permutation difference is a sum of induced line differences by a subnormal chain of prime cyclic indices in the nilpotent elementary subgroup. We use the quotient by the common kernel of the constituents, so all permutation breaks are bounded by $x$.
+
+Write $e=e(L/K)$, $\Psi=\Psi_{L/K}$ and set
+\[
+ b=\Psi(m),\quad u=\Psi(x),\quad h=e(m-s),\qquad
+ b-u=e(m-x)>es/2.
+\]
+The equality uses the final affine segment of $\Psi$. Use $\Gamma=\gamma\circ N_{L/K}$ and $\Theta=\theta\circ N_{L/K}$. The break of $\Gamma$ is $b$ since $m>x$ and the group at $m$ fixes the cosets. The break of $\lambda$ is at most $u$. The additive character $\psi_L=\psi\circ\operatorname{Tr}_{L/K}$ has $\psi_L(A\,\cdot)$ of conductor ideal $\mathfrak p_L^{b+1}$ by the different formula. We claim
+\begin{equation}\label{eq:shiftline}
+ \frac{W_L(\lambda\Gamma\Theta)/W_L(\Gamma\Theta)}
+      {W_L(\lambda\Gamma)/W_L(\Gamma)}
+                   =\lambda(1+a)^{-1}.
+\end{equation}
+The break of $\Theta$ is at most $\max(u,b-h)<b$. For $s>x$ it equals $b-h$ by the final affine segment, and for $s\le x$ it is at most $u$. For $v_L(z)>es/2$ we have
+\[
+                    \Theta(1+z)=\psi_L(Cz).
+\]
+Indeed the terms of degree at least two in the norm expansion have $K$-valuation greater than $s$, and the trace has valuation greater than $s/2$. Similarly $\Gamma(1+z)=\psi_L(Az)$ for $v_L(z)>em/2$.
+
+First suppose $b\le es$. Then $b\le2h$ by $3s\le2m$, and $u<b/2$ since $b-u>es/2$. Thus $\lambda$ is trivial at $1+a$ and the break of $\Theta$ is at most $b/2$. In both Tate sums for $\Gamma$ and $\Gamma\Theta$, with or without $\lambda$, summing on $1+\mathfrak p_L^{\lfloor b/2\rfloor+1}$ selects the same unit class modulo $U_L^{\lceil b/2\rceil}$. The $\lambda$ weight is constant there and the exterior factors cancel in the double quotient. This gives \eqref{eq:shiftline}.
+
+Suppose $b>es$. Put
+\[
+ l=\max(\lfloor b/2\rfloor+1,\lfloor u\rfloor+1),\qquad r=b+1-l .
+\]
+Then $l>es/2$, $r>es/2$, and $l+r=b+1$. With multiplier $A$ the Tate sums for $\Gamma$ and $\lambda\Gamma$ have respective weights
+$\Gamma(v)^{-1}\psi_L(Av)$ and $\lambda(v)^{-1}\Gamma(v)^{-1}\psi_L(Av)$ on the units. The exterior factor contributed by $\lambda$ is the same before and after twisting. Orthogonality over $U_L^l$ selects the unit class $v_*\bmod\mathfrak p_L^r$ characterized by
+\[
+       \Gamma(1+z)=\psi_L(Av_*z)\qquad (v_L(z)\ge l).
+\]
+Comparing on the common deeper subgroup with the norm calculation gives
+\[
+            v_L(v_*-1)\ \ge\ d=\min\{r,b-\lfloor em/2\rfloor\}.
+\]
+The corresponding class for $\Gamma\Theta$ is $v_*+a$. We use the multiplicative translation $v\mapsto(1+a)v$. The required precision follows from
+\[
+                   h+d+r>b,\qquad h+d\ge r.
+\]
+For the first inequality, $h+2r>b$ since $2r>es$ and $b\le em$. Also $h+r>em/2$ since $r>es/2$ and $s<m$. The second follows by integrality and $2r\le b+1$.
+
+The translation therefore carries the first surviving class onto the second. Dividing the translated weight by the old one gives a constant times
+\[
+              \Theta(v)^{-1}\psi_L(Cv).
+\]
+This expression is constant on the first class. Indeed on replacing $v_*$ by $v_*(1+z)$ with $v_L(z)\ge r$, its variation is
+$\psi_L(C(v_*-1)z)=1$ by the first inequality. The additional weight $\lambda^{-1}$ contributes exactly $\lambda(1+a)^{-1}$. Cancelling the common nonzero factors proves \eqref{eq:shiftline}.
+
+Induction in dimension zero now multiplies the right sides of \eqref{eq:shiftline} with the original integral multiplicities. By the determinant formula for an induced difference, $\det\Ind_{L/K}(\lambda-\one)$ on $K^\times$ is $\lambda|_{K^\times}$. Thus the product is $\det V(1+a)^{-1}=1$. The fact that the same $1+a$ lies in the ground field for every inducing term is essential here.
+\end{proof}
+
+\begin{center}
+\small
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$m$ on the tame cubic & $x$ & largest $s$ used & $2m-2x-s$\\
+\midrule
+$4$ & $27/8$ & $1$ & $1/4$\\
+$5$ & $27/8$ & $3$ & $1/4$\\
+$6$ & $27/8$ & $4$ & $5/4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+

@@ -1,0 +1,30 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\foreach \x/\base/\rot/\start/\finish in
+ {46/{\F_2((t_0))}/0/1/{-1},164/{\mathbf Q_2}/90/{\mathrm i}/{-\mathrm i}}{
+  \begin{scope}[shift={(\x,0)}]
+   \node at (0,55) {$\base$};
+   \draw[fine] (-32,0)--(32,0) (0,-32)--(0,32);
+   \draw[stroke] (0,0) circle (27pt);
+   \draw[draw=tealfig,line width=1pt] (0,0)--(\rot:27pt);
+   \draw[draw=rust,line width=1pt] (0,0)--({180+\rot}:27pt);
+   \draw[->,stroke] ({\rot+9}:19pt) arc[start angle={\rot+9},delta angle=161,radius=19pt];
+   \fill[tealfig] (\rot:27pt) circle (2.8pt);
+   \fill[rust] ({180+\rot}:27pt) ++(-2.6,-2.6) rectangle ++(5.2,5.2);
+   \node[text=tealfig,fill=white] at (\rot:37pt) {$\start$};
+   \node[text=rust,fill=white] at ({180+\rot}:40pt) {$\finish$};
+  \end{scope}
+}
+\draw[fine] (220,41)--(220,-36);
+\fill[tealfig] (238,29) circle (2.8pt);
+\node[anchor=west] at (248,29) {$\W(\xi)$};
+\fill[rust] (235.4,7.4) rectangle (240.6,12.6);
+\node[anchor=west] at (248,10) {$\W(Y\xi)$};
+\node at (276,-19) {$\displaystyle\frac{-1}{1}=\frac{-\mathrm i}{\mathrm i}=-1$};
+\end{tikzpicture}
+\caption{A common half-turn at length one.
+The two initial phases differ. Twisting by the unramified
+quadratic line moves each to its antipode, with the same quotient
+in both fields. We suppress subscripts in the key.}\label{fig:phases}
+\end{figure}

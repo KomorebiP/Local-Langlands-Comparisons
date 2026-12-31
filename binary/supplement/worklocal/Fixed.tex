@@ -1,0 +1,137 @@
+\section{Inducing the octic from a weak quadratic field}\label{sec:fixed-local}
+
+\begin{proposition}\label{prop:fixed-local}
+All eleven comparisons hold on the fixed families by arithmetic induction. Combined with Section~\ref{sec:monomial-local}, this gives a direct comparison on $218$ families and leaves at most $114$ comparisons on $38$ families.
+\end{proposition}
+
+\subsection{Reading a quadratic induction}
+By the self-twist argument of Signs \S8 write $X=\Ind_{B/F}V$, where the quadratic character of $B/F$ is $\xi$ times an unramified sign $(-1)^\epsilon$. Here $V$ has rank four and Swan five. Take a prime $\beta$ whose inverse satisfies
+\[
+ v^2-v=-1/2+\epsilon,\qquad \operatorname{Tr}(\beta)=N(\beta)=2/(1-2\epsilon).
+\]
+Center $V$ at $\beta$, preserving the unramified family of $X$. Transport $V$ at length two to $V_0$ over $B_0$ with prime $\beta_0$, using $v_0^2-v_0=1/t_0+\epsilon$. Let $K$ be the inverse unit character of the rank-one Fourier transform of $V_0$. Put
+\[
+ K(g_4)=(-1)^a,\qquad K(g_3)=(-1)^b,\qquad K(g_5)=-1.
+\]
+The stationary polynomial is $1+aT+bT^2$ by Arithmetic (5) with five in place of nine. In particular $\det V$ has weak digit $a$.
+
+In both characteristics the restricted weak line of digit $d$ has digit $d+\sqrt d$, since the norm on the first unit grade is $z+z^2$. On the prime its value is $(-1)^{\epsilon\operatorname{Tr}d}$. Thus the reading of the induction at the probe $f_d$ is
+\[
+ (-1)^{\epsilon\operatorname{Tr}d}
+ K\left(\prod_\sigma(1+(d+\sqrt d)^\sigma T)\right).
+\]
+The product uses the original orbit length. Indeed take the quotient with the standard root over the unramified extension. Induction constants cancel and the unramified sign is raised to the odd Swan five. The prime-one weak twist quotient transfers at length two since the twisted difference has trivial determinant. Centering the induction preserves the readings.
+
+For the four probes of Arithmetic the products inside $K$ are $1,g_2,p'_3,p'_3$ respectively, as the two cubic orbits map to the nonzero trace-zero orbit. The extra signs are first-coefficient characters. The probe identities of Arithmetic give
+\[
+ H_X(g_8)=1,\qquad H_X(g_7)=H_X(g_6)=K(g_4),\qquad
+ H_X(g_5)=K(g_4)K(g_3).
+\]
+In the last identity the sign from $H_X(g_9)$ cancels that from $K(g_5)$ in $p'_3=g_2g_3g_5\bmod T^6$. Thus
+\begin{equation}\label{eq:fixedA}
+ A_X=1+aT^2+aT^3+(a+b)T^4 .
+\end{equation}
+The six missing fixed labels in \file{after\_tate.csv} all have $H_X(g_7)=1$. We need only $a=0$. Now $\det V$ is trivial and the induction is centered since the permutation determinant occurs to the fourth power.
+
+\subsection{The weak comparison over the quadratic field}
+Write $\omega$ for the prime-one weak line over $B$ with digit one. Put
+\[
+ S=\begin{cases}4\one,& b=0,\\
+             2\one+2\omega,& b=1.\end{cases}
+\]
+Then $V-S$ has rank zero and trivial determinant. For every test $U$ of pure slope at least two over $B$ we have
+\[
+                       W_B((V-S)U)=1.
+\]
+In equal characteristic the transform of the quartic is a line of break five, and that of the test has slope at most two. Strict twisting applies since $2\cdot2<5$. Substitution in Arithmetic (1)--(3), as in the calculation of (6) with ranks four and one for the first slot and its transform, gives the product for $1+bT^2$. This is the polynomial of $S$. The length-two descent of Arithmetic \S5 now applies to $V-S$, whose breaks are below two. Take $U=Y|_B$ for the seven unramified columns and the two cubic columns of break five, with respective slopes $3$ and $7/3$ over $B$.
+
+The induced $S$ has prime determinant one. The digit polynomials for $\Ind\one$ and $\Ind\omega$ are $1+T$ and $1+T+T^2$, by the equation $d+\sqrt d=0$ or $1$ over unramified constants. Thus the two choices for $\Ind S$ give $1+T^4$ and $1+T^6$. The product for $1+T^6$ is trivial in all eleven columns by \eqref{eq:lowerline} and the cubic sums of Section~\ref{sec:monomial-local} (mask $65$). For $1+T^4$ the product is trivial except at the two cubic columns of break four, where it is $-1$ (mask $17$). Therefore the quotient of the product for $\Ind S$ by that for $A_X$ is $+1$ for the nine columns just treated and $-1$ at both remaining columns, for either value of $b$.
+
+\subsection{The two cubic columns of break four}
+Here $Y=\Ind_{R/F}\gamma$, where $\gamma$ has break four. Put $L=BR$ and take $z^3=\beta$. This gives the same tame cubic over $B$ since cubing is bijective on binary units and $v_B(2)=2$. The line $\Gamma=\gamma\circ N_{L/R}$ has break five, since the quadratic jump over $R$ is three. Also
+\[
+                        \Gamma(1+z^4)=-1.
+\]
+Indeed the conjugate $z'$ satisfies $v_L(z'-z)=4$. Consequently $z^4+(z')^4$ has valuation at least ten, and $(zz')^4$ is $\pi^4$ modulo $\pi^5$. This calculation works in equal characteristic as well.
+
+At length two over $B$ the test $Y|_B$ has slope $5/3$ and transfers together with the virtual product. The tame extension matches by $z^3=\beta$ at length six, so the inducing character $\Gamma'$ over $L_0=B_0R_0$ has break five and the indicated value on $1+z_0^4$. This compatibility follows also from the restriction argument of Arithmetic \S5 with this prime expansion. Choose any break-four line $\gamma_0$ over $R_0$ and form $\Gamma_0$ by the equal-characteristic norm. The two characters agree on $U^4$ since the fourth and fifth binary generators have the same signs. Consequently
+\[
+           \Gamma'=\Gamma_0\,(\omega_0|_{L_0})^k\,\theta,\qquad
+           k\in\{0,1\},\quad \operatorname{break}(\theta)\le2,
+\]
+allowing unramified factors. Indeed the weak line pulled up the tame cubic supplies the nontrivial sign on grade three. We can discard $\theta$ by Theorem~\ref{thm:shift} with $x=15/4$, $m=5$, $s\le2$, since $2x+2=19/2<10$. Unramified factors cancel by the zero virtual Swan.
+
+Move $\omega_0^k$ to the first slot. Induction in dimension zero gives
+\[
+ W_B((V-S)Y|_B)
+ =W_{F_0}\left(\Ind_{B_0/F_0}((V_0-S_0)\omega_0^k)
+                       \otimes\Ind_{R_0/F_0}\gamma_0\right).
+\]
+Twisting $V_0$ by $\omega_0$ preserves $a=0$ and $b$. Indeed Fourier translation substitutes $T/(1+T)$, carrying $g_4$ to $g_4$ and $g_3$ to $g_3g_4$ modulo $T^6$. Inducing the twisted quartic gives an octic of pure slope $9/8$, irreducible by Swan integrality. Formula \eqref{eq:fixedA} gives the same $A_X$. On the other side $S_0$ is either unchanged as a sum or $4\one$ becomes $4\omega_0$, whose induction has polynomial $1+T^4+T^8$. In every case the ratio of the induced polynomial to $A_X$ is $g_4$ modulo $T^5$, and the prime determinants remain one. The transformed cubic test is a line of break four. Arithmetic (3) and (6) therefore give $-1$ for the last display. This cancels the sign just computed for $\Ind S$ over $F$.
+
+\begin{proof}[Conclusion of Proposition~\ref{prop:fixed-local}]
+By induction in dimension zero the product of these two signs is the required quotient. The computation in \file{monomial.py} removes six further labels, all fixed, accounting for $60$ representatives. The remaining $11$ octic rows consist of $77$ unramified, $15$ cubic break-four and $22$ cubic break-five comparisons. Their orbits contain all $38\cdot11$ unevaluated pairs. The file \file{remaining.csv} lists these representatives. This last reduction does not use automorphic induction.
+\end{proof}
+
+
+\subsection{Why unramified extension alone does not give the next induction}
+The remaining $38$ labels split into two cases. For $32$ we have
+$A=1+T^2+cT^4$. For the other six, $A=1+cT^4$ and $H_X(g_4)=-1$.
+These statements follow by reading the high coefficients and taking fourth powers on $g_1$ in the complement of the two calculations. The cases are stable under the two symmetries, as also checked on the full list of labels.
+
+\begin{lemma}
+None of these $38$ octics acquires a ramified quadratic self-twist after an unramified extension.
+\end{lemma}
+\begin{proof}
+Such a character would have break one by the slope bound and integrality. Apply the unadjusted transport of Mixed with the enlarged residue field included in the auxiliary constants. This matches the restriction of the octic and the weak characters on the same quotient. Equivalently, transport the inertia intertwining condition, allowing unramified twists. As in Section~\ref{sec:translations}, over a finite residue extension $l$ the unit character of the transformed line would then be invariant under $\tau_d$ for some $d\ne0$. The correction in (M2) does not affect the following higher grades.
+
+In the first case, the quotient of the translate of $1+zT^5$ by itself, modulo $T^{10}$, is
+\[
+          1+zdT^6+zd^2T^7+zd^3T^8.
+\]
+Its norm has character value $(-1)^{\operatorname{Tr}(zd^2)}$. In the second case use $1+zT^3$. The quotient is
+\[
+          1+zdT^4+(zd^4+z^2d)T^7+zd^5T^8.
+\]
+The only cross terms in the norm occur in grade eight and the character kills grades seven and eight. The value is $(-1)^{\operatorname{Tr}(zd)}$. Neither sign is identically one for $z\in l$, by nondegeneracy of the trace pairing.
+\end{proof}
+
+This excludes the quadratic route after extending only the constants. It leaves open induction after tame ramification and comparison without a quadratic self-twist.
+
+
+\subsection{Four line quotients after odd tame extension}
+There is no analogous obstruction to the existence of an inducing tower after allowing tame ramification. We give the precise remaining calculation. Write $S_X=L_A+(8-\deg A)\one$. For a test column $Y$, a finite extension $E/F$, and a line $\rho$ on $E$, put
+\[
+       q_E(\rho)=\frac{W_E(\rho\otimes Y|_E)}{W_E(Y|_E)} .
+\]
+Use trace characters throughout.
+
+\begin{proposition}\label{prop:tame-tower}
+For each octic there is a tame extension $T/F$ of odd degree, independent of the column, and a tower
+\[
+ T=K_0\subset K_1\subset K_2\subset K_3
+\]
+of three totally ramified quadratic extensions, with respective characters $\kappa_i$ on $K_i$ for $0\le i\le2$, and a line $\alpha$ over $K_3$ inducing $X|_T$. For each of the eleven columns the remaining assertion is equivalent to
+\[
+ q_{K_3}(\alpha)\,q_{K_2}(\kappa_2)\,q_{K_1}(\kappa_1)^2
+             q_{K_0}(\kappa_0)^4
+       =\frac{W_T(S_X|_T\otimes Y|_T)}{W_T(Y|_T)^8}.
+\]
+Each factor on the left can in turn be evaluated by line sums.
+\end{proposition}
+\begin{proof}
+Take a finite Galois quotient realizing the centered octic. Inertia acts irreducibly by coprimality of eight and nine. Wild inertia does also since its weight orbit under tame inertia has odd size dividing eight, and the cyclic tame quotient permits extension of an invariant irreducible. Take $T$ fixed by a Sylow two-subgroup. Its degree is odd, and it is tame since the subgroup contains the normal wild image. The restriction remains irreducible.
+
+For clarity we recall the induction for a finite two-group. Pass to the faithful image at each step. In dimension greater than one it is nonabelian. Lift a nonidentity central element of order two modulo the center. Conjugation multiplies its matrix by scalars whose squares are one. This gives a nontrivial sign character. Its two eigenspaces are interchanged by the other coset of the kernel, and each is irreducible on the kernel by irreducibility of the original representation. Induce from one of them and repeat. Three halvings give the asserted tower and line. If $K_3/T$ had nontrivial residue degree, inertia would have more than one orbit on the inducing cosets, contradicting irreducibility on wild inertia. Hence all steps are totally ramified.
+
+At each step with inducing representation $U$ of dimension $r$, subtract $2r$ trivial lines after induction. The result is
+\[
+             \Ind(U-r\one)+r(\kappa_i-\one).
+\]
+Iterating and tensoring by the test gives the four quotients by induction in dimension zero. The same operation on $S_X-8\one$ gives the right side. Equation \eqref{eq:tame-four} identifies the quotient of the sides with the original sign raised to the odd degree $[T:F]$. Finally, over each $K_i$ the restricted column is a sum of inductions of lines by the double-coset formula applied to its original inducing line. For each summand induced from a line $\mu$ on $M/K_i$, the contribution to $q_{K_i}(\rho)$ is $W_M(\rho|_M\mu)/W_M(\mu)$. The induction constants cancel.
+
+For the remaining $38$ labels the right side is already known. Indeed $S_X-8\one$ has rank zero, trivial determinant since $a_1=0$, and breaks at most one. The proof of \eqref{eq:tame-four} applies to this class too. Hence the right side is precisely $J_Y(A)^{[T:F]}$ with the ground values of Section~\ref{sec:monomial-local}.
+\end{proof}
+
+This proves existence of the tower for each remaining label. To finish by this route one still needs to identify the inducing data for the labels and evaluate the displayed products, or prove the identity uniformly. The last lemma shows why unramified extensions alone cannot supply the first quadratic step here.
+

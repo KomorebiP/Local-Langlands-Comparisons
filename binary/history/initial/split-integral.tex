@@ -1,0 +1,201 @@
+\subsection{Comparing the two Jacquet evaluations}
+Let $K'/K$ be unramified of degree $r$, with $d$ regular of degree $r$.
+Let $A=[d]/t$ act in the regular representation. Use the one-copy
+type $\Pi_{d,\tau}$ associated to $\xi_d\tau$ with prime multiplier
+$(-1)^{r-1}$, in the same convention as Section~\ref{octic}. For
+$r=1$ this means the line itself. Write
+$P=\prod_\sigma(1+d^\sigma T)$ over the residue field of $K$.
+
+\begin{proposition}\label{spformula}
+For the constituent in Lemma~\ref{splitlaw} with split partner $\Pi$,
+\begin{equation}\label{spliteq}
+ \frac{\W_K(\Pi_{d,\tau}\times\Pi)}{\W_K(\Pi)^r}
+              =(-1)^{(r-1)w}\tau(v)^{-1}H_K(P),
+\end{equation}
+where $v$ is viewed in $(K')^\times$.
+\end{proposition}
+\begin{proof}
+We use the second slot dualized in the integral. Thus its companion $D$
+has the full polynomial of $-S$. In the first slot compare $A$ to the
+nilpotent companion $N$ of $X^r$ for a depth-zero row of trivial center.
+The reference gives $\W_K(\Pi)^r$ by the scalar-class replacement
+calculation of \cite[Propositions 18.18--18.19]{UedaR}. One may take
+a regular residue character of order $(|k|^r-1)/(|k|-1)$ and center
+its lift. For $r=1$ take the trivial line. Choose the same second
+initial vector with nonzero Whittaker value for both evaluations.
+The two forward translations act by nonzero scalars on the respective
+first rows, as checked below. This is the nonvanishing required
+in \cite[(7.9)]{UedaR}.
+
+At the scalar cut $y$ the first graded relations are $X^r$ and the
+second has nonzero constant coefficient. The two calculations have the
+same rectangular lattices, volumes, conductor powers and exterior
+central sign. In numbered powers frames use weights $-iy$ starting at
+zero. If $P_A(X)=X^r+\sum_{j=1}^r c_jX^{r-j}$, the difference
+$\Delta=A-N$ is supported on the last column, with shifts at least
+\begin{equation}\label{lastshift}
+             (j-1)y+v(c_j)\ge(j-1)y-j\ge-1 .
+\end{equation}
+We keep the contribution of this column, since the weak bound alone
+need not make it invisible.
+
+\smallskip\noindent
+\emph{The graph.}
+Normalize the two first Whittaker rows at the identity.
+At the terminal weak group their evaluations satisfy
+\begin{equation}\label{weakcomp}
+      f_A(1+V)=\psi(\operatorname{tr}(\Delta V)) f_N(1+V),
+      \qquad \operatorname{shift}(V)\ge y/2 .
+\end{equation}
+Indeed use elimination from the last pivot to write $1+V=u(1+V_-)$
+with $u$ upper unitriangular and $V_-$ lower triangular. Positive
+shifts give unit pivots and preserve the weak bound during elimination.
+At distance $i\ge0$ below the diagonal the valuation is at least
+$(i+1/2)y$. Consequently this lower factor remains weak as the cut
+decreases to one and is strict at one. Apply the projector identity
+\cite[(7.4)]{UedaR} along this interval. The reference has already
+been transported up to one. The first strict evaluations differ by
+$\psi(\operatorname{tr}(\Delta V_-))$, and the upper factor gives
+the same Whittaker multiplier on both sides. The last row of $u$ is
+the last row of the identity, so the two traces with $V_-$ and $V$
+agree. Equivalently, products of two weak increments against $\Delta$
+have shift at least $y-1>0$.
+
+In the reverse integral the map $L'$ sends the numbered basis to powers
+of $D$ on the second cyclic vector, independently of the first
+polynomial. For rectangular variable $x$ the change of graph phase in
+\cite[(7.13)]{UedaR} is
+$\psi(-\operatorname{tr}(L'\Delta x))$. It cancels
+\eqref{weakcomp} at $V=xL'$ by cyclicity of trace. This is a pointwise
+calculation and also holds at zeros of either row.
+
+\smallskip\noindent
+\emph{The forward translation.}
+In \cite[(7.12)]{UedaR} the first row evaluates the inverse of
+$P_D(A)=v\,g([d])$. Its scalar part contributes
+$(-1)^{(r-1)w}\tau(v)^{-1}\xi_d(v)^{-1}$ by the central character.
+After removing $v$, the translation commutes with the companion and
+preserves the strict projectors. At the initial cut one its increment
+has positive integral shift by \eqref{zetadef}. At each cut up to $y$
+it remains a unit in the weighted order, since at $y$ its symbol is a
+unit in the nilpotent first graded algebra. Its action can therefore
+be read at the initial cut. The corresponding reference action is
+trivial, as is seen by starting at a sufficiently small positive cut.
+For the actual first row the two remaining wild factors give
+\[
+ \xi_d(v)^{-1}\xi_d(g([d]))^{-1}
+       =\epsilon_k\!\left(\rho a_1+\sum_i\gamma_i p_{i+1}(P)\right).
+\]
+Indeed use the residue trace of $d$ times the first principal digit
+of each argument. The tame factor of $g([d])$ is one.
+
+\smallskip\noindent
+\emph{The reverse translation.}
+Relative to $D^r$ the translation is
+\[
+              C=P_A(D)D^{-r}.
+\]
+It is a polynomial in $D$ with $C-1$ of shift at least $y-1>0$.
+It may lie outside the strict group. To move it past a weak factor
+$1+V$, observe that $CVC^{-1}-V$ has shift at least $y/2+y-1$.
+The commutator is strict, and its trace character is trivial.
+In fact $\operatorname{tr}(D(CVC^{-1}-V))=0$ by commutation,
+and the higher terms before pairing with $D$ have shift at least
+$y+(y-1)>y$. The same reasoning applies to $C^{-1}$.
+Thus the calculation retains the entire weak factor unchanged.
+
+By the translation and propagation calculation of
+\cite[Proposition 18.18(ii), Steps 3--4]{UedaR} the two polynomial
+translations preserve the initial space and commute with the intervening
+projectors. Their quotient acts there through its evaluation as a
+simultaneous field principal unit. The evaluation on the ordinary
+parameter is
+\[
+       \prod_\sigma\left(1+[d^\sigma](tS)^{-1}\right)
+                         =\widetilde P(Z).
+\]
+For repeated parameters the polynomial power is used before this
+diagonal evaluation. For a scalar parameter $\beta$ one can first
+remove the scalar twist. The change from powers of $X-\beta$ to
+powers of $X$ is upper unitriangular and preserves the weights at
+$y$. Restoring the twist adds the scalar trace character on strict
+increments, since terms of order two have shift greater than $y$.
+On the translation its determinant is the product of the diagonal
+values, since the remaining triangular part has determinant one.
+This recovers the same evaluation in the scalar case.
+
+The reverse contribution is $\theta(\widetilde P(Z))^{-1}$.
+Here the inverse in the reverse integral, division by that integral
+and the dual in the second slot account for the sign of the exponent.
+The remaining monic-frame quotient is
+$\psi(-m c_1)=\psi(m\widetilde a_1/t)$. Together with the forward
+terms this gives precisely \eqref{spliteq}.
+\end{proof}
+
+\begin{remark}\label{splitconvention}
+This comparison uses the integral for each of two disjoint pairs.
+It does not apply a same-class invariance assertion to the two
+different first rows. In particular the step involving
+\eqref{weakcomp} would be lost by simply replacing the first
+polynomial by a nilpotent one at the outset.
+\end{remark}
+
+\subsection{Checking the regular quadratic detector}
+Here we verify the detector used for calibration, independently of
+any comparison in the target degree. Let $K'/K$ be unramified
+quadratic, $d\in k'\setminus k$ and take the one-copy type with
+prime value $-1$ and tame residue character trivial. Its determinant
+condition is the formula of Section~\ref{octic} with degree two.
+It suffices by local converse in rank two to check its twists by
+all lines $\eta$ on $K$.
+
+For $\eta$ of break at most one (including tame lines), multiplication
+replaces $\xi_d$ by $\lambda=\xi_d(\eta\circ\norm{K'/K})$.
+The new digit $d+b$, with $b\in k$, is still regular. The split
+character changes in exactly this way on $K'^\times$ and on the
+first congruence subgroup, by linearizing the determinant there.
+Take $B=[d+b]/t$. The strict test function on that subgroup has
+Fourier support $B+M_2(\Ocal_K)=B(1+tM_2(\Ocal_K))$. Cancellation
+in the inverse coefficient leaves $-\psi_{K'}(B)\lambda(B)^{-1}$.
+This is also the Tate value with unramified induction sign $-1$.
+
+At break two write $\eta(1+t^2z)=\psi([c]z)$ with $c\in k^\times$.
+Use the proof of Theorem~\ref{gauss} in dimension two with argument
+$[c]t^{-2}$. The weight has additive term
+$\psi([c]t^{-1}\operatorname{tr}\widetilde Z)$ and polarization
+$\epsilon_k(c\operatorname{tr}(DZ))$. Thus the completing shift is
+multiplication by $d/c$. Each transposed pair now contributes $|k|$
+by additive orthogonality. The line sum on the diagonal selects
+residue one with this choice of argument. The exterior factors
+of the digit character at $[c]$ and $t^2$ are one. The regular
+representation identifies the shifted weight on the two sides,
+and the unramified shift exponent is two.
+
+Finally suppose $\eta$ has break $a\ge3$. Choose a linearizer $C$ of
+valuation $-a$ on $U^{a-1}$, possible since $2(a-1)\ge a+1$.
+In the Tate sum over $K'$ with argument $C$, averaging on $U^{a-1}$
+selects $1\bmod U^2$. Hence the twist by $\xi_d$ changes the sum only
+by the exterior factor $\xi_d(C)^{-1}$. Induction of the untwisted
+norm line gives $(-1)^a\W_K(\eta)^2$.
+On the split side the proof of Proposition~\ref{spformula} applies
+unchanged at $y=a>2$ with $m=1$ and $S=C$. Indeed its shift
+estimates use only $y>1$. Here $\gamma_1=0$ and the evaluation at
+$(tC)^{-1}$ is strict, canceling the monic phase. The same exterior
+factor and sign remain. These calculations also give the same
+conductors by the indicated levels. This verifies the regular
+quadratic detector against every line.
+
+\subsection{The quadratic calculation}
+In rank two at Swan three, $\gamma_2=1$ over $\F_2$ and
+$\gamma_1=\overline{t\operatorname{tr}S}$, since the unit
+$t^3\det S$ has residue one. Evaluation of the strict character at
+the scalar $1+t$ identifies $\gamma_1=e$ by the matched center.
+Lemma~\ref{topdigit} applies at $j=2,3$. Thus $H_F(1+T^2)=(-1)^e$
+and $H_F(1+T^3)=-1$. In $J(\F_2)$ reduced modulo $T^4$ one has
+\[
+       1+aT+bT^2+cT^3=(1+T)^{a+2b}(1+T^3)^{c+ab\bmod2}.
+\]
+By the line comparison $H_F(1+T)=q$, and the square of this
+value is $(-1)^e$. This gives \eqref{threeformula} on the split
+side. The next argument gives the same value arithmetically and
+works for every rank in Theorem~\ref{fullorbit}.

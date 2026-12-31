@@ -1,0 +1,43 @@
+python -B supplement/workclose/check_odd_split.py
+Swan three: integral traces, two reverse translations and 32 centered rows
+Swan five: four exact norm polynomials, 32 cubic phases, three weak equality indices
+Swan seven: all 128 high-coefficient sign cancellations
+python -B supplement/workclose/check_four_split.py
+A 0 rho (255, 8, 0, 0) beta*rho^4 (255, 8, 0, 0)
+A 1 rho (255, 25, 8, 0) beta*rho^4 (0, 255, 149, 12)
+B rho (0, 0, 255, 0)
+C conjugation 0 (34, 160)
+C conjugation 1 (0, 81)
+C conjugation 2 (68, 168)
+C conjugation 3 (0, 80)
+C tau (255, 34, 143) g (255, 221, 196, 191) g/Q (0, 85, 110, 136) h (0, 255, 51, 243)
+A v basis [((2, 0), (0, 0)), ((2, 1), (0, 1)), ((3, 0), (1, 0)), ((3, 1), (1, 1))]
+A monomials [] counts Counter({0: 16})
+AD v basis [((2, 0), (0, 0)), ((2, 1), (0, 1))]
+AD monomials [] counts Counter({0: 4})
+B v basis [((0, 0), (1, 1)), ((0, 1), (1, 0)), ((1, 0), (0, 0)), ((1, 1), (0, 1)), ((2, 0), (1, 0)), ((2, 1), (1, 1)), ((3, 0), (0, 1)), ((3, 1), (0, 0))]
+B monomials [(0, 2), (0, 3), (0, 6), (0, 7), (1, 2), (1, 3), (1, 6), (1, 7), (4, 6), (4, 7), (5, 6), (5, 7)] counts Counter({0: 160, 1: 96})
+C v basis [((1, 0), (0, 0)), ((1, 1), (0, 1)), ((3, 0), (0, 1)), ((3, 1), (0, 0))]
+C monomials [] counts Counter({0: 16})
+python -B supplement/workclose/check_six_split.py
+10 companion polynomials, 4 unit expansions, 256 masks, 2 graph signs passed
+224 distinct centered arithmetic and split tuples coincide without table input
+python -B supplement/workdirect/middle.py
+Four: 32 unique A orientations, 48 centered Swan/standard rows
+Five: 128 centered numerical rows, binary and F4 Tate phases
+python -B supplement/workdirect/scalar_six.py
+Direct comparison before opening CSVs: 224 rows with self-twist order one
+Equal centered multisets: 504 rows, 2016 quartic pairs
+By self-twist order and sorted pair Swan exponents:
+1 (19, 20, 22, 22) 32
+1 (21, 21, 22, 22) 64
+1 (23, 23, 23, 23) 128
+2 (18, 20, 22, 22) 16
+2 (20, 20, 22, 22) 24
+2 (22, 22, 22, 22) 48
+2 (24, 24, 24, 24) 192
+python -B publication/check_figures.py
+Figures 1-5 passed. Two depths, Walsh sums, eight accepted pairs and transpose weights.
+Figures 6-8 passed. Ten cuts, two irreducible masks, Frobenius order and fixed vector norm.
+Figures 9-12 passed. Quartic inverse, sector sums, four bases and 108 centered shifts.
+Figures 13-14 passed. All eight test budgets and three reduced sign multiplicities.

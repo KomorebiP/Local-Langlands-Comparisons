@@ -1,0 +1,53 @@
+\section{Quartic induction with the later jump}\label{sec:deepquartic}
+We treat a second class of inducing fields. In this calculation we recover only the first two coefficients of the restricted octic. These suffice for the only high line outside strict stability.
+
+\begin{proposition}\label{prop:later}
+Let $B/\Q_2$ be a totally ramified quartic whose permutation representation is $\one+\Sigma$ with $\Sigma$ irreducible of slope $5/3$. For every line $\eta$ on $B$ of break $b\ge2$,
+\[
+ W_B(D|_B\otimes\eta)=1 .
+\]
+Equivalently the comparison holds for induction of this line to the base.
+\end{proposition}
+
+The change of index is the identity up to $5/3$, then $4s-5$. Indeed on the nonconstant component the positive ramification groups up to this last break have zero invariants by normality and irreducibility. Hence they act transitively on the four points. In particular $X_B=X|_B$ is irreducible of the same Swan. The subgroup over $B$ maps onto the full finite image of $X$ because the upper group at $5/3$ acts transitively and is killed by $X$. For $b\ge3$ the proposition follows at once from strict stability since $b>2\cdot9/8$. We analyze $b=2$.
+
+\subsection{A ratio of weak twists}
+Over the unramified extension $T_n$ write $\Sigma_n,X_n$ for restrictions and $\xi_d$ for the digit line as in Mixed. Set
+\[
+ P_n(d)=\frac{W_{T_n}(X_n\Sigma_n\xi_d)}
+                   {W_{T_n}(X_n\Sigma_n)} .
+\]
+By Signs \S7 we can replace $X_n$ in this quotient by the restriction $U_n$ of $U=L_A+(8-\deg A)\one$. We claim that $P_n$ is an additive character. Its multiplicative second difference is
+\[
+ W_{T_n}\big(\Sigma_n U_n(\xi_d-\one)(\xi_e-\one)\big).
+\]
+The term with $U_n-8\one$ is one by \cite[Th.~4.9]{DH}. Indeed the three virtual factors have rank zero and largest breaks at most one, and $3(5/3-1)>5/3$. The same theorem applied to three digit differences shows that
+\[
+ B_n(d,e)=W_{T_n}\big(\Sigma_n(\xi_d-\one)(\xi_e-\one)\big)
+\]
+is multiplicative under addition of digits in each variable. Here we use $\xi_{d+d'}=\xi_d\xi_{d'}$. Hence $B_n(d,e)^2=1$. The second difference of $P_n$ is $B_n(d,e)^8=1$, proving the claim. This argument uses the three-factor version of the theorem. The two-factor bound at breaks one and one does not suffice.
+
+With trace additive characters the ratio is invariant under Frobenius. Consequently it is $(-1)^{\operatorname{Tr}(c_n d)}$ for $c_n\in\F_2$. For $d=1$ unramified restriction gives $P_n(1)=P_1(1)^n$ since the ratio has virtual dimension and Swan zero. Thus $c_n=c_1$ for odd $n$.
+
+\subsection{The first two coefficients}
+\begin{proof}[Proof of Proposition~\ref{prop:later} for $b=2$]
+The different exponent is eight by the conductor--discriminant formula. For a prime $p$ of $B$ the coefficients of degrees one and three in its minimal polynomial are divisible by four. Indeed a term of valuation one in either coefficient would give a unique term of smallest valuation below eight in the derivative. Thus for a lifted unramified residue element $z$ we have
+\[
+ N_{BT_n/T_n}(1+p[z])\equiv 1+2([z]^4+c[z]^2)\pmod 4,
+ \qquad c\in\F_2.
+\]
+Here the leading coefficient in the digit comes from the norm of $p$. We must have $c=0$. Otherwise restriction would kill the binary wild digit on the first unit grade and hence on all units, since the change of index at one is one. This contradicts transitivity at the larger break $5/3$, which shows that the wild group at one over $B$ still maps onto the digit quotient. We may therefore choose $p$ so that $N(p)/2\equiv1\bmod4$, by multiplying by $1+p$ if necessary. Pullback of the digit $d$ over $T_n$ is now the prime-one digit $d^{1/4}$ over $BT_n$. The octic is centered at $p$, and every centered probe remains centered, by the same norm calculation and the determinant bound at one. Frobenius orbits are unchanged.
+
+Write $H_B$ for the character of the restricted octic. Using the line version of the probe identity in Mixed and inducing the virtual difference $X_n(\xi_d-\one)$ from the comparison over $BT_n$, we obtain for $d$ of exact degree $n$ and $f_d=\prod_\sigma(1+d^\sigma T)$
+\[
+ \frac{H_B(f_d)}{H_X(f_d)}=P_n(d).
+\]
+Indeed the induced permutation character is $\one+\Sigma_n$ over $T_n$, and the induction constants cancel. The determinant of the twisted difference is one, so the additive character can be taken to be the trace character. This explains why the different exponent does not introduce a compensating phase.
+
+It follows that $H_B(g_8)=H_X(g_8)$ by taking eighth powers at $g_1$. For $g_7$ use the product of $g_1$ and the two irreducible cubic probes. Since $c_1=c_3$, the extra sign is the first coefficient character of the product. It is trivial at $g_7$. Consequently
+\[
+                     A_{H_B}\equiv A_{H_X}\pmod {T^3}.
+\]
+Over $B$, which has absolute ramification index four, Arithmetic \S5 gives the higher formula for $X_B$ against $\eta$ by length-four transfer. For a line of break two the transformed line in equal characteristic has break two, so $J_\eta$ factors through reduction modulo $T^3$. The restriction of $L_A$ has precisely the original probe orbits and centering. Substitution gives the required virtual factor one.
+\end{proof}
+

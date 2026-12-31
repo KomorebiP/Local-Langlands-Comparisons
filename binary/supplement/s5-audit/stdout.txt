@@ -1,0 +1,47 @@
+{
+  "families": 16,
+  "lifts": 128,
+  "separation": {
+    "patterns": 14,
+    "pairs": 91,
+    "max_pair": 96,
+    "rank1": 88,
+    "rank2": 96,
+    "without_Swan2_cubics": 96,
+    "three_tests": 128
+  },
+  "shallow_multiplicities": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "cubic_signatures": 16,
+  "norm_coefficients": [
+    [
+      0,
+      0
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      5,
+      -5
+    ],
+    [
+      0,
+      -5
+    ]
+  ],
+  "quadratic_comparisons": 16,
+  "octic_quartic_sums": 20,
+  "octic_quartic_terms": 532480,
+  "full_primitive_sums": 4,
+  "primitive_terms": 32768,
+  "index_sha256": "698e689e7b4810e14b8a391d50d749b05b5837b5ad9f84ae64c5dcedd3ab1a56"
+}

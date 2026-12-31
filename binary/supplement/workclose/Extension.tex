@@ -1,0 +1,322 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools,booktabs,microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{RGB}{19,65,89}
+\definecolor{sea}{RGB}{0,101,98}
+\definecolor{rust}{RGB}{153,54,25}
+\usepackage[colorlinks,allcolors=ink,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Restriction, stability and the binary rank-eight correspondence},pdfauthor={Komorebi P.}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\AI}{AI}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Gal}{Gal}
+\newcommand{\F}{\mathbf F}
+\newcommand{\file}[1]{\texttt{#1}}
+\emergencystretch=1em
+\allowdisplaybreaks
+\title[Restriction and binary rank eight]{Restriction, stability and the binary\\rank-eight correspondence}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 11S37, 11F80. Secondary 11F70, 14F20}
+\begin{document}
+\begin{abstract}
+We prove a restriction lemma for an arbitrary finite extension above
+a length-one comparison, and deduce an arithmetic stability identity
+for tests of unrestricted rank with breaks strictly above one.
+For residue field of order two we give a matching of irreducible
+eight-dimensional Weil representations and supercuspidals for which
+the unramified self-twist group is nontrivial or a character twist
+has Swan conductor at most eight. We use the correspondence through
+rank four, analytic automorphic induction and local simple-type
+calculations. The matching preserves the full pair factors against
+all supercuspidal tests of ranks one through four.
+\end{abstract}
+\maketitle
+
+\section{Statement and scope}
+Let $F$ be a nonarchimedean local field with residue field $\F_2$.
+Use geometric reciprocity, an additive character of conductor ideal
+$(t)$ for a prime $t$, and the phase $W$ of the central epsilon factor.
+For an irreducible complex Weil representation or a supercuspidal
+write $u$ for its number of unramified self-twists. Write $\Sw$
+for the Swan exponent, the ordinary conductor minus the rank in
+the ranks above one. Twisting a split representation by $\chi$
+means twisting by $\chi\circ\det$.
+
+\begin{theorem}\label{main}
+On each side take the rank-eight objects satisfying
+\begin{equation}\label{domain}
+ u>1\qquad\text{or}\qquad
+       \min_{\chi:F^\times\to\mathbf C^\times}\Sw(X\chi)\le8,
+\end{equation}
+where the minimum runs over smooth characters. There is a unique
+bijection $X\mapsto\Pi_X$ on these sets preserving central
+characters via $\omega_{\Pi_X}=\det X$ and satisfying
+\[
+ \gamma(s,\Pi_X\times C_F(Y),\psi)
+       =\gamma(s,X\otimes Y,\psi)
+\]
+for every irreducible $Y$ of rank one through four, at every
+conductor. Here $C_F$ is the established lower correspondence.
+The bijection respects character twists and contragredients.
+\end{theorem}
+
+The statement concerns irreducibles, with no monodromy operator.
+The pair Euler factors and their duals are one by unequal ranks,
+so the assertion includes the full epsilon functions. We do not
+claim a comparison of two arbitrary rank-eight inputs. In particular
+a twist-minimal representation with $u=1$ and Swan greater than
+eight is outside \eqref{domain}.
+
+\smallskip
+The proof accompanies \cite{I,D}. It supplies the rank-eight
+evaluations used in the relative statement of \cite[Th.~6.1]{D},
+including a correction in the Swan-four reverse integral. For
+nontrivial self-twists we use quadratic induction directly. We
+therefore need neither the earlier rank-eight inverse map nor a
+comparison of every prescribed compact-induction label. The local
+inputs include the split results of Ueda's preprint \cite{R}.
+We use full lower pair compatibility through rank four, including
+$(4,4)$, the analytic trace and globalization inputs in
+\cite{BHK,HL}, the numerical theorem \cite{Hen} and the converse
+theorem \cite{JL}. Global arguments occur in this proof.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt, font=\small]
+\fill[sea!9] (57,43) rectangle (345,69);
+\fill[ink!8] (57,13) rectangle (205,39);
+\draw[ink!60] (57,9)--(57,73) (205,9)--(205,39);
+\node[anchor=east] at (51,56) {$u>1$};
+\node[anchor=east] at (51,26) {$u=1$};
+\node[sea] at (201,56) {Quadratic induction at every conductor};
+\node[ink] at (131,26) {Fourier comparison};
+\node[rust] at (275,26) {Outside the theorem};
+\node at (131,-2) {$\min_\chi\Sw(X\chi)\le 8$};
+\node at (275,-2) {$\min_\chi\Sw(X\chi)>8$};
+\end{tikzpicture}
+\caption{The two parts of the domain. The horizontal coordinate
+measures the least Swan exponent attained by twisting.}
+\end{figure}
+
+\input{Restriction}
+\input{Blocks}
+
+\section{From individual matches to a bijection}\label{assembly}
+
+\subsection{One quadratic extension suffices}
+Write $E/F$ for the unramified quadratic extension with involution
+$\sigma$. For rank eight, $u$ divides eight by the central character
+or determinant. If $u>1$ the unramified quadratic character is
+a self-twist. The associated intertwiner can be rescaled to square
+to one. Its eigenspaces are exchanged by Frobenius and invariant
+under $W_E$. Irreducibility implies that they are irreducible
+of rank four and inequivalent, giving
+\[
+ X=\Ind_{E/F}\alpha,\qquad
+ X|_{W_E}=\alpha\oplus\alpha^\sigma .
+\]
+Indeed a proper subrepresentation in one eigenspace would give a
+proper subrepresentation downstairs by adjoining its translate.
+If the two were equivalent the invariant $\alpha$ would extend
+across the cyclic quotient, contradicting irreducibility of the
+induction.
+
+Put $\Pi_X=\AI_{E/F} C_E(\alpha)$. The regular lift is
+supercuspidal. In characteristic zero use \cite[\S\S2.5--2.6]{BHK}.
+In positive characteristic use \cite[III.3.6--8, III.4]{HL} and
+the mixed projection formula proved in \file{induction.md} of
+\cite{D}. For precision, the latter proof globalizes the lift by
+the trace comparison of Chapter III and globalizes the test with
+character support off the chosen place. Only the test, of rank
+at most four, uses restriction of a global parameter. Cancellation
+of the auxiliary places by highly ramified characters yields, with
+$m=\dim Y$,
+\begin{align*}
+ \gamma_F(\Pi_X\times C_F(Y))
+ &=\lambda_{E/F}^{4m}\,
+   \gamma_E(C_E(\alpha)\times C_E(Y|_{W_E}))\\
+ &=\lambda_{E/F}^{4m}\,\gamma_E(\alpha\otimes Y|_{W_E})\\
+ &=\gamma_F(X\otimes Y).
+\end{align*}
+In this display $C_E$ on a direct sum denotes the parabolic sum.
+The second equality uses the lower pair theorem. The third uses
+induction in dimension zero. No bound on the conductor of $\alpha$
+or $Y$ enters the calculation. Scaling $\psi$ in the character
+tests gives the center.
+
+The two choices of $\alpha$ give the same partner by local converse
+\cite[Th.~1.3]{JL}. Conversely, if two such partners are isomorphic,
+their inducing data are conjugate under $\Gal(E/F)$ by
+\cite[\S2.5]{BHK} or \cite[III.3.7]{HL}. Injectivity and equivariance
+of $C_E$ then recover the orbit of $\alpha$, hence $X$. This proves
+injectivity on the entire first part of \eqref{domain}. In particular
+the construction does not require a preliminary identification of an
+octic type via the target correspondence.
+
+\subsection{The finite part with trivial stabilizer}
+We first work at $\Sw\le8$ without character twists other than
+unramified ones. The irreducibles with $u=1$ and Swan $j<8$ are
+counted in \cite[Table~1]{D}. There are none at zero. At Swan
+eight we can apply \cite[Prop.~1.4]{Hen} directly. Indeed $u=1$
+means that the restriction to inertia is irreducible, and the
+rank is a power of the residue characteristic dividing the Swan
+exponent. A reducing character must have break one, since any
+other break leaves the slope one or increases it. There is only
+one such character $\xi$ of prime value one over the binary field.
+Thus removing $\xi$ takes us below Swan eight without changing $u$.
+Conversely every such lower input multiplied by $\xi$ has Swan eight.
+
+For $j<8$ apply the two-input Fourier calculation of
+\cite[Th.~3.1]{D} and \file{Scalar.md}, \S1, together with
+Section~\ref{blocks}. The comparison of tests of level one uses
+the ordered lower pairs and leading digits in \file{Smaller.md}.
+Theorem~\ref{deep} handles higher tests. Thus every centered
+input has a split partner with the same factors for all tests.
+For arbitrary unramified changes the exponents are the respective
+pair Swans on both sides, so this gives an equivariant assignment.
+We verify separation of the arithmetic labels explicitly.
+\begin{enumerate}
+\item At $j=1$ use $W$. At $j=2$ the odd power $z^7$ determines
+the root of $z^8=-1$.
+\item At $j=3$ the cubic quotient gives $-u^{-1}$ in the notation
+of the calculation, and $W$ fixes the shift. Here and in the next
+item the local letter $u$ in a type label is unrelated to the
+self-twist count.
+\item At $j=4$ the pair Swans separate the three patterns.
+In the first family the raw label is $d/W_{\rm raw}^2=u$,
+invariant under unramified change, so it is read as $W^{-2}$
+after centering. The odd exponent at $D_2$ or $P_0$ fixes the lift.
+\item At $j=5$ the square of the quadratic quotient gives $(-1)^a$.
+The ratio of the two cubic quotients is $(-1)^{b-1}$. Either
+quotient then gives $U$, and $W$ chooses one of the eight lifts.
+\item At $j=6$ all 224 tuples are distinct by the enumeration of
+Section~\ref{blocks}. At $j=7$ use the three probes of
+\cite[Th.~7.1]{I} and the standard root.
+\end{enumerate}
+Thus equality of the split objects implies equality of the inputs
+within this range, since the standard conductor separates the
+different $j$. For noncentered inputs having a common image, the
+determinants are equal, so the same unramified twist centers both.
+At Swan eight move $\xi$ to the test using the lower twist law.
+This gives all pair identities and preserves injectivity, since
+the same twist removes the binary digit in every case.
+
+\subsection{Surjectivity and arbitrary twists}
+In both constructions equivariance under unramified twists follows
+also from uniqueness for a fixed input by \cite{JL}. It follows
+that the self-twist order is preserved. Indeed one inclusion follows
+from equivariance and the reverse inclusion follows from the
+injectivity just proved within each domain, which is itself stable
+under unramified twists. Thus the two images are disjoint.
+
+At fixed Swan and fixed self-twist order the two finite sets of
+unramified families have the same size by \cite[Ths.~1.2--1.3]{Hen}.
+Only the numerical assertion is used. An equivariant injection
+induces an injection on families, since equality after a twist is
+detected by injectivity after applying that twist to the source.
+It is therefore onto the families in each treated block. Equivariance
+fills each family. This proves surjectivity for $u>1$ at every
+conductor and for $u=1$ through Swan eight.
+
+
+For $X$ admitting a twist into this domain choose such a $\chi$ and
+put $\Pi_X=\Pi_{X\chi}\chi^{-1}$. Moving the character to each test
+proves all the required identities. Local converse proves independence
+of the choice and compatibility with any further character twist.
+If two images coincide, take a character bringing the first input
+into the initial range. The second twisted input has the same Swan
+by the character test and the same self-twist order by equivariance
+and the preceding construction. Both therefore belong to the initial
+range, where injectivity applies. Conversely, given a split object
+in \eqref{domain}, twist it into the initial range, lift it there
+and undo the twist. This proves surjectivity. Finally the functional
+equation applied to the dual tests with the inverse additive character
+and the lower duality law gives compatibility with contragredients
+by uniqueness. This proves Theorem~\ref{main}.
+
+\begin{corollary}\label{count}
+At rank eight and Swan eight the bijection matches all $9,324$
+families. Normalizing the determinant at the prime to one leaves
+$11,802$ individual classes on each side.
+\end{corollary}
+\begin{proof}
+Use the two numerical inversions of \cite[\S15.1]{I} directly
+at Swan eight. The exact-order counts are as follows.
+\[
+\begin{array}{c|rrrr|r}
+ u&1&2&4&8&\text{Total}\\ \hline
+ \text{Families}&120&267&837&8100&9324\\
+ \text{Prime value one}&960&1068&1674&8100&11802
+\end{array}
+\]
+Each family has $8/u$ such classes. This condition leaves the
+unit restriction of the determinant unchanged.
+\end{proof}
+
+\section{What the verification checks}
+The three scripts accompanying this article check the integral
+coefficient identities at Swans three and five, the weak signs
+including both source blocks at Swan four, the companion and graph
+computations at Swan six, and the 128 higher-coefficient patterns
+at Swan seven. The archived rows enter as further checks. For the
+224 Swan-six lifts of self-twist order one, the primary comparison
+evaluates the two lists directly before reading any archived rows.
+
+The module \file{BinaryLL.Closure} proves the last count, a discrete
+comparison of step sums, the two numerical precision bounds and the
+uniqueness implication for near roots. It also proves the abstract
+induction-orbit and twist-extension arguments under their stated
+hypotheses. The combined project has 379 public theorems in 27
+modules. Lean does not prove the representation theory, the
+close-fields equivalence or the analytic integral calculations.
+The proof of the bijection uses the cited mathematical arguments.
+It does not verify each intermediate identity of the earlier
+nonbinary compact-induction computation in \cite{I}.
+
+\begin{thebibliography}{BHK}
+\bibitem{AV} A.-M. Aubert and S.~Varma,
+\href{https://arxiv.org/abs/2401.08306}{\emph{On congruent isomorphisms for tori}},
+\S2.2.5, Remark 2.2.1.
+\bibitem{BHK} C.~J. Bushnell, G.~Henniart and P.~C. Kutzko,
+\href{https://www.numdam.org/item/10.1016/s0012-9593(98)80106-7.pdf}{\emph{Correspondance de Langlands locale pour $\GL_n$ et conducteurs de paires}},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{31} (1998), 537--560.
+\bibitem{CI} K. \v{C}esnavi\v{c}ius and N.~Imai,
+\href{https://arxiv.org/abs/1504.02546}{\emph{The remaining cases of the Kramer--Tunnell conjecture}}, \S2.
+\bibitem{Del} P.~Deligne,
+\emph{Les corps locaux de caract\'eristique $p$, limites de corps locaux
+de caract\'eristique z\'ero}, Repr\'esentations des groupes r\'eductifs
+sur un corps local, Hermann, Paris, 1984, pp.~119--157.
+\bibitem{DH} P.~Deligne and G.~Henniart,
+\href{https://publications.ias.edu/sites/default/files/Number43.pdf}{\emph{Sur la variation, par torsion, des constantes locales d'\'equations fonctionnelles de fonctions $L$}},
+Invent. Math. \textbf{64} (1981), 89--118.
+\bibitem{Hen} G.~Henniart,
+\href{https://www.numdam.org/article/ASENS_1988_4_21_4_497_0.pdf}{\emph{La conjecture de Langlands locale num\'erique pour $\GL(n)$}},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{21} (1988), 497--544.
+\bibitem{HL} G.~Henniart and B.~Lemaire,
+\href{https://numdam.org/item/10.24033/msmf.436.pdf}{\emph{Changement de base et induction automorphe pour $\GL_n$ en caract\'eristique non nulle}},
+M\'em. Soc. Math. Fr. \textbf{124} (2011).
+\bibitem{JL} H.~Jacquet and B.~Liu,
+\href{https://arxiv.org/abs/1601.03656}{\emph{On the local converse theorem for $p$-adic $\GL_n$}}, Th.~1.3.
+\bibitem{Ka} N.~M. Katz,
+\href{https://www.numdam.org/article/AIF_1986__36_4_69_0.pdf}{\emph{Local-to-global extensions of representations of fundamental groups}},
+Ann. Inst. Fourier \textbf{36} (1986), no.~4, 69--106.
+\bibitem{K} N.~M. Katz,
+\href{https://web.math.princeton.edu/~nmk/old/travlaumon.pdf}{\emph{Travaux de Laumon}}, S\'eminaire Bourbaki, exp.~691 (1988).
+\bibitem{I} Komorebi P.,
+\emph{Normalized twists of local constants and binary rank-eight comparisons},
+illustrated manuscript with appendices, December 2026.
+\bibitem{D} Komorebi P.,
+\emph{Short tests and a Fourier reduction for binary rank eight},
+manuscript and accompanying proofs, December 2026.
+\bibitem{R} F.~Ueda,
+\href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf}{\emph{Local constructions for the local Langlands correspondence for $\GL_n$, I. Reduction to prime-power degrees}}, preprint.
+\end{thebibliography}
+\end{document}
+

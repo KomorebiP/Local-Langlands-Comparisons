@@ -1,0 +1,30 @@
+% Native vector diagrams. One point is one diagram unit at the printed size.
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{marine}{RGB}{19,65,89}
+\definecolor{tealfig}{RGB}{0,109,107}
+\definecolor{rust}{RGB}{161,58,27}
+\definecolor{ledger}{RGB}{173,189,195}
+\definecolor{slate}{RGB}{62,80,89}
+\definecolor{pale}{RGB}{235,241,243}
+\definecolor{tide}{RGB}{210,234,230}
+\definecolor{shell}{RGB}{250,230,215}
+\tikzset{
+ paper drawing/.style={x=1pt,y=1pt,draw=marine,text=marine,font=\footnotesize,
+     line cap=round,line join=round,inner sep=1pt,outer sep=0pt,
+     >={Stealth[length=4.1pt,width=3.6pt]}},
+ heading/.style={font=\footnotesize\scshape,text=marine},
+ note/.style={text=slate,font=\footnotesize},
+ fine/.style={draw=ledger,line width=.38pt},
+ stroke/.style={draw=marine,line width=.68pt},
+ markstroke/.style={draw=rust,line width=1pt},
+ chip/.style={circle,inner sep=0pt,minimum size=12pt,fill=marine,
+   text=white,font=\footnotesize},
+}
+\newcommand{\figlink}[1]{Figure~\ref{fig:#1}}
+% Keep mathematical figures local to the argument wherever possible.
+\renewcommand{\topfraction}{.86}
+\renewcommand{\bottomfraction}{.72}
+\renewcommand{\textfraction}{.14}
+\setlength{\textfloatsep}{13pt plus 3pt minus 2pt}
+\setlength{\intextsep}{12pt plus 3pt minus 2pt}

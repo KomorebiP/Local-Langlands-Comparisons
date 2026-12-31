@@ -4,3 +4,5 @@
 *.zip binary
 *.yml text eol=lf
 /research/** -text
+/binary/** -text
+/edition/** -text

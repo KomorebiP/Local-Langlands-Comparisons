@@ -1,0 +1,16 @@
+P=3 last=1/7 lines=128 new=128 total=128
+P=9 last=3/7 lines=32 new=32 total=160
+P=13 last=1/2 lines=32 new=16 total=176
+P=29 last=1/2 lines=32 new=16 total=192
+P=33 last=5/7 lines=8 new=8 total=200
+P=49 last=5/7 lines=8 new=8 total=208
+P=129 last=1 lines=2 new=1 total=209
+P=145 last=1 lines=2 new=2 total=211
+P=193 last=1 lines=2 new=0 total=211
+P=209 last=1 lines=2 new=1 total=212
+PASS 2728 comparisons with repetitions. 8 fail if the permutation contribution is dropped.
+PASS 32 quadratic-coefficient and 6 fourth-power obstructions to weak translation.
+Rows 46 paired obligations 486 without fixed rows 362
+Per test kind Counter({('line', 2): 322, ('cubic', 5): 92, ('cubic', 4): 72})
+PASS 212 families from the inducing fields. 174 comparisons after Tate sums.
+PASS quadratic digit products, six extra labels. 218 covered, 38 left. 114 comparisons. 418 pairs.

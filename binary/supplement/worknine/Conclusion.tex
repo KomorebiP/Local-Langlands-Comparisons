@@ -1,0 +1,73 @@
+\section{Assembly and verification}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Take centered data first. Arithmetic and Mixed give the primitive character
+$H$ and the standard phase $W$ with precisely the eighth-power condition
+(S1). Mixed (M2) changes only a first-digit character and preserves the
+polynomial $A$. Its operation on primitive characters is invertible since
+$c=a_1$ is read at $g_8$. The equal-characteristic classification and
+the centered bijection of Mixed therefore realize all these labels.
+The character of the determinant on units agrees with that of the type
+by (5) and (M7). Split constructs a partner for each label. Its
+separation and numerical count give a bijection. The two sides agree
+on lower tests by (3), (M6) and (S2), including the ordinary digit
+polynomial with all multiplicities.
+
+For a higher test take $L_A$ with centered summands.
+In equal characteristic the lower pair identity identifies $J_Y(A)$
+with $H_Y(A)$ by (3). Thus (6) agrees with (H1). At absolute
+ramification index at least two, transfer below level two applies to
+the finished arithmetic pair and the lower probes with their actual
+unit digits. At and above two use Arithmetic \S5. Over $\mathbf Q_2$
+apply (Q1) and Signs \S\S4--9. Since $J_Y(g_4)^2=1$ at the exceptional
+quartic, we obtain the asserted square equality.
+
+An unramified prime multiplier $z$ on the octic multiplies the standard
+root by $z^9$ for unitary twists and the prime determinant by $z^8$.
+Each lower reading after removal of the standard power is unchanged.
+Thus the centered bijection respects the eight possible choices used
+in centering. Undoing the twist gives a well-defined equivariant bijection.
+The full epsilon functions follow by the pair conductors and unramified
+variation, also for nonunitary inputs. The determinant law permits arbitrary
+nontrivial additive characters.
+\end{proof}
+
+\subsection{Identification using the established correspondence}
+If one takes the established rank-eight correspondence with its pair
+law as an input, its partner has the same five readings. Split \S5
+then identifies it with $\Pi_X$ over every field here. This proves all
+remaining signs by identification. It does not remove the dependence
+on that input over $\mathbf Q_2$ for those signs.
+
+\begin{table}[ht]
+\caption{Successive upper bounds in the direct comparison over $\mathbf Q_2$.}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Reduction & Octics & Tests\\
+\midrule
+Before the sign calculation &256&1,925\\
+Remove fixed tests and pair the others &256&863\\
+Group the slope-two tests by digit &256&274\\
+Remove induced octics and pair the others &120&274\\
+Use conjugation and the common fixed set &34&270\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Finite checks}
+We use the integral basis $1,\zeta_{16},\ldots,\zeta_{16}^7$ with
+$\zeta_{16}^8=-1$. The companion script \file{check\_nine.py}
+forms all $512$ binary principal units and evaluates the $256$ standard
+sums and $4,096$ product sums directly. It checks the split formula
+for all compatible choices of quartic digits. The correction in (6)
+takes each of the four values $1,-1,i,-i$ exactly $1,024$ times.
+In particular retaining only its square loses information.
+The script also replays the counts in Signs. It does not evaluate the
+remaining signs over $\mathbf Q_2$.
+
+The nine public theorems of \file{BinaryLL.Nine} check the finite count,
+polynomial identities, recovery implication, slope separations and two
+coefficient cancellations. The companion now has $388$ public theorems
+in $28$ modules. The Fourier, restriction, compact induction and integral
+arguments are mathematical proofs in this draft and are outside the
+Lean verification.

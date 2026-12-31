@@ -1,0 +1,19 @@
+python -B supplement/workdirect/middle.py
+Four: 32 unique A orientations, 48 centered Swan/standard rows
+Five: 128 centered numerical rows, binary and F4 Tate phases
+python -B supplement/workdirect/scalar_six.py
+Direct comparison before opening CSVs: 224 rows with self-twist order one
+Equal centered multisets: 504 rows, 2016 quartic pairs
+By self-twist order and sorted pair Swan exponents:
+1 (19, 20, 22, 22) 32
+1 (21, 21, 22, 22) 64
+1 (23, 23, 23, 23) 128
+2 (18, 20, 22, 22) 16
+2 (20, 20, 22, 22) 24
+2 (22, 22, 22, 22) 48
+2 (24, 24, 24, 24) 192
+python -B publication/check_figures.py
+Figures 1-5 passed. Two depths, Walsh sums, eight accepted pairs and transpose weights.
+Figures 6-8 passed. Ten cuts, two irreducible masks, Frobenius order and fixed vector norm.
+Figures 9-12 passed. Quartic inverse, sector sums, four bases and 108 centered shifts.
+Figures 13-14 passed. All eight test budgets and three reduced sign multiplicities.

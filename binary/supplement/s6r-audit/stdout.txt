@@ -1,0 +1,13 @@
+b=0, c=0: V [], U [1]
+b=0, c=1: V [2, 4, 6], U [1, 3, 4, 5, 6]
+b=1, c=0: V [1], U [1, 2, 4]
+b=1, c=1: V [1, 2, 6], U [1, 2, 3, 4, 5]
+Both critical-index determinants, index-three Newton residues and marked lines checked.
+80 octic entries checked, both tower orientations and all centered shifts.
+All 20 raw octic standards agree with the previous executable calculation.
+Verified 16 quartic induction entries from the rank-two line sums.
+All 112 torsion-one entries agree. The 392 expressions separate all 98 families inside their groups.
+All centered classes and their unramified orbits checked: 224 + 280 = 504.
+Best fixed probe counts at budgets one to six: [133, 324, 448, 484, 500, 504]
+Adaptive lookup including W: 172 in two, 332 in three. Two never suffice uniformly.
+Additional test paths: [(('Cplus',), 44), (('Cplus', 'R0'), 48), (('Cplus', 'R1'), 12), (('Cplus', 'line'), 48), (('R0',), 128), (('R0', 'Cminus'), 52), (('R0', 'Cplus'), 68), (('R0', 'R1'), 32), (('R0', 'line'), 72)]

@@ -81,3 +81,9 @@ jobs:
           done
       - name: Check that the source files are unchanged
         run: python3 -B collection/verify.py --inventory-only
+      - name: Verify the expanded edition and Swan-nine tables
+        if: matrix.lean == '4.34.1'
+        run: |
+          python3 -B ../edition/verify.py
+          python3 -B ../binary/publication/verify.py --clean
+          python3 -B ../binary/check_files.py

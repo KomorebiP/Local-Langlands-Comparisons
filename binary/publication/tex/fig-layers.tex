@@ -1,0 +1,38 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+% The weights are the residues of four times the filtration indices.
+% A matrix position survives precisely at opposite residues modulo 4.
+\foreach \x/\lab/\weights in {0/{a=1,3}/{0,3,2,1},113/{(a,e)=(2,2)}/{0,2,0,2},226/{(a,e)=(2,4)}/{0,2,1,3}}{
+ \begin{scope}[shift={(\x,0)}]
+   \node at (51,23) {$\lab$};
+   \foreach \i in {1,2,3,4}{
+     \node[note] at (9+17*\i,8) {$\i$};
+     \node[note] at (9,8-17*\i) {$\i$};
+     \foreach \j in {1,2,3,4}{
+       \pgfmathtruncatemacro{\gap}{mod(4+{\weights}[\i-1]-{\weights}[\j-1],4)}
+       \begin{scope}[shift={(9+17*\j,8-17*\i)}]
+       \ifnum\gap=2
+          \ifnum\i<\j
+            \fill[marine] (-8,-8) rectangle (8,8);
+            \fill[white] (0,0) circle (1.8pt);
+          \else
+            \fill[tide] (-8,-8) rectangle (8,8);
+            \fill[marine] (0,0) circle (1.8pt);
+          \fi
+       \else
+         \fill[pale] (-8,-8) rectangle (8,8);
+       \fi
+       \end{scope}
+     }
+   }
+ \end{scope}
+}
+\foreach \x in {107.5,220.5} \draw[fine] (\x,26)--(\x,-74);
+\end{tikzpicture}
+\caption{The half-grade in the ordered bases of the table.
+A dot in position $(i,j)$ means that the two weights differ by
+$1/2$ modulo $\Z$. Transposed positions give opposite directions.
+The first two bases give the same pattern. The last uses the
+ordered $Q_w$-blocks.}\label{fig:layers}
+\end{figure}

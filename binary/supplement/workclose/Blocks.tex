@@ -1,0 +1,259 @@
+\section{Closing the split comparisons}\label{blocks}
+
+We work over $k=\F_2$ from here on. The integral input is the local
+theory of \cite{R}, with the following distinction. For full lines
+we use Lemmas 7.1--7.3 and formulas (7.4), (7.9), (7.12)--(7.13).
+For repetitions we use Proposition 18.18(i)--(ii), Steps 4--5 of its
+proof, and the occurrence argument of Proposition 18.19. Part (iii)
+of Proposition 18.18 compares data in the same class. It cannot
+alone replace an octic by a depth-zero reference.
+
+We give the deductions here and include the full calculations
+\file{Upper.md}, \file{FourSplit.md} and \file{SixSplit.md} with this
+paper. We use the type constructions and integral identities in
+those proofs, without assuming equality with the arithmetic factors.
+In particular we separate the support calculation from the
+evaluation of a weak character. The test has rank $m$ and slope
+$y$. We write $s=j/8$ for the residual slope and center both slots
+of slope below one.
+
+\subsection{A common integral calculation}
+On the shallower side let $B$ be the field parameter, $P$ its
+characteristic polynomial including multiplicity, $A$ the companion
+of $P$ and $\theta$ the simple character on simultaneous field units.
+In the dual test slot use $D$ with polynomial $P_D$. Write
+$P(X)=X^r+\sum c_i X^{r-i}$ and $P_D(X)=\sum d_i X^i$.
+For $s<y$ and $\min_i((i-1)y-\lfloor is\rfloor)>-y/2$ we have
+\begin{equation}\label{unified}
+ \frac{W(\Pi\times Y)}{W(Y)^r}
+  =\theta(P_D(B)/d_0)^{-1}
+    \psi\left(\sum_{i=2}^r c_i\operatorname{tr}(D^{1-i})\right).
+\end{equation}
+Here $s$ is the slope of $\Pi$ even when we put a smaller row first.
+For the proof compare the two integrals with companions $A$ and
+the nilpotent companion of $X^r$. Their difference is a last column
+of shift strictly above $-y/2$. Both have graded relation $X^r$
+at the meeting. Triangular elimination of each weak increment
+preserves the upper Whittaker reading and gives a lower factor
+which stays weak on return and becomes strict. Its trace against
+the difference vanishes by the shift bound. The same bound kills
+the graph change. The forward polynomial translation is a norm unit
+from the initial cut to the meeting. Project before evaluating it,
+then use diagonal evaluation on the repeated module. The reverse
+change $P(D)D^{-r}$ has increment strictly above $y/2$, so only the
+linear trace remains and the monic frame cancels $mc_1$.
+The reference value is $W(Y)^r$ by replacement within the null
+class. The weak rectangle, scalar twists of the test and the
+order of the two actions are treated in \file{Upper.md}, \S1.
+
+At $y=1$ this gives the character formula of \cite[Lem.~4.1]{D}
+with $k=\lfloor8/(8-j)\rfloor$. At $y>1$ the quotient is one by
+the strict shifts. The arithmetic endpoint follows by the normalized
+line transfer of \cite[Th.~1.1]{I} on each unramified digit sector
+and stationary phase as in \file{Scalar.md}, \S2. For $y>1$ we
+now have Theorem~\ref{deep}. Thus the arithmetic step no longer
+requires the former case division for primitive quartic tests.
+
+\subsection{Swans one, two and three}
+Here $k=1$. The full type calculations are in
+\file{Low.md}, \S\S3--4. We give the exceptional evaluations
+explicitly. In \eqref{unified}, all nonconstant terms disappear
+for $s=1/8$ and $y\ge1/4$, for $s=1/4$ and $y\ge1/2$, and for
+$s=3/8$ and $y\ge2/3$. Indeed one checks
+$(i-1)y>\lfloor is\rfloor$ for $2\le i\le8$ and
+$\lceil iy\rceil-is>s$ for $1\le i\le4$.
+For $s=1/4$, $y=1/3$ the possible terms are killed by
+$\overline{tc_4}=\overline{t\operatorname{tr} B^4}=0$, from the
+graded polynomial $(X^4+1)^2$. For $s=3/8$, $y=1/2$ the reverse
+trace vanishes since $v(\operatorname{tr}D^{-2})\ge2$.
+The forward sign is $(-1)^{a\overline{d_2/(td_0)}}$, detecting
+the quadratic and precisely the three nonbinary quartics.
+For the smaller rank-four digit check in \file{Low.md}, \S3,
+one divides by $W(\xi)^4$. This is one even in mixed
+characteristic. Indeed $W(\xi)=\psi(1/t)$ by the two-term
+Tate sum, and $4/t\in(t)$. We use $W(\xi)=1$ itself only
+with the constant-term character in equal characteristic.
+
+At Swan one the affine type realizes each eighth root as standard
+value. At Swan two the one-step generators of the complete chain
+have cocycle $(-1)^{\sum x_{i+1}y_i}$. The two alternating products
+both act by $-1$, since otherwise an even-shear fixed vector gives
+a nonzero constant term. On the eight odd binary strings of length
+four, let $S$ rotate the digits, put $B_0|v\rangle=(-1)^{v_0}|Sv\rangle$,
+and implement one-step rotation by the orthogonal operator $T$
+in \file{Low.md}, \S4. Then $T^2=-B_0$ and $T^8=-I$.
+The even-digit Fourier sum gives $B_0^{-1}T^2=-I$. The resulting
+real lift has center and standard value $-1$ at the chosen prime
+and character. Its $D_4$ root is real by duality. The contact at
+$1/8$ gives pair Swan seven by \cite[(5.1)]{R}. Changing $T$ to
+$-T$ therefore makes this root one. The centered lifts have
+$z^8=-1$, $W=-z^2$ and $D_4$ reading $z^7$, agreeing with
+three iterations of the Fourier identity in \cite[Th.~3.1]{D}.
+
+For Swan three take $\pi^8=t(1+a\pi+\pi^7)$, $B=\pi^{-3}$,
+$u=\Lambda(1+\pi)$, $x=\Lambda(\pi)$. The standard integral and
+the unit restriction give $u^2=(-1)^a$, $x^8=u^a$,
+$W=(-1)^a x^3$. Newton sums give
+$\overline{t\operatorname{tr}B^3}=a$. For the Swan-one cubic and
+quartic there is no rectangular grade $3/16$. Both row characters
+are strict on the rectangle and cancel its graph by trace cyclicity.
+With $D^m=D+t^{-1}$ the forward unit is
+$1-B^{1-m}-t^{-1}B^{-m}$. At $m=4$ both readings are trivial by
+shift after removal of $W^4$. At $m=3$ the inverse reading is $u$.
+For the reverse unit $\det(1-D\pi^3)$, meaning the norm polynomial
+evaluated at $D$, only the coefficients of degrees $2,5,8$ can
+reach the first cubic grade. These are $0,-3at^2-3a^2t^3,-t^3$.
+The two surviving traces both have residue one after normalization.
+The quotient by $W^3$ is $(-1)^{a+1}u=-u^{-1}$. These are exactly
+the quadratic labels of \file{Low.md}, \S2, including the squared
+sign at $y=1/2$.
+
+\subsection{Swan four and the change of source}
+Use the three strata and character restrictions in
+\file{S4-types.md}, \S\S2--4, and the full calculation of
+\file{FourSplit.md}. We record the correction to the reverse
+rectangle. In type $C$ it is necessary to change the source basis
+as well as the target basis. Write $ij$ for a map from block $j$
+to block $i$. The four relevant positions are $10,30,12,32$.
+Products vanish on grades because the sources are even and the
+targets odd. The extra upper block $12$ is read on the Whittaker
+row. The lower block $32$ cannot be thrown away. On returning to
+the quartic interval the block $30$ gains shift, while $10,32$
+act by $Z\otimes1$ and $1\otimes Z$ with
+$Z=\operatorname{diag}(1,-1)$. The vector $|00\rangle$ has both
+eigenvalues one and nonzero overlap with the row $\langle++|$.
+
+With this correction the finite reverse sums for
+$A_u\times P_0$, $B\times P_0$, $C\times D_2$ are respectively
+$16,64,16$. Inverting the reverse integral and retaining the
+initial translations gives all three phases $+1$.
+The complete raw table is
+\[
+\begin{array}{c|cc|cccc}
+ &d&W&D_2&P_0&B_*&B_i\\ \hline
+ A_u&u&w_u&u&1&u^2&-u^{-1}\zeta_3^i\\
+ B&1&1&1&1&1&\zeta_3^i\\
+ C&1&-1&1&1&1&\zeta_3^i
+\end{array}
+\]
+where $u^4=1$, $w_u=u^{-1}$ for $u^2=1$ and $w_u=-1$
+otherwise. The equal-slope conductor patterns are $(7,14,14,16)$,
+$(5,12,10,16)$ and $(6,11,12,16)$ in the displayed test order.
+These agree with the independent Fourier calculation in
+\file{Four.md}. Its level-one correction is trivial.
+The disjoint calculations for the other slopes, given in
+\file{FourSplit.md}, give $W^m$ below $1/2$ and $W(Y)^8$ above it
+for centered data.
+
+\subsection{Swan five}
+Write $\pi^8=t(1+a\pi+b\pi^2+\pi^7)$, $B=\pi^{-5}$,
+$U=\Lambda(1+\pi)$, $z=\Lambda(\pi)$. The minimal type has
+strict character on grade three. Newton sums for $\pi^{-1}$ at
+orders one, two and five all have residue $a$. Consequently
+$U^4=(-1)^a$, $z^8=U^{a+2b}$ and $W=(-1)^az^5$.
+For the Swan-one cubic and quartic the two translations give
+$W^m$ by \file{Five.md}, \S4.
+At level $1/2$ the forward unit is
+$1+\rho(\pi^2+a\pi^3+b\pi^4)+\mathbf 1_{m=4}\pi^4$
+modulo grade five, with $\rho=\overline{t[X^{m-2}]P_D}$.
+Grade five itself has trivial character. Only orders one and three
+in the reverse translation could survive. Their leading traces
+vanish by even multiplicity. There is no weak grade $5/16$.
+Thus the quadratic quotient by $W^2$ is
+$g=U^{-2}(-1)^{a(1+b)}$, and the quartic quotient by $W^4$
+is $(-1)^a g^\rho$.
+
+The exceptional higher test has $y=2/3$. At indices $2,5,8$
+the last-column bound reaches $-y/2$. For $1+V$ in the weak
+group, returning its lower triangular factor to the initial cut
+gives the exact change $\psi(\operatorname{tr}((A-A_0)V))$
+with $A_0$ the nilpotent reference. The upper factor has zero
+pairing with the last column. Products of two increments have
+shift at least $y$ and disappear. At $V=xL'$ the variation cancels
+the change of graph by trace cyclicity, pointwise on the rectangle.
+This leaves a cubic field unit on the test module, scalar because
+the principal units of the cubic field lie in the simple character
+group. Write $w_0^3=t$ and $D=-w_0^{-2}$. The forward unit
+$1+t^2B^3$ has reading $U$. The reverse polynomial is
+\[
+ P(D)D^{-8}=1+(1-b)w_0+(a+b+ab)w_0^2\pmod {w_0^3}.
+\]
+For example, form $P$ by Newton recursion on the fifth powers of
+the roots of $X^8+aX^7+bX^6+X-t^{-1}$. In coefficient $i$ keep
+only terms $t^l$ with $2i+3l<3$, including the sign $(-1)^i$.
+This is an integral calculation before reduction. The two cubic
+quotients, for $v=\pm i$, are therefore
+$U^{-1}v^{b-1}(-1)^{b(1+a)}$ after the frame sign.
+The remaining higher levels have strict reverse translation as in
+\eqref{unified}. These are precisely the values computed by the
+cubic tame induction in \file{Five.md}.
+
+
+\subsection{Swan six}
+The proof in \file{SixSplit.md} treats the full octic and the
+quartic test at their actual meeting. It gives a derivation for
+every test, including the other slopes, from the local integrals.
+We recall the essential point. Put $F=P_B$, let $Q$ be the
+predecessor relation evaluated at the dual test, and use the two
+quartic blocks of the graph in \cite[(7.13)]{R}.
+For the upper rectangle $(p,v)^{\rm t}$ the diagonal elimination
+gives
+\[
+ h_0=1+p-pQ(1+vQ)^{-1}v,\qquad h_0(1+Qv)=1+p+Qv.
+\]
+The latter identity respects the order of the factors. It combines
+the first two character evaluations on the full unit group. The
+ratio of the remaining trace-normalized characters depends only on
+the degree-two bit. At cut four the two independent bits $x_0,x_1$
+give the sum
+\[
+ \sum_{x_0,x_1}(-1)^{x_0x_1}\kappa^{-(x_0+x_1\bmod 2)}
+     =2\kappa^{-1}.
+\]
+Here $\kappa$ is the ratio of the predecessor and dual test unit
+values. At the other cuts the variable integrand is one after
+positive normalization. Thus the reverse coefficient never vanishes
+and inversion contributes $\kappa$ precisely at cut four.
+The ten companion relations, the simultaneous standard-root
+choices and the other slopes are evaluated in
+\file{SixSplit.md}, \S\S1--8. This yields the 224 distinct tuples
+of \file{split\_one} in \file{scalar\_six.py}. They agree as a
+multiset with the quadratic calculation of \file{Scalar.md},
+\S\S3--5, preserving the names of the test columns. This finite
+equality is checked before any archive table is opened.
+
+\subsection{Swan seven}
+The calculation in \file{Upper.md}, \S3, allows every coefficient
+of $x^8=tP_*(x)$, with $\bar P_*(0)=1$. Here $B=x/t$.
+Let $P_0$ be the truncation of $\bar P_*$ through degree three.
+For $4\le j\le7$, Newton sums give
+\[
+ \overline{t^{-1}\operatorname{tr}(x^{j+1})}
+       =(j+1)[T^{7-j}]\bar P_* .
+\]
+Together with \eqref{unified} this gives
+$H(1+T^j)=(-1)^{[T^{7-j}]\bar P_*}$, so $P_0=A_H$ in the
+notation of \cite{D}. The strict correction from removing the
+higher digits, with $G=\bar P_*/P_0-1\bmod T^8$, is the sign of
+\[
+ \sum_{j=4}^7(j+1)[T^j]G\,[T^{7-j}]P_0
+   =[T^7]\bar P_*\,\frac{-TP_0'}{P_0},
+\]
+where the last coefficient is taken on the whole product.
+It cancels the power-sum term. This proves $W^8=H(A_H)$
+without a restriction on the high coefficients. Conversely choose
+the polynomial with low part $A_H$ and add $T^7$ for separability.
+The strict character fixes the upper unit values. The remaining
+field-unit choices give exactly the desired lower values by the
+multiplicative formula in \file{Upper.md}. Since $7$ is coprime to
+$8$, the standard root chooses the lift.
+
+In the opposite order the test has rank $m\le4$ and slope $b<1$.
+The last-column shift is at least $-(m-1)/8>-7/16$.
+Equation \eqref{unified} gives the ratio $H_Y(A_H)$ to $W^m$,
+since $4(1-b)\ge1$ and $8(1-b)-1\ge1$. On the arithmetic side
+strict twisting of the transformed test of slope at most three
+against the line of break seven gives the same reading. The
+transform of the test is calibrated by regular probes of degrees
+one and two in the lower correspondence. This gives all 64 families.
+

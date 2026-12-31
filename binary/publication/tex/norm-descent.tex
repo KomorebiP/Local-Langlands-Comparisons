@@ -1,0 +1,196 @@
+\section{The full degree-eight orbit}\label{octic}
+
+We now address the interval $1<y\le2$ left by strict twisting.
+The first example is a rank-two test of Swan three. Its normalized
+answer depends only on three coefficients of the orbit polynomial.
+For test rank at most four the same mechanism requires at most five
+coefficients. The last coefficient matters at slope $5/4$.
+
+Here and in the next sections let $F$ have residue field $\F_2$, let
+$F_j/F$ be unramified of degree $j$, and use trace pullbacks of the
+additive character of conductor ideal $\p_F$. Use unitary lifts for
+all phase computations. For any field $K$ in this tower, write $k$
+for its residue field,
+$\epsilon_k(z)=(-1)^{\Tr_{k/\F_2}z}$, and $[z]$ for a multiplicative
+lift, with $[0]=0$. Write $\xi_z$ for the line trivial on the prime
+and on residue roots with $\xi_z(1+tu)=\epsilon_k(z\bar u)$.
+In particular $\xi_0=1$. Write
+\[
+  J(k)=(1+Tk[T])\bmod T^6,\qquad
+  P_{d,j}(T)=\prod_{i=0}^{j-1}(1+d^{2^i}T).
+\]
+Norm on these groups is the product over residue conjugates, including
+multiplicity. In this part $d$ is a digit, so that the linear factor
+uses $d$ itself rather than its reciprocal in Section~\ref{detect}.
+
+\subsection{The comparison being made}
+Let $d$ have exact degree eight over $\F_2$, let $E=F_8$ and put
+\[
+             X=\Ind_{E/F}(\xi_d\tau)
+\]
+for a tame line $\tau$. The eight conjugate digits are distinct.
+On the split side take the compact induction from
+$E^\times(1+tM_8(\Ocal_F))$ in the regular representation of $E$.
+Use the character $\xi_d\tau$ on $E^\times$ multiplied by the
+unramified sign, and use
+\[
+      1+tZ\longmapsto\psi_F(\operatorname{tr}([d]Z))
+\]
+on the first congruence subgroup. The two prescriptions agree on
+their intersection. Denote this supercuspidal by $\Pi_X$. This is
+the multiplicity-one unramified minimal type of index one
+\cite[\S\S16--17]{UedaR}. Its center is $\omega=\det X$ by the
+determinant of unramified induction, in particular $\omega(t)=-\tau(t)$.
+
+For an irreducible test $Y$ of rank $m\le4$, Swan $w$ and level
+$y=w/m$, write $\Pi_Y$ for its smaller partner. Put
+\[
+  R_K(z)=\frac{\W_K(Y|_{W_K}\otimes\xi_z)}{\W_K(Y|_{W_K})}.
+\]
+We retain the same smaller assignment over each field. Restriction
+on the arithmetic side may be reducible, in which case we use the
+product of the comparisons for its constituents.
+
+\subsection{Inputs used in this part}\label{norminputs}
+The proof uses the following local results. We specify the inputs
+because their degree bounds are important here.
+\begin{enumerate}
+\item In ranks one through four we use preservation of determinants,
+levels and standard factors, character twists, and the comparisons
+against tests of rank two. For ranks two and three against two these
+are \cite[Theorem 25.2.21, p.~1415]{UedaQ}, with the dual in the
+second position removed by duality. For four against two use
+\cite[Theorem I.1, pp.~5--6]{UedaQ}. These are results of the
+cited preprint over the fields in question. The degree-two regular
+line detector has its index-one type with the specified digit and
+the unramified sign, as in the unramified line prescription of
+\cite[\S\S13, 17 and 21]{UedaR}. For agreement in the supplied
+degree one can use \cite[Theorem 22.1]{UedaR} with $p=2$ and $k=1$ in
+that paper's notation, using the center and ordered-pair comparisons
+of its construction through degree two. We give a character-test
+verification below as well.
+\item We use the two Jacquet evaluations, the scalar-cut projectors and
+the translation on the initial type space in
+\cite[(7.4), (7.9), (7.12)--(7.13), and the proof of Proposition
+18.18, pp.~125--130]{UedaR}. For multiplicity greater than one the
+companion is that of the full polynomial power. We use the local
+integral calculation for disjoint initial relations, with its
+strict character, weak group and conductor formula. The proof below
+compares the two evaluations directly when the first class changes.
+\end{enumerate}
+No identification of $\Pi_X$ by a correspondence in rank eight,
+and no base change of $\Pi_Y$ as a type, enters these inputs.
+
+\begin{theorem}[Upper comparison for a full digit]\label{fullorbit}
+Under the local inputs of Section~\ref{norminputs}, let $1<y\le2$.
+For each test $Y$ there is a character $H_F$ of $J(\F_2)$, independent
+of $d$ and $\tau$, such that with $P=P_{d,8}$ we have
+\begin{equation}\label{mainnorm}
+ \frac{\W_F(X\otimes Y)}{\W_F(Y)^8}
+ =\omega(t)^w H_F(P)
+ =\frac{\W_F(\Pi_X\times\Pi_Y)}{\W_F(\Pi_Y)^8}.
+\end{equation}
+It is determined by three values. For $\alpha\in\F_4\setminus\F_2$
+these are
+\begin{align}
+ H_F(1+T)&=R_F(1),&
+ H_F(1+T+T^2)&=R_{F_2}(\alpha),\notag\\
+ H_F(1+T^5)&=(-1)^{\id_{(m,w)=(4,5)}}.&&\label{threenorm}
+\end{align}
+The pair Euler factors are one and the pair Swan conductor is $8w$.
+\end{theorem}
+
+\begin{corollary}[The quadratic of Swan three]\label{quadratic}
+Let $m=2,\ w=3$ and $P=P_{d,8}$. Write $q=R_F(1)$,
+$(\det Y)(1+t)=(-1)^e$, and
+$P\equiv1+aT+bT^2+cT^3\bmod T^4$. Then $q^2=(-1)^e$ and the
+common normalized value in \eqref{mainnorm} is
+\begin{equation}\label{threeformula}
+                     \omega(t)^3 q^a(-1)^{eb+ab+c}.
+\end{equation}
+Equivalently $ab+c=\Tr_{k_E/\F_2}(d^3+d)$ by Newton's identities.
+\end{corollary}
+
+We prove the split calculation first, including the coefficient
+that gives Corollary~\ref{quadratic}. Then we descend through a
+tower of residue fields. This separates the local integral from the
+problem of recovering an entire character from smaller comparisons.
+
+\section{The split character at the upper cut}\label{uppercut}
+
+Work over $K$ with residue field $k$, writing $\psi$ for its additive
+character. Start with one irreducible constituent of the test, of
+dimension $m$ and level $y$, retaining the notation $w=my$. Let $S$
+be its ordinary simple parameter with all copies included and let
+$\theta$ be the action of simultaneous field principal units. In a
+polynomial evaluation on the field we use the diagonal copies. In a
+determinant or trace we use the full dimension. Choose a coefficient
+of valuation $-y$, retaining any leading scalar. For a nonminimal
+scalar leading term at $y=2$, write $S=S_0+c$ after removing a line
+linearized by $c$ on $U^2$. The residual coefficient $S_0$ has
+smaller level. Adding back the scalar preserves the parameter field
+and commutators. At shifts greater than one the determinant twist
+adds $\psi(c\operatorname{tr}V)$, since the higher minors have shift
+greater than two. At smaller shifts we use the full determinant twist
+in $\theta$, in accordance with the change of approximation in
+\cite[(6.9) and pp.~37--38]{UedaR}. Put
+\begin{equation}\label{zetadef}
+ Z=(tS)^{-1},\qquad g(X)=\det(1+XZ)=1+\sum_{i=1}^m g_i X^i,\qquad
+ \gamma_i=\overline{g_i/t}.
+\end{equation}
+Write $\gamma_i=0$ for $i>m$. The shift of $Z$ is $y-1$, so
+$v(g_i)\ge\lceil i(y-1)\rceil$. For $v=\det S$ define $\rho$ by
+\[
+           v=t^{-w}[\overline{t^wv}](1+t u),\qquad \rho=\bar u .
+\]
+For a polynomial $P=1+\sum a_jT^j$ over $k$, put
+$\sum p_j(P)T^j=TP'(T)/P(T)$. The $p_j$ add on products and
+$p_j(1+xT)=x^j$ in characteristic two.
+
+The bound on the degree in the next lemma varies with the
+test level. We plot all ten possible positions in \figlink{levels}.
+
+\input{fig-levels.tex}
+
+\begin{lemma}\label{splitlaw}
+For a lift $\widetilde P$ with constant coefficient one, the expression
+\begin{equation}\label{hdef}
+ H_K(P)=
+ \frac{\psi(m\widetilde a_1/t)}{\theta(\widetilde P(Z))}
+ \epsilon_k\!\left(\rho a_1+\sum_{i=1}^m\gamma_i p_{i+1}(P)\right)
+\end{equation}
+defines a character of $J(k)$. It factors through reduction modulo
+$T^{h+1}$, where $h=\lfloor y/(y-1)\rfloor$.
+\end{lemma}
+\begin{proof}
+On the integral series before reduction, each factor is multiplicative
+because the first coefficient adds, the logarithmic derivative adds,
+and $Z$ has positive shift. If two lifts differ, their quotient is
+$1+t\sum_{j\ge1}b_jT^j$. Upon evaluation the shifts are
+$1+j(y-1)\ge y$, strictly greater for $j>1$. The strict character
+therefore contributes exactly $\psi(\operatorname{tr}(Stb_1Z))
+=\psi(mb_1)$. This cancels the first coefficient term. A series starting
+at degree $h+1$ has increment of shift greater than $y$, and
+$\gamma_i=0$ for $i\ge h$ since $i(y-1)>1$ there. Finally
+$h\le5$ follows from $m\le4$ and $w\ge m+1$.
+\end{proof}
+
+\begin{lemma}[High digits]\label{topdigit}
+For $2\le j\le h$ with $j(y-1)>y/2$,
+\[
+                  H_K(1+xT^j)=\epsilon_k(x\gamma_{j-1}).
+\]
+In particular the fifth digit is trivial except when $(m,w)=(4,5)$.
+In that case its coefficient is $\overline{(t^5\det S)^{-1}}\ne0$.
+\end{lemma}
+\begin{proof}
+For the indicated $j$ there is no multiple $2j\le h$, so the
+logarithmic derivative contributes $j x\gamma_{j-1}$.
+The strict evaluation uses
+$\operatorname{tr}(SZ^j)=t^{-1}\operatorname{tr}(Z^{j-1})$.
+Every positive $g_i$ is in $(t)$. Newton's identities modulo $t^2$
+therefore leave only $(j-1)g_{j-1}$ up to sign in this last power
+sum. The two signs have combined coefficient $j+(j-1)=1$ in $k$.
+The remaining assertions follow from $5(w-m)\le w$ and $m\le4$,
+which force $(m,w)=(4,5)$, and $g_4=t^{-4}(\det S)^{-1}$ in rank four.
+\end{proof}

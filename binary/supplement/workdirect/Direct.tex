@@ -1,0 +1,747 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools,booktabs,microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{RGB}{19,65,89}
+\definecolor{sea}{RGB}{0,102,99}
+\definecolor{rust}{RGB}{150,54,24}
+\usepackage[colorlinks,allcolors=ink,pdfdisplaydoctitle]{hyperref}
+\hypersetup{pdftitle={Short tests and a Fourier reduction for binary rank eight},pdfauthor={Komorebi P.}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\Sw}{Sw}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\AI}{AI}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\ph}{ph}
+\newcommand{\F}{\mathbf F}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\file}[1]{\texttt{#1}}
+\emergencystretch=1em
+\allowdisplaybreaks
+\title[Short tests in rank eight]{Short tests and a Fourier reduction\\for binary rank eight}
+\author{Komorebi P.}
+\date{December 30, 2026}
+\subjclass[2020]{Primary 11S37, 11F80. Secondary 11F70, 14F20}
+\begin{document}
+\begin{abstract}
+We revisit the direct comparison in \S8.2 of our manuscript on normalized
+twists. Unramified induction treats 9,204 of the 9,324 families of rank
+eight and Swan eight over a field with two residue elements. For the
+other 120 families we derive a Fourier identity for two inputs of
+positive slopes below one. At residual Swan six this changes a rank-eight
+problem into a rank-two calculation, including the pairs of equal slope.
+We give a sufficient test list of size at most eighteen for each fixed
+positive residual Swan conductor. We specify the analytic inputs needed
+for the comparison and distinguish them from the finite verifications.
+\end{abstract}
+\maketitle
+\section{The comparison problem}
+
+Let $F$ be a nonarchimedean local field with residue field $\F_2$.
+Choose a prime $t$ and a character $\psi$ of conductor ideal $(t)$.
+We use geometric reciprocity and ordinary tensor products, and write
+$W$ for the phase of the central local constant. Our tests are
+irreducible Weil representations $Y$ of ranks $1\le m\le4$, paired on
+the split side with their lower-rank partners $C_F(Y)$. We seek a
+supercuspidal $\Pi_X$ of $\GL_8(F)$ with center $\det X$ and
+\begin{equation}\label{goal}
+ \gamma(s,\Pi_X\times C_F(Y),\psi)=
+ \gamma(s,X\otimes Y,\psi)
+\end{equation}
+for every such $Y$, when $X$ is irreducible of rank and Swan eight.
+A family is an orbit under unramified twisting. Within each family
+one must specify a single lift working for all tests.
+
+We use the digit classification of \cite[\S15]{I}. If the last digit
+is binary, twist off the unique break-one character $\xi$ with prime
+value one. This leaves $Z=X\xi^{-1}$ of Swan $j<8$. Twisting back moves
+the character to the test, so arbitrary test conductors matter. Write
+$u$ for the order of the group of unramified self-twists. In the
+nonbinary case a digit orbit of length $f>1$ already gives $f\mid u$.
+Twisting by $\xi$ preserves $u$.
+
+\begin{table}[ht]
+\caption{Scalar families by the unramified stabilizer of $Z$.
+The bottom row gives the rank after Fourier transformation.}\label{inventory}
+\centering\small
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+$j$&0&1&2&3&4&5&6&7&Total\\
+\midrule
+$u>1$&30&0&4&0&67&0&70&0&171\\
+$u=1$&0&1&1&4&6&16&28&64&120\\
+\midrule
+Fourier rank&--&7&6&5&4&3&2&1&\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Indeed the inversion in \cite[\S15.1]{I} gives
+$2^{j-1}-\mathbf1_{2\mid j}2^{j/2-1}$ when $j>0$ and $u=1$.
+Subtract from the total at each $j$. The nonbinary count is
+$8070+675+288=9033$. The partition cuts across the division by
+residual Swan conductor, in particular at $j=4,6$.
+
+\medskip
+\noindent\textbf{Scope.}
+We prove the induction reduction, a two-input identity and a
+shortening of the finite comparison. The assembly in the last section
+is relative to stated split integral evaluations and lower-rank
+theorems. We do not use rank-eight local Langlands as an
+existence or uniqueness input to these reductions. The identification
+proof in \cite[\S15]{I} is separate and uses that correspondence.
+The all-conductor assertion for $\GL_8$ and the general prime-power
+input to Ueda's reduction remain outside our result.
+
+\section{The 9,204 induced families}
+Let $E/F$ be unramified of degree $D=u>1$. An inertia constituent
+extends to its stabilizer by a Frobenius intertwiner. The quotient
+by inertia is cyclic, so Clifford theory gives
+$X=\Ind_{E/F}\alpha$, with $\alpha$ regular under $\operatorname{Gal}(E/F)$
+and of rank $a=8/D\le4$. This also applies before twisting back in
+the scalar case. Put $\psi_E=\psi\circ\operatorname{Tr}_{E/F}$.
+
+\begin{proposition}\label{ind}
+Assume the lower correspondence through rank four including all
+pairs in this range, and analytic cyclic induction with the projection
+identity below. Then $\Pi_X=\AI_{E/F}C_E(\alpha)$ solves \eqref{goal}
+with the required center and commutes with unramified twists.
+\end{proposition}
+\begin{proof}
+Regularity transfers by equivariance and the analytic lift is
+supercuspidal. For tempered data write $\pi=C_F(Y)$ and $\pi_E$ for
+the parabolic sum attached to the restriction of $Y$. The projection
+identity is
+\begin{equation}\label{proj}
+ \gamma_F(\AI_{E/F}\tau\times\pi)=
+ \lambda_{E/F}(\psi)^{am}\gamma_E(\tau\times\pi_E).
+\end{equation}
+Here $\lambda$ is the quotient of the local constant of $\Ind 1$
+by that of $1_E$. With $\tau=C_E(\alpha)$ the right hand side becomes
+$\lambda^{am}\gamma_E(\alpha\otimes Y|_{W_E})$ by the lower pair
+theorem and multiplicativity. Arithmetic induction in dimension zero
+gives \eqref{goal}. Unequal ranks exclude an unramified twist
+equivalence, hence the tensor and its dual have no inertia invariants.
+The split pair also has trivial Euler factors. Scaling $\psi$ in
+the rank-one test gives the center. Norm twists on the inducing
+representation agree with twists downstairs, which also removes the
+unitary normalization.
+\end{proof}
+
+When $D=2$ the lower pair can have ranks $(4,4)$. Half-rank tests for
+$\GL_4$ alone would leave a gap. We use full lower pair compatibility.
+For characteristic zero \eqref{proj} follows from \cite[\S2.6(c)
+and Appendix A]{BHK}, with base change identified successively in
+ranks two, three and four by lower induction and converse. For
+positive characteristic \cite[III.3.6]{HL} treats a different pair.
+We give the mixed-pair argument in \file{induction.md}. We recall
+the principal steps so that the use of global theory is explicit.
+
+
+Over the rational function field take the degree-$D$ constant extension.
+Use \cite[III.4]{HL} to globalize the inducing datum and its analytic
+lift with Satake induction outside a finite set. Globalize the test
+with character support away from zero by \cite[Th.~3.3]{HLom}.
+Restriction of its global parameter gives the required sum upstairs
+by \cite[IV.3--4]{HL}, only for the test of rank $m\le4$.
+Twist this test by an idele class character trivial at zero and of
+large even conductor at the other exceptional places. The character
+exists by taking unit characters trivial on residue roots and splitting
+degree with a prime idele at zero.
+
+The two global functional equations now agree away from the
+exceptional set. At each auxiliary place the test splits into high
+character twists by multiplicativity. For a character of conductor
+$2l$, the standard integral with test function
+$\mathbf1_{1+\mathfrak p^lM_a}(\cdot)\chi^{-1}(\det(\cdot))$
+has Fourier support on a scalar translate of the same group.
+Hence only the central character matters for large $l$, in each
+relevant rank. Replace the two representations by sums of characters
+with the same respective determinants. The determinant formula for
+analytic induction and strict twisting \cite[Th.~4.6]{DH} then give
+cancellation by arithmetic induction. The local induction constants
+multiply to one, leaving \eqref{proj} at zero. This argument uses
+a trace formula for the lift, with no global parameter for it.
+
+For the specific nonbinary types of \cite{I} we also use the
+representation-theoretic comparison in \cite[\S\S5,9]{BH}.
+If $K/F$ is the digit field and $E$ is the unramified inducing
+field there, the upper representation over $E$ first induces to
+the prescribed partner over $K$, in rank at most four. Apply lower
+compatibility to identify the arithmetic induction to $K$, use
+transitivity on the Weil side and apply \eqref{proj} once over $F$.
+This bypasses the separate rank-eight evaluations in \S8.2(3) for
+the conclusion \eqref{goal}. Those intermediate identities are
+distinct assertions.
+
+\section{A Fourier identity for two inputs}
+Let $Z,Y$ be irreducible Weil representations of ranks $n,m$,
+positive Swans $j<n,w<m$ and determinant one. The rank $n$ can
+differ from eight here. Centering is possible
+because positive character breaks are integral and the residue units
+are trivial. First transfer the pair to $\F_2((t))$ by the length-one
+equivalence \cite[Th.~2.4 and Prop.~2.11]{CI}. All breaks of the
+tensor remain below one. Use the constant-coefficient sign and $t=1/x$.
+On the Fourier line use prime $v$ at zero and again the constant
+coefficient. Write
+\[
+ V=\FF^{(\infty,0)}Z,\qquad N=\FF^{(\infty,0)}Y,
+ \qquad \delta_V=\ph\det V(v).
+\]
+The transforms themselves live in equal characteristic. Put
+$r=n-j$, $b=m-w$. By stationary phase \cite[Ths.~10,13]{K}
+the transforms have ranks $r,b$ and Swans $j,w$.
+
+
+\begin{theorem}\label{fourier}
+For $n\ne m$, including the case $j/n=w/m$, we have
+\begin{align}
+ W(V)&=(-1)^j W(Z),& \delta_V&=(-1)^r W(Z)^{-1},\label{one}\\
+ \Sw(Z\otimes Y)&=jw+\Sw(V\otimes N),\label{sw}\\
+ W(Z\otimes Y)&=W(Z)^w W(Y)^j W(V\otimes N).\label{pair}
+\end{align}
+The first and second lines also hold without the rank restriction.
+\end{theorem}
+
+\begin{proof}
+We give the determinant calculation, using extension by zero at the
+punctures. Write $e$ for its local phase, equal to $W$ when there
+are no inertia invariants. At our chosen conductor the exponent of
+unramified change in $e$ is the Swan. For an actual stalk divide the
+product by the determinant of minus Frobenius on the stalk. We work
+in the Grothendieck group and discard positive absolute values.
+For the product formula see \cite[VI.6--8]{L}.
+
+Extend $Z$ to the punctured $x$-line by the retraction of \cite{Ka}.
+Choose a tame sheaf $T$ with exactly the same germ at zero, including
+Frobenius. This uses the tame fundamental group of the punctured line
+given by the Kummer covers and the Frobenius action. Both determinants
+are one. Extend by zero and put $A=Z-T$. Its Fourier transform, with
+kernel $\mathcal L_\psi(xv)$ and shift $[1]$, has zero germ at infinity.
+Its actual stalk at zero is $C=R\Gamma_c(\mathbf G_m,A)[1]$, of rank
+$j$. Its generic germ there is $C+V-V_T$, where $V_T$ is the local
+transform of the tame component. This is the four-term sequence of
+\cite[Th.~10]{K}. Kummer inversion in coordinates $t=1/x$ and $v$
+preserves the tame inertia characters, so $e(V_T)=e(T)$.
+The unramified constituent is included using \cite[Lem.~11]{K}.
+
+Laumon's determinant formula with differential $dv$ gives
+$e(V)\delta_V=(-1)^n$ and $e(T)\delta_{V_T}=(-1)^n$
+by Fourier inversion \cite[Th.~17]{K}. The extra prime value comes
+from changing the character to the one for $dv$. If
+$c=\ph\det(\mathrm{Fr}\mid C)$, reciprocity on the rational function
+$v$ and the product formula for $A$ give respectively
+\[
+ c\delta_V=\delta_{V_T},\qquad (-1)^jc=W(Z)/e(T).
+\]
+Only the prime value of the Fourier determinant is specified by the
+first equality. Combining the two proves \eqref{one}.
+
+Make the same construction $B=Y-U$ with stalk $D$ of rank $w$,
+determinant phase $d$ and tame transform $N_U$. Fourier inversion
+identifies the compact complexes of $A\otimes B$ and
+$\widehat A\otimes\widehat B$ up to a Tate twist. The two shifts cancel
+the shift from the diagonal integral, and negation is trivial here.
+Writing $p,p'$ for the original and transformed pair Swans, their
+Euler characteristics are
+\[
+ -p+mj+nw,\qquad -p'+mj+nw-jw.
+\]
+In the second expression one expands the two generic germs above
+and restores the stalk of rank $jw$. This proves \eqref{sw}.
+
+
+For $n\ne m$ neither pair has inertia invariants. Indeed a nonzero
+invariant space would contain a Frobenius eigenline and yield an
+unramified twist equivalence. For the transformed
+pair, equal ranks and equal slopes together would imply $n=m$.
+Both virtual tensor products have zero generic rank and trivial
+determinant. On the original line the product formula contributes
+\[
+ \frac{W(ZY)e(TU)}{W(Z)^m W(Y)^n},
+\]
+where juxtaposition denotes tensor product. On the other line the
+terms containing $C$ or $D$ contribute
+\[
+ (-1)^{jw}
+ \frac{W(N)^j c^w}{e(U)^j}
+ \frac{W(V)^w d^j}{e(T)^w}.
+\]
+Divide by $(-1)^{jw}c^wd^j$ for the actual stalk. The four remaining
+terms are
+\[
+ \frac{W(VN)e(TU)}
+ {W(V)^m\delta_{N_U}^{\,j}\, W(N)^n\delta_{V_T}^{\,w}},
+\]
+by tame twisting and the inertia comparison for the tame transforms.
+Substituting \eqref{one} and the tame determinant formulas leaves
+sign exponent $mj+nw+jb+wr=2(mj+nw-jw)$. This gives \eqref{pair}.
+\end{proof}
+
+Conversely take a raw irreducible $V_0$ of rank $r$ and Swan $j$.
+After a positive unramified normalization choose a prime value $z$
+with
+\[
+ z^n W(V_0)\delta_{V_0}=(-1)^n .
+\]
+The inverse transform of $V_0\nu_z$ is centered by the determinant
+formula and the absence of ramified characters of slope below one.
+Unramified twists commute with the transform. Thus the stabilizer
+is unchanged and $W(Z)=(-1)^jz^j W(V_0)$.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,>=Stealth, every node/.style={font=\small}]
+\foreach \xx/\lab/\col in {78/{Original pair}/ink,253/{Transformed pair}/sea}{
+  \node[text=\col,font=\small\bfseries] at (\xx,86) {\lab};
+  \draw[\col] (\xx-65,74)--(\xx+65,74);
+}
+\node at (78,57) {$Z\ (8,6)$};
+\node at (78,31) {$Y\ (4,3)$};
+\node at (253,57) {$V\ (2,6)$};
+\node at (253,31) {$N\ (1,3)$};
+\foreach \yy in {31,57}{\draw[->,sea] (129,\yy)--(201,\yy)
+ node[midway,above] {$\scriptstyle\FF$};}
+\node[text=ink] at (78,6) {slope $3/4$};
+\node[text=sea] at (253,6) {slope $3$};
+\draw[ink!45] (13,-5)--(318,-5);
+\node at (165,-20) {$\Sw(ZY)=18+\Sw(VN)$};
+\end{tikzpicture}
+\caption{Each pair of numbers gives rank and Swan. At common slope the
+loss of conductor is measured by twisting a rank-two representation.}
+\end{figure}
+
+
+\section{A shorter test list}
+For a centered irreducible residual row $Z$ of rank eight put $s=j/8$ and
+$k=\lfloor8/(8-j)\rfloor$. Write $G_k$ for the multiplicative
+group of binary polynomials of constant term one modulo $T^k$.
+For a test of level one write $f_Y=\prod_d(1+T/d)^{m_d}$, using
+the geometric leading digits with their multiplicities.
+The detector comparison in \file{Smaller.md} identifies this
+polynomial on both sides. On the split side the dual test parameter
+has the same digits since the residue characteristic is two.
+
+\begin{lemma}\label{upper}
+Use the disjoint integral and translation identities of
+\cite[\S7 and proof of Prop.~18.18]{R} and arithmetic transfer as in
+\cite{I}. On either side, for $0<j<8$ and test level $y=w/m\ge1$,
+the pair Swan is $8w$ and
+\[
+ \frac{W(ZY)}{W(Y)^8}=
+ \begin{cases}
+ H_Z(f_Y),&y=1,\\
+ 1,&y>1,
+ \end{cases}
+\]
+for a character of $G_k$ which may initially differ on the two
+sides. For $j=7$ both characters take $1+T^7$ to $-1$.
+\end{lemma}
+
+\begin{proof}
+On the arithmetic side $H_Z=(\det V)^{-1}$ on principal units.
+Its break is at most $\lfloor j/(8-j)\rfloor=k-1$. When $j=7$,
+$V$ is itself a line of Swan seven. To see the formula in equal
+characteristic, keep $A$ of Theorem~\ref{fourier} and transform
+the canonically extended test itself. Its transform is lisse at
+zero. The exponent of $\widehat A$ there is zero after the stalk
+correction, and its local factor is one by Fourier inversion at
+the vanishing input stalk. At a nonzero point $d$ the exponent
+of the transformed test is the multiplicity of the part falling
+below slope one after twisting by that linear digit. A summand of
+rank $h$ and Swan $a<h$ contributes rank $h-a$ and Swan $a$ by
+stationary phase. This accounts for the entire multiplicity $h$.
+Thus only the indicated digits survive, and reciprocity on their
+orbit polynomials gives the stated inverse determinant.
+For $y>1$ there are no such points.
+
+In mixed characteristic the endpoint uses the normalized line
+transfer for $(Z-8)|_{F_f}\otimes S$ after writing the digit
+sector as a line times $S$ of breaks below one. This avoids
+transferring a break-one object through length one. Above one
+use strict twisting for $y\ge2$ and length two for $1<y<2$
+if $v_F(2)\ge2$. For $\mathbf Q_2$ the remaining cases use
+the quadratic and quartic restrictions and line inductions in
+\file{Scalar.md}, \S2, and \file{S7q-upper.md}, \S\S2--6.
+After restriction across a first jump at least one the breaks of
+$Z$ stay below one, and the equal-characteristic argument applies
+to a reducible object of determinant one as well.
+
+
+On the split side write $B$ for the field parameter with simple
+character $\theta$, $A$ for the full companion, and $D$ for the
+companion of the dual test. Put
+\[
+ P_B(X)=X^8+\sum_{i=1}^8 c_iX^{8-i},\qquad
+ P_D(X)=\sum_{\ell=0}^m d_\ell X^\ell .
+\]
+Compare the disjoint integral with the one having nilpotent first
+companion and depth-zero datum of trivial center. The latter gives
+$W(Y)^8$ by scalar replacement \cite[Props.~18.18--19]{R}.
+At the meeting cut the first graded relation in both integrals is
+$X^8$. The last-column difference has shift at least
+\[
+ (i-1)y-\lfloor is\rfloor\ge0\qquad(1\le i\le8).
+\]
+Consequently it pairs trivially with the positive weak increments,
+including the graph term. In triangular elimination the upper
+Whittaker factor is unchanged, and the lower increment transports
+to the strict range at the initial cut $s<y$. This uses the
+row transport of \cite[(7.4), (7.12)--(7.13)]{R}, as detailed in
+\file{S6p-upper-matrix.md}, \S1.1. The full companion must be retained
+until the polynomial translation is evaluated on the diagonal.
+
+The forward translation $P_D(B)/d_0$ acts inversely. Its nonconstant
+terms have shifts $\ge\lceil\ell y\rceil-\ell s$, strictly above $s$
+when $y>1$. The reverse translation $P_B(D)D^{-8}$ has increment
+of shift at least $y$, so only its linear term contributes and the
+monic frame cancels the $i=1$ term. For $i>1$ the displayed inequality
+is strict when $y>1$. At equality $y=1$ put $h_i=\overline{t^{i-1}c_i}$
+and let $p_a(f)$ denote the sum of the $a$th powers of the $z$
+in $f=\prod(1+zT)$. This gives
+\begin{equation}\label{split}
+ H_Z(f)=\theta(\widetilde f(tB))^{-1}
+ (-1)^{\sum_{i=2}^8 h_i p_{i-1}(f)} .
+\end{equation}
+The lift has constant term one. Errors by a full digit have shift
+$>s$. Terms of degree at least $k$ have shift $\ge k(1-s)>s$,
+and $h_i=0$ for $i>k$. Thus the formula factors through $G_k$.
+It is multiplicative since the power sums add, as one also sees by
+logarithmic differentiation. At $j=7$ the coefficient $h_8$ is one.
+For $f=1+T^7$ only $p_7=1$ contributes. The first factor is one
+since the strict trace reads $t^7B^8$, whose leading scalar acts
+in even dimension. This proves primitivity.
+\end{proof}
+
+
+\begin{theorem}[Sufficient tests]\label{short}
+Fix the center and residual Swan $0<j<8$. With the local inputs of
+Lemma~\ref{upper} and tame replacement, the following tests determine
+all the factors against ranks at most four. They suffice both for
+checking a proposed pair and for uniqueness among split candidates.
+\begin{enumerate}
+\item Take the trivial character and one test in every unramified
+family with $0<y<1$ and $y\le 2s$.
+\item Add the first $d$ regular unramified line inductions whose
+polynomials are
+\[
+   1+T,\qquad 1+T+T^2,\qquad 1+T+T^3,
+\]
+where $d=0,1,2,3$ according as $k=1,2,4,8$.
+\end{enumerate}
+There are at most eighteen tests. At $j=0$ seven tame tests suffice.
+\end{theorem}
+
+\begin{proof}
+First center the candidates by the same twist. For positive $j$,
+tame replacement and strict arithmetic twisting give $W(Z)^m$
+for a centered tame test, so the trivial character suffices.
+The counts of positive subunit slopes in ranks one through four
+are $0,1,3,10$ before the cut at $2s$. Compare the full functions,
+retaining possible conductor drops. For $y>2s$ the arithmetic
+value is the eighth power of the test root by \cite[Th.~4.6]{DH}.
+The split calculation in Lemma~\ref{upper} works directly in this
+range, even for $y<1$. Indeed the last-column shift at $i=1$ is
+nonnegative, while for $i\ge2$ we have
+\[
+ (i-1)y>2(i-1)s\ge is\ge\lfloor is\rfloor .
+\]
+The forward shifts satisfy $\lceil\ell y\rceil-\ell s>\ell s\ge s$.
+The reverse shift is at least $y$ and all terms beyond the monic
+cancellation vanish. Hence the split value is the same eighth
+power and both pair Swans are $8w$. Equality $y=2s$ is retained.
+Above level one the conclusion also follows from Lemma~\ref{upper}.
+
+Set $g_i=1+T^i$. In $G_8$ the cyclic factors generated by
+$g_1,g_3,g_5,g_7$ have orders $8,4,2,2$. Successive squaring
+gives each initial positive degree exactly once. The last factor
+is fixed by primitivity at $j=7$ and trivial for $j<7$. We have
+\[
+ (1+T+T^2)g_1=g_3,\qquad
+ (1+T+T^3)g_1^3g_3g_5=1\pmod{T^8}.
+\]
+These identities recover the other three values from the listed
+probes. Passing to $G_4,G_2,G_1$ drops the corresponding generators.
+The functions at arbitrary unramified translates follow by change
+of variable. At $j=0$ the positive-level tests all give the eighth
+power of the test factor by tame replacement, and the seven tame
+families are retained. Apply the local converse theorem
+\cite[Th.~1.3]{JL} to two split candidates.
+\end{proof}
+
+Every test used here satisfies $w\le\lfloor mj/4\rfloor$.
+This proves uniqueness also for the original rule in \cite[\S15]{I}.
+The sizes by residual Swan, including the tame case, are
+\[
+\begin{array}{c|rrrrrrrr}
+j&0&1&2&3&4&5&6&7\\ \hline
+\text{Original cut}&7&8&15&21&119&135&245&325\\
+\text{Short list}&7&2&9&15&16&16&17&18
+\end{array}
+\]
+We do not claim optimality for eighteen.
+For example the Swan-seven construction below uses just the
+standard root and three probes. Uniqueness here uses no inverse
+map from split representations to rank-eight parameters.
+
+
+\section{The 120 remaining families}
+
+We describe how to supply the scalar comparison without taking the
+comparison through Swan seven as a single hypothesis. The local
+simple-type, conductor and integral theorems of \cite{R} and the
+lower-rank results specified in \file{Smaller.md} are inputs. The
+accompanying proofs give the layer calculations. In particular the
+references to earlier split calculations below specify exactly where
+a reader must check the local analysis.
+
+\subsection{Swans one through three}
+The transform can be iterated whenever the current slope remains
+below one. Without centering an intermediate representation $A$
+of rank $l$ and Swan $h$, unramified change gives
+\[
+ W(A')=(-1)^h W(A),\qquad
+ \delta_{A'}=(-1)^{l-h}\delta_A/W(A),
+ \qquad A'=\FF^{(\infty,0)}A.
+\]
+The pair identity persists by \eqref{sw}. Let $D_m$ be the rank-$m$
+Swan-one test of center and standard root one. For $j=1$ seven steps
+give a line and $W(Z)^8=1$. For $j=2$ three steps give $\xi D_2\nu_z$,
+$z^8=-1$, with $W(Z)=-z^2$. Since $D_4'''=\xi\nu_{-1}$, the
+$D_4$ test has Swan $2+2+2+1=7$ and value $z^7$. This odd
+exponent fixes the lift.
+
+For $j=3$ two steps leave a quadratic $P$ of Swan three.
+Write $g=W(P\xi)/W(P)$. The quadratic calculation gives four
+labels $u_0\in\mu_4$ with $g=-u_0^{-1}$ and
+$W(Z)^8=u_0^{3a}$ where $u_0^2=(-1)^a$. The $D_3$ reading is
+$g W(Z)^3$. The $D_2$ correction is $g^2=\det P(1+t)$.
+The split comparison, including the three quartics detecting this
+same bit, is in \file{Low.md}, \S\S2--3. It uses the odd-index
+standard calculation and the monic pair integrals.
+These three layers account for $1+1+4$ families.
+
+\subsection{Swan four}
+Write $V=\xi M$, where $M$ has rank four and Swan $l=1,2,3$.
+Indeed a nonbinary last digit would contradict $u=1$ and a tame
+residual would have four self-twists. There are respectively one,
+one and four families. Put $W=W(Z)$ and $R=W(ZD_2)$. Then
+$\delta_M=W^{-1}$, $H_M(1+T)=W^2$ and $H_Z=1$.
+Take $P_0$ to be the rank-four Swan-two self-dual lift
+oriented by $W(P_0D_2)=1$. Write $B_*$ and $B_i$ for the
+four induced tests of that rank and Swan as in \file{Four.md}.
+With $\zeta_3$ a primitive cube root, \eqref{pair} gives
+\[
+\begin{array}{c|c|c}
+Y&\Sw(ZY)&W(ZY)\\ \hline
+ D_2&4+l& R=(-1)^l W W(M)\\
+ B_*&8+2l&R^2\\
+ P_0&8+\Sw(MD_2)&W^2 W(MD_2)\\
+ B_i&16&\zeta_3^i H_M(1+T+T^2).
+\end{array}
+\]
+In particular even the two quartics with standard root one can
+be distinguished. For $l=3$ put $q=W^2$ and choose the raw twist
+$f^8=q^{-1}$. Exactly one such $f$ gives $f^7R=q^{-1}$.
+For $l=1,2$ the odd exponents are respectively five on $D_2$
+and eleven on $P_0$. The proof in \file{Four.md} matches the
+same lift in every column of the split calculation
+\file{S4-types.md}, \S\S3--7. This last calculation, including
+its three sign evaluations, is the split input here.
+
+
+\subsection{Swan five}
+On the Fourier side let $s_0^3=v$ and induce a character $\lambda$
+trivial on $s_0$ and $U^6$ with values $\zeta_8^h,(-1)^e,-1$
+on $1+s_0,1+s_0^3,1+s_0^5$, respectively. The sixteen choices are
+distinct since only the original cubic conjugate has leading
+coefficient one. Write $a=h\bmod 2$, $b=a+e\bmod2$.
+The binary Tate sum gives $\ell=W(\lambda)=\zeta_8^{-h(a+2e)}$.
+The cubic induction sign and the determinant at $v$ are both $-1$.
+Take $c^8\ell=1$. Then $W(Z)=c^{-3}$ and the split unit is
+\[
+ U=(-1)^{1+(1+a)b}\zeta_8^{(1-2a)h}.
+\]
+For instance the two normalized cubic readings at $\beta=\pm i$
+are $-\zeta_8^{(2a-1)h}\beta^{b-1}$. For a quartic of Swan two
+with nonbinary transformed digit the required sum is over
+$\F_4$ and gives $U^{-2}(-1)^{ab}$ after normalization by $W(Z)^4$.
+\file{Five.md} gives the norm sums and the split computation using
+\file{S5-matrix.md} and \file{S5-deep.md}. In particular at test
+level $2/3$ the last-column bound reaches equality at indices
+$2,5,8$. The weak row variation cancels the graph phase there.
+
+\subsection{Swan six}
+The transformed representation $V$ is quadratic of Swan six.
+For any centered test of Swan $w=m-1>0$, write $Q=W(Y)$.
+Its transform is a line $\chi\nu_{-Q^{-1}}$ with $\chi(v)=1$.
+For $V=V_0\nu_z$ put $l=\Sw(V_0\chi)$.
+Equations \eqref{sw}--\eqref{pair} become
+\begin{equation}\label{six}
+ \Sw(ZY)=6w+l,\qquad
+ W(ZY)=W(Z)^w Q^{6-l}W(V_0\chi)(-z)^l .
+\end{equation}
+Thus the seven nontrivial characters of $G_4$ and the standard
+value suffice for this part of the calculation. The test labels,
+quadratic types and the other slopes are worked out in
+\file{Scalar.md}, \S\S3--5.
+
+There are $28\cdot4=112$ equal-slope pairs before choosing lifts.
+We emphasize one sign from the split calculation. In the two
+quartic blocks write $Q_0$ for the meeting map,
+$p=v_0$, $b_1=Q_0v_1$, $b_2=v_1Q_0$. The first diagonal block is
+$h_0=1+p-pQ_0(1+b_2)^{-1}v_1$. The identity
+\[
+ h_0(1+b_1)=1+p+b_1
+\]
+follows by moving $v_1$ past $1+b_1$ on the right. It combines
+the diagonal characters without discarding their first nonlinear
+unit digit. At the fourth cut the residual phase is the phase of
+\[
+ \sum_{x_0,x_1\in\F_2}(-1)^{x_0x_1}
+        \kappa^{-(x_0+x_1\bmod2)}=2\kappa^{-1},
+\]
+where $\kappa$ is the predecessor unit value divided by the dual
+test unit value. The inverse in the reverse integral contributes
+$\kappa$ to the answer. See \file{SixGraph.md}, (6)--(8), for
+the cut bounds and the lower and upper translations. In particular
+the reverse coefficient is nonzero. The unequal-level inputs are
+the reductions of \file{S6p-lower-matrix.md} and
+\file{S6p-upper-matrix.md}.
+
+\begin{table}[ht]
+\centering\small
+\caption{Independent enumeration at Swan six for $u=1$.
+Each row contributes eight centered lifts per family.}
+\begin{tabular}{@{}crr@{}}
+\toprule
+Sorted quartic pair Swans&Families&Centered lifts\\
+\midrule
+$(19,20,22,22)$&4&32\\
+$(21,21,22,22)$&8&64\\
+$(23,23,23,23)$&16&128\\
+\midrule
+Total&28&224\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The script \file{scalar\_six.py} computes the arithmetic tuples by
+\eqref{six} and the split tuples by the graph formulas. It compares
+both multisets before reading any archived table. All 224 entries
+agree, including the order of the four quartic tests within each
+tuple. Sorting in the table is only for display. The tuples are
+distinct, and the common unramified exponents make the match
+equivariant. The additional check against 504 recorded lifts,
+including the other 70 families, is redundant for
+Proposition~\ref{ind}.
+
+
+\subsection{Swan seven}
+Here $V$ is a line, and $H=H_Z$ ranges over the 64 primitive
+characters of $G_8$. Set
+\[
+ A_H=1+\sum_{i=1}^3 a_iT^i,\qquad
+ H(1+T^{7-i})=(-1)^{a_i}.
+\]
+Then $W(Z)^8=H(A_H)$ by the top coefficient computation of
+\cite[\S6]{I}. For $0<w<m$ the transform $N$ has slope at most
+three. Strict twisting against $V$ of break seven reads its
+determinant at the inverse of $v^{-7}A_H(v)$. In \eqref{pair}
+the prime factor $\delta_N^7$ cancels $W(Y)^7$ up to the
+sign $(-1)^{m-w}$, canceled in turn by $W(V)^{m-w}$
+relative to $W(Z)^{m-w}$. Thus
+\[
+ W(ZY)=W(Z)^m H_Y(A_H).
+\]
+The split construction with this $H$ and the same formula are
+given in \file{S7-upper.md} and \file{S7-reciprocity.md},
+\S\S3--4. The mixed-characteristic comparison uses
+\file{S7-transfer.md} and \file{S7q-assembly.md}, \S\S2--4 only.
+The lower determinant character is calibrated by the regular
+line tests of degree at most two on the lower partner. The
+standard root selects the lift because seven is coprime to eight.
+
+\section{Assembly and verification}
+
+\begin{theorem}[Relative comparison]\label{assembly}
+Use the lower-rank and induction inputs of
+Proposition~\ref{ind}, the local inputs of Lemma~\ref{upper} and
+the split type and integral evaluations specified in \S5.
+Then every rank-eight Swan-eight input over $F$ has a unique
+supercuspidal partner of the required center satisfying
+\eqref{goal}. The assignment commutes with unramified twists.
+\end{theorem}
+\begin{proof}
+Proposition~\ref{ind} treats all $u>1$. For $u=1$ use the scalar
+twist and Table~\ref{inventory}. The calculations in \S5 identify
+the standard root, all positive tests below one and the requisite
+level-one character for each residual family. They include the
+pair Swans at common slopes. Theorem~\ref{short} gives every test
+before twisting back. The identity for the original input follows
+by replacing the test by its twist, using lower-rank twist
+compatibility. There are no Euler factors to recover in unequal
+ranks. The ordinary conductor is $8m$ plus the pair Swan, so these
+readings recover the full functions. Apply \cite{JL} for uniqueness
+and move any unramified twist through the two slots.
+\end{proof}
+
+This replaces the assembled scalar hypothesis by explicit
+calculations. It does not assert that the earlier raw inducing
+names coincide with the new Fourier names. For the nonbinary
+types it gives a different route to the final pair identities,
+leaving the intermediate split calculations of \S8.2(3) of
+\cite{I} available for separate verification.
+
+\medskip
+\noindent\textbf{Reproducibility.}
+The accompanying \file{middle.py} verifies the 32 Swan-four
+orientations with $l=3$, all 48 centered conductor and standard
+rows there, and the 128 numerical Swan-five rows by exact sums.
+The seven theorems of \file{Direct.lean} verify the partition,
+test counts, coordinate recovery, the implication from the test
+ranges under their stated hypotheses, the parity identity
+in Theorem~\ref{fourier}, the block elimination and the two-bit
+cancellation. The analytic hypotheses, Fourier
+theory and the integral evaluations are mathematical arguments
+outside Lean.
+
+
+\begin{thebibliography}{BHK}
+\bibitem{BH} C.~J. Bushnell and G.~Henniart,
+\href{https://arxiv.org/abs/1103.5316}{\emph{To an effective local Langlands correspondence}},
+\S\S5, 9.
+\bibitem{BHK} C.~J. Bushnell, G.~Henniart and P.~C. Kutzko,
+\href{https://www.numdam.org/item/10.1016/s0012-9593(98)80106-7.pdf}{\emph{Correspondance de Langlands locale pour $\GL_n$ et conducteurs de paires}},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{31} (1998), 537--560.
+\bibitem{CI} K. \v{C}esnavi\v{c}ius and N.~Imai,
+\href{https://arxiv.org/abs/1504.02546}{\emph{The remaining cases of the Kramer--Tunnell conjecture}}, \S2.
+\bibitem{DH} P.~Deligne and G.~Henniart,
+\href{https://publications.ias.edu/sites/default/files/Number43.pdf}{\emph{Sur la variation, par torsion, des constantes locales d'\'equations fonctionnelles de fonctions $L$}},
+Invent. Math. \textbf{64} (1981), 89--118.
+\bibitem{HL} G.~Henniart and B.~Lemaire,
+\href{https://numdam.org/item/10.24033/msmf.436.pdf}{\emph{Changement de base et induction automorphe pour $\GL_n$ en caract\'eristique non nulle}},
+M\'em. Soc. Math. Fr. \textbf{124} (2011).
+\bibitem{HLom} G.~Henniart and L.~Lomel\'i,
+\href{https://arxiv.org/abs/1305.5452}{\emph{Uniqueness of Rankin--Selberg products}}, \S3.
+\bibitem{JL} H.~Jacquet and B.~Liu,
+\href{https://arxiv.org/abs/1601.03656}{\emph{On the local converse theorem for $p$-adic $\GL_n$}}, Th.~1.3.
+\bibitem{Ka} N.~M. Katz,
+\href{https://www.numdam.org/article/AIF_1986__36_4_69_0.pdf}{\emph{Local-to-global extensions of representations of fundamental groups}},
+Ann. Inst. Fourier \textbf{36} (1986), no.~4, 69--106.
+\bibitem{K} N.~M. Katz,
+\href{https://web.math.princeton.edu/~nmk/old/travlaumon.pdf}{\emph{Travaux de Laumon}}, S\'eminaire Bourbaki, exp.~691 (1988).
+\bibitem{I} Komorebi P.,
+\emph{Normalized twists of local constants and binary rank-eight comparisons},
+illustrated manuscript and accompanying proofs, December 2026.
+\bibitem{L} L.~Lafforgue,
+\href{https://www.laurentlafforgue.org/math/fulltext.pdf}{\emph{Chtoucas de Drinfeld et correspondance de Langlands}},
+Invent. Math. \textbf{147} (2002), 1--241.
+\bibitem{R} F.~Ueda,
+\href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf}{\emph{Local constructions for the local Langlands correspondence for $\GL_n$, I. Reduction to prime-power degrees}}, preprint.
+\end{thebibliography}
+\end{document}
+

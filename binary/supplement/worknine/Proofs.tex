@@ -1,0 +1,799 @@
+\section{Arithmetic. Fourier transformation in equal characteristic}\label{partArithmetic}
+We work over $F=\mathbf F_2((t))$ with geometric reciprocity and the additive sign $\psi(z)=(-1)^{[t^0]z}$. In this note the coordinate $u$ is a uniformizer on the transformed side \emph{at infinity}. For a Weil representation $D$ we write $\delta_D$ for the phase of its determinant at the indicated uniformizer and $W(D)$ for the phase of its central epsilon factor. We first work with unitary inputs. Positive real twists have no effect on any phase below. We write $XY$ for $X\otimes Y$.
+
+
+\subsection{Fourier identities above one}
+
+Let $X$ be irreducible of rank $n$ and Swan $j>n$. Put
+\begin{equation*}
+ V=\mathcal F^{(\infty,\infty)}X,\qquad r=j-n,\qquad
+ H_X=(\det V)^{-1}|_{1+u\mathbf F_2[[u]]}.
+\end{equation*}
+The local transform is taken with kernel $\mathcal L_\psi(xv)$ in the coordinates $t=1/x,\ u=1/v$, with the nontrivial binary residue character in the kernel. It preserves the Swan, sends $X$ to an irreducible of rank $r$, and is involutive up to a Tate twist. In particular it preserves the unramified twist action. We claim
+\begin{equation*}
+ \boxed{\delta_V=(-1)^r W(X)/\delta_X,\qquad W(V)=(-1)^j W(X).} \tag{1}
+\end{equation*}
+For $Y$ irreducible of rank $m$ and Swan $w>m$, write $N=\mathcal F^{(\infty,\infty)}Y,\ s=w-m$. If the slopes of $X,Y$ differ, then
+\begin{equation*}
+ \boxed{W(XY)=\delta_Y^j\delta_X^w W(X)^{-s}W(Y)^{-r} W(VN).} \tag{2}
+\end{equation*}
+All the pairs used in (2) have different slopes in each slot, so that no Euler factor remains.
+
+\emph{Proof.} Use \href{https://www.numdam.org/article/AIF_1986__36_4_69_0.pdf}{Katz's canonical extension}, \href{https://web.math.princeton.edu/~nmk/old/travlaumon.pdf#page=12}{Laumon's stationary phase in Katz, Theorems 2, 3 and 8, Remark 9, Proposition 12, Theorem 17 and formula (15)}, and \href{https://www.laurentlafforgue.org/math/fulltext.pdf#page=155}{the local constants and product formula in Lafforgue, VI.6--8}. Only these geometric and local facts enter. For the sheaf construction one can first shift each irreducible to finite image. A power of Frobenius centralizes the finite inertia image and acts by a scalar. Constant twists pass through Fourier transformation by the projection formula. We use the Fourier shift $[1]$, discarding positive absolute values.
+
+Use $dx/x$ and $dv/v$ in the two product formulas. At zero and infinity they give the chosen constant-coefficient signs since $-1=1$ in the residue field. Write $e$ for the phase of the factor with extension by zero. It is $W$ on a representation with no inertia invariants. In this normalization the unramified twist exponent for $e$ is the Swan, so for a tame representation $e$ depends only on the inertia class. Indeed after semisimplification the tame irreducibles with any fixed orbit of inertia characters differ just by unramified twist. An unramified space of dimension $d$ has $e=(-1)^d$. At a point with a nonzero stalk the product for the generic restrictions must be divided by the determinant of minus Frobenius on the stalk, interpreted in the Grothendieck group. This follows by the localization triangle.
+
+Extend $X$ to the punctured line, tame at zero with germ $T$, then by zero at the origin. By reciprocity on $x$, $\delta_T=\delta_X$. The full Fourier transform $\widehat X$ is lisse on the affine line, of rank $j$, since linear twists leave the slopes at infinity unchanged. At infinity it has germ $V+T'$ where $T'=\mathcal F^{(0,\infty)}T$ is tame of rank $n$. In the coordinate $u$, $T'$ has the same tame inertia characters as $T$ in the coordinate $x$. Indeed after adjoining constants a Kummer character transforms to its inverse on $v$ by scaling $x$, and replacing $v$ by $1/u$ inverts it again. A trivial inertia constituent contributes a trivial inertia character. In particular $e(T')=e(T)$. Theorem 17 with differential $dx$ at zero gives
+\begin{equation*}
+ \delta_{T'}=(-1)^n e(T)\delta_X,
+\end{equation*}
+since $dx$ scales the character for $dx/x$ by $x$.
+
+Let $c$ be the phase of the determinant of Frobenius on $\widehat X(0)=R\Gamma_c(\mathbf G_m,X)[1]$. The product formula and reciprocity on $v$ give
+\begin{equation*}
+ (-1)^j c=W(X)e(T),\qquad c=\delta_V\delta_{T'}.
+\end{equation*}
+The first identity uses the shift by one, and the second uses lissity at all finite points. This proves the first part of (1). Apply it again to $V$ and use local Fourier involution to get the second part.
+
+For $Y$ write $U,U',d$ in place of $T,T',c$. Fourier inversion and Fubini identify the compact complexes on the affine lines for $XY$ and $\widehat X\widehat Y$ up to a Tate twist. The two shifts cancel the shift $[-2]$ from the sum-zero diagonal, which here is the diagonal. The original product has phase $W(XY)e(TU)$. The transformed product at zero has phase $c^{-w}d^{-j}$, since $e$ of the unramified generic germ is $(-1)^{jw}$ and its actual stalk contributes the divisor $(-1)^{jw}c^w d^j$. At infinity the product is
+\begin{equation*}
+ W(VN)\, W(V)^m\delta_{U'}^j\,
+              W(N)^n\delta_{T'}^w\, e(T'U').
+\end{equation*}
+For the two mixed terms use \href{https://publications.ias.edu/sites/default/files/Number43.pdf#page=22}{Deligne--Henniart, Theorem 4.6} for a tame virtual difference of rank zero and trivial determinant, removing the remaining unramified determinant separately. All tame determinants are unramified over the binary field. Now $e(T'U')=e(TU)$ by the same inertia calculation. Substituting $\delta_{T'}/c=\delta_V^{-1}$, $\delta_{U'}/d=\delta_N^{-1}$ and (1) gives (2). The two sign exponents have sum $jm+wn+sj+rw=2jw$.
+
+
+\subsection{The unit character from lower probes}
+
+For an irreducible test $Y$ of slope at most one, let $m_d$ for a geometric digit $d$ be the dimension of the part whose slope becomes strictly less than one after twisting by $\mathcal L_\psi(d\cdot x)$. The nonzero digits are counted individually over the algebraic closure of the constant field. Use the \emph{ordinary} polynomial
+\begin{equation*}
+ f_Y(u)=\prod_{d\ne0}(1+du)^{m_d}.
+\end{equation*}
+When $Y$ has slope less than one this equals one. Then
+\begin{equation*}
+ \boxed{ W(XY)=W(X)^m\delta_Y^j H_X(f_Y).} \tag{3}
+\end{equation*}
+In particular (3) applies with any high representation in the first slot, including $Y$ from (2), to extract the determinant of its transform on units.
+
+\emph{Proof.} Extend the lower test to the punctured line as before. Choose a globally tame sheaf $U$ with the same germ as $Y$ at zero, including Frobenius. This is possible since the tame fundamental group of the punctured line is the tame decomposition group there by the Kummer description. Extend both by zero and put $B=Y-U$. At infinity the prime determinant of $U$ is $\delta_Y$ by global reciprocity. The original product for $XB$ has phase $W(XY)/(W(X)^m\delta_Y^j)$ by tame twisting. On the other line $\widehat B$ has zero germ at infinity since the zero germs cancel and neither input has slopes above one. It has virtual generic rank zero. Its own product has phase one by Fourier inversion at the vanishing input stalk at zero.
+
+At a finite geometric point $d$ the exponent by which the determinant of a lisse tensor factor contributes to the local product for $\widehat B$ is
+\begin{equation*}
+ h_d=m_d-m\,{\bf 1}_{d=0}.
+\end{equation*}
+Indeed for a generic rank-zero complex this exponent is the Swan minus the actual stalk rank. Translate the point to zero, twisting the inputs by the indicated linear character. By \href{https://web.math.princeton.edu/~nmk/old/travlaumon.pdf#page=14}{Katz, Theorem 10, Lemma 11, Proposition 12 and Theorem 13}, the difference between the generic germ and stalk in the Grothendieck group is the local transform from infinity to zero. It is zero on slopes at least one. On a piece of rank $b$ and Swan $a<b$ it has rank $b-a$ and Swan $a$, including the tame case. Its rank plus Swan is $b$. Subtract the corresponding contribution for $U$, which drops only at zero. This proves the formula. Moreover $\sum_d h_d=0$ geometrically by Grothendieck--Ogg--Shafarevich, since the compact complex of $\widehat B$ vanishes and its germ at infinity is zero.
+
+Tensor now by the lisse $\widehat X$. The factors of $\widehat B$ raised to power $j$ cancel globally. At a nonzero closed point with orbit of length $f$ the remaining determinant, after using the sum-zero identity to incorporate the origin, is
+\begin{equation*}
+ \left(\frac{\operatorname{ph}\det(\mathrm{Fr}_d\mid\widehat X(d))}
+                   {c^{\,f}}\right)^{m_d}.
+\end{equation*}
+Apply reciprocity for $\det\widehat X$ to the rational function $\prod_\sigma(v-d^\sigma)/v^f$, with $\sigma$ running over the distinct conjugates. It is the polynomial $\prod_\sigma(1+d^\sigma u)$ at infinity. The tame summand $T'$ has trivial determinant on principal units, so the ratio inside parentheses is $H_X(\prod_\sigma(1+d^\sigma u))$. This proves (3).
+
+For explicit probes use the unramified induction $P_d$ of the prime-one line $\xi_d$ of break one over the unramified extension of degree $f$, with nonzero digit $d$ of degree $f$. On $1+t z$ its value is $(-1)^{\operatorname{Tr}(d\bar z)}$. This is the local germ of the linear Artin--Schreier sheaf by the residue pairing. It has value one on $t$. The orbit has length $f$ and $\delta_{P_d}=(-1)^{f-1}$. Thus
+\begin{equation*}
+ H_X\!\left(\prod_\sigma (1+d^\sigma u)\right)=
+ \frac{ W(X P_d)}{(-1)^{j(f-1)} W(X)^f}.
+ \tag{4}
+\end{equation*}
+The exponent $j(f-1)$ is essential for a quadratic or quartic probe at odd Swan.
+
+
+\subsection{The rank-eight Swan-nine parameters}
+
+Set $n=8,\ j=9$. Now $V$ is a line of break nine. Conversely every such line gives an irreducible $X$ by local Fourier inversion. Write
+\begin{equation*}
+ G_{10}=(1+u\mathbf F_2[[u]])/(1+u^{10}\mathbf F_2[[u]]),\qquad
+ g_i=1+u^i,\qquad H=H_X.
+\end{equation*}
+The primitive characters $H$ satisfy $H(g_9)=-1$. Their values on $g_i$ for $5\le i\le9$ define a polynomial
+\begin{equation*}
+ A=1+a_1u+a_2u^2+a_3u^3+a_4u^4,\qquad
+ H(g_i)=(-1)^{a_{9-i}},\qquad a_0=1 .
+\end{equation*}
+Equivalently $V(1+z)=\psi(u^{-9}Az)$ on $z\in u^5\mathbf F_2[[u]]$, using the constant-coefficient sign in $u$. This follows since this part of the unit group is additive modulo $u^{10}$.
+
+The prime and standard phase relation and the central character on units are
+\begin{equation*}
+ \boxed{W(X)^8=\delta_X^9 H(A)^{-1},\qquad
+            (\det X)(1+t)=(-1)^{a_1}.} \tag{5}
+\end{equation*}
+In fact the normalized Tate sum for $V$ is
+\begin{equation*}
+ W(V)=\frac{\delta_V^9}{32}
+ \sum_{P,Q} H(P(1+u^5 Q))\,\psi(u^{-9}P(1+u^5 Q)),
+\end{equation*}
+where $P(0)=1$ and $P,Q$ range over binary polynomials of degree at most four. The sum over $Q$ is zero unless $P=A$, when it gives $32$. Hence $W(V)=\delta_V^9 H(A)$, giving the first identity by (1). For the second apply (3) to $V$ and the binary prime-one break-one line $\xi_1$ on the transformed field. The ratio $W(V\xi_1)/W(V)$ equals $(\det X)(1+t)^{-1}$ by involution. In the Tate sum the stationary polynomial stays $A$ and the extra factor is $\xi_1(A)^{-1}=(-1)^{a_1}$. The determinant is trivial on $1+t^2\mathbf F_2[[t]]$ by integrality of its break and the bound $9/8$.
+
+The generators $g_1,g_3,g_5,g_7,g_9$ have orders $16,4,2,2,2$. Successive squares give each degree one through nine exactly once, proving the direct product decomposition. There are $256$ primitive characters and thus $256$ unramified families. For $\delta_X=1$ there are eight choices of the phase in (5), each realized by prescribing $\delta_V=-W(X)$, by (1) and the Tate sum. This gives $2,048$ centered classes. The unramified stabilizer is trivial since the local transform is a line. The slope $9/8$ cannot be lowered by any character twist, since breaks of characters are integral.
+
+Four regular probes in (4) determine $H$. Their polynomials are
+\begin{equation*}
+ p_1=1+u,\quad p_2=1+u+u^2,\quad
+ p_3=1+u+u^3,\quad p_3'=1+u^2+u^3.
+\end{equation*}
+They are irreducible over the binary field by excluding linear roots for degrees two and three. In $G_{10}$ one has
+\begin{equation*}
+ p_2 g_1=g_3,\qquad
+ p_3 g_1g_2g_3g_5g_8g_9=1,\qquad
+ p_3p_3'g_1=g_7.
+\end{equation*}
+This determines the four free generators in order because $g_{2i}=g_i^2$ and the last generator has prescribed sign. The standard phase picks the lift once the prime determinant is fixed.
+
+
+\subsection{All higher tests through rank four}
+
+Fix $m\le4,\ w>m$ and put $H_Y=(\det N)^{-1}$ on principal units, with $N,s$ as in \S1. Then
+\begin{equation*}
+ \boxed{
+ W(XY)=\delta_X^w W(Y)^8 H_Y(A)
+ \begin{cases}
+ H_X(g_4)H_Y(g_4), &(m,w)=(4,5),\\
+ 1, &\text{otherwise}.
+ \end{cases}} \tag{6}
+\end{equation*}
+The unit character $H_Y$ is completely determined by the standard root and the two lower probes $p_1,p_2$ from (4) applied to $Y$, together with its known value on $g_5$. Indeed $N$ has slope $w/s=1+m/s\le5$, with equality only when $(m,w)=(4,5)$. By the integral break bound $H_Y$ factors through units modulo $u^6$. Its value on $g_5$ is $-1$ in the exceptional case because $N$ is then a line of break five, and $+1$ otherwise. The other generators modulo $u^6$ are $g_1,g_3$. One may therefore recover $H_Y$ using the lower pair correspondence, without querying any additional rank-eight factors.
+
+For the proof, outside the exception $w/s\le4<9/2$. Strict twisting by the line $V$ gives
+\begin{equation*}
+ W(VN)=W(V)^s(\det N)(u^9/A)
+       =W(V)^s\delta_N^9 H_Y(A)
+\end{equation*}
+on taking phases. Indeed \href{https://publications.ias.edu/sites/default/files/Number43.pdf#page=22}{Deligne--Henniart, Theorem 4.6} gives trivial correction for the virtual difference $N-\det N-(s-1)\mathbf 1$ of rank zero and trivial determinant. The line $\det N$ is trivial on $1+u^5\mathbf F_2[[u]]$, so the Tate sum for $V\det N$ retains the stationary polynomial $A$. Substitution in (2) and (1) cancels both signs and gives the stated answer.
+
+For $(m,w)=(4,5)$ the second transform $N$ is a line of break five. On $1+u^5Q$ it contributes the sign $(-1)^{Q(0)}$. The stationary polynomial in the Tate sum for $VN$ is therefore $A'=A+u^4$. As before there is no residual additive phase on $A'$. Dividing by the preceding strict expression gives the correction
+\begin{equation*}
+ H_X(1+u^4/A)\,H_Y(1+u^4/A).
+\end{equation*}
+To reduce this, put $R=(1+u^4/A)/(1+u^4)$. It belongs to $1+u^5\mathbf F_2[[u]]$, where
+\begin{equation*}
+ [u^9]\big(A(R-1)\big)=[u^5]\big((1-A)/(1+u^4)\big)=a_1,\qquad
+ [u^5]\big(R-1\big)=a_1 .
+\end{equation*}
+The notation in the middle means the coefficient of the entire quotient. Thus $H_X(R)=H_Y(R)=(-1)^{a_1}$ and they cancel. This proves (6).
+
+For every irreducible test of rank at most four the two original slopes are distinct. The pair Swan is $9m$ at or below level one and $8w$ above it. The tensor and dual have no inertia invariants. The phase, Swan and unramified twist law therefore recover the full epsilon and gamma functions. In applying these formulas to nonunitary twists the determinant \emph{phases} in the displayed identities are replaced in the full epsilon functions by the ordinary unramified multipliers with the stated Swan exponents.
+
+
+\subsection{Transfer when the absolute ramification index is at least two}
+
+We now let $F$ have characteristic zero, residue field of order two and $v_F(2)\ge2$. Write $F_0=\mathbf F_2((t_0))$. Match triples to length two via the primes, and match additive characters on $\mathfrak p^{-1}/\mathfrak p$. This means choosing $\psi(1/t)=1$ in addition to the residue sign, possible since $2/t\in\mathfrak p$. An arbitrary nontrivial additive character is then recovered by the determinant law. By \href{https://arxiv.org/pdf/1504.02546#page=4}{\v{C}esnavi\v{c}ius--Imai, \S2, in particular Proposition 2.11}, $X$ corresponds at length two to $X_0$ with the same rank and Swan. Transport its label $H$ from $X_0$. The prime value and unit determinant in (5) agree by reciprocity for the triples, and all pairs below level two transfer directly, with the original test and tensor product inside that category. This applies also to every lower probe in (4). In particular, for $1<y<2$ use (6) with $H_Y$ read by lower pairs. Neither $V$ nor $N$ is assumed to transfer.
+
+For any $A$ as in \S3 put $k=\deg A$. Let $L_A$ be the sum of the unramified digit inductions in (4) attached to the irreducible factors of $A$, repeated according to multiplicity and shifted to have prime determinant one. The empty sum is allowed. These have the same normalization as \hyperref[partHigher]{Higher}. In particular $\det L_A$ has value $(-1)^{a_1}$ on $1+t$, by the determinant formula for induction and the trace of the sum of the digits. Fix $\delta_X=1$ for unitary $X$, and form
+\begin{equation*}
+ D=X-L_A-(8-k)\mathbf 1.
+\end{equation*}
+This virtual class has rank zero, determinant one, and slopes strictly below two. Its length-two correspondent $D_0$ has
+\begin{equation*}
+ W(D_0Y_0)=1
+ \quad\text{for every irreducible }Y_0\text{ of slope at least two, in every rank}. \tag{7}
+\end{equation*}
+Indeed (2) holds without a test-rank restriction. The transformed test now has slope at most two, so the strict part of the proof of (6) applies unchanged. Formula (3) applied to the high test and each prime-normalized probe gives $W(L_{A,0}Y_0)/W(Y_0)^k=H_{Y_0}(A)$, proving (7).
+
+
+\subsubsection{Precision in an arbitrary extension}
+
+We give the details of the length-two version of the restriction lemma. For $E/F$ finite separable with ramification index $e$, write $\Psi_{E/F}$ for the change of upper index on restriction. In $E_0=k_E((s_0))$ send $t_0$ to the series matching the expansion of $t$ in a prime $s$ of $E$ through degree $3e-1$, and choose a separable tail, for example the single term $s_0^{4e+1}$. This gives ramification index $e$. Since $v_E(2)\ge2e$, the length-$2e$ triples of $E,E_0$ match. We claim that restriction of every finite quotient killing $G_F^2$ agrees on these triples and that
+\begin{equation*}
+ \Psi_{E/F}(2)=\Psi_{E_0/F_0}(2). \tag{8}
+\end{equation*}
+Here $G_F^x$ denotes the upper ramification group. For a finite Galois quotient field $M/F$ killing $G_F^2$, put $T=ME$, $d=e(M/F)$, $h=e(T/E)$, $a=e(T/M)$, $D'=eh=ad$. The two allowed Galois comparisons are $M/F$ at length two and $T/E$ at length $2e$, since $\Psi_{E/F}(2)\le2e$. We use the same close-fields inputs as in the restriction lemma, including \href{https://arxiv.org/pdf/2401.08306}{Aubert--Varma, Remark 2.2.1(ii)}. The triples upstairs have lengths $2d,2D'$ and action equivariance to lengths $b_M=\Psi_{M/F}(2), b_T=\Psi_{T/E}(2e)$. The derivative calculation there integrates on $[0,2]$ instead of $[0,1]$ and gives $b_T\ge a b_M$, since $G_E^{ex}\subset G_F^x$ throughout. Explicitly,
+\begin{equation*}
+ \frac{b_T}{eh}
+  =\int_0^2 \frac{dx}{|\operatorname{im}(G_E^{ex}\to\operatorname{Gal}(T/E))|}
+  \ge\int_0^2\frac{dx}{|\operatorname{im}(G_F^x\to\operatorname{Gal}(M/F))|}
+  =\frac{b_M}{d}.
+\end{equation*}
+An automorphism of $T$ fixing $E$ is detected by its action on $M$, which proves the inequality of the integrands.
+
+Let $\pi$ be a uniformizer of $M$ with matched Eisenstein equations $f,f_0$ over the unramified parts. The unramified case is immediate on residues. Transport $\pi$ to $\beta$ modulo exponent $2D'+a$ in $T_0$ using the $a$th tensor power of the prime module. The equation divided by the $D'$-th power of a prime $\gamma$ of $T$ transports modulo exponent $2D'$. Indeed $\pi/\gamma^a$ is a unit. The matched Eisenstein equations of $\gamma$ over the unramified parts of $E$ give matching $s/\gamma^h$ at this precision. For $h=1$ use $s$ itself. Consequently $t/\gamma^{D'}$ matches at this precision by the chosen expansion through degree $3e-1$. The coefficients of $(f-X^d)/t$ agree modulo exponent two in the unramified bases. Multiplying back gives valuation at least $3D'$ for $f_0(\beta)$.
+
+Write $\mathfrak d$ for the different exponent of $M_0$ over its unramified base and $\ell$ for the last lower inertia index. Then $b_M=3d-1-\mathfrak d>\ell$ by the last affine segment. A nearest root of $f_0$ has contact with $\beta$ at least $3D'-a\mathfrak d=a(1+b_M)$, since the other contact valuations sum to at most $a\mathfrak d$. This exceeds the largest contact $a(1+\ell)$ between distinct roots. The unique nearest root lies in $T_0$ and embeds $M_0$.
+
+For $\sigma\in\operatorname{Gal}(T/E)$ put $\tau=\sigma|_M$ and denote corresponding automorphisms by subscripts zero. The residue actions agree on $k_M$. The action of $\sigma_0$ on the embedded prime agrees with transported $\sigma\pi$ modulo exponent $\min(a+b_T,a(1+b_M))$ by equivariance for $T/E$ and the nearest-root bound. Expanding $\tau\pi$ through degree $b_M\le2d$ in $\pi$, the length-$b_M$ equivariance for $M/F$ gives the same coefficients for the image of the prime under $\tau_0$. Substitution of the embedded prime gives agreement modulo exponent $a(1+b_M)$, which equals the preceding minimum. Both images are roots of the same residue conjugate of $f_0$ and so agree exactly by root separation. This identifies the restrictions. For $0<x<2$ the inertia index $[I_F:I_E G_F^x]$ is detected on a finite quotient killing $G_F^2$, since the subgroup is open in inertia and contains $G_F^2$. It is preserved by the preceding restriction comparison and preservation of upper numbering, using the comparison also in the opposite direction. Integrating these indices gives (8).
+
+
+\subsubsection{Descent of the normalized identity}
+
+Let $Y$ have slope $y\ge2$. It suffices to take a finite-image twist, since the virtual product has Swan zero. Apply the proof of induction retaining the last action with its actual slope $y$. This expresses $Y$ integrally in terms of $\operatorname{Ind}_{E/F}\eta$ where the inducing line has break $b\ge\Psi_{E/F}(y)\ge\Psi_{E/F}(2)$. Indeed the inducing subgroup contains the final ramification group and each line retains a nontrivial weight there. Induction in dimension zero reduces the assertion to $W_E(D|_E\otimes\eta)=1$. The additive character can be chosen freely because the virtual determinant is trivial.
+
+Use the length-$2e$ comparison just proved. If $b<2e$, transfer the line and the product directly. For $b\ge2e$, match the line on $U^{b-2e+1}/U^{b+1}$ and apply the normalized twist theorem of the illustrated manuscript, Theorem 1.1, at length $2e$. Both cases give
+\begin{equation*}
+ W_E(D|_E\otimes\eta)
+  =W_{F_0}\big(D_0\otimes\operatorname{Ind}_{E_0/F_0}\eta_0\big).
+\end{equation*}
+Every constituent of this induction has slope at least two. Otherwise its restriction would have slopes strictly below $\Psi_{E_0/F_0}(2)\le b$ by (8), contrary to Frobenius reciprocity. Thus (7) proves the assertion. In particular, for $y\ge2$ the high-test formula on $F$ is
+\begin{equation*}
+ \frac{W(XY)}{W(Y)^8}
+   =\delta_X^w\frac{W(L_AY)}{W(Y)^k},
+\end{equation*}
+where the unramified factor has been restored. This includes equality at two, even though length two alone cannot transfer a test of that slope.
+
+This proof does not cover $v_F(2)=1$. The original representation of slope $9/8$ is outside the length-one comparison.
+
+\section{Split. The minimal type and its lower tests}\label{partSplit}
+We work over a nonarchimedean local field $F$ with residue field $\mathbf F_2$, in either characteristic. We use a prime $t$ and a nontrivial additive character $\psi$ of conductor ideal $(t)$. Its restriction to the valuation ring reads the residue sign. First take unitary data. Write $W$ for the phase at the center and $\omega$ for the central character. A prime value $\delta$ below means $\omega_\Pi(t)$. Unramified shifts recover the general factors from the conductor and the unitary calculation.
+
+The local inputs are \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf#page=36}{Ueda R, pp. 36--42}, \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf#page=87}{Local input 16.1, pp. 87--88} and \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf#page=125}{Proposition 18.18(i)--(ii), Steps 4--5 of the proof and the occurrence argument of Proposition 18.19}. The accompanying Split note records the checksum of the version used. In particular we use the opening and closing of the support in the local coefficient integral, including for polynomial powers. We use neither the rank-eight correspondence nor a transfer of the level $9/8$ parameter to another characteristic.
+
+
+\subsection{Statement and convention for the digits}
+
+Put
+\begin{equation*}
+ G=(1+T\mathbf F_2[T])\bmod T^{10},\qquad g_j=1+T^j.
+\end{equation*}
+Call a character $H$ of $G$ primitive when $H(g_9)=-1$. Write
+\begin{equation*}
+ H(g_{9-i})=(-1)^{a_i}\quad(0\le i\le4),\qquad
+ A_H=\sum_{i=0}^4 a_i T^i.
+\end{equation*}
+In particular $a_0=1$. We construct a rank-eight supercuspidal $\Pi$ of Swan nine for every such $H$, every prime value $\delta$ and each of the eight roots
+\begin{equation*}
+ \boxed{\quad W(\Pi)^8=\delta^9\omega_\Pi(-1)H(A_H)^{-1}.\quad} \tag{S1}
+\end{equation*}
+Its center is trivial on $1+t^2\mathcal O_F$ and satisfies $\omega_\Pi(1+t)=(-1)^{a_1}$. Thus $\omega_\Pi(-1)$ is $(-1)^{a_1}$ when $v_F(2)=1$ and is one otherwise, with $v_F(0)=+\infty$.
+
+For a supercuspidal $Y$ of rank $m\le4$ and slope at most one take its \emph{ordinary} residue digit polynomial $f_Y(T)$. At slope one with digits $d$ of multiplicities $m_d$ it is $\prod_d(1+dT)^{m_d}$. Below one put $f_Y=1$, including tame tests and unramified characters. Then
+\begin{equation*}
+ \boxed{\quad W(\Pi\times Y)=W(\Pi)^m\omega_Y(t)^9 H(f_Y),\qquad
+          \operatorname{Sw}(\Pi\times Y)=9m.\quad} \tag{S2}
+\end{equation*}
+The equality of these polynomials on the lower arithmetic and split sides is the smaller-rank result of Smaller \S\S2--5. The test bound here is by slope. It includes all rank-four tests of Swan four, even with nontrivial residual wild data. Tests above one need a further argument.
+
+
+\subsection{The minimal type and its center}
+
+Choose integral $b_i$, with $b_0=-1$, and let
+\begin{equation*}
+ \begin{gathered} R(X)=X^8-tP(X),\qquad P(X)=\sum_{i=0}^7 b_i X^i,\\
+ R(x)=0,\quad K=F[x],\quad \beta=(tx)^{-1}.\end{gathered}
+\end{equation*}
+We may take $b_7=1$ to ensure separability in characteristic two. This Eisenstein equation gives $v_K(x)=1$ for the normalized valuation of $K$. Since $v_K(\beta)=-9$ is prime to eight and $k_K=k_F$, the coefficient is minimal of degree eight. Let $\mathfrak P$ be the radical of the complete ideal chain. By R, Local input 16.1, its extended maximal simple type is a character $\Lambda$ of $K^\times(1+\mathfrak P^5)$, with
+\begin{equation*}
+ \Lambda(1+V)=\psi(\operatorname{tr}\beta V)\qquad(V\in\mathfrak P^5).
+\end{equation*}
+Indeed the strict and weak exponents coincide at five for level nine in chain units, the centralizer has multiplicity one and the finite factor is trivial. The field character must agree on $U_K^5=1+\mathfrak p_K^5$. Conversely each such field character gives an extension, since multiplication by $K^\times$ preserves the chain up to translation and commutes with $\beta$. Compact induction gives $\Pi$ and restriction to $F^\times$ gives its center.
+
+We have $N_{K/F}\beta=t^{-9}$ and $\operatorname{tr}\beta=b_1/t$ by the constant and linear terms of $R$. The trace of any integral field element reduces to eight times its residue, hence zero. Consequently $\Lambda$ kills $U_K^9$, because $\beta V$ is integral there. In particular $\omega_\Pi$ kills $1+t^2\mathcal O_F$. At $1+t$ the strict exponent is $\operatorname{tr}(x^{-1})=b_1$, so $\omega_\Pi(1+t)=(-1)^{\bar b_1}$. The sign at $-1$ now follows from $-1=1-2$.
+
+The ordinary root is
+\begin{equation*}
+             W(\Pi)=\psi(b_1/t)\Lambda(\beta)^{-1}. \tag{S3}
+\end{equation*}
+For this calculation use the inverse strict character on $1+\mathfrak P^5$ as a Godement--Jacquet test function. Trace duality for the complete chain gives Fourier support $\beta+\mathfrak P^{-4}=\beta(1+\mathfrak P^5)$. The inverse matrix coefficient on that coset cancels the variable trace, leaving the constant in (S3) up to a positive factor, fixed by unitarity. The exponent of an unramified twist is nine, equivalently $v_F(N\beta)=-9$. We do not replace $\psi(b_1/t)$ by a residue sign in mixed characteristic.
+
+
+\subsection{The local coefficient through level one}
+
+Apply R (7.9), (7.12) and (7.13) with $Y$ in the first slot and $\Pi^\vee$ in the second. Thus the second companion is $D=-\beta$ on $K$, with field character $\Lambda^{-1}$. Let $E$ be the cyclic companion in the first slot with monic polynomial $P_E$, including multiplicities. At cut one it has shift at least $-1$ in the powers norm with weights $-i$. Then
+\begin{equation*}
+                  f_Y(T)=\overline{\det(1+T tE)}.
+\end{equation*}
+Below level one the graded relation at one is nilpotent. For a level-one test it is the characteristic relation of the leading digit on all copies. Negation leaves the residue digits unchanged.
+
+We detail the intermediate vector at cut one because this avoids requiring a lower pole estimate at the endpoint. For nonscalar data use the projected vector of R with strict character $\psi(\operatorname{tr}EV)$ on increments of shift $>1/2$, normalized to Whittaker evaluation one. For repeated parameters take the cyclic polynomial power, using the initial occurrence and projections cited above. The depth-zero case starts with the null repeated relation. If $Y$ has scalar leading digit, twist it down by the prime-one break-one line $\xi$ with $\xi(1+tz)=(-1)^{\bar z}$. In the ranks considered the lower residual exists by the digit description in Smaller, or by cancellation on the top stratum. At cut one take the residual vector and shift its companion by $t^{-1}I$. For increments of shift $>1/2$, all terms of the determinant of order at least two have valuation $>1$ by summing shifts around the permutation cycles. Thus the twist gives exactly the extra trace at $t^{-1}I$. Replacing the residual powers basis by powers of the shifted companion is upper unitriangular and preserves the weighted norm at cut one by the binomial expansion and its inverse. It preserves the Whittaker character and gives the required vector. This includes a character test by taking the one-dimensional null relation before twisting.
+
+The meeting is at $9/8$, where the graded relations are $X^m$ and a polynomial with nonzero constant term. They are coprime. The conductor calculation R (7.6) gives pair Swan $9m$ and the Euler factors and their duals are one. The graph comparison is particularly simple. Both terminal powers norms have shifts in $\frac18\mathbf Z$. There is no rectangular degree $9/16$, so every weak increment in the reverse integral is strict. For the graph $L'$ of R (7.13), an upper rectangle $v$ gives factors
+\begin{equation*}
+ \psi(-\operatorname{tr}((L'E-DL')v)),\qquad
+ \psi(\operatorname{tr}EvL'),\qquad
+ \psi(-\operatorname{tr}DL'v).
+\end{equation*}
+They cancel by cyclicity. Indeed $L'$ has nonnegative shift and all products of two strict increments have shift $>9/8$, so the reverse inverse has the displayed linear reading. The remaining volume and modulus terms are positive.
+
+The first translation $P_D(E)$ is $t^{-9}U$ with
+\begin{equation*}
+ U=\det\nolimits_{K/F}(1+t E x)
+   =1-t\sum_{i=0}^7 b_i(-tE)^{8-i}. \tag{S4}
+\end{equation*}
+Here the determinant uses the $K$ factor only, giving a polynomial in $E$. The identity follows by reversing $R$. To evaluate $U^{-1}$, propagate it back only to cut one. At a cut $c$ between $1$ and $9/8$, its nonconstant terms have shifts at least $1-(8-i)(c-1)$. These are positive except possibly $i=0$ at $c=9/8$, where the term is nilpotent on grades. Thus $U$ is a norm unit all the way and commutes with $E$, so it preserves each strict projector. At cut one the increment has shift at least one and its inverse is read by the strict trace. This proves that the first translation contributes
+\begin{equation*}
+ \omega_Y(t)^9\,
+ \psi\left(\sum_{i=0}^7 b_i(-1)^{8-i}\operatorname{tr}((tE)^{9-i})\right).
+ \tag{S5}
+\end{equation*}
+All traces here are integral. There is no use of a simple character on a unit outside its strict domain.
+
+The second translation is $P_E(-\beta)=(-\beta)^m\det(1+x tE)$. Inverting the reverse integral contributes $\Lambda(P_E(-\beta))^{-1}$. The monic frame quotient is $\psi(m\operatorname{tr}\beta+8\operatorname{tr} E)$, of which the second summand is invisible since $v_F(\operatorname{tr} E)\ge-1$. The central sign from (7.9) cancels the factor $\Lambda(-1)^{-m}$ from $(-\beta)^m$. Combining with (S3) and (S5) proves (S2) with
+\begin{equation*}
+ H(f)=\Lambda(\widetilde f(x))^{-1}
+     (-1)^{\sum_{i=0}^7 \bar b_i p_{9-i}(f)},\qquad
+ \frac{-Tf'}{f}=\sum_{j=1}^9 p_j(f)T^j\bmod T^{10}. \tag{S6}
+\end{equation*}
+Indeed logarithmic differentiation gives $p_j(f_Y)=\overline{\operatorname{tr}((tE)^j)}$, also for repeated roots. The lift $\widetilde f$ has constant term one. A change of a positive coefficient by $t$ costs at least nine in $K$-valuation, hence does not change the field value. This also proves multiplicativity of the field evaluation. The logarithmic derivative is additive under multiplication, proving the character assertion.
+
+
+\subsection{The high digits and the standard power}
+
+For $5\le j\le9$ the strict trace on $1+x^j$ has residue
+\begin{equation*}
+ \overline{t^{-1}\operatorname{tr}(x^{j-1})}=(j-1)\bar b_{9-j}.
+\end{equation*}
+This is the integral Newton identity for $R$, since the other products of coefficients and positive power sums are divisible by $t^2$. In (S6) only $p_j(g_j)=j\bmod2$ can contribute through degree nine. Therefore $H(g_j)=(-1)^{\bar b_{9-j}}$, proving primitivity and giving $A_H=\bar P\bmod T^5$.
+
+By (S3) and $x^8=tP(x)$,
+\begin{equation*}
+ W(\Pi)^8=\delta^9\Lambda(P(x)).
+\end{equation*}
+Here $\psi(8b_1/t)=1$. The constant $b_0=-1$ contributes $\omega_\Pi(-1)$. To evaluate the unit put $G=\bar P/A_H-1\bmod T^{10}$, of order at least five. The ratio of $\Lambda(P(x)/b_0)$ to $\Lambda(\widetilde A_H(x))$ is the strict sign of exponent
+\begin{equation*}
+ \begin{aligned}
+ \sum_{j=5}^9 (j-1)[T^j]G\cdot\bar b_{9-j}
+ &=[T^9]\big(G T A_H'\big)\\
+ &=[T^9]\left(\bar P\,\frac{-T A_H'}{A_H}\right)
+   =\sum_{i=0}^7 \bar b_i p_{9-i}(A_H).
+ \end{aligned}
+\end{equation*}
+The first equality uses $j-1\equiv9-j\bmod2$, the second uses $\deg A_H\le4$. This is precisely the extra sign in (S6), giving (S1). Choosing the constant $-1$ at the start is useful in mixed characteristic. It fixes the norm sign in (S4) and keeps the central correction visible in (S1).
+
+
+\subsection{Construction, separation and counts}
+
+Given $H$ primitive take the lifts $b_i$ of $a_i$ for $1\le i\le4$, take $b_5=b_6=0$, $b_7=1$ and $b_0=-1$. Solve (S6) for the field character on $U_K^1$. The map $f\mapsto\widetilde f(x)\bmod U_K^9$ is surjective with kernel $\{1,g_9\}$, by the successive prime digits and the lift independence just proved. The prescription is trivial on this kernel since $H(g_9)=-1$ and $\bar b_0=1$. Its restriction at $5\le j\le9$ is exactly the strict trace by the preceding calculation. The corresponding unit generators suffice by increasing degree and the trace is trivial on $U_K^9$. Thus the field character exists. Choose $\Lambda(x)$ subject to $\Lambda(x)^8=\delta\Lambda(P(x))$. By (S3) the eight choices give distinct standard phases and exhaust (S1). All correspond to genuine inducing types by \S2.
+
+To see that the constructions are distinct, the ordinary test with $Y=1$ gives $W$, and four level-one probes give $H$ by (S2). Their digit polynomials are $g_1$ and
+\begin{equation*}
+ a=1+T+T^2,\qquad b=1+T+T^3,\qquad c=1+T^2+T^3.
+\end{equation*}
+Use the unramified orbits of the corresponding line digits, which are regular since the three polynomials are irreducible. We have
+\begin{equation*}
+ a g_1=g_3,\qquad bc g_1=g_7,\qquad
+ b g_1^3 g_3 g_5=g_1^8 g_9 \pmod {T^{10}}.
+\end{equation*}
+The values on $g_1,g_3,g_5,g_7,g_9$ thus follow from those probes and primitivity. They generate $G$ with orders $16,4,2,2,2$, since their successive squares have initial terms in every degree from one to nine exactly once. Hence there are $256$ primitive characters. At fixed $\delta$ each has eight distinct standard roots. There are no nontrivial unramified self-twists, since one preserving the center and the standard root has prime value both an eighth and a ninth root of unity. Consequently the constructions give $256$ distinct unramified families and $2,048$ individual representations at prime value one.
+
+For exhaustion one may apply \href{https://www.numdam.org/article/ASENS_1988_4_21_4_497_0.pdf#page=3}{Henniart, Theorems 1.2 and 1.3}. In the numerical sum the difference at $j=9$ and $j=8$ for $n=8$ has no terms with proper divisors, because $8$ and $9$ are coprime. Thus it counts $2^9-2^8=256$ families. The numerical bijection preserves the unramified stabilizer and conductor. On the arithmetic side irreducibility on inertia follows from trivial stabilizer by Clifford theory, with the same two coprime exponents. This identifies the count just used with the entire split count. No assertion that every Eisenstein polynomial has constant term $t$ is needed.
+
+\section{Higher. Higher tests and the quartic correction}\label{partHigher}
+We prove the higher-test calculation for the octic in \hyperref[partSplit]{Split} directly. The residue field has order two, with no restriction on the characteristic or absolute ramification index. We take $t,\psi$ as in that note. First impose prime value one on the octic and take unitary tests. The sign and phase conventions are those of SixSplit \S0. We use the local split results of \href{https://www.kurims.kyoto-u.ac.jp/~fueda/papers/GLn_Red.pdf}{Ueda, R}, (7.4), (7.6), (7.9), (7.12)--(7.13), Proposition 18.18(i)--(ii), Steps 4--5 of its proof and the initial occurrence argument in Proposition 18.19. These include the multiplicity and scalar conventions detailed in SixSplit \S0.
+
+For any binary polynomial $A$ of degree at most four with constant one, define a product $L_A$ of centered level-one probes. Factor $A=\prod_d(1+dT)$ over the residue closure. For each Frobenius orbit take the induction of the corresponding digit line, shifted by an unramified twist to have determinant one \emph{at the prime}. Repeat according to multiplicity. Use the lower partner in each factor on the split side. Write $k=\deg A$ and interpret the empty product by multiplicativity. Define
+\begin{equation*}
+ J_Y(A)=\frac{W(L_A\times Y)}{W(Y)^k},\qquad
+ J_Y(g_4)=J_Y(g_1)^4,\qquad g_i=1+T^i.
+\end{equation*}
+This uses only lower pair laws through $(4,4)$, and makes sense without a Fourier transform over the ground field. Over the equal-characteristic field \hyperref[partArithmetic]{Arithmetic, (3)} gives $J_Y(A)=H_Y(A)$ for every irreducible $Y$ above level one.
+
+Let $m\le4$, $w=\operatorname{Sw}(Y)>m$, $y=w/m$ and $h=y-1$. Then $h\ge1/4$. Our formula for the constructed $\Pi$ with label $H$ and $A=A_H$ is
+\begin{equation*}
+ \boxed{\frac{W(\Pi\times Y)}{W(Y)^8}
+  =J_Y(A)\begin{cases}
+     H(g_4)J_Y(g_4)&(m,w)=(4,5),\\
+     1&\text{otherwise}.
+    \end{cases}} \tag{H1}
+\end{equation*}
+The pair Swan is $8w$ by unequal levels. For a noncentered octic multiply the right side by its prime central value to the power $w$ in unitary normalization.
+
+
+\subsection{Removing the strict last-column bound}
+
+Here is the form of the disjoint integral needed in this calculation. The first row $B$ has rank $r$, field coefficient also denoted by $B$, level $s<y$, polynomial $F_B$ and principal field character $\theta_B$. It is either the octic or one regular probe orbit. For $Y^\vee$ use the field coefficient $D$ and its cyclic companion (denoted by the same letter in matrix expressions), polynomial $P_D$, constant $d_0$, and simultaneous principal field character $\theta_D$. For a scalar twist include its determinant character in $\theta_D$. Evaluate on the initial field module only after the polynomial action has been transported there. Retain the cyclic companion in the graph.
+
+With the rank-$r$ product of trivial characters as null row, the formula is
+\begin{equation*}
+ \frac{W(B\times Y)}{W(Y)^r}=
+ \omega_B(d_0)^{-1}
+ \theta_B(P_D(B)/d_0)^{-1}
+ \theta_D(F_B(D)D^{-r})\,
+ \psi(m\operatorname{tr} B). \tag{H2}
+\end{equation*}
+To prove it repeat the two-integral comparison of Upper \S1, keeping the variation at the weak boundary. Let $\Delta$ be the first companion minus the nilpotent companion. Its last column has shift \emph{}strictly greater than $-y$\emph{}, since a coefficient of index $i$ has valuation at least $-is$ and hence shift at least $-y+i(y-s)$. At a weak increment $1+V$ of shift at least $y/2$ in its increment, eliminate from the last pivot as $u_+s_-$. The lower triangular factor is weak back to $s$ and strict there, by the entry bounds in Upper. Its Whittaker variation on changing the row is
+\begin{equation*}
+ \psi(\operatorname{tr}\Delta(s_--1))=\psi(\operatorname{tr}\Delta V).
+\end{equation*}
+Indeed the strictly upper part has zero pairing with the last column, and products of weak increments have shift at least $y$. This uses R (7.4) along the scalar interval, with the common upper Whittaker functional. The reference may include $s$ as an intermediate cut. In R (7.13) take $V=vL'$. The change cancels the graph variation $\psi(-\operatorname{tr}L'\Delta v)$ pointwise.
+
+Put $C=F_B(D)D^{-r}$. This is one plus an operator of positive shift, and commutes with $D$. It can be passed across the weak factor $1+Z=(1+L'v)^{-1}$ on the terminal test vector. In fact $C^{-1}ZC-Z$ has shift strictly greater than $y/2$. The group quotient by $1+Z$ has the same increment up to terms of shift strictly greater than $y$. Its strict trace is zero because $\operatorname{tr}D(C^{-1}ZC-Z)=0$. Thus the commutator acts trivially. Both $F_B(D)$ and the null translation $D^r$ preserve the projections as norm translations, so $C$ acts on the chosen vector by its simultaneous principal field value. This follows from R, Step 4, and 18.18(ii) at the initial cut. For scalar twists it follows by the shifted polynomial coordinate and the determinant character, as in SixSplit \S0. The factor $D^{-r}$ need not act by a scalar. Its evaluation is common. Inverting the reverse value leaves $\theta_D(C)$ and the monic frame $\psi(m\operatorname{tr}B)$. The forward translation has its indicated scalar and unit parts by the same projection argument. The leading graded relations, moduli and volumes agree, and R (7.9) gives nonvanishing by the forward value. This proves (H2).
+
+
+\subsection{A common polynomial reference}
+
+Choose the probe coefficients $[d]/t$ with multiplicative lifts in the respective unramified fields. Their center on units is the trace digit of $d$ and their principal field character is the trace character there, by Smaller \S3. Put
+\begin{equation*}
+ A_*(T)=\prod_d(1-[d]T),\quad
+ P(T)=-A_*(T)+T^7,\quad x^8=tP(x),\quad \beta=(tx)^{-1}.
+\end{equation*}
+This is one of the allowed choices in Split for the prescribed $H$. The term of degree seven ensures separability. The product of the probe centers agrees with the octic center by the coefficient of degree one and prime normalization. The sum of the probe traces equals $\operatorname{tr}\beta$ exactly, including in mixed characteristic. Thus the center and frame terms in (H2) cancel in the ratio with $J_Y(A)$. We take these exact lifts before reducing any signs.
+
+Set
+\begin{equation*}
+ z=(tD)^{-1},\qquad
+ R(T)=\det(1-zT)=1+\sum_{i=1}^m r_i T^i.
+\end{equation*}
+Then $v_F(r_i)\ge\lceil ih\rceil$ and the field value of $z$ has valuation $h$. On the reverse row the quotient of the two normalized translations is
+\begin{equation*}
+ \frac{-P(z)+z^8/t}{A_*(z)}
+     =1+\frac{-z^7+z^8/t}{A_*(z)}. \tag{H3}
+\end{equation*}
+On the forward row the octic value is $\Lambda(R(1/x))^{-1}$, and the product of the probe values is
+\begin{equation*}
+ (-1)^{\sum_{i=1}^m\overline{r_i/t}\,p_{i+1}(A)},\qquad
+ p_j(A)=\sum_d d^j.
+ \tag{H4}
+\end{equation*}
+Indeed the probe argument on the field of $d$ is $R([d])$, and its increment lies at least at level one. In the octic field,
+\begin{equation*}
+ \overline{\operatorname{tr}x^{-j}}=p_j(A)\qquad (1\le j\le 5)
+\end{equation*}
+by logarithmic differentiation of $\det(1-T/x)=-P(T)+T^8/t$. Only integral coefficients through degree five enter.
+
+Outside the exception we have $h\ge1/3$. The two increments in (H3) have valuations at least $7h,8h-1>1+h$, so the reverse correction is one. For every $1\le i\le m$, $\lceil ih\rceil-i/8>9/16$. For $i=4$ use $\lceil4h\rceil\ge2$. Thus the entire forward unit is strict. Its trace gives exactly (H4). This proves (H1) in these cases.
+
+
+
+\subsection{The quartic of Swan five}
+
+Here $z$ is a prime in a totally ramified quartic field. Write
+\begin{equation*}
+ z^4=tQ_*(z),\qquad Q=\overline{Q_*}=1+q_1T+q_2T^2+q_3T^3,\qquad q_0=1.
+\end{equation*}
+The minimal level is prime to the period. Thus the character on increments of shift $>5/8$ is the strict trace of $D$. In (H3) only $z^8/(t A_*(z))$ matters. Its strict exponent is the residue trace of
+\begin{equation*}
+ z^{-1} Q_*(z)^2/A_*(z).
+\end{equation*}
+Only the term of degree $-1$ contributes, with residue trace $q_1$ by the linear coefficient of the quartic. Integral terms have trace in the maximal ideal. This sign is precisely $J_Y(g_4)$. Indeed apply (H2) to the probe $1/t$ and take the fourth power. Its center, forward trace and frame disappear. The reverse unit $(1-z)^4$ agrees with $1+z^4$ up to terms of valuation $>5/4$, even over $\mathbf Q_2$. Its trace exponent is that of $z^{-1}Q_*(z)$, again $q_1$.
+
+For the forward quotient $R(1/x)=1-tx^{-4}Q_*(x)$. Since $t=x^8/P(x)$, its image modulo $x^9$ is the evaluation of
+\begin{equation*}
+ f(T)=1+T^4Q(T)/\bar P(T)\pmod{T^{10}} .
+\end{equation*}
+We lift coefficients after the constant term. The first positive degree is four, so all discrepancies from reduction of those coefficients have grade at least twelve. We may use \hyperref[partSplit]{Split, (S6)} since $\Lambda$ kills grade nine. Put $p(T)=-TA'/A$. The sign in passing from $\Lambda(R(1/x))^{-1}$ to $H(f)$ has exponent
+\begin{equation*}
+ \begin{aligned} [T^9]\left(\bar P\,\frac{-Tf'}{f}\right)
+ &= [T^5]\left((TQ'+Qp)(1+T^4 Q/\bar P)\right)\\
+ &=\sum_{i=1}^4 q_{4-i}p_{i+1}(A)+q_1+a_1 .\end{aligned}
+\end{equation*}
+For the middle expression only degrees through five are used, where $\bar P=A$ and the signs agree in characteristic two. The sum is exactly (H4), since $\overline{r_i/t}=q_{4-i}$. Finally $f/g_4\in U^5$ and the linear character on this group has exponent
+\begin{equation*}
+ [T^9]\big(\bar P(f/g_4-1)\big)
+   =[T^5]\left((Q+\bar P)/(1+T^4)\right)=q_1+a_1.
+\end{equation*}
+Here both polynomials have zero degree-five coefficient. The two extra signs cancel. The forward quotient is $H(g_4)$, as required. This completes (H1) over every binary residue field.
+
+\section{Mixed. Mixed characteristic and the common quotient}\label{partMixed}
+Let $F$ have characteristic zero, residue field $\mathbf F_2$ and fixed prime $t$. Put $F_0=\mathbf F_2((t_0))$. Use geometric reciprocity, an additive character of conductor ideal the maximal ideal, and the constant-term character on $F_0$. Let $X$ be irreducible of rank eight and Swan nine with $\det X(t)=1$. It then has finite image, since a power of Frobenius centralizes the inertia image so acts by a scalar of finite order. The determinant has integral break at most one.
+
+For the unramified extension $T_n/F$ of degree $n$, write $\xi_a$ for the character trivial on $t$ and residue roots with
+\begin{equation*}
+ \xi_a(1+tz)=(-1)^{\operatorname{Tr}(a\bar z)},\qquad a\in\mathbf F_{2^n}.
+\end{equation*}
+We use $\operatorname{Tr}$ for residue trace to $\mathbf F_2$. Thus $\det X=\xi_c$ with $c\in\mathbf F_2$. Use the same conventions with subscript zero in equal characteristic. When $F=\mathbf Q_2$ take $t=2$.
+
+
+\subsection{Statement}
+
+There is a matching $X\leftrightarrow X_0$ of centered irreducibles of rank eight and Swan nine preserving determinant digits. Fix $f$ divisible by $1,2,3,4$, for example $12$. For all $n\mid f$, with $\epsilon=1$ for $\mathbf Q_2$ and $\epsilon=0$ otherwise, after a sign choice explained below, we have
+\begin{equation*}
+ W_F(X)=\mathrm i^{\epsilon c} W_{F_0}(X_0),\qquad
+ \frac{W_{T_n}(X|_{T_n}\xi_a)}{W_{T_n}(X|_{T_n})}
+ =
+ (-1)^{\epsilon\operatorname{Tr}(ca)}
+ \frac{W_{T_{n,0}}(X_0|_{T_{n,0}}\xi_{a,0})}
+ {W_{T_{n,0}}(X_0|_{T_{n,0}})}. \tag{M1}
+\end{equation*}
+All additive characters upstairs are obtained by trace. With $H_{X_0}$ of \hyperref[partArithmetic]{Arithmetic \S2} the corresponding ordinary digit reading is
+\begin{equation*}
+ H_X(g)=(-1)^{\epsilon c [u]g}H_{X_0}(g)
+ \quad\text{on}\quad 1+u\mathbf F_2[[u]]\bmod u^{10}. \tag{M2}
+\end{equation*}
+The correction is a character of the first digit and preserves primitivity.
+
+For $v_F(2)\ge2$ use \href{https://arxiv.org/pdf/1504.02546#page=3}{\v{C}esnavi\v{c}ius--Imai \S\S2.4--2.11} at length two with $t_0$ sent to $t$. Write $\psi_F(t^{-1})=(-1)^b$, possible since $2/t\in\mathfrak p$. The additive character then corresponds on $\mathfrak p^{-1}/\mathfrak p$ to the constant-term character scaled by $1+bt_0$. The determinant change gives $(-1)^{bc}$. Over $T_n$ the sign for both numerator and denominator has exponent $nbc$. Restore equality of standard roots by a centered unramified twist of prime value $(-1)^{bc}$ on $X_0$ since nine is odd. The remainder concerns $\mathbf Q_2$.
+
+\subsection{A weakly ramified auxiliary field}
+
+Write $T=T_f$, $k=\mathbf F_q$, $q=2^f$, and $[a]$ for a multiplicative residue lift. Take
+\begin{equation*}
+ u^q-u=-1/2,\quad z=u^{-1},\quad K=T(u).
+\end{equation*}
+The equal characteristic model is $u_0^q-u_0=-1/t_0$, $z_0=u_0^{-1}$, $K_0=T_{f,0}(u_0)$. These variables are independent of the one in (M2). The polynomials for the primes $z,z_0$ are Eisenstein. Normalize $v_K(z)=1$. The roots of the equation in $u$ are
+\begin{equation*}
+ \sigma_a u=u+[a]+O(z^{q/2}),\qquad a\in k.
+\end{equation*}
+Indeed the constant error at $u+[a]$ has valuation at least $q/2$, since
+\begin{equation*}
+ q\,v_2\binom qi-q+i=q(f-v_2(i))-q+i\ge q/2\qquad(0<i<q).
+\end{equation*}
+The polynomial in the increment about $u$ is integral with simple residue roots, so Hensel's lemma applies. This also gives the addition law. Each nonidentity $\sigma_a$ has $v_K(\sigma_a z-z)=2$. The lift of residue Frobenius fixing $u$ acts by squaring $a$. Thus $K/F$ and $K_0/F_0$ have the same group $k^+\rtimes\operatorname{Gal}(k/\mathbf F_2)$ with sole positive jump one. In particular $\Psi_{K/F}(s)=1+q(s-1)$ for $s\ge1$. The triples of length $q$ match via $z\leftrightarrow z_0$ since $v_K(2)=q$. The actions correspond at length $L=q/2+1$ since $\sigma_a z=z/(1+[a]z)$ modulo exponent $q/2+2$. We need no equivariance at length $q$.
+
+For each nonzero $d\in\mathbf F_{2^n}$, $n\mid f$, construct a quadratic field $P=P_{n,d}$ over $T_n$ inside $K$. Put
+\begin{equation*}
+ A_d=\sum_{i=0}^{f-1}([d]u)^{2^i},\qquad
+ u_d^2-u_d=-[d]/2,\qquad \pi_d=1/u_d
+\end{equation*}
+using the root satisfying $v_K(u_d-A_d)\ge q/4$. Indeed the terms in $A_d^2-A_d$ telescope apart from the cross products, each of valuation at least $q-q/2-q/4=q/4$. The translated linear coefficient $2A_d-1$ is a unit. Hensel's lemma gives this unique root in the indicated neighborhood. The Frobenius power fixing $\mathbf F_{2^n}$ and $u$ fixes the root. Moreover
+\begin{equation*}
+ \sigma_a A_d-A_d\equiv\operatorname{Tr}(ad)\pmod{\mathfrak p_K}.
+\end{equation*}
+The mixed terms on raising to each $2^i$ power have positive valuation. The stabilizer is the kernel of this trace functional together with the indicated Frobenius powers. The same assertions hold with $u_{d,0}=A_{d,0}$ over $K_0$, so the subgroups defining $P,P_0$ match.
+
+The prime $\pi_d$ has trace and norm $2/[d]$. The field $P/T_n$ has ramification index two and break one by the lower group calculation for $K$. Its quadratic character is $\xi_d$. Indeed the norms of $1+[b]\pi_d$ have unit digit $(b+b^2)/d$, forming a hyperplane with annihilator $d$. The norm of the prime accounts for the trivial value at $2$ since the character is trivial on residue roots. The same proof gives the equal-characteristic assertion. We shall need
+\begin{equation*}
+ \pi_d/z^{q/2}\quad\text{and}\quad\pi_{d,0}/z_0^{q/2}
+   \quad\text{agree modulo exponent }3q/4. \tag{M3}
+\end{equation*}
+The unit polynomial $z^{q/2}A_d$ has matching coefficients, and multiplication by $z^{q/2}$ puts the Hensel error in that ideal. Invert the two units.
+
+\subsection{Simultaneous descent on a common finite quotient}
+
+Take a finite Galois extension $M/F$ containing $K$ through which all centered $X$ factor, with breaks at most $9/8$. This is possible by finiteness of these classes. Write $h=e(M/K)$ and choose a prime $\beta$ of $M$. Realize $M_0/K_0$ at length $q$ by a matched Eisenstein equation of $\beta$ over the maximal unramified part over $K$. This identifies the length-$qh$ triples on top, taking $\beta$ to $\beta_0$. The Galois property over $K_0$ and preservation of filtration there follow from \href{https://arxiv.org/pdf/1504.02546#page=3}{\v{C}esnavi\v{c}ius--Imai \S\S2.4--2.7}. The last break over $K$ is $1+q/8<L$.
+
+We recall an elementary precision observation. In a Galois extension of ramification index $h$, let a prime have minimal polynomial $P$ over the maximal unramified part and different exponent $\Delta$. Use the extension valuation. If $b$ lies strictly past the last upper break, the different formula gives
+\begin{equation*}
+ h(1+b)-\Delta=1+\Psi(b).
+\end{equation*}
+If $v(P(w))\ge h(1+b)$, choose the root nearest to $w$. The valuations of the differences of $w$ from the other roots sum to at most $\Delta$, since they are bounded by the contacts of those roots with the chosen root. Thus one root has contact with $w$ at least $1+\Psi(b)$, strictly larger than the contact between distinct roots. It is unique, hence belongs to the field containing $w$ and the coefficients. This works also for a conjugate of the equation and for nonintegral $b$.
+
+For $g\in\operatorname{Gal}(M/F)$ take the matching automorphism on $K_0$ and extend it on the unramified part by the residue action of $g$. Denote the resulting automorphism by $\tau_0$. Transport $g\beta$ through the top triples. For the matched Eisenstein polynomial $P_0$, the transported element is a root of $\tau_0 P_0$ to precision $h(1+L)$. Every nonleading coefficient has positive valuation and its image under the base action matches through the length-$L$ prime module, i.e. modulo exponent $L+1$ over the base. To see the precision on top, divide the equation by $\beta^h$, use $g\beta/\beta$ and the coefficient units after removing $z$, and transport modulo exponent $hL$. The required $z/\beta^h$ agrees to that precision by the length-$qh$ extension of triples. Equivalently divide the matched Eisenstein equation for $\beta$ by $\beta^h$ and solve for $z/\beta^h$. Passing to unramified parts preserves these calculations by using multiplicative residue lifts.
+
+The precision observation gives an automorphism $g_0$ of $M_0$ over $F_0$ inducing the specified action on the unramified part over $K_0$ and taking $\beta_0$ to the unique nearby root. The actions agree on triples at length
+\begin{equation*}
+ B=\Psi_{M/K}(L).
+\end{equation*}
+The congruence on a prime and the residue action suffice by expansion in that prime. Since this precision singles out the root, composition of lifts agrees with lifting composition. The map is injective since its kernel fixes $K$, acts trivially on residues and moves $\beta$ by valuation at least $1+B$, past the final lower break over $K$. Equality of extension degrees gives the full Galois group over $F_0$. In particular this construction resolves the extension cocycle. The correspondence preserves the residue action. Above one it preserves the upper filtration by restriction to $K$ and the same Herbrand change of index. On that subgroup it agrees with ordinary length-$L$ Deligne transfer, since the latter identifies the action on the prime at length $B$ by \href{https://mathweb.tifr.res.in/~sandeepv/tori_compatibility.pdf#page=8}{Aubert--Varma, Remark 2.2.1(ii)}. Consequently the transported $X_0$ is irreducible of rank eight and break $9/8$.
+
+\subsection{Compatibility with each quadratic comparison}
+
+Fix $P=P_{n,d}$ from \S2, with correspondent $P_0$. We verify that \S3 restricted to the subgroup over $P$ agrees with length-two Deligne transfer for $\pi_d\leftrightarrow\pi_{d,0}$. This is a separate assertion since we have only (M3). Write $D=e(M/P)=qh/2$. The last upper break of $M/P$ is $5/4$ since $\Psi_{P/F}(9/8)=5/4$. Also
+\begin{equation*}
+ B=\Psi_{M/P}(2),\qquad \Psi_{K/P}(2)=1+q/2=L,
+\end{equation*}
+by the break-one calculation for the subgroup of $K/F$ over $P$. The same formulas hold over $P_0$ by \S3.
+
+Let $Q$ be the Eisenstein equation of $\beta$ over the maximal unramified part of $P$ in $M$ and $Q_0$ its matched equation for ordinary length-two transfer over $P_0$. Let $N_0/P_0$ be this latter extension. We embed $N_0$ in $M_0$ using the residue identification. By (M3) the unit $\pi_d/\beta^D$ agrees with $\pi_{d,0}/\beta_0^D$ modulo exponent $3qh/4=3D/2$. Indeed this is the product of $\pi_d/z^{q/2}$ with $(z/\beta^h)^{q/2}$. The nonleading coefficients of $Q$ divided by $\pi_d$ match modulo $\pi_d^2$ in their own prime coordinates. Substituting the matched primes gives matching coefficients to at least the required $3D/2$ digits on top. Dividing $Q(\beta)=0$ by $\beta^D$ and transporting gives
+\begin{equation*}
+ v_{M_0}(Q_0(\beta_0))\ge D+3D/2.
+\end{equation*}
+Use the precision observation for $N_0/P_0$ at $b=3/2$, strictly past $5/4$. There is a unique root of $Q_0$ in $M_0$ agreeing with $\beta_0$ modulo exponent $1+\Psi_{M/P}(3/2)$. This embeds $N_0$ over $P_0$ in $M_0$ and equality of degrees gives equality of the fields.
+
+The transported actions on this root agree to the same precision. Expand $g\beta$ through degree $\Psi_{M/P}(3/2)$ using multiplicative residue representatives for $g$ fixing $P$. Both transported actions use these coefficients since both are compatible through length $B$ and $\Psi_{M/P}(3/2)\le B$. Substitution of the two nearby primes makes these expansions agree up to exponent $1+\Psi_{M/P}(3/2)$. This is past the last distinct-root contact for the residue conjugate of $Q_0$, so the actions coincide. This proves compatibility. The strict inequality $5/4<3/2$ is used here. For an original break of $5/4$ the corresponding inequality would be an equality.
+
+\subsection{Determinant and root corrections}
+
+The determinant lines restrict compatibly over every $P$, by \S4 and local reciprocity at length two. On the prime $\pi_d$ the restriction of a centered $\xi_c$ is trivial, and on $1+[b]\pi_d$ it is
+\begin{equation*}
+ (-1)^{\operatorname{Tr}(c(b+b^2)/d)}.
+\end{equation*}
+For $P_{1,1}$ this forces the prime determinant of $X_0$ to be one since the norm of the prime is $t_0$. For $d\ne0,1$ over $T_f$ it forces the same digit $c$ on $X_0$. Indeed the displayed character for $c=1$ is nontrivial since the trace annihilator of $\{b+b^2\}$ is $\mathbf F_2$. The same norm calculation for any $a$ shows the restriction of $\xi_a$ to $P$ corresponds at length two to the restriction of $\xi_{a,0}$.
+
+The trace additive character on $P$ has conductor ideal $\mathcal O_P$ by the different exponent two. At length two compare on $\mathfrak p_P^{-2}/\mathcal O_P$. The traces to $T_n$ of $u_d,u_d^2$ are respectively $1,1-[d]$, whereas the equal-characteristic counterparts are $1,1$. For a lifted residue multiplier these formulas show that the transferred character is the trace character over $P_0$ scaled by $1+d\pi_{d,0}$. The two powers tested give all elements of the quotient. Hence the phase change for the restriction of $X\xi_a$ is
+\begin{equation*}
+ (-1)^{\operatorname{Tr}(c(1+d))}. \tag{M4}
+\end{equation*}
+This uses the determinant change law, since the eighth power of $\xi_a$ is trivial.
+
+The induction constant for $P/T_n$ has eighth power one. Indeed the quadratic induction of the trivial line is $1+\xi_d$ and the phase for the trivial line is one. The two-digit Tate sum for $\xi_d$ reduces by orthogonality on the principal digit to $\psi_{T_n}([d]/2)$ since $\xi_d$ is trivial on the prime and residue roots. This has fourth power one. The same argument works in equal characteristic. Thus for
+\begin{equation*}
+ R_n(a)=\frac{W_{T_n}(X|_{T_n}\xi_a)}
+                  {W_{T_{n,0}}(X_0|_{T_{n,0}}\xi_{a,0})}
+\end{equation*}
+induction and (M4) give
+\begin{equation*}
+ R_n(a)R_n(a+d)=(-1)^{\operatorname{Tr}(c(1+d))}
+ \qquad(d\ne0). \tag{M5}
+\end{equation*}
+If $2^n\ge4$, use a common third point to deduce $R_n(a)/R_n(0)=(-1)^{\operatorname{Tr}(ca)}$.
+
+For $n=1$ the third-point argument needs an additional step. Unramified base change gives $R_n(0)=R_1(0)^n$ by the unramified twist formula and identical Swan exponents. The induction constants cancel, since the unramified induction of one decomposes into the same unramified lines. For $n=2,3$, (M5) and the known ratios imply $R_n(0)^2=(-1)^{nc}$. Dividing the equations for degrees three and two gives $R_1(0)^2=(-1)^c$. Now (M5) for degree one gives $R_1(0)R_1(1)=1$, yielding the desired ratio also in degree one. We may choose the remaining sign of $R_1(0)$ to give $\mathrm i^c$ by a centered unramified twist on $X_0$ of prime value $-1$. Since the change is by the odd exponent nine, exactly one of the two choices works. This leaves every ratio in (M1) unchanged.
+
+Before this adjustment the map is injective on centered entries and commutes with the unramified quadratic twist by the residue action. The required sign is the same on the two members of every such orbit since both roots change by $-1$. Thus the adjustment preserves injectivity. Centered counts agree by \href{https://www.numdam.org/article/ASENS_1988_4_21_4_497_0.pdf#page=3}{Henniart, Theorems 1.2--1.3}. Only the resulting matching on isomorphism classes is needed.
+
+\subsection{From probes to every test of slope at most one}
+
+For an irreducible $Y$ of rank $m\le4$ and slope at most one let $g_Y$ be the ordinary polynomial of its nonzero digits including multiplicity, as in \hyperref[partArithmetic]{Arithmetic \S2}. With $\delta_Y$ the phase of the determinant on the prime, we obtain
+\begin{equation*}
+ W_F(XY)=W_F(X)^m\delta_Y^9 H_X(g_Y). \tag{M6}
+\end{equation*}
+For slopes strictly below one apply the stability theorem to the determinant-one sum $Y+\det(Y)^{-1}$ with $X$ as the high representation. The determinant is unramified over the binary field, so the unramified twist law proves (M6) with $g_Y=1$.
+
+At slope one write $Y=\operatorname{Ind}_{T_n/F}(\xi_a S)$ for a single digit orbit and a representation $S$ of rank $r=m/n$ with slopes below one. This is the last-group calculation of S7q-upper \S1. Its determinant is tame. For $V=X|_{T_n}\xi_a$, the same stability theorem applied to the determinant-one sum $S+\det(S)^{-1}$ gives
+\begin{equation*}
+ W_{T_n}(VS)=W_{T_n}(V)^r \delta_S^9
+\end{equation*}
+provided the residue-character part of $\det(S)$ has no effect. We justify this point over the possibly nonbinary field $T_n$.
+
+For any tame residue character $\tau$ trivial on $t$, the ratio $W(V\tau)/W(V)$ is unchanged on removing $\xi_a$. In fact apply induction retaining the last action to $X|_{T_n}$, or to each irreducible summand. On each inducing field the line $\eta$ has break at least $\Psi(9/8)$ whereas the restriction of $\xi_a$ has break at most $\Psi(1)$. The ratio for multiplication by the tame pullback of $\tau$ depends only on the break and final digit of $\eta$. In the Tate sum, partition units by their residue and sum over the last principal digit. Orthogonality selects precisely one nonzero residue since the last character is nontrivial and linear on that grade. The tame multiplier is constant there. This proves both independence and multiplicativity in $\tau$. Induction constants cancel in the ratio. For $X|_{T_n}$ itself the multiplicative function of $\tau$ is invariant under $\tau\mapsto\tau^2$ by descent of $X$ and the trace additive character. Hence its value is one.
+
+The unramified induction constant has eighth power one, and
+\begin{equation*}
+ W_{T_n}(X|_{T_n})=(-1)^{9(n-1)}W_F(X)^n,\qquad
+ \delta_Y=(-1)^{(n-1)r}\delta_S.
+\end{equation*}
+These follow by induction of the trivial representation as a sum of the $n$ unramified twists and by the determinant of the cyclic permutation of the blocks. Equation (M1) and the equal-characteristic probe formula of \hyperref[partArithmetic]{Arithmetic \S2} therefore give (M6) since $[u]\prod_\sigma(1+a^\sigma u)=\operatorname{Tr}(a)$. This calculation has no higher-test assumption.
+Finally (M2) leaves the coefficients of $A=A_{H_X}$ unchanged since they read the grades five through nine. By \hyperref[partArithmetic]{Arithmetic (5)} we get $a_1=c$ and
+\begin{equation*}
+ W_F(X)^8=H_{X_0}(A)^{-1}
+   =(-1)^{\epsilon c}H_X(A)^{-1}
+   =(\det X)(-1)H_X(A)^{-1}. \tag{M7}
+\end{equation*}
+The middle equality uses $[u]A=c$. Thus the apparent first-digit correction in (M2) supplies exactly the central sign in \hyperref[partSplit]{Split (S1)}. Unramified twists restore the prime determinant to the ninth power in (M7), and the pair Swan in (M6) is $9m$ by unequal slopes.
+
+\section{Signs. Sign comparisons over the 2-adic numbers}\label{partSigns}
+Use the centered octic $X$ of \hyperref[partMixed]{Mixed}, the same binary label $H=H_X$, $A=A_H$, and the centered sum of probe representations $L_A$ from \hyperref[partHigher]{Higher}. Put
+\begin{equation*}
+ D=X-L_A-(8-\deg A)\mathbf1,\qquad
+ \mathcal R(Y)=W_F(D\otimes Y).
+\end{equation*}
+It has virtual dimension zero and determinant one, by the trace of the digits of $A$ and (M7). For $m=\dim Y\le4$ and $y=\operatorname{Sw}(Y)/m>1$, $Y$ irreducible, we prove the following reduction without using the rank-eight correspondence.
+\begin{equation*}
+ \boxed{\mathcal R(Y)^2=
+ \begin{cases}
+ H(g_4)^2,&(m,\operatorname{Sw}(Y))=(4,5),\\
+ 1,&\text{otherwise}.
+ \end{cases}} \tag{Q1}
+\end{equation*}
+For $y>9/4$ we have $\mathcal R(Y)=1$ by \href{https://publications.ias.edu/sites/default/files/Number43.pdf#page=22}{Deligne--Henniart, Theorem 4.6}, since $9/8<y/2$. In (Q1) the right side is exactly the square of the desired quotient by \hyperref[partHigher]{Higher (H1)}, since $J_Y(g_4)^2=1$ at $(4,5)$ by the quartic trace calculation. Thus only signs in $1<y\le9/4$ need still be decided by this argument.
+
+
+\subsection{Quadratic products away from the quartic endpoint}
+
+Centering $Y$ by an unramified shift does not change $\mathcal R$, since the virtual product has Swan zero. Use finite images. Take $T_n,P_{n,d},T_{n,0},P_{n,d,0}$ and $\xi_a$ as in \hyperref[partMixed]{Mixed \S\S2--4}, with $n=2,3$ and $0\ne d\in\mathbf F_{2^n}$. Put
+\begin{equation*}
+ R_n(a)=W_{T_n}\big(D|_{T_n}\otimes Y|_{T_n}\xi_a\big).
+\end{equation*}
+Induction in dimension zero gives
+\begin{equation*}
+ R_n(a)R_n(a+d)
+   =W_P\big(D|_P\otimes (Y\xi_a)|_P\big),\qquad
+ R_n(0)=\mathcal R(Y)^n. \tag{Q2}
+\end{equation*}
+The second equality uses the unramified induction of one and the zero Swan exponent. Restriction of the virtual class to $P$ corresponds at length two to $D_0|_{P_0}$ with $D_0=X_0-L_{A,0}-(8-\deg A)\mathbf1$. Indeed (M2) preserves $A$, and all probe lines and their unramified factors are tracked by the weak extension in Mixed. The optional unramified sign adjustment of $X_0$ in (M1) is omitted here. It has no effect in the final base-field identity against an induced test because its exponent there is eight times the Swan of the test. We always take the unadjusted transport in local restriction comparisons.
+
+In equal characteristic
+\begin{equation*}
+ W_{F_0}(D_0 Z)=1\quad\text{for all pure tests of slope at least }4/3
+ \text{ in any rank}. \tag{Q3}
+\end{equation*}
+Indeed on each irreducible piece the transformed slope is at most four. Strict twisting in \hyperref[partArithmetic]{Arithmetic \S4} and its formula (3) applied to the probe sum give (Q3). On inducing a test from $P_0$ of slope at least $5/3$ we obtain only such constituents, by restriction, $\Psi_{P_0/F_0}(4/3)=5/3$, and Frobenius reciprocity.
+
+Outside the exceptional quartic $y\ge4/3$. The high slot over $P$ has slope $2y-1\ge5/3$. For $2y-1<2$ transfer both slots and the product at length two. By induction and (Q3) the right side of (Q2) is one. For $2y-1\ge2$ use \hyperref[partArithmetic]{Arithmetic \S5} over $P$ with low virtual class $D|_P$, whose largest break is $5/4$. That proof of descent needs only a rank-zero class with trivial determinant, breaks below two and phase one for the corresponding product against all slopes at least two. This last input follows by inducing to $F_0$ as above. In either case all distinct pairs in (Q2) have product one. With a third point we get $R_n(0)^2=1$. Taking $n=2,3$ proves (Q1) here.
+
+
+\subsection{Compatibility at the last contact}
+
+Let $Y$ have rank four and Swan five. Repeat Mixed \S3 including the field of the centered $Y$ in $M$, taking the compositum of just the required fields. The last break over $K$ is now $1+q/4<L$. Section 3 therefore transports the full group to equal characteristic, with $X_0,Y_0$ irreducible of the original ranks and slopes. Over $P$ the last break is exactly $3/2$, where the strict comparison of Mixed \S4 stops. We prove that the two transports over $P$ agree on inertia and that the discrepancy acts trivially on the low quotient.
+
+Let $C$ be the final lower group of $M/F$, at index $\ell$. It acts trivially on the fields of the octics and on $K$. It acts faithfully on $Y$. It is central of order two. In fact inertia acts irreducibly on $Y$ by the coprime rank and Swan, and wild inertia centralizes $C$ by the lower commutator bound. The distinct characters of $C$ on $Y$ form a single inertia orbit of odd order dividing four. Hence there is one, so $C$ acts by scalars, and it has exponent two by the last ramification quotient. In particular, writing $\beta$ for the prime of $M$ and $\chi(g)=\overline{g\beta/\beta}$ for an inertia element, we have $\chi(g)^\ell=1$. This follows by conjugating a nontrivial last-group element on the coefficient of $\beta^{1+\ell}$ in its action on the prime. The subgroup over $P$ has the same last lower index and group by intersection.
+
+Retain $D'=qh/2=e(M/P)$ in the notation of Mixed \S4 and let $Q_0$ be the matched Eisenstein equation over the maximal unramified part, giving the ordinary length-two transport $N_0/P_0$. Its residue embedding is fixed. As in that section, with $\beta_0$ the prime of the common semilinear transport $M_0$,
+\begin{equation*}
+ v_{M_0}(Q_0(\beta_0))\ge(5/2)D'.
+\end{equation*}
+Here and below extend the valuation to a common algebraic closure. The different formula at the last upper break gives $(5/2)D'-\operatorname{diff}=1+\ell$. A nearest root $\gamma$ therefore has contact at least $1+\ell$ with $\beta_0$. We only claim it lies in an \emph{unramified} extension of $M_0$. To see this put
+\begin{equation*}
+ B(S)=\beta_0^{-(5/2)D'}Q_0(\beta_0+\beta_0^{1+\ell} S).
+\end{equation*}
+In a splitting field every factor other than the nearest has distance valuation from $\beta_0$ equal to its contact with $\gamma$. Indeed the contact is at most $1+\ell$, and the tie case follows by maximality of the nearest valuation. Factor out from each such linear factor the power of $\beta_0$ equal to this contact, and from the chosen one the power $1+\ell$. These contacts are integers since $N_0/P_0$ is Galois. Thus $B$ has integral coefficients. Its reduction is a nonzero constant times the product from the nearest cluster. Its roots there are simple since the distance valuation between distinct roots in that cluster is exactly $1+\ell$. Hensel lifting after a finite residue extension proves the claim. In particular $N_0$ and $M_0$ have the same compositum with the maximal unramified extension of $P_0$, by equality of ramification indices.
+
+For clarity, compare inertia actions in this common extension. Write
+$\gamma=\beta_0+c\beta_0^{1+\ell}\bmod\mathfrak p^{2+\ell}$
+with a lifted residue coefficient. If $g$ is in inertia over $P$, its two transported prime actions use the same expansion $G$ through degree $1+\ell$, by the length $B_0=\Psi_{M/P}(2)>\ell$ equivariance on each side. The linear coefficient of $G$ has residue $\chi(g)$. On acting on $\gamma$ via $M_0$, the new increment beyond $G(\beta_0)$ has coefficient $c\chi(g)^{1+\ell}$ at degree $1+\ell$. On substituting $\gamma$ in $G$, the corresponding coefficient is $c\chi(g)$. They agree by centrality. These two images of $\gamma$ are roots of the same equation and agree strictly beyond the last contact, hence coincide.
+
+For an arbitrary Weil element over $P$, take both actions on the common compositum with the same lift of the residue action to the residue closure. Use its action on $c$ as well. The same expansion gives agreement through degree $\ell$, without requiring agreement at the next coefficient. Thus the two images of $\gamma$ differ by an element of the last group, since the residue actions agree and the contact is at least $1+\ell$. In particular the actions on $X$, on the probes and on the digit lines coincide. This also gives the determinant and root comparison of Mixed for the octic arising from this enlarged quotient. Applied over $P$, the two transports of the test $Y$ differ at most by an unramified quadratic twist, because the discrepancy is a homomorphism into the central scalar group $C$ trivial on inertia. All these comparisons use the common algebraic closure with the embedding given by $\gamma$.
+
+
+
+\subsection{Squaring at the quartic endpoint}
+
+Define $R_{n,0}(a)$ in equal characteristic with the common transported $X_0,Y_0$ just constructed. The unramified discrepancy in the test over $P$ contributes nothing to (Q2). Indeed the virtual product has rank zero and Swan zero since all lower breaks are strictly less than $3/2$. Its determinant is trivial as well, so the additive characters can be matched freely. Ordinary length-two transfer thus gives
+\begin{equation*}
+ \frac{R_n(a)}{R_{n,0}(a)}
+ \frac{R_n(a+d)}{R_{n,0}(a+d)}=1
+ \qquad(d\ne0).
+\end{equation*}
+As in \S1, taking three points, then degrees two and three, gives
+$\mathcal R(Y)^2=W_{F_0}(D_0Y_0)^2$.
+The equal-characteristic correction of \hyperref[partArithmetic]{Arithmetic (6)} has square $H_{X_0}(g_4)^2$, since the second character factors modulo $u^6$ and $g_4^2=g_8$. Equation (M2) leaves $g_4$ unchanged. This proves (Q1).
+
+
+\subsection{What this reduction loses}
+
+A common sign remains invisible to the pair products. In the retained range, for the single binary character $\xi=\xi_1$, the proof gives the further constraint that the discrepancies at $Y$ and $Y\xi$ have product one. For $y\ge4/3$ this is (Q2) in degree one. At the endpoint $J_{Y\xi}(g_4)=J_Y(g_4)^{-1}$ by its definition and $\xi^2=1$. The same equality holds in equal characteristic, so the product of the two predicted corrections on each side is $H(g_4)^2$. The degree-one product comparison therefore suffices here too. Consequently the common sign is constant on the two-element twist orbits. Fixed families are allowed. A sign change on a fixed family is still invisible to this product argument.
+
+
+
+\subsection{Direct comparison on the fixed families}
+
+In fact every fixed family admits a separate comparison. Suppose that $Y\otimes\xi$ lies in the unramified family of $Y$. Thus $Y$ has a self-twist by $\kappa=\xi\nu_z$ with $z^m=1$ by determinants. The order $d$ of $\kappa$ is two or four, and divides $m$. Let $B/F$ be its cyclic extension. The ramification index is two, the residue degree $f=d/2$, and its only positive jump is one. By the eigenspaces of the self-twist intertwiner, $Y=\operatorname{Ind}_{B/F}\alpha$ for an irreducible $\alpha$ of rank $m/d$, of slope $2y-1$.
+
+The field $B$ lies in the field $K$ of Mixed \S2. Indeed $\xi$ factors through it and so do the unramified characters of orders dividing four. Over $T_f$ it is either $P_{f,1}$ or its unramified quadratic twist. In the second case a prime is the inverse of a solution of
+\begin{equation*}
+ v^2-v=-1/2+[a],\qquad a\in\mathbf F_{2^f},\quad \operatorname{Tr}(a)=1.
+\end{equation*}
+To verify the field, take $b$ with $b^2-b=a$ in $\mathbf F_{2^{2f}}$ and start at $u_1+[b]$ in the notation of Mixed. The residual error has valuation at least $q/2$ in $K$, the derivative is a unit, and Hensel lifting gives $v=u_1+[b]+O(z_K^{q/2})$ where $z_K$ is the prime of $K$. The action on this pair of roots is the sum of the quadratic character for $u_1$ and the nontrivial unramified quadratic character over $T_f$, by reduction of their differences. Thus this is the required twist. The same construction in equal characteristic is exact. In (M3) adding the matched residue lift and the indicated error preserves precision $3q/4$. Consequently the length-two compatibility proof of Mixed \S4 applies to this $B$ as well. The same weak subgroup defines the equal-characteristic correspondent $B_0$. We need only the transport for $X$ and the probes in this step.
+
+If $y\ge4/3$, the descent in \S1, now with $\alpha$ itself as high slot over $B$, gives
+\begin{equation*}
+ \mathcal R(Y)=W_B(D|_B\otimes\alpha)=1
+\end{equation*}
+by induction in dimension zero. At $(4,5)$ the order must be two since $f$ divides the Swan. The rank-two $\alpha$ has slope $3/2$ and transfers over $B$ at length two to $\alpha_0$. Put $Z=\operatorname{Ind}_{B_0/F_0}\alpha_0$. This has rank four and pure slope $5/4$ by restriction to the normal subgroup. It is irreducible since every constituent rank must be divisible by four by Swan integrality. Ordinary transfer on the product and induction give
+\begin{equation*}
+ \mathcal R(Y)=W_{F_0}(D_0 Z)=H(g_4)H_Z(g_4).
+\end{equation*}
+Here the possible sign adjustment on $X_0$ has even exponent $8\cdot5$. Apply the same transport and induction to the dimension-zero, determinant-one virtual class $4(\xi-1)$ in place of $D$. This gives $J_Y(g_4)=H_Z(g_4)$ exactly. Thus (H1) holds on the fixed families also at the exceptional endpoint.
+
+
+\subsection{Counting the unresolved twist orbits}
+
+Here are the details of the count. Write $M(q,r,j)$ for the number of individual prime-centered classes of rank $r$ and Swan $j$ with residue size $q$. We use this for $r=1,2$ only. Each unramified family of stabilizer order $u$ contributes $r/u$. For a \emph{specified} character of order $d$ as above let $K(q,m,w,d)$ count the centered classes admitting that twist. Set it to zero if $d$ does not divide $m$ or $f=d/2$ does not divide $w$. Otherwise put $r=m/d$. The total number of inducing data with the desired determinant at the ground prime is $2M(q^f,r,w/f-r)$. Indeed the different exponent of the ramified quadratic step is two, so the Swan after induction is $f(\operatorname{Sw}\alpha+r)$. Varying the unramified prime coordinate upstairs by $z$ varies the determinant at the ground prime by $z^{2r}$. Its initial value, including the permutation sign, does not affect the number of choices.
+
+Discard data invariant by the order-two subgroup of the cyclic group. They extend to the unramified intermediate field of degree $f$ in exactly two ways, with rank $r$ and Swan $w/d$. If $d$ does not divide $w$ there are none. Otherwise the determinant condition on these extensions allows two prime values, since the determinant on restriction is squared at the ground prime. The restriction must remain irreducible, which excludes the extensions fixed by the quadratic character of the ramified step. Each of the two prime-value slices has the same size by unramified twisting. Dividing by the two extensions per invariant datum, the number to discard is
+\begin{equation*}
+ M(q^f,r,w/d)-K(q^f,r,w/d,2).
+\end{equation*}
+For $r=1$ the last term vanishes. The recursion at $r=2$ just uses the same calculation for a specified ramified quadratic character, with either unramified part. Divide the number of remaining data by $d$ to obtain $K$ since these data have full orbit. This proves the formula without treating a reducible restriction as an inducing class.
+
+Finally the number of fixed unramified families is
+\begin{equation*}
+ \frac{2K(2,m,w,2)+2K(2,m,w,4)}{m}.
+\end{equation*}
+For even $m$ there are two choices per allowed order and the contribution of each fixed family to the numerator is $(m/u)u=m$, counting the allowable self-twists at every centered lift. For odd $m$ the determinant excludes all fixed families. The exact count in check\_nine.py leaves one representative per nonfixed two-element orbit. This is an upper bound on the independent sign comparisons. It does not assert independence between different orbits.
+
+
+
+\subsection{Removing most slope-two tests}
+
+We improve the bound from \S6 without using a pair formula in degree eight as an input. In this section write
+\begin{equation*}
+ r_n(V)=W_{T_n}(D|_{T_n}\otimes V).
+\end{equation*}
+For an irreducible $V$ of slope at least $4/3$ this is a sign invariant under twisting by any character of slope at most one. To see the assertion for linear digits, take the weak auxiliary degree in Mixed divisible by $12$ and by $2n,3n$ for all needed $n$ (for example $72$). The proof of \S1 gives $r_n(V\xi_a)r_n(V\xi_b)=1$ for distinct digits, also after unramified restriction since purity suffices. For a field with two residues use degrees two and three for the square, then the binary product for the ratio. The argument and the label $A$ are independent of this enlargement, since (M2) recovers the coefficients through four from the same octic factors. Unramified twists cancel directly.
+
+For tame twists use \href{https://publications.ias.edu/sites/default/files/Number43.pdf#page=23}{Deligne--Henniart, Theorem 4.9, p. 111}. For two dimension-zero classes with largest breaks $b_1,b_2$ this gives trivial epsilon factor for their product against a pure test of slope $y>b_1+b_2$ when $b_1,b_2\ge0$. Here take $D|_{T_n}$ and $\tau-1$ with $\tau$ tame, using $9/8+0<4/3$. The same theorem gives
+\begin{equation*}
+ r_n(\eta S)=r_n(\eta)^{\dim S}
+\end{equation*}
+for a line $\eta$ of break two and a lower representation $S$ of rank at most four of slopes below one. Indeed the slopes are at most $3/4$ by integrality and $9/8+3/4<2$. Use $S-\dim S$ as the second virtual slot. The assertion extends through slope one by decomposing into unramified digit orbits, removing the linear digit twist by the first paragraph, and using induction in dimension zero and the unramified power law in (Q2).
+
+For a pure test of slope two first take its nonzero top digit orbit of length $n$. Write it as induction from $T_n$ of $\eta S$, where $\eta$ is a line of break two with the digit and $S$ has slopes below two and rank $m/n$. Here is a justification for this use of digits beyond one. On the last group choose a weight and its stabilizer in the Weil group. Wild inertia belongs to the stabilizer by the last-group commutator formula. Over its tame field, of ramification index $e$, the last break is $2e$. Include the conjugates of all break-two digit lines over its unramified part in the common quotient, choosing any extensions of the characters on $U^2/U^3$. This adds no higher break. As in Smaller \S2, the Frobenius of the stabilizer has at most as many fixed characters on the additive last group as the size of its residue field. The digit lines already supply this number because differences of distinct digits keep break $2e$ under tame restriction. The chosen weight is therefore the restriction of a digit line. It is fixed by inertia and has exactly its residue orbit under Frobenius. Clifford theory gives the asserted decomposition. The same argument works if the weight is first inflated to the enlarged quotient since the last group maps onto the original last group.
+
+For $S$ of slope at most one only the line signs remain. They depend only on the digit, and Frobenius conjugate digits give equal answers. There are $1,1,2,3$ nonzero digit orbits of degrees $1,2,3,4$, hence at most seven signs in total. For higher $S$ there are the following possibilities.
+
+\begin{itemize}
+\item At $n=1$ the ranks two through four have possible Swans $3$ in rank two, $4,5$ in rank three, and $5,6,7$ in rank four. Translation by the fixed line $\eta$ identifies these unramified families with their slope-two images and respects twisting by $\xi$. The fixed cases are already handled. The nonfixed pairs of \S6 give $1+12+68=81$ representatives.
+\item At $n=2$ the only higher residual case has rank two and Swan three over the residue field of order four. The count is $144$. The four digit twists of break at most one and the three tame characters act on these families. Tame twists with nontrivial residue character cannot fix a family even after a digit twist, by the square of the tame character on determinants. Any nonidentity stabilizer therefore gives a ramified quadratic self-twist up to an unramified sign. The comparison of \S5 now applies directly over $T_2$ with the specified digit $b\ne0$. For the twisted quadratic replace $-1/2+[a]$ in that argument by $-[b]/2+[a]$, start from $u_b$, and choose $a$ of trace one. The same precision proof gives the restriction of $D$ over this field and (Q3) after induction all the way to $F_0$. At least $36$ of the $144$ families are fixed by the single digit $1$, by \S6 with $q=4,m=2,w=3$. The remaining free orbits therefore number at most $(144-36)/12=9$. There is only one quadratic orbit of leading digits.
+\item For $n=3,4$ the residual is a line and has integral break below two.
+\end{itemize}
+
+This bounds the entire slope-two group by $7+81+9=97$ signs. The other test slopes contribute at most $177$ by \S6. Thus \emph{274 test representatives suffice per octic} for the remaining direct comparison. None of these estimates assumes that every representative is needed.
+
+
+
+\subsection{Reducing the number of octic rows}
+
+The label matching commutes with the twist by $\xi$. Indeed moving it to any probe or the standard test keeps its slope at most one. The comparison there and separation on the split side give $\Pi_{X\xi}=\Pi_X\xi$. For each high test, moving $\xi$ between the two slots now identifies the discrepancies for $X$ and $X\xi$, by the sign invariance in \S4.
+
+Exactly $16$ of the $256$ octic families are fixed. The stabilizer is unramified-trivial since eight and nine are coprime. If $X\xi\simeq X\nu_z$, squaring gives $z=\pm1$. The two possibilities are disjoint. In each case the associated ramified quadratic induction has rank-four upper datum of Swan five. Every such datum is regular since an invariant datum would extend to rank four and slope $9/8$, contrary to integrality. The count per character is $2(4\cdot16)/2=64$ prime-centered entries by the same determinant counting as in \S6. Dividing the $128$ entries by eight gives the stated number of families.
+
+These fixed octics admit a full independent comparison. If $X=\operatorname{Ind}_{B/F}\alpha$ use the analytic induction of the rank-four partner of $\alpha$. It is supercuspidal by regularity. The mixed projection identity for this \emph{ramified} quadratic extension is \href{https://www.numdam.org/item/10.1016/s0012-9593%2898%2980106-7.pdf#page=8}{Bushnell--Henniart--Kutzko \S\S2.5--2.6(c), Appendix A}. Their hypothesis here is cyclicity in characteristic zero. The argument identifying lower base change in Induction, characteristic zero works without a change in the order of the ranks for this quadratic extension. In each degree use the actual induction constant $\lambda_{B/F}^{ab}$ and the trace character, rather than its unramified specialization. Both the arithmetic and analytic projection identities carry this same factor, so the comparison in lower ranks cancels it. In particular regularity and the cyclic extension of invariant data, together with lower converse, give restriction compatibility through degree four. Hence the induced partner has the required pair factors by the full lower pair laws. Agreement through level one identifies it with the constructed partner. This step uses no prior compatibility in degree eight.
+
+The remaining bound is therefore $120$ pairs of octic families times at most $274$ test representatives, at most $32,880$ signs. This is a sufficient set of direct identities. We claim no lower bound and do not evaluate the remaining signs here. If the established rank-eight correspondence is used, agreement on the five separating tests identifies every constructed partner with the established one, giving every sign by implication. This last argument is separate from the direct proof.
+
+
+
+\subsection{Cyclotomic orbits and the last count}
+
+We can further reduce the rows using Galois conjugation on the arithmetic side alone. For a finite-image virtual class $U$ of dimension zero, conductor zero and trivial determinant, the exact identity is
+\begin{equation*}
+ \sigma W(U,\psi)=W(\sigma U,\psi).
+\end{equation*}
+Here conductor means the Artin conductor, allowing negative coefficients. To justify the identity, first write $U$ as an integral combination of inductions of differences of a line and the trivial line. Indeed apply Brauer induction to the trivial character and tensor with $U$. On each elementary subgroup this leaves a class of rank zero. Elementary groups are nilpotent, so their irreducibles are monomial. For a permutation term subtract its dimension along a subnormal chain with cyclic prime steps. Each step is a sum of character differences by the cyclic regular representation. Transitivity gives the asserted expression.
+
+Use induction in dimension zero. On each field the ratio of the two line factors is a finite Tate sum times character values, with normalization the inverse square root of the residue size to the conductor difference. This holds also for an unramified line by the unramified twist rule. The product of the normalizing powers is one, since the conductor of an induced difference is the residue degree times the upstairs conductor difference. Thus there is no square-root ambiguity under $\sigma$. Conjugating replaces $\psi$ by a unit multiple, which drops out by the determinant condition. This proves the identity.
+
+Apply it first to $X(P_d-\dim P_d)$ with a prime-one unramified induction of a line digit, as in Arithmetic (4). Its determinant is trivial since the probe determinant is quadratic or trivial and $X$ has dimension eight. Its conductor is zero by unequal slopes. The probe is rational as a representation induced from a sign, and its prime determinant is a sign. Consequently
+\begin{equation*}
+ H_{\sigma X}=H_X^b,\qquad b\in(\mathbf Z/16)^\times
+\end{equation*}
+when $\sigma$ acts with exponent $b$ on the sixteenth roots. Every such exponent occurs. In particular $A$ is unchanged. Apply the same identity to $D\otimes Y$ and, at the exceptional quartic, to $4(\xi-1)\otimes Y$. These meet all three hypotheses. Conjugating a centered probe summand of $L_A$ can introduce an unramified change of prime scalar with its rank-th power one. The product against $Y$ is unchanged since its Swan exponent is that rank times $w$. Thus the discrepancy sign is preserved under simultaneous conjugation of $X,Y$. The test sets are closed under conjugation, so it is enough to prove the full list for one row per orbit.
+
+Twisting the octic by $\xi$ acts on labels by
+\begin{equation*}
+ H_{X\xi}(f)=H_X\big(f(u/(1+u))\big).
+\end{equation*}
+Indeed the twist adds one to every geometric digit. Dividing by the new standard power removes a factor $(1+u)$ per digit, giving precisely the substitution. This also applies when the resulting digit is zero. This involution commutes with all the odd powers. The four probes and primitivity determine its effect. Enumerating these operations in check\_nine.py, the $240$ nonfixed entries form eight orbits of size two, twelve of size four, six of size eight and eight of size sixteen. There are $34$ rows left.
+
+We also sharpen the free-orbit estimate over the quadratic residue extension in \S7. Each of the three nonzero digit twists fixes $36$ of the $144$ families. Any two fixed sets intersect in the common fixed set of all three. In this intersection the unramified signs on the digit self-twists form a homomorphism from the additive group of $\mathbf F_4$ to the two signs, because the unramified stabilizer is trivial. There are four homomorphisms. For a given one, take intertwiners of two independent self-twists and rescale them to involutions. Both have trace zero by conjugation against an element where the corresponding character is negative. Their commutator is scalar by irreducibility. They anticommute, since two commuting traceless involutions in dimension two are proportional, incompatible with distinct twists. After choosing an eigenbasis and a diagonal rescaling we get $\operatorname{diag}(1,-1)$ and the exchange matrix. Conjugation on these two generators determines the entire projective representation, since their common centralizer is scalar. Thus two linear lifts differ by a character. Its break is at most one since the two lifts have slope $3/2$. Modulo unramified twist there are twelve such characters, and the four self-twists identify at least four per family. The common intersection therefore has size at most $4\cdot3=12$. The union has size at least $3\cdot36-2\cdot12=84$. The remaining free orbits number at most five.
+
+Combining the reductions, $34(177+81+7+5)=9,180$ sign comparisons suffice. This bound measures the unproved arithmetic identities in this approach. It gives no evidence that any of the signs are negative.

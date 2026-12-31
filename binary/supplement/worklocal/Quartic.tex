@@ -1,0 +1,148 @@
+\section{The remaining quartics by induction from a field of different exponent four}\label{sec:oddquartic}
+
+We now treat the odd values of $h$ in Section~\ref{sec:translations}. We keep $F=\Q_2$ and the conventions of Signs. The comparison here uses only the arithmetic transport, the equal-characteristic identities and the normalized twist theorem. In particular we need no comparison of automorphic inductions.
+
+\begin{proposition}\label{prop:quarticall}
+For every irreducible quartic $Y$ of Swan five and every centered octic $X$ of Swan nine we have
+\[
+             \mathcal R(Y)=H(g_4)J_Y(g_4).
+\]
+\end{proposition}
+
+\subsection{The eight odd families}
+Let $B=F(b)$ with
+\[
+                   b^4=-2(1+b).
+\]
+This Eisenstein extension has different exponent four by differentiation. For a second root $b'$ the difference $a=b'-b$ satisfies
+\[
+             a^3+4ba^2+6b^2a+4b^3+2=0.
+\]
+Thus $v_F(a)=1/3$ with $v_F(2)=1$. In particular $E=F(b,b')$ is totally ramified of degree twelve, tame cubic over each of the two quartics. The action on the four roots is doubly transitive. Its permutation character is the trivial character plus an irreducible of dimension three, of Swan one by the conductor--discriminant formula. Consequently the splitting field $J/F$ has only the positive break $1/3$, and $\Psi_{B/F}(s)=4s-1$ above that break. The discriminant of the polynomial is $16\cdot101$. Its square class gives the unramified quadratic extension since $101\equiv5\bmod 8$. Hence the inertia image is $A_4$ (its order is divisible by twelve) and the full group is $S_4$.
+
+For any line $\eta$ of break four on $B$, induction to $F$ gives an irreducible quartic of Swan five. Indeed the upper group at $5/4$ fixes the four cosets, acting nontrivially in every line, and the higher groups act trivially. Each constituent therefore has dimension divisible by four by integrality of Swan. The determinant is nontrivial at $1+2$ by the unramified permutation sign and $\eta(1+2)=-1$.
+
+We check that distinct line families induce distinct families. Choose primes $\pi,\rho$ of $E$ with $\pi^3=b$ and $\rho^3=b'$ using bijectivity of cubing on the units. Since $v_E(b'-b)=4$ and the residue field has order two, we have $\rho/\pi\equiv1+\pi\bmod\pi^2$. A line of break four pulled back from $B$ takes value one at $1+\pi^{11}$, whose norm is $1+b^{11}$. On the other hand
+\[
+  1+\pi^{11}\equiv (1+\rho^{11})(1+\rho^{12})\pmod{\rho^{13}}.
+\]
+The norms of these last factors to $F(b')$ are $1+(b')^{11}$ and $(1+(b')^4)^3$. Every line of break four from that field therefore gives value $-1$ on the original unit, since its restriction has break twelve. This excludes every off-diagonal intertwiner in Mackey's formula. The diagonal term identifies the lines up to unramified twist, and unramified twists of $B$ come from $F$. There are eight such families, by counting characters of $U_B^1/U_B^5$ nontrivial on the last grade.
+
+These are exactly the families with odd $h$. Indeed for counting we can put all the centered quartics in one quotient in Mixed \S3, as in Signs \S2. The last upper break over the auxiliary field is at most $1+q/4$. The matching is injective on unramified families by preservation of inertia and the irreducibility on inertia. The determinant of a centered quartic is either trivial or $\xi_1$ by the integral break bound, so its digit is preserved by the matching on the auxiliary field. In equal characteristic the proof of Arithmetic (5) with rank four and Swan five gives
+\[
+                    (\det Y_0)(1+t_0)=K'(g_4)=(-1)^h.
+\]
+Indeed the stationary polynomial of degree at most two in the Tate sum of the transformed line has linear coefficient determined by $K'(g_4)$. Twisting the line by the binary digit multiplies the sum by this sign, which is the determinant reading by Arithmetic (3) and involution. Fourier inversion gives at most eight unramified families with this sign negative, from the four odd exponents and the two choices at $g_3$. This proves the claim.
+
+\subsection{Transporting the inducing field}
+For this comparison we use the auxiliary field $K$ of Mixed \S2 with $f$ divisible by twelve and $q=2^f$. Put $T=KJ$. The extension $T/K$ is totally ramified of degree twelve. Indeed $K$ contains the unramified quadratic field and the group $A_4$ has no nontrivial quotient of $2$-power order. After adjoining the constants of $K$ the totally ramified fields with groups $A_4$ and $\F_q^+$ remain disjoint, and their compositum is totally ramified since the two groups have no common nontrivial quotient. More explicitly the inertia image projects onto both groups and hence is their full product. The positive jump $1/3$ of $J$ stays $1/3$ over $K$, since $\Psi_{K/F}$ is the identity up to one. Thus
+\[
+       \Psi_{T/K}(s)=12s-3\quad(s\ge1/3).
+\]
+The corresponding quartic in equal characteristic has equation $b_0^4=t_0(1+b_0)$. The same root-difference and different calculations give the same positive break and change of index. In fact the differences of the roots there are the cube roots of $t_0$.
+
+First apply the construction in Mixed \S3 to $T$ over $K$. Put $L=1+q/2$. We have corresponding top triples of length $12q$ and agreement of the actions to length
+\[
+                       L_T=12L-3 .
+\]
+Use valuations on $T,T_0$ extending $v_F,v_{F_0}$, so length $12q$ means absolute precision one. We show that the prime $b$ can be matched with an actual root $b_0$ with \emph{relative} precision $7/8$. The proof needs more than mere congruence of the prime modulo absolute precision one.
+
+Write $z$ for the prime of $K$ in Mixed and put
+\[
+       w=z^{q/4}/b=1+c,\qquad
+       w^4+z^{q/4}w^3=1-z^{q-1}.
+\]
+Here $z^q=-2(1-z^{q-1})$. The residue of $w$ is one, and the equation gives $v(c)=1/16$. In the expansion of $(1+c)^4$ the omitted terms $4c+6c^2+4c^3$ have valuation at least $9/8$. Choose $C\in T_0$ matching $c$ modulo absolute precision one. We claim
+\begin{equation}\label{eq:quarticprecision}
+ v\big(C^4+z_0^{q/4}(1+C)^3+z_0^{q-1}\big)\ge9/8 .
+\end{equation}
+To see the precision, divide the expanded equation by a matched prime of $T$ to the power $3q$, of valuation $1/4$. The three displayed terms before division all have valuation at least $1/4$. Transport the quotients in the truncated ring to precision $7/8$. This works for $z$ by the matched prime modules over $K$. For $c^4$, the unit obtained from $c$ by removing its prime power is known to precision $1-1/16>7/8$. Thus the quotients match with the stated accuracy. Multiplication back proves \eqref{eq:quarticprecision}.
+
+The derivative in $C$ has valuation $1/4$. Hensel's lemma gives a root $C_0$ in $T_0$ with $v(C_0-C)\ge7/8$. Hence
+\[
+                   b_0=z_0^{q/4}/(1+C_0)
+\]
+is a root of the required quartic and the units obtained from $b,b_0$ by removing their prime powers match to precision $7/8$. The action agreement on $T$ is of relative precision $L_T/(12q)>1/2$. This identifies the stabilizer of $b$ with that of $b_0$, since distinct roots have relative distance of valuation $1/3-1/4=1/12$. In particular $T_0$ contains the splitting field of this quartic, and the subgroup over $B$ corresponds to the subgroup over $B_0=F_0(b_0)$.
+
+\subsection{Compatibility at the last lower group}
+Now take $M$ to be the compositum of $T$ and the field of the centered octic $X$. We may include any needed unramified constants for the probes. The last upper break is $9/8$. To retain the subgroup just identified, carry out the lift of Mixed \S3 over $T$ in the second step. Concretely we match an Eisenstein equation of a prime $\beta$ of $M$ over the maximal unramified part over $T$, using the length-$12q$ triples of $T,T_0$. The last upper break over $T$ is $12(1+q/8)-3<L_T$. The same nearest-root argument as in Mixed \S3, now with base action precision $L_T$, lifts the action over $T_0$ and gives agreement on the prime through length
+\[
+       \Psi_{M/T}(L_T)=\Psi_{M/K}(L).
+\]
+This is precisely the precision used in Mixed \S4. The matched triples at the top have length $e(M/F)$, and their prime modules still match $z,z_0$ by composition. The upper filtration above one corresponds by restriction to $T$ and the identical index changes for $T,T_0$. Thus Mixed \S\S4--6 apply to this lift with the same weak quadratic fields and give the original octic readings. We use the unadjusted $X_0$, as in Signs \S1. In particular the first-digit correction (M2) leaves both $A$ and $H(g_4)$ unchanged.
+
+Put $D'=e(M/B)$, with $\beta_0$ the matched prime of $M_0$. We have proved that the units
+\[
+                    b/\beta^{D'},\quad b_0/\beta_0^{D'}
+\]
+agree modulo exponent $(7/2)D'$, by the relative precision $7/8$ above and composition of the prime modules. The last upper break over $B$ is $7/2$. To compare the ordinary length-four transfer over $B$ with the lift above, take an Eisenstein equation of $\beta$ over the maximal unramified part of $B$ in $M$. Its ordinary matched equation $Q_0$ over the unramified part of $B_0$ satisfies
+\[
+                   v_{M_0}\big(Q_0(\beta_0)\big)\ge(9/2)D'.
+\]
+Indeed division by $\beta^{D'}$ leaves precisely the preceding unit comparison, with coefficient units known to length four as in Mixed \S4.
+
+We are at equality in the last-contact calculation of Signs \S2. The last lower group is central of order two, since it acts faithfully on $X$ and trivially on $T$, and inertia acts irreducibly on $X$. More explicitly the wild group centralizes this last elementary abelian group and the orbit of its weights under inertia has odd order dividing eight. Thus the last group acts by a single scalar character. It lies in the subgroup over $B$ and has the same last lower index $\ell$ there. Both action precisions exceed $\ell$, since the semilinear one is $\Psi_{M/K}(L)$ and the ordinary one is $\Psi_{M/B}(4)$. The different formula gives
+\[
+                  (9/2)D'-\operatorname{diff}_{M/B}=1+\ell .
+\]
+Consequently the argument of Signs \S2 applies with $(9/2)D'$ in place of $(5/2)D'$. In the notation of that argument, the residual polynomial at contact $1+\ell$ has simple roots, and the agreement on inertia uses $\chi(g)^\ell=1$ from centrality. Over the common unramified enlargement the two actions therefore coincide on inertia and differ at most by a homomorphism into the last group. The ordinary transfer of $X|_B$ is $X_0|_{B_0}$ up to an unramified sign. On all lower probes, including $\xi$, the actions agree exactly.
+
+\subsection{The high line}
+\begin{proof}[Proof of Proposition~\ref{prop:quarticall}]
+Section~\ref{sec:translations} settles the even values of $h$. For the remaining families write $Y=\Ind_{B/F}\eta$. Its unramified shift is immaterial. Match $\eta$ on $U_B^1/U_B^5$ with $\eta_0$ on $U_{B_0}^1/U_{B_0}^5$ using the length-four triples. This is the match of the last four digits of a break-four line, not a transfer of that line as a representation below break four. Put $Z=\Ind_{B_0/F_0}\eta_0$. The same slope calculation as over $F$ gives an irreducible quartic of Swan five.
+
+Induction in dimension zero followed by the normalized twist theorem of \cite[Th.~1.1]{I} at length four, as in Arithmetic \S5, gives
+\[
+ \mathcal R(Y)=W_B(D|_B\otimes\eta)
+       =W_{B_0}(D_0|_{B_0}\otimes\eta_0)=W_{F_0}(D_0 Z).
+\]
+Indeed the low virtual class has rank zero, determinant one and breaks at most $7/2<4$. The unramified sign on the octic has even exponent against the high line, since the rank is eight and the Swan is $32$. The optional sign adjustment on $X_0$ over $F_0$ likewise has even exponent. Apply the identical argument to $4(\xi-\one)$ in place of $D$ to obtain
+\[
+                 J_Y(g_4)=H_Z(g_4)
+\]
+by Arithmetic (3) and $g_4=g_1^4$. Finally Arithmetic (6) gives
+$W_{F_0}(D_0 Z)=H(g_4)H_Z(g_4)$, proving the assertion.
+\end{proof}
+
+\subsection{All higher lines on the same quartic field}
+
+\begin{corollary}\label{cor:quartichigh}
+Let $\eta$ have integral break $j\ge5$ on $B$. With multiplicative interpretation for sums we have
+\[
+                W_F\big(D\otimes\Ind_{B/F}\eta\big)=1 .
+\]
+For $j=5,6,7,8$ the numbers of distinct irreducible unramified families so obtained are $16,32,62,128$, respectively.
+\end{corollary}
+\begin{proof}
+Keep the preceding comparison over $B$ and now match the high line on $U_B^{j-3}/U_B^{j+1}$. The normalized twist theorem at length four applies without a change in the low class. The possible unramified sign still disappears since the new Swan is $8j$. Every constituent of $\Ind_{B_0/F_0}\eta_0$ has slope $(j+1)/4\ge3/2$ by the same calculation on the upper groups. Thus (Q3) gives the assertion.
+
+For completeness we give the Mackey calculation for all positive line breaks on $B$. Write $N(j)$ for the number of unramified line families of break $j$ with irreducible induction. We also verify that distinct such families have distinct induced families. For even $j\ge2$ use $1+\pi^{3j-1}$ in the preceding argument. Since $3j-1$ is odd, the additional factor in the $\rho$ coordinates is $1+\rho^{3j}$ modulo $\rho^{3j+1}$. Its norm is $(1+(b')^j)^3$, and all other factors give the same value one on both sides. This proves irreducibility and distinctness, giving $N(j)=2^{j-1}$.
+
+For odd breaks put $s=\pi/\rho$. Dividing the cubic difference equation for $b-b'$ by $\rho^{12}$ and using $2=-\rho^{12}/(1+\rho^3)$ gives
+\[
+ \frac{b-b'}{\rho^4}\equiv1\pmod{\rho^3},\qquad
+ s^3\equiv1+\rho\pmod{\rho^4}.
+\]
+Cubing the unit $1+\rho+\rho^2+\rho^3$ shows that it equals $s$ modulo $\rho^4$.
+For $j\equiv1\bmod4$, $j\ge5$, the integer $3j-2$ is one modulo four. Hence
+\[
+ 1+\pi^{3j-2}\equiv
+ (1+\rho^{3j-2})(1+\rho^{3j-1})(1+\rho^{3j})
+                     \pmod{\rho^{3j+1}} .
+\]
+The norm of $1+\rho^i$ is $1+(b')^i$ when $3\nmid i$. The first two factors are therefore invisible to the line and the third contributes $-1$. On the $\pi$ side the value is one. This again gives $N(j)=2^{j-1}$.
+
+For $j=1$ there is only one line family, and we test the off-diagonal term for a line against its own conjugate. The norms of $\pi,\rho$ in their respective cubic extensions are $b,b'$. Since $s\equiv(1+\rho)(1+\rho^2)\bmod\rho^4$, the conjugate line pulled back to $E$ takes value $-1$ on $s$. The two restrictions therefore take opposite values on $\pi$. Mackey's formula proves irreducibility, giving $N(1)=1$.
+
+For $j\equiv3\bmod4$ choose a ground line of break $(j+1)/4$. Its pullback to $B$ has break $j$. Dividing the inducing line by this pullback bijects break-$j$ families with all families of strictly smaller break, since the last nonzero digit is unique. Induction changes by the common ground twist. Unramified lines induce reducibly, and distinct positive inducing breaks give distinct slopes $(i+1)/4$ for $i\ge1$. By induction we obtain distinctness and
+\[
+                N(j)=\sum_{1\le i<j} N(i).
+\]
+In particular $N(3)=3$ and $N(7)=1+2+3+8+16+32=62$. This accounts for the possible reducibilities in the stated range.
+\end{proof}
+
+\subsection{Effect on the direct count}
+For $j=4,5,6,8$ the binary digit twist permutes the induced families freely in pairs. Indeed it restricts to break three on $B$, preserving the higher break, and the inducing lines are distinguished up to unramified twist. Among the $177$ representatives of Signs \S7 outside slope two, the quartic comparison removes all six of Swan five and the corollary removes $8,16,64$ of Swans six, seven and nine. This leaves at most $83$. In the group of $81$ higher residual representatives at slope two take the common ground line of break two. Twisting the induced families of Swans five, six and seven by it gives inductions from lines of break seven, so we can remove $4+8+16=28$ more representatives there. We have used only the odd-$h$ inductions in the Swan-five part of this last subtraction. The other slope-two bounds in Signs \S9 are unchanged. Before any further reductions, the new upper bound per octic is therefore
+\[
+                         83+53+7+5=148 .
+\]

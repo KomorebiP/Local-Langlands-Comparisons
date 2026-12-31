@@ -1,0 +1,30 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node at (36,1) {$R_E(d)$};
+\node at (296,1) {$H_F(P_{d,8})$};
+\draw[draw=rust,densely dashed,<->,line width=.85pt] (61,1)--(260,1);
+\node[fill=white,inner xsep=6pt,text=rust] at (160,1) {recover by $5^2\equiv1\pmod 8$};
+\foreach \x in {36,296}{
+ \draw[stroke,->] (\x,-9)--(\x,-48);
+ \node[fill=white,inner sep=2pt] at (\x,-28) {$z\mapsto z^5$};
+}
+\node[heading] at (166,-27) {Three quadratic norms};
+\foreach \x/\f/\j in {36/40/1,123/20/2,209/10/4,296/5/8}{
+ \node at (\x,-59) {$H_{F_{\f}}(P_{\j})$};
+}
+\foreach \x in {36,122.5,209}{
+ \draw[->,draw=tealfig,line width=1pt] (\x+27,-59)--(\x+59,-59);
+}
+\draw[fine] (3,-74)--(327,-74);
+\node at (36,-87) {$P_1=1+dT$};
+\node at (166,-87) {$0,\ 5,\ 2,\ 7,\ 4,\ 1,\ 6,\ 3$};
+\node[heading] at (166,-101) {Frobenius indices};
+\node at (296,-87) {$P_8=P_{d,8}$};
+\end{tikzpicture}
+\caption{Descent after adjoining constants of degree five.
+Here $E=F_8$. Each $P_{2j}$ is the residue norm of $P_j$
+at the next step. Frobenius over $F_5$ visits every binary
+conjugate of $d$. The lower row gives equality of fifth powers,
+so the two original values agree in $\mu_8$.}\label{fig:tower}
+\end{figure}

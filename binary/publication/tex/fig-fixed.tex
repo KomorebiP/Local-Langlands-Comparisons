@@ -1,0 +1,33 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading] at (58,23) {Upper fixed line};
+\node[heading] at (263,23) {Lower fixed line};
+\foreach \x in {0,205}{
+ \draw[stroke] (\x,0)--(\x+116,0);
+ \foreach \j in {1,...,6,10,11,12}{
+  \fill[marine] (\x+9*\j,0) circle (1.45pt);
+ }
+ \node[fill=white] at (\x+72,0) {$\cdots$};
+}
+\draw[draw=rust,line width=2pt] (9,0)--(9,15);
+\fill[rust] (9,15) circle (2pt);
+\node[text=rust,anchor=west] at (13,11) {$1$};
+\foreach \j in {1,...,6,10,11,12}{
+ \draw[draw=tealfig,line width=1.6pt] (205+9*\j,0)--(205+9*\j,10);
+ \fill[tealfig] (205+9*\j,10) circle (1.75pt);
+}
+
+\draw[draw=tealfig,line width=.8pt,<->] (127,0)--(194,0);
+\node at (160,10) {$I(S)$};
+\node at (58,-16) {$e_+=\delta_0$};
+\node at (263,-16) {$e_-=2^{-6}\sum_x\delta_x$};
+\draw[draw=slate,thin] (58,-28)--(58,-33)--(263,-33)--(263,-28);
+\node[fill=white,inner xsep=5pt] at (160,-33) {$\langle e_+,e_-\rangle=2^{-6}$};
+\end{tikzpicture}
+\caption{In the orthonormal basis given by the lower orbit of
+$e_+$, the upper fixed vector has a single nonzero entry. The lower
+fixed vector is uniform on all $2^{12}$ entries. Each panel uses its
+own vertical scale. Positive overlap fixes the relative phase when
+$S$ exchanges the two lines.}\label{fig:fixed}
+\end{figure}

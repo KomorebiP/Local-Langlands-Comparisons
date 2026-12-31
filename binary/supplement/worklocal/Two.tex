@@ -1,0 +1,103 @@
+\section{Rank two after odd unramified restriction}\label{sec:two-local}
+
+Here $T_n/\Q_2$ is unramified of degree $n$. We use the virtual octic
+difference $D$ of Signs and put
+\[
+ r_n(U)=W_{T_n}(D|_{T_n}\otimes U).
+\]
+For a pure $U$ of slope at least $4/3$, Signs \S\S1 and 7 give
+$r_n(U)^2=1$. Also $r_{an}(U|_{T_{an}})=r_n(U)^a$ by induction in
+dimension zero and vanishing of the virtual Swan conductor.
+
+\begin{lemma}\label{lem:quadratic-twist}
+Every irreducible rank-two representation $V$ of $W_{T_n}$ of Swan
+three acquires a ramified quadratic self-twist of break one over an
+unramified extension of degree one or three.
+\end{lemma}
+\begin{proof}
+An unramified change makes the image finite. Inertia acts irreducibly
+by coprimality of rank and Swan, and wild inertia acts irreducibly
+since the tame orbit length is odd and tame inertia is procyclic.
+Let $P$ be the projective wild image. It is a nontrivial finite
+two-group. For a central element of $P$, a lift $J$ commutes with
+the wild image up to scalars in $\{1,-1\}$ by determinants. Thus
+$J^2$ is scalar by Schur's lemma. This embeds $Z(P)$ into the group
+of sign characters of wild inertia via the commutator, and distinct
+elements yield independent eigenlines in the four-dimensional
+endomorphism space. Hence $Z(P)$ has order two or four.
+
+Suppose first that a nonidentity element of $Z(P)$ is fixed by
+inertia. The fixed subspace is stable under Frobenius. In binary
+dimension at most two an automorphism either fixes a nonzero vector
+or has order three. Passing to unramified degree one or three we
+therefore obtain a projective $J$ fixed by the whole Weil group.
+Conjugation on its line gives a quadratic character nontrivial on
+wild inertia, and $J$ intertwines the corresponding twist with $V$.
+The character has integral positive break at most $3/2$, hence one.
+
+Otherwise $Z(P)$ has order four and tame inertia acts by a cycle of
+length three on its nonidentity elements. The projective centralizer
+of this four-group equals the four-group itself. Indeed its two
+independent lifts, rescaled to involutions, anticommute since commuting
+nonscalar involutions in dimension two are projectively equal.
+In a suitable basis they are the diagonal sign matrix and the
+exchange matrix. A projective centralizer can send each lift to
+itself or its negative, with scalar common linear centralizer.
+Thus $P=Z(P)$.
+
+After killing the tame action by tame ramification index three, take
+a further unramified extension large enough to remove the finite
+residue action in the projective quotient. Denote this auxiliary
+field by $L$. In particular the projective image over $L$ is the
+four-group, with a single positive jump $j$ because the original tame
+action is irreducible on it. Its three nontrivial characters have
+break $j\le9/2$. The integer $j$ is odd. Indeed a quadratic
+character of even break $2a<2v_L(2)=6$ is impossible since squaring
+from depth $a$ surjects onto the last digit of depth $2a$.
+Furthermore $3\nmid j$. Over unramified constants one can take
+$L$ by adjoining a cube root of the prime. A tame generator acts on
+the $j$th unit grade by the $j$th power of a cube root of unity.
+The three distinct leading characters remain distinct on that grade,
+since the quotient of any two has break $j$. A trivial action there
+would contradict the cycle of length three. This leaves $j=1$.
+
+Choose a quadratic subfield $B/L$ of the projective extension.
+The projective image over $B$ is cyclic of order two, so the
+restriction is a sum of two lines $\chi,\chi'$ with quotient of
+break one. Both lines have break $2(9/2)-1=8$. The square
+$\chi^2$ has break four, by squaring units at depth four and using
+$v_B(2)=6$. Yet
+\[
+ \chi^2=(\det V)|_B\,(\chi/\chi').
+\]
+The determinant over $T_n$ has break at most one. Its restriction
+to $B$ is either unramified on wild inertia or has break
+$2\cdot3-1=5$. The right side thus has break at most one or exactly
+five. This contradiction excludes the second case.
+\end{proof}
+
+\begin{proposition}\label{prop:quadratic-twist}
+Let $V$ be as in Lemma~\ref{lem:quadratic-twist}. For any line $\eta$
+of break at most two over $T_n$, including the trivial line, we have
+$r_n(V\eta)=1$. The same conclusion holds upon induction to the
+ground field.
+\end{proposition}
+\begin{proof}
+Put $U=V\eta$. Its slope $y$ is $3/2$ or $2$, and a self-twist of
+$V$ is also one of $U$. Take the odd degree $a$ supplied by the
+lemma. Over $T_{an}$ the restriction stays irreducible and is
+induced from a line over the ramified quadratic field cut out by
+the self-twist. This field is $P_{an,d}$ of Mixed \S2 or its
+unramified quadratic twist, with $d\ne0$. Enlarge the auxiliary
+degree in Mixed to a multiple of $12$ and $2an$. For the twisted
+field use the calculation of Signs \S5 with $-[d]/2$ in place
+of $-1/2$ and a residue element of trace one. The compatibility
+for $D$ requires only the strict inequality $5/4<3/2$.
+The inducing line has break $2y-1\ge2$. The length-two descent of
+Signs \S1 applies over this quadratic field by (Q3), since the
+induced equal-characteristic tests have slopes at least $3/2$.
+Induction of the virtual difference gives $r_n(U)^a=1$.
+As $a$ is odd and $r_n(U)^2=1$, we obtain the claim.
+Induction down from $T_n$ preserves the virtual factor in dimension
+zero.
+\end{proof}

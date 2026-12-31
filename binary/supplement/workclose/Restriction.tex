@@ -1,0 +1,288 @@
+\section{Restriction across an arbitrary ramified extension}\label{sec:arbitrary}
+
+We give a different treatment of the arithmetic tests above one.
+It dispenses with the projective-image case division, even over
+$\mathbf Q_2$. The key is to transfer the \emph{restriction of a
+low representation} to a high extension. We never need a correspondence
+of the high extensions as objects of the ground-field category.
+
+Let $F$ have characteristic zero and finite residue field $k$ of
+characteristic $p$. Put $F_0=k((t_0))$. Choose corresponding primes for
+the length-one triples. For a finite separable extension $E/F$ let
+$e=e(E/F)$ and write $\Psi_{E/F}$ for the change of upper index on
+passing to the subgroup. We use absolute groups $G_F$ and inertia $I_F$.
+Two elementary identities we will use are
+\begin{equation}\label{psi}
+ G_E^{\Psi_{E/F}(s)}=G_E\cap G_F^s,\qquad
+ \Psi'_{E/F}(s)=[I_F:I_E G_F^s]\le e\quad(s>0)
+\end{equation}
+away from the finitely many corners for the derivative. For example,
+in a finite Galois closure take the quotient of the derivatives of the
+two inverse Herbrand functions at the common lower index. The lower
+filtration for the subgroup is given by intersection, so the quotient
+is the indicated index, as in \cite[(3.2.1)]{DH}. Passing to larger
+closures gives the absolute identities. In particular $\Psi_{E/F}(1)\le e$.
+
+Fix a prime $s_E$ of $E$ and let $E_0=k_E((s_0))$.
+The expansion of $t$ in powers of $s_E$ with multiplicative
+residue representatives begins at degree $e$. Send $t_0$ to the
+series over $k_E$ with these same coefficients in degrees $e$
+through $2e-1$. Choose the remaining coefficients to make the
+series separable, for example by adding a term of degree $2pe+1$.
+This realizes a finite separable extension $E_0/F_0$ of ramification
+index $e$ and the indicated residue extension. The degree assertion
+follows by successive division using the leading term of $t_0$.
+Since $v_E(p)\ge e$, the primes identify the length-$e$ triples of
+$E$ and $E_0$. In the tensor power of the prime module this
+identification matches $t,t_0$ modulo the ideal of exponent $2e$.
+
+\begin{lemma}[Restriction]\label{rest}
+Let $M/F$ be a finite Galois extension on which $G_F^1$ acts
+trivially, and let $M_0/F_0$ correspond at length one. Under
+Deligne's equivalence at length $e$ for $E,E_0$, the two actions on
+$M,M_0$ obtained by restriction agree, up to a common conjugacy.
+In particular
+\[
+       \Psi_{E/F}(1)=\Psi_{E_0/F_0}(1).
+\]
+There is no restriction on the last permutation break of $E/F$.
+\end{lemma}
+
+\begin{proof}
+Set $T=ME$ and write
+\[
+ d=e(M/F),\quad h=e(T/E),\quad a=e(T/M),\quad D=eh=ad .
+\]
+Then $T/E$ is Galois and is trivial on $G_E^e$ by \eqref{psi}.
+Put $b_M=\Psi_{M/F}(1)$ and $b_T=\Psi_{T/E}(e)$. We first record
+the precision inequality
+\begin{equation}\label{precision}
+                       b_T\ \ge\ a b_M .
+\end{equation}
+Indeed $G_E^{ex}\subseteq G_F^x$ for $x>0$. The order of its
+image on $T$ is the order of its image on $M$, since $T=ME$.
+For a Galois extension of index of ramification $d$ the derivative
+of the inverse Herbrand function is $d$ divided by the order of
+the upper group. Hence
+\[
+ \frac{b_T}{eh}
+ =\int_0^1\frac{dx}{|\operatorname{im}(G_E^{ex}\to\operatorname{Gal}(T/E))|}
+ \ \ge\
+ \int_0^1\frac{dx}{|\operatorname{im}(G_F^x\to\operatorname{Gal}(M/F))|}
+ =\frac{b_M}{d}.
+\]
+
+We recall precisely the close-fields input. For a Galois extension
+allowed at length $c$ of ramification index $r$, one can realize
+the corresponding field by lifting an Eisenstein equation over the
+maximal unramified subfield. The triples of length $rc$ upstairs
+are then identified over the base triples. Their truncation to
+length $\Psi(c)$ is equivariant for the corresponding Galois actions.
+See \cite[\S\S2.4--2.7]{CI}, \cite[\S2.2.5, Remark 2.2.1(ii)]{AV}
+and \cite[Th.~2.8 and Construction 3.4]{Del}.
+We use this only for $M/F$ and $T/E$. Write $T_0/E_0$ for the
+correspondent of the latter. The claim that it contains a compatible
+copy of $M_0$ still needs proof.
+
+We may take $d>1$, since an unramified subfield is tracked by residue
+fields. Let $\pi$ be a prime of $M$ with Eisenstein polynomial $f$
+over its maximal unramified subfield. Use the matched polynomial
+$f_0$ for $M_0$ and its chosen prime $\pi_0$. Work throughout with
+the fixed residue embedding $k_M\subseteq k_T$. The length-$D$
+triple upstairs on $T$ transports $\pi$, of valuation $a$, to a class
+$\beta$ modulo $\mathfrak p_{T_0}^{D+a}$. Here we use the elementary
+identification of the $i$th tensor power of the prime module of
+length $D$ with $\mathfrak p^i/\mathfrak p^{D+i}$. It follows that
+\begin{equation}\label{rootbound}
+                         v_{T_0}(f_0(\beta))\ge 2D .
+\end{equation}
+To see the precision directly, take matched Eisenstein generators
+$\gamma,\gamma_0$ for $T/E,T_0/E_0$ over the unramified parts.
+If $\gamma^h=s_E u(\gamma)$, the coefficients of the unit
+polynomial $u$ match modulo the ideal of exponent $e$ by
+\cite[\S2.5]{CI}. Hence $s_E/\gamma^h$ matches its counterpart
+modulo exponent $D$, and the expansion of $t$ through degree
+$2e-1$ shows that $w=t/\gamma^D$ does too. For $h=1$ we can
+take the base primes themselves. Write $\pi=\gamma^a v$ and
+$f(X)=X^d+t\sum_{i<d} r_i X^i$. Transport the identity
+\[
+ 0=f(\pi)/\gamma^D
+     =v^d+w\sum_{i<d}r_i\gamma^{ai}v^i
+     \pmod{\mathfrak p_T^D}.
+\]
+The $r_i$ are matched on residues, sufficient since $v_T(t)=D$.
+Multiplying back by $\gamma_0^D$ proves \eqref{rootbound} with
+$\beta=\gamma_0^av_0$. No ring identification at length $2D$
+is required.
+
+Let $\ell$ be the last lower inertia index of $M_0$ over its
+unramified base, taking $\ell=0$ in the tame case, and let
+$\mathfrak d$ be its different exponent. The different formula and
+the last affine segment of the Herbrand function give
+\[
+  \mathfrak d+1+\ell=d(1+\varphi(\ell))<2d,\qquad
+  b_M=2d-1-\mathfrak d>\ell .
+\]
+Here $\varphi(\ell)$ is the last upper break. The largest contact
+valuation of distinct roots of $f_0$, in the extended $T_0$
+valuation, is $a(1+\ell)$. Take a root nearest to $\beta$.
+For each other root its distance valuation from $\beta$ is at most
+its contact with that chosen root. The sum of all these other contact
+valuations is $a\mathfrak d$. By \eqref{rootbound} the nearest root
+therefore has distance valuation at least
+\[
+                   2D-a\mathfrak d=a(1+b_M)>a(1+\ell).
+\]
+It is unique and belongs to $T_0$ by Galois invariance.
+Sending $\pi_0$ to it embeds $M_0$ in $T_0$.
+
+To check equivariance let $\sigma\in\operatorname{Gal}(T/E)$,
+$\tau=\sigma|_M$ and use subscripts zero for their correspondents.
+The two residue actions on $k_M$ agree. On the prime, the length-$b_T$
+equivariance for $T$ identifies $\sigma_0\beta$ with the transported
+$\sigma\pi$ modulo $\mathfrak p_{T_0}^{a+b_T}$.
+On the other hand expand $\tau\pi$ in powers of $\pi$ through degree
+$b_M$. The length-$b_M$ equivariance for $M$ gives these same
+coefficients for $\tau_0\pi_0$. Substituting the embedded prime
+gives agreement with transported $\tau\pi$ modulo the ideal of
+exponent $a(1+b_M)$. All retained powers are available since
+$b_M\le d$. By \eqref{precision} the two images of $\pi_0$ agree
+to this latter precision. They are roots of the same residue conjugate
+of $f_0$ and are closer than any two distinct roots. Hence they
+coincide. This proves the assertion about restriction. It also shows
+that $T_0=M_0E_0$, since the action on $M$ of $\operatorname{Gal}(T/E)$
+is faithful.
+
+Finally compare the inertia indices in \eqref{psi} for $0<x<1$.
+The actions of $I_E$ and $I_{E_0}$ correspond on every such finite
+ground quotient. For positive $x$ the index $[I_F:I_E G_F^x]$ is
+finite and is detected on a finite quotient killing $G_F^1$.
+Indeed the subgroup is open in inertia and contains $G_F^1$,
+so one may shrink an open normal subgroup in the ground quotient
+to detect it. Apply the same observation in the reverse direction
+and use preservation of upper numbering on the finite quotients.
+The indices agree. Integration gives the equality at one.
+\end{proof}
+
+
+\section{An arithmetic stability theorem without a test-rank bound}
+
+\begin{lemma}[Induction retaining the last action]\label{last}
+Let $Y$ be a finite-image irreducible Weil representation of break
+$y>1$. In the integral representation group it is a sum with integer
+coefficients of terms $\Ind_{E/F}\eta$, where $\eta$ is a line with
+\[
+                    \operatorname{br}(\eta)>\Psi_{E/F}(1).
+\]
+\end{lemma}
+\begin{proof}
+This is the application of \cite[Prop.~2.2(ii), \S4.5]{DH}.
+We include the argument. In the finite image take the last
+nontrivial ramification group $C$.
+It is abelian, being the final positive lower group. Choose a
+nontrivial weight $\lambda$ of $C$, write $S$ for its stabilizer and
+$U$ for its space in $Y$. Then $Y=\Ind_S^G U$ and $C$ acts on $U$
+by $\lambda$. Apply Brauer induction to the trivial character of
+$S/C$. Pull back to $S$ and tensor by $U$. Each term is induced
+from a subgroup $H\supset C$ with $H/C$ elementary, with inducing
+representation the restriction of $U$ tensored by a character
+trivial on $C$. The quotient $H/\ker\lambda$ is nilpotent, since
+$C/\ker\lambda$ is central and $H/C$ is nilpotent.
+Each irreducible of this quotient is monomial. One can see this by
+taking a noncentral abelian normal subgroup of a faithful nonabelian
+nilpotent image, obtained by lifting a cyclic subgroup in the center
+modulo the center. Its weights have proper stabilizers, and induction
+on the order finishes the proof.
+In a monomial presentation the central subgroup fixes each coordinate
+line and lies in the inducing subgroup. Thus, after inflation, every
+inducing line retains $\lambda$ on $C$. Its preimage in $G_E$ meets
+$G_F^y$ with nontrivial action. Formula \eqref{psi} gives break at
+least $\Psi_{E/F}(y)>\Psi_{E/F}(1)$.
+\end{proof}
+
+\begin{theorem}[Stability across level one]\label{deep}
+Let $F$ be a local field with finite residue field of characteristic
+two. Let $X$ have determinant one and all breaks strictly below one.
+For a Weil representation $Y$ all of whose breaks are strictly
+above one, in any rank, we have
+\[
+       W_F(X\otimes Y)=W_F(Y)^{\dim X},\qquad
+       \Sw(X\otimes Y)=(\dim X)\Sw(Y).
+\]
+Both Euler factors are trivial. We use the normalized line transfer
+of \cite[Th.~1.1]{I} and the geometric Fourier and product formulas.
+\end{theorem}
+\begin{proof}
+Write $n=\dim X$. The conductor and Euler assertions are immediate
+on each slope piece, since $X$ is trivial on the last group of that
+piece. We can take $Y$ irreducible and make its image finite by
+an unramified shift, whose effect cancels by the Swan formula.
+On $X$ work after semisimplification and scale each irreducible
+summand by an unramified character to make its determinant have finite
+order, keeping the product of the twists raised to their respective
+ranks equal to one. For example take the reciprocal of its prime
+determinant and extract a root of its rank. This preserves the total
+determinant and the pair phase. The resulting images are finite since
+a power of Frobenius acts by a scalar on each summand.
+
+First suppose $F$ has equal characteristic. We recall the argument to
+make clear the absence of a rank hypothesis. Use $t=1/x$ and extend
+$X,Y$ from infinity to the punctured line by Katz's retraction
+\cite{Ka}, extending by zero at the origin. Choose a tame sheaf $U$
+on that line with the same germ at zero as $X$, including Frobenius.
+It has determinant one as does $X$. For $A=X-U$ the generic rank is
+zero and the determinant trivial. The product formula on $A\otimes Y$
+reads the quotient in question at infinity by tame twisting,
+and gives one elsewhere.
+
+Use Fourier inversion with shift $[1]$ on both factors. The germ of
+$\widehat A$ at infinity vanishes in the Grothendieck group since
+the germs at zero agree and there is no input slope above one.
+Away from zero $\widehat A$ is lisse of virtual rank zero. The
+transform of $Y$ is lisse at every finite point since a linear
+twist cannot reduce any of its slopes below one. These are the
+stationary phase statements of \cite[Ths.~2(3), 3 and Cor.~7]{K}.
+By inversion $R\Gamma_c(\mathbf A^1,\widehat A)=0$ from the
+vanishing input stalk. Grothendieck--Ogg--Shafarevich therefore gives
+$0=\operatorname{rk}(\widehat A_0)-\Sw_0(\widehat A)$, with
+the actual virtual stalk at zero. Thus the corrected local exponent
+is zero. Its local factor is one by the product formula, since the
+other places contribute one using the affine coordinate differential.
+Tensoring by the lisse germ of $\widehat Y$
+at zero keeps this factor one by the zero exponent. Consequently
+the transformed product gives one. The Tate twist in inversion has
+positive phase. This proves the equal-characteristic case over
+every finite residue extension.
+
+
+Now let $F$ have mixed characteristic and take the length-one
+correspondent $X_0$ with its trivial determinant. By Lemma~\ref{last}
+and induction in dimension zero it suffices to show
+\[
+       W_E\big((X|_E-n)\otimes\eta\big)=1
+       \quad\text{for }\ m=\operatorname{br}(\eta)>\Psi_{E/F}(1).
+\]
+The trace character can be replaced by any nontrivial additive
+character, since this twisted virtual class has rank zero and
+trivial determinant. Apply Lemma~\ref{rest} to the finite quotient
+of $X$. At length $e$ the two restrictions correspond. If $m<e$,
+transfer the line and the product directly by
+\cite[Prop.~2.11]{CI}. If $m\ge e$, choose a line $\eta_0$ matching
+on $U^{m-e+1}/U^{m+1}$ and use \cite[Th.~1.1]{I} over $E,E_0$.
+In both cases the resulting factor is
+\[
+ W_{E_0}\big((X_0|_{E_0}-n)\otimes\eta_0\big)
+  =W_{F_0}\big((X_0-n)\otimes\Ind_{E_0/F_0}\eta_0\big).
+\]
+Every constituent of this induction has break strictly above one.
+Indeed $\eta_0$ has break $m>\Psi_{E_0/F_0}(1)$ by
+Lemma~\ref{rest}. A constituent of slope at most one would restrict
+to breaks at most $\Psi_{E_0/F_0}(1)$, contrary to Frobenius
+reciprocity. The equal-characteristic result gives one.
+\end{proof}
+
+The strict endpoint matters. At level one there can be a nontrivial
+character of the inverse digit polynomial. The preceding argument
+makes no assertion of triviality there. It also makes no assertion
+of a split correspondence for tests of unrestricted rank.
+

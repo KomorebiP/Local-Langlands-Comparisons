@@ -1,0 +1,43 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\node[heading] at (67,20) {Probe exponents at $x=0$};
+\fill[pale] (0,-119) rectangle (120,1);
+\foreach \i in {0,...,7}{
+  \ifodd\i\else\fill[tide] (15*\i,-119) rectangle (15*\i+15,1);\fi
+  \node at (15*\i+7.5,8) {$\i$};
+  \node at (-7,-15*\i-6.5) {$\i$};
+}
+\foreach \i in {0,...,8}{
+ \draw[white,line width=.85pt] (15*\i,-119)--(15*\i,1) (0,1-15*\i)--(120,1-15*\i);
+}
+\foreach \i/\j in {0/0,0/4,2/2,4/0,4/4,6/2,6/6}
+ \fill[marine] (15*\i+7.5,-15*\j-6.5) circle (2.7pt);
+\draw[markstroke,fill=rust] (37.5,-96.5) circle (3.3pt);
+\draw[markstroke] (37.5,-96.5) circle (5.7pt);
+\node[text=rust] at (68,-96.5) {$(2,6)$};
+\node[anchor=west] at (123,8) {$y$};
+\node at (-7,-129) {$z$};
+\draw[fine] (151,24)--(151,-125);
+\node[heading] at (246,20) {Centered roots for $(0,2,6)$};
+\begin{scope}[shift={(246,-57)}]
+ \draw[stroke] (0,0) circle (48pt);
+ \foreach \i in {0,...,63}{
+   \draw[ledger] ({5.625*\i}:46pt)--({5.625*\i}:48pt);
+ }
+ \foreach \i in {0,8,...,56}{
+   \fill[marine] ({5.625*\i}:48pt) circle (2.6pt);
+   \node at ({5.625*\i}:59pt) {$\i$};
+ }
+ \draw[markstroke] (0:48pt) circle (4.3pt);
+ \draw[markstroke,->] (23:35pt) arc[start angle=23,end angle=-22,radius=35pt];
+ \node at (0,0) {$I=0$};
+ \node[note] at (0,-16) {$w\equiv0\bmod8$};
+\end{scope}
+\end{tikzpicture}
+\caption{The inverse at $x=0$. Shading marks even $y$ and dots
+satisfy the remaining test $4\mid y+z$. The circled pair selects
+one character. Under $\W^8=H(A_H)$ it still permits eight exponents
+$w$ on the $64$th roots of unity. A unit increase in the twist index
+moves one marked position clockwise.}\label{fig:decoder}
+\end{figure}

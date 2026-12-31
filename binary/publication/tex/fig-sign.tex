@@ -1,0 +1,29 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+% Only indices not divisible by f belong to the new space.
+\foreach \x/\triple/\num/\den/\val in {0/{(4,1,2)}/{2016-2080}/64/{-1},113/{(2,1,4)}/{1-3}/2/{-1},226/{(2,2,2)}/{136-120}/16/{+1}}{
+ \begin{scope}[shift={(\x,0)}]
+ \node at (51,12) {$\triple$};
+ \node at (51,-66) {$\dfrac{\num}{\den}=\val$};
+ \end{scope}
+}
+\foreach \x in {0,226}{
+ \begin{scope}[shift={(\x,0)}]
+   \draw[draw=tealfig,line width=.95pt,<->] (20,-23) ..controls (27,2) and (75,2).. (82,-23);
+   \node[chip,fill=tealfig] at (19,-31) {$1$};
+   \node[chip,fill=tealfig] at (83,-31) {$3$};
+ \end{scope}
+}
+\foreach \x/\i in {51/2,164/1}{
+ \draw[markstroke,->] (\x-4,-25) ..controls (\x-22,-1) and (\x+22,-1).. (\x+4,-25);
+ \node[chip,fill=rust] at (\x,-31) {$\i$};
+}
+\foreach \x in {107.5,220.5} \draw[fine] (\x,17)--(\x,-80);
+\end{tikzpicture}
+\caption{Opposite Frobenius indices in the reduced sum
+\eqref{tracesum}, grouped by $(f,r,e)$. An arc pairs $1$ and $3$.
+A loop marks the self-paired index that contributes the negative sign.
+Below each diagram we subtract the number of negative terms from the
+number of positive terms and divide by $\sqrt{|V|}$.}\label{fig:sign}
+\end{figure}

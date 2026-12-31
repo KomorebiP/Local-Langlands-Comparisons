@@ -1,0 +1,29 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[paper drawing]
+\foreach \k in {0,100,200,300}{
+ \draw[fine] (18,.36*\k)--(310,.36*\k);
+ \node[note,anchor=east] at (12,.36*\k) {$\k$};
+}
+\fill[marine] (33,113) rectangle (45,120);
+\node[anchor=west] at (51,116) {Rank four};
+\fill[tide,draw=tealfig,line width=.45pt] (33,96) rectangle (45,103);
+\node[anchor=west] at (51,99) {Ranks one to three};
+\foreach \j/\low/\total in {0/4/7,1/4/8,2/6/15,3/8/21,4/33/119,5/33/135,6/45/245,7/61/325}{
+ \begin{scope}[shift={(35+37*\j,0)}]
+   \fill[tide,draw=tealfig,line width=.38pt] (-10,0) rectangle (10,.36*\low);
+   \fill[marine] (-10,.36*\low) rectangle (10,.36*\total);
+   \node at (0,.36*\total+8) {$\total$};
+   \node at (0,-9) {$\j$};
+ \end{scope}
+}
+\draw[stroke] (18,0)--(310,0);
+\node[heading] at (164,-24) {Residual Swan $j$};
+\node[text=white] at (294,70) {$264$};
+\node[text=marine] at (294,10) {$61$};
+\end{tikzpicture}
+\caption{Size of the nested lists of scalar tests, counting one
+representative per unramified family. The jump from $21$ to $119$
+includes $73$ new rank-four tests of Swan four. At $j=7$, rank
+four accounts for $264$ of the $325$ tests. These are sufficient lists.}\label{fig:budget}
+\end{figure}

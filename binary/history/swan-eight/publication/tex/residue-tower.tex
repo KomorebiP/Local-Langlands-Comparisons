@@ -1,0 +1,206 @@
+\section{Descent through a tower of constants}\label{towerfinal}
+
+For each unramified $K/F$ take $H_K$ to be the product of the
+characters \eqref{hdef} for the constituents of $Y|_{W_K}$. All
+constituents have the original positive level $y$. I do not assume
+that any of the chosen parameters $S$ over two fields are lifts of
+each other.
+
+\begin{lemma}[Linear and quadratic calibration]\label{calibrate}
+For all $z\in k$, $R_K(z)=H_K(1+zT)$. For an unramified quadratic
+extension $M/K$ and every $z\in k_M$,
+\begin{equation}\label{qcal}
+       R_M(z)=H_K\big(\norm{k_M/k}(1+zT)\big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $z\ne0$ the linear assertion is Proposition~\ref{spformula}
+with $r=1$ and the smaller character comparison. For $z=0$ both
+values are one. For the quadratic assertion first take $z\notin k$.
+Induction of the virtual line $\xi_z-\id$ after tensoring with the
+test identifies $R_M(z)$ with
+\[
+ \frac{\W_K(Y_K\otimes\Ind_{M/K}\xi_z)}
+      {\W_K(Y_K\otimes\Ind_{M/K}\id)},\qquad Y_K=Y|_{W_K}.
+\]
+The denominator is $(-1)^w\W_K(Y_K)^2$ because the unramified
+shift exponent is the Swan conductor for our additive character.
+The numerator uses exactly the rank-two detector of
+Section~\ref{norminputs}. Proposition~\ref{spformula} supplies the same
+sign, so it cancels. If $z\in k$, the line is a norm pullback and
+the same induction gives $R_M(z)=R_K(z)^2$. This agrees with the
+norm of the repeated linear factor. The proof is multiplicative
+when restriction splits the test.
+\end{proof}
+
+\begin{lemma}[Generation after enlarging constants]\label{large}
+If $|k|>16$, the polynomials $1+xT$ for $x\in k$ generate $J(k)$.
+\end{lemma}
+\begin{proof}
+The additive homomorphism $(p_1,p_3,p_5)$ identifies
+$J(k)/J(k)^2$ with $k^3$ over $\F_2$. Indeed the squares have only
+even degrees and exhaust such polynomials since $k$ is perfect.
+If the three odd logarithmic coefficients vanish, the successive
+odd coefficients of the polynomial vanish by triangularity. The
+quotient has order $|k|^3$.
+
+Suppose a linear functional annihilates every $(x,x^3,x^5)$. By
+trace duality,
+\[
+              \Tr_{k/\F_2}(a x+b x^3+c x^5)=0\quad(x\in k).
+\]
+Polarizing at $x,y$ and using invariance of trace under squaring
+gives
+\[
+       b y^2+(by)^{1/2}+c y^4+(cy)^{1/4}=0
+                       \quad(y\in k)
+\]
+by nondegeneracy in $x$. The fourth power is
+\[
+                 c^4 y^{16}+b^4 y^8+b^2 y^2+c y=0 .
+\]
+The degree bound forces $c=b=0$, then $a=0$ by trace duality.
+Thus the linear factors generate modulo squares. They generate the
+group because it is a finite abelian $2$-group.
+\end{proof}
+
+\begin{corollary}\label{quadraticstep}
+For an unramified quadratic extension $M/K$ with $|k_M|>16$,
+\[
+                 H_M=H_K\circ\norm{k_M/k}.
+\]
+\end{corollary}
+\begin{proof}
+Both sides are characters. Lemma~\ref{calibrate} identifies them on
+the generating set of Lemma~\ref{large}.
+\end{proof}
+
+\subsection{Why the two small residue fields cause no ambiguity}
+The generating-set assertion need not hold over the first fields of
+the binary tower. I use an odd auxiliary degree to bypass both
+of them. Set $L=F_5$, with residue field $l=\F_{32}$. On $J(\F_2)$
+I claim that
+\begin{equation}\label{fifth}
+                         H_L(P)=H_F(P)^5 .
+\end{equation}
+First, if $M/K$ is unramified of degree $j$ and $z\in k$, then
+$R_M(z)=R_K(z)^j$. Indeed the permutation representation splits
+as the sum of the $j$ unramified characters of the cyclic quotient.
+The two twists in the quotient have the same Swan conductor because
+$y>1$, so all unramified multipliers cancel. This proves
+\eqref{fifth} on $1+T$. For $1+T+T^2$ use \eqref{qcal} on $F_2/F$
+and $F_{10}/F_5$. The same $\alpha\in\F_4\setminus\F_2$ is regular
+for both quadratic steps, and $F_{10}/F_2$ has degree five.
+
+It remains to check $1+T^5$. If $y\ne 5/4$ the fifth digit is trivial
+by Lemma~\ref{topdigit}. If $y=5/4$, each constituent over $L$ must
+have dimension divisible by four by Swan integrality. There is thus
+a single constituent. The fifth coefficient of $H_L$ is nonzero.
+Moreover $H_L$ is invariant under squaring the residue coefficients.
+Indeed $R_L(z^2)=R_L(z)$ by conjugation over $F$ and the invariant
+trace character. The linear factors generate over $l$, so this is
+invariance on every polynomial. By trace duality the fifth
+coefficient is fixed by squaring, hence equals one. Its value at
+$1+T^5$ is $(-1)^5=-1$. This is precisely $H_F(1+T^5)^5$.
+
+Finally $1+T$, $1+T+T^2$ and $1+T^5$ generate $J(\F_2)$, since the
+first two multiply to $1+T^3$ and the odd binomials give the cyclic
+decomposition in Theorem~\ref{optimal}. This proves \eqref{fifth}.
+In this step the full group is used, without imposing primitivity.
+
+\begin{proof}[Proof of Theorem~\ref{fullorbit} and Corollary~\ref{quadratic}]
+I apply Corollary~\ref{quadraticstep} at each of the three quadratic
+steps in the tower
+\[
+        F_5\ \subset\ F_{10}\ \subset\ F_{20}\ \subset\ F_{40}.
+\]
+The conjugates of $d\in k_E$ over $l$ run through the eight binary
+conjugates in a permuted order because $5$ is prime to $8$.
+Consequently
+\begin{align*}
+         R_E(d)^5&=R_{F_{40}}(d)=H_{F_{40}}(1+dT)\\
+                 &=H_{F_5}(P_{d,8})=H_F(P_{d,8})^5 .
+\end{align*}
+By linear calibration over $E$, $R_E(d)$ is a value of a
+character of $J(k_E)$. Every such group has exponent dividing eight,
+since $(1+T f)^8=1$ modulo $T^6$. Raising to the fifth power again
+gives $R_E(d)=H_F(P_{d,8})$. This is an equality of normalized
+values before any tame or unramified multipliers are restored.
+
+For clarity, the tame change on $Y_E\xi_d$ is $\tau(t)^w$. To see
+this, apply the smaller comparison over $E$ to the two character
+tests $\xi_d\tau$ and $\xi_d$. By \eqref{spliteq} for $r=1$ the
+ratio is $\tau(v_E)^{-1}$, where $v_E$ is the product of the ordinary
+parameter determinants over the constituents and has valuation
+$-w$. Its class modulo principal units has residue part in
+$\F_2^\times$. Indeed the quotient just obtained is independent of
+the nonzero digit. Conjugate it by the binary Frobenius, sending
+$d$ to $d^2$ and $\tau$ to its conjugate. Arithmetic conjugation
+preserves the quotient. Since all tame characters occur, the class
+of $v_E$ is fixed. The residue part is therefore one.
+
+Induction in dimension zero now gives
+\[
+ \frac{\W_F(X\otimes Y)}{\W_F(Y)^8}
+     =(-1)^{7w}\tau(t)^w R_E(d)=\omega(t)^w H_F(P_{d,8}).
+\]
+Here the sign comes from the product of the eight unramified
+characters in $\Ind_{E/F}\id$. Over the binary ground field,
+$\tau(v)^{-1}=\tau(t)^w$, so \eqref{spliteq} gives the identical
+answer. Equation~\eqref{threenorm} follows from calibration and
+Lemma~\ref{topdigit}. The two levels differ, so the pair has no
+inertia invariants on the arithmetic side and the split initial
+classes are disjoint. The unequal-level conductor formula gives
+Swan $8w$ on both sides. The ordinary conductor is $8m+8w$.
+These equalities give the full epsilon functions by the shift rule.
+Changing the additive character uses the matched determinants.
+The computation at the end of Section~\ref{uppercut} proves the
+quadratic specialization.
+\end{proof}
+
+\subsection{An explicit readout for the table}\label{readout}
+Write $P\equiv1+aT+bT^2+cT^3+d_4T^4+d_5T^5\bmod T^6$.
+I calculate the first three entries in $\F_2$ and the final exponent
+as an integer.
+\[
+      v_3=c+ab,\quad s=d_4+a v_3,\quad
+      v_5=d_5+a s+b v_3,\quad u=a+2b+4s ,
+\]
+where the last expression is an integer. Direct multiplication gives
+$P=(1+T)^u(1+T^3)^{v_3}(1+T^5)^{v_5}$ in $J(\F_2)$. Thus
+\[
+  H_F(P)=R_F(1)^u
+      \big(R_F(1)R_{F_2}(\alpha)\big)^{v_3}
+      (-1)^{v_5\id_{(m,w)=(4,5)}}.
+\]
+For example the mask $283$ means $1+T+T^3+T^4+T^8$.
+It gives $(u,v_3,v_5)=(1,1,0)$ and the quadratic answer
+$-\omega(t)^3q$. The exponents for that digit apply to all
+$255$ tame labels.
+
+\begin{corollary}[Combined range]\label{combined}
+Assume also the lower, level-one and strict upper comparisons of
+\cite{Supplement} for the stated partners. Then every one of the
+$30\cdot255=7,650$ full-digit families has the proposed comparison
+against all tests of ranks one through four, of arbitrary conductor.
+The same conclusion holds for the $360$ tame residual families with
+digit degree four using the determinant-adjusted replacement there.
+\end{corollary}
+\begin{proof}
+For full degree eight, the three other ranges are $y<1$, $y=1$ and
+$y>2$. At $y=1$ a digit of degree eight cannot coincide with any
+test digit of degree at most four. Theorem~\ref{fullorbit} fills
+the entire intervening interval. For degree four and $y>1$ the two
+classes are disjoint. The replacement in \cite{Supplement} gives two
+one-copy factors of degree four with the prescribed determinant
+correction. The proof above works for degree four using just
+$F_5\subset F_{10}\subset F_{20}$, since multiplication by five
+also permutes the four conjugates. The other ranges are those of
+the cited supplements.
+\end{proof}
+
+Together with the $291$ scalar twists and $60$ degree-two tame
+residual families this gives $8,361$ families under the stated
+hypotheses. The remaining $963$ families have wild residuals.
+In Section~\ref{wildsection} I treat the $675$ with a quartic
+digit by retaining the residual character in both integrals.
