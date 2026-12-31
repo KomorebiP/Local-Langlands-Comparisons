@@ -1,0 +1,83 @@
+name: Verify the collection
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proofs:
+    name: ${{ matrix.title }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - title: Papers I, III and IV
+            lean: '4.24.0'
+            digest: b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec
+          - title: Paper II and the tables
+            lean: '4.34.1'
+            digest: 47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4
+    env:
+      LEAN_NUM_THREADS: '2'
+      PYTHONUTF8: '1'
+      VERSION: ${{ matrix.lean }}
+      DIGEST: ${{ matrix.digest }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: research
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify the distribution and the source inventories
+        run: |
+          python3 -B collection/verify.py --inventory-only
+          python3 -B verify_release.py --inventory-only
+          python3 -B companion/check_files.py
+          (cd ../publication && sha256sum -c --quiet SHA256SUMS.txt)
+      - name: Install the pinned Lean release
+        run: |
+          dest="$RUNNER_TEMP/lean"
+          mkdir -p "$dest"
+          cd "$dest"
+          curl --fail --location --retry 3 --silent --show-error \
+            "https://github.com/leanprover/lean4/releases/download/v$VERSION/lean-$VERSION-linux.tar.zst" -o lean.tar.zst
+          echo "$DIGEST  lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf lean.tar.zst --strip-components=1
+          echo "$dest/bin" >> "$GITHUB_PATH"
+          "$dest/bin/lean" --version
+      - name: Reproduce the six main computations
+        if: matrix.lean == '4.24.0'
+        run: |
+          python3 -B - <<'PY'
+          import json, sys
+          from verify_release import ROOT, run, require
+          cases = {'check.py':'verification/stdout.txt', 'even_check.py':'even-verification/stdout.txt'}
+          for name in ['digit', 'quarter', 'gauss', 'probe']:
+              cases[name + '_check.py'] = name + '-verification.json'
+          for script, filename in cases.items():
+              actual = run(ROOT, [sys.executable, '-B', script])
+              require(json.loads(actual) == json.loads((ROOT/filename).read_bytes()), script)
+              print(script, 'matched')
+          PY
+      - name: Build and replay the main paper and both addenda
+        if: matrix.lean == '4.24.0'
+        run: |
+          python3 -B formal/verify.py --clean --out "$RUNNER_TEMP/main-audit"
+          python3 -B closure/verify_extension.py
+      - name: Rebuild the companion and compare the tables
+        if: matrix.lean == '4.34.1'
+        run: |
+          python3 -B companion/publication/verify.py --clean
+          for name in s7_checks s7q_checks; do
+            (cd companion/supplement && python3 -B "$name.py") > "$RUNNER_TEMP/$name.log"
+            diff -u "collection/$name.log" "$RUNNER_TEMP/$name.log"
+          done
+      - name: Check that the source files are unchanged
+        run: python3 -B collection/verify.py --inventory-only
